@@ -18,7 +18,6 @@ export function CostBarChart() {
       <line x1="160" y1="310" x2="705" y2="310" stroke="#dfe9e5" strokeWidth="1"/>
       <text x="360" y="332" textAnchor="middle" fontSize="12" fill="#5c6f68" fontFamily="system-ui,sans-serif">National average job: ~$2,368 · most jobs $10–$25/sq ft (HomeAdvisor 2026)</text>
       <text x="360" y="352" textAnchor="middle" fontSize="12" fill="#5c6f68" fontFamily="system-ui,sans-serif">Inspection $303–$1,075 · testing $250–$500 (Angi 2026)</text>
-      <text x="360" y="380" textAnchor="middle" fontSize="11" fill="#8aa39b" fontFamily="system-ui,sans-serif">Alt text carries the numbers for screen readers and AI search.</text>
     </svg>
   );
 }

@@ -2,7 +2,7 @@
 export function HumidityGauge() {
   return (
     <svg role="img" aria-labelledby="hum-title-HumidityGauge hum-desc-HumidityGauge" viewBox="0 0 360 245" style={{background:"#fff",border:"1px solid var(--line)",borderRadius:"14px",boxShadow:"var(--shadow-sm)"}}>
-        <title id="hum-title-HumidityGauge">Indoor humidity gauge</title>
+        <title id="hum-title-HumidityGauge">Indoor humidity gauge: 30–50% safe, 60% and above is the mold danger zone (EPA guidance)</title>
         <desc id="hum-desc-HumidityGauge">Gauge showing 30 to 50 percent as the safe zone and 60 percent plus as the mold danger zone, per EPA guidance.</desc>
         <text x="180" y="26" textAnchor="middle" fontSize="15" fontWeight="700" fill="#12261f" fontFamily="system-ui,sans-serif">Indoor Humidity (EPA guidance)</text>
         <path d="M40 190 A130 130 0 0 1 320 190" fill="none" stroke="#e4ebe9" strokeWidth="26" strokeLinecap="round"/>
