@@ -87,6 +87,16 @@ const FAQS: { q: string; aHtml: string }[] = [
     aHtml:
       "We claim no Fairborn tornado, because none was confirmed. The May 27, 2019 EF3 ran from Riverside to Xenia Township — metro context, not a Fairborn event — and Fairborn that night was under a tornado warning with radar-indicated rotation, not a confirmed touchdown. Fairborn's storm story is the ordinary one: heavy-rain intrusion into aging roofs and basements, and sewer backups after heavy rainfall.",
   },
+  {
+    q: "I'm a landlord — what documentation do you provide?",
+    aHtml:
+      "A written scope, moisture readings, and before-and-after documentation — the same readable record for the landlord, the tenant, or the incoming family. In Fairborn that paper trail matters more than most towns: with nearly half the homes rented and houses changing hands around the base and the university, every handover is a discovery, and a documented scope keeps it from becoming a dispute. We give no legal advice; what the lease says and what the documented scope shows decide who pays.",
+  },
+  {
+    q: "What does the free inspection include in Fairborn?",
+    aHtml:
+      "A certified inspection maps moisture, samples air and surfaces where warranted, and ends with a written remediation protocol and an exact quote — no obligation. In Fairborn that usually means the 1950s–60s basement first — aging plumbing, later finishes hiding the first leak, and sump and drainage condition — then the attic, where flat-roof additions pond water and leak at seams. If there is no mold, we say so.",
+  },
 ];
 
 export default function FairbornPage() {
@@ -478,7 +488,191 @@ export default function FairbornPage() {
         </div>
       </section>
 
-      {/* 8 — FAQ */}
+      {/* 8 — Two villages, one city */}
+      <section className="block" aria-labelledby="twovillages-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">Fairborn, Ohio</span>
+          <h2 id="twovillages-h" className="reveal">
+            Two Villages, One City: The 28 Years Between
+          </h2>
+          <p className="lede reveal">
+            Fairborn did not exist as one town until January 1, 1950 —
+            but the two halves lived side by side as separate villages
+            for 28 years before that. After old Osborn moved out of
+            the Huffman Dam basin, Osborn and Fairfield co-existed
+            from 1924 to 1950, two villages a short walk apart, before
+            merging into one city and taking &ldquo;Fair&rdquo; from
+            Fairfield and &ldquo;born&rdquo; from Osborn.
+          </p>
+          <p className="reveal">
+            The move itself began in 1921/1922 and took about two
+            years, relocating hundreds of houses — sources differ on
+            the exact count, giving nearly 200 in one account, 243 in
+            another, and nearly 400 in a third, so we pick none of
+            them and say hundreds. Many of those original Osborn
+            houses still stand in Fairborn&apos;s Osborn Historic
+            District, moved houses on 1920s foundations, now a
+            century old.
+          </p>
+          <p className="reveal">
+            Fairborn is literally two towns stitched together, and its
+            housing stock carries both halves&apos; ages: the moved
+            Osborn houses with their century-old bones, and the
+            Fairfield side that grew up alongside them. A house moved
+            in 1922 sits on a foundation poured a century ago, under
+            a structure older still, re-set, re-plumbed, and re-graded
+            by hand — which is why moved-house basements and crawl
+            spaces deserve a closer look at the sill, the grade, and
+            the old plumbing runs.
+          </p>
+        </div>
+      </section>
+
+      {/* 9 — Fairborn by the numbers */}
+      <section className="block alt" aria-labelledby="numbers-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">The Full Housing Picture</span>
+          <h2 id="numbers-h" className="reveal">
+            Fairborn by the Numbers
+          </h2>
+          <p className="lede reveal">
+            The 1950s–60s bulge is the headline, but the rest of the
+            decade table fills out the town: 6.1% of homes predate
+            1940, 6.4% were built in the 1940s, 11.9% in the 1970s,
+            10.6% in the 1980s, 11.0% in the 1990s, 10.3% in the
+            2000s, 5.0% in the 2010s, and 1.6% in 2020 or later.
+            Fairborn is an older-housing town all the way through,
+            not just in one decade.
+          </p>
+          <p className="reveal">
+            The people: the Census July 1, 2024 estimate puts
+            Fairborn at 35,105 residents, up from 34,510 at the 2020
+            census, across 15,911 households at 2.14 persons per
+            household. Median household income is $61,751 (DataUSA,
+            2024) — the pilot&apos;s most affordable owner market so
+            far, at a $175,000 median owner-occupied value and $977
+            median gross rent.
+          </p>
+          <p className="reveal">
+            The housing mix is the rental layer in numbers: only
+            55.6% of homes are 1-unit detached, and the rest is
+            heavily small-multi-unit and apartment stock — 6.4%
+            2-unit, 6.5% 3–4 unit, 10.4% 5–9 unit, and 9.2% 10–19
+            unit. That is not a footnote to Fairborn&apos;s mold
+            story; with 48.8% of homes renter-occupied, it is the
+            story.
+          </p>
+        </div>
+      </section>
+
+      {/* 10 — The paper trail */}
+      <section className="block" aria-labelledby="papertrail-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">For Tenants, Landlords, and Managers</span>
+          <h2 id="papertrail-h" className="reveal">
+            The Move-In / Move-Out Paper Trail
+          </h2>
+          <p className="lede reveal">
+            In Fairborn, the discovery is often a move-in inspection,
+            a maintenance request that sat too long, or a PCS move —
+            not just an owner with a wet basement. Wright-Patterson
+            Air Force Base sits next door and Wright State University
+            sits inside the city limits, so arrivals and departures
+            are constant, and heavy student-rental turnover near
+            Wright State means deferred maintenance: slow leaks
+            behind walls, under sinks, and in bathrooms that go
+            unreported for semesters at a time.
+          </p>
+          <p className="reveal">
+            The paper trail is what turns a discovery into a fix. A
+            written scope, moisture readings, and before-and-after
+            documentation give the landlord, the tenant, or the
+            incoming family the same readable record — and what keeps
+            a handover from becoming a dispute. Photograph it, notify
+            the landlord or property manager in writing, and get the
+            moisture source scoped before anyone talks about who
+            pays: removal without the source fixed comes back, and a
+            scope nobody can read helps nobody.
+          </p>
+          <p className="reveal">
+            This page speaks to tenants, landlords, and property
+            managers as well as owners — and it never promises a
+            tenant a remedy it cannot deliver. Scope first,
+            documentation second, and the landlord&apos;s fix first.
+            What the lease says and what the documented scope shows
+            decide who pays; what we deliver is the scope, the
+            readings, and the record.
+          </p>
+        </div>
+      </section>
+
+      {/* 11 — Downtown and the historic district */}
+      <section className="block alt" aria-labelledby="downtown-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">Where We Work</span>
+          <h2 id="downtown-h" className="reveal">
+            Downtown Fairborn and the Osborn Historic District
+          </h2>
+          <p className="lede reveal">
+            Downtown Fairborn and Main Street are the town&apos;s
+            center — the city&apos;s Hometown Heroes banner program
+            runs along Main Street — and the Osborn Historic District
+            is where the moved town still stands: original Osborn
+            houses, relocated in 1921/1922, on foundations poured a
+            century ago. The Wright State University area, at 3640
+            Colonel Glenn Highway inside the city limits, and the
+            base-adjacent neighborhoods near Wright-Patterson Air
+            Force Base complete the map, along Colonel Glenn Highway
+            and Hebble Avenue and the I-675 corridor.
+          </p>
+          <p className="reveal">
+            One Fairborn place belongs in the storm story and nowhere
+            else: Cemex Reserve park, a wetlands and prairies park in
+            Fairborn, received Beavercreek&apos;s tornado yard debris
+            after the May 27, 2019 storms. That is an honest
+            Fairborn-adjacent fact — the debris came here, the tornado
+            did not — and it is the only place this page names the
+            park. Fairborn&apos;s own storm story stays the ordinary
+            one: heavy-rain intrusion into aging roofs and basements,
+            and sewer backups after heavy rainfall.
+          </p>
+        </div>
+      </section>
+
+      {/* 12 — What the inspection covers */}
+      <section className="block" aria-labelledby="inspection-cover-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">The Visit</span>
+          <h2 id="inspection-cover-h" className="reveal">
+            What a Free Inspection Covers in Fairborn
+          </h2>
+          <p className="lede reveal">
+            A certified inspection maps moisture, samples air and
+            surfaces where warranted, and ends with a written
+            remediation protocol and an exact quote — no obligation.
+            If there is no mold, we say so.
+          </p>
+          <p className="reveal">
+            In Fairborn the inspection usually starts in the
+            1950s–60s basement — aging plumbing, later finishes hiding
+            the first leak, and sump and drainage condition — then
+            the attic, where flat-roof additions pond water and leak
+            at seams and aging roofs over mid-century stock grow
+            unseen in sheathing and insulation, and the crawl space
+            where one exists, including under moved Osborn houses
+            re-set a century ago.
+          </p>
+          <p className="reveal">
+            After the inspection, the job follows the same certified
+            protocol on every house: containment, removal, treatment,
+            moisture fix, verification — photo-documented at every
+            step, so you see exactly what was found and what was
+            fixed, even if you never enter the work zone yourself.
+          </p>
+        </div>
+      </section>
+
+      {/* 13 — FAQ */}
       <section className="block" aria-labelledby="faq-h">
         <div className="wrap">
           <span className="eyebrow reveal">Fairborn Questions</span>

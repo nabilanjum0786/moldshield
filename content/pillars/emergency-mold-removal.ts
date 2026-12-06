@@ -110,6 +110,37 @@ export const emergencyMoldRemoval: PillarContent = {
         "Don't hire anyone who quotes a price without inspecting — emergency or not, a real quote follows a real inspection.",
       ],
     },
+    { type: "h2", text: "How Long Does Emergency Mold Remediation Take?" },
+    {
+      type: "p",
+      text: "Most emergency jobs take one to three days once work begins: day one for water extraction, containment, and removal of contaminated materials; day two for HEPA treatment and antimicrobial application; verification to finish. Larger multi-room projects can run four to five days, and whole-house contamination after major flooding takes longer still. The inspection itself usually happens the same day for a true emergency, and routine inspections are typically scheduled within 24 to 48 hours. You will have a firm written schedule before any work begins — no open-ended timelines — and most homeowners stay in the house throughout, because the work zone is sealed under negative-air containment. What takes the most time is rarely the remediation itself: it is drying. Materials soaked by a burst pipe or flood need to dry fully before treatment, and rushing that step is how mold returns.",
+    },
+    { type: "h2", text: "Emergency Mold Removal and Your Insurance Claim" },
+    {
+      type: "p",
+      text: "Insurance typically covers mold that resulted from a sudden covered peril — a burst pipe, storm damage, an appliance hose failure — and generally excludes mold from long-term moisture, neglect, or maintenance issues. That distinction is why documentation matters so much in an emergency: our inspection documents the moisture source in detail, which is exactly the evidence adjusters need to evaluate the claim. Photograph everything before cleanup begins, notify your insurer the same day, and keep the written findings report and photo log we hand you after the inspection. If the cause was sudden, that paper trail is what turns a denied claim into a covered one. If the cause was long-term, we will tell you honestly before you spend anything, so you can decide with real numbers rather than hope.",
+    },
+    { type: "h2", text: "Emergency Remediation vs. Routine Remediation: What Actually Changes" },
+    {
+      type: "p",
+      text: "The honest answer is: the front end gets faster, and nothing else changes. Emergency work follows the same documented six-step protocol as every other job — inspection and moisture mapping, containment under negative-air pressure, controlled removal in sealed bags, HEPA vacuuming and antimicrobial treatment, the moisture fix, and verification with a complete photo log and written warranty. The difference is speed at the start: a real person answers the phone at any hour, triage happens on the call, and true emergencies get same-day priority for the inspection. No step is skipped, no corner is cut, and the quote is still fixed in writing before work starts, valid for 30 days. A company that offers to skip containment or verification 'because it's an emergency' is not saving you time — it is selling you a second job a few months later, when the mold returns.",
+    },
+    { type: "h2", text: "After the Emergency: Preventing the Next One" },
+    {
+      type: "p",
+      text: "Once the emergency is over, the cheapest mold job is the one that never happens. Mold is a moisture problem wearing a mold costume, so prevention is really moisture control:",
+    },
+    {
+      type: "list",
+      items: [
+        "Keep indoor humidity between 30 and 50 percent — the EPA's recommended range. A $15 hygrometer tells you exactly where you stand.",
+        "Fix leaks fast — mold can begin growing within 24 to 48 hours of water exposure, so the drip you ignore this weekend is a colony next month.",
+        "Service the sump pump before storm season: test it, confirm the discharge line flows, and consider a battery backup — a failed pump during a storm is one of the most common ways a home develops serious hidden mold.",
+        "Run and maintain a dehumidifier in damp areas, keeping humidity under 50% — but remember it prevents new mold, it cannot remove mold that is already growing.",
+        "Vent every bath and kitchen exhaust to the exterior — never into the attic — and seal attic air leaks around the hatch, can lights, and plumbing penetrations.",
+        "After any roof repair, have the attic inspected — leaks leave mold behind even after the drip stops.",
+      ],
+    },
     {
       type: "cta",
       title: "Mold Emergency? Call Now — 24/7.",
@@ -167,6 +198,16 @@ export const emergencyMoldRemoval: PillarContent = {
       question: "What if the emergency happens at 2 a.m.?",
       answer:
         "Call. The phone is answered 24/7 — you will reach a real person who triages the situation and arranges the fastest safe response. If it can safely wait until morning, we will tell you that too. The call costs you nothing either way.",
+    },
+    {
+      question: "What if water is still coming in when you arrive?",
+      answer:
+        "Then stopping the water comes first, before any mold work begins. If it is safe to do so, shut off the main water valve, the fixture valve, or the appliance hose before we arrive — and never wade into standing water near electrical outlets or panels. Once the water is stopped, we extract what remains, dry the area, and only then begin containment and removal. Remediation that starts while water is still entering is wasted work: the mold keeps growing and the job has to be done twice.",
+    },
+    {
+      question: "Do you work directly with my insurance adjuster?",
+      answer:
+        "We document everything adjusters ask for: the moisture source, the extent of the growth, dated photos at every stage, and a written findings report. That documentation is exactly what an adjuster needs to evaluate whether the mold resulted from a sudden covered peril, like a burst pipe or storm damage. We will share the report and photo log with your adjuster at your request — but the claim itself, and any decision on coverage, stays between you and your insurer.",
     },
   ],
 

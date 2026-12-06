@@ -35,6 +35,16 @@ const FAQS = [
     answer:
       "Responsibility follows the cause, not the size. Mold caused by a building defect — roof or plumbing leaks, HVAC condensation, inadequate ventilation — is a landlord responsibility under Ohio law. Mold caused by tenant behavior (never running the bath fan, drying laundry indoors without ventilation) is a different conversation, but document the cause either way. When in doubt, treat the moisture source as the owner's problem to investigate.",
   },
+  {
+    question: "What should I tell a tenant while a mold job is in progress?",
+    answer:
+      "Tell them what is happening, when, and what they need to do — in writing. Name the moisture source if you know it, the dates the work will run, whether they need to stay out of the work zone, and when verification happens. Tenants who are kept informed rarely escalate; tenants who hear nothing assume the worst. Keep a copy of every message in the case file.",
+  },
+  {
+    question: "What should I check for mold between tenants?",
+    answer:
+      "Walk every room with the same eyes as a buyer: musty smell in the basement, attic, or closets; staining or bubbling paint around windows and ceilings; soft baseboards; a bath fan that will not hold tissue to the grille; and the under-sink cabinets. Turnover is the cheapest inspection window you will ever have — the unit is empty, the walls are bare, and anything you find now costs less than the same problem found by the next tenant.",
+  },
 ];
 
 export default function PropertyManagersPage() {
@@ -312,6 +322,281 @@ export default function PropertyManagersPage() {
               demonstrate it was handled diligently. This is general
               information about the statute, not legal advice for your
               portfolio; consult an attorney for disputes.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Tenant communication */}
+      <section className="block alt" aria-labelledby="tenant-comms">
+        <div className="wrap">
+          <span className="eyebrow reveal">Step 1b · general guidance</span>
+          <h2 id="tenant-comms" className="reveal">
+            Tenant Communication: What to Say and When
+          </h2>
+          <div className="richtext">
+            <p>
+              Most mold disputes are not about the mold. They are about
+              silence: a tenant reports a problem, hears nothing for two
+              weeks, and concludes the manager does not care. The fix is a
+              communication routine with three messages, all in writing.
+            </p>
+            <h3>The three messages</h3>
+            <ul>
+              <li>
+                <strong>Acknowledgement, the same day the complaint arrives.</strong>{" "}
+                Confirm you received it, restate the problem in the tenant's
+                own words, and say when you will visit. This one message
+                prevents most escalations, because the tenant now knows the
+                clock is running.
+              </li>
+              <li>
+                <strong>The visit summary, within a day of the visit.</strong>{" "}
+                What you saw, what you photographed, what the moisture
+                readings showed, and what happens next — vendor visit, repair
+                scheduled, or a conversation about ventilation habits. If you
+                do not know the cause yet, say so; "we are still diagnosing"
+                is a real update, and silence is not.
+              </li>
+              <li>
+                <strong>Resolution confirmation, after the work and the
+                verification.</strong> What was done, what was fixed at the
+                source, and the clearance result. This closes the case file
+                and gives the tenant a document to point at if the problem
+                ever returns.
+              </li>
+            </ul>
+            <h3>What not to do</h3>
+            <p>
+              Do not diagnose health questions — that conversation belongs
+              with the tenant's doctor, not with a property manager. Do not
+              promise a date you cannot keep; a missed promise damages trust
+              more than a longer honest timeline. And do not discuss the
+              problem verbally and forget to write it down: if it is not in
+              the file, it did not happen, and in every tenant dispute the
+              winner is the party with the documents.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Turnover protocol */}
+      <section className="block" aria-labelledby="turnover">
+        <div className="wrap">
+          <span className="eyebrow reveal">Step 2b · general guidance</span>
+          <h2 id="turnover" className="reveal">
+            Turnover Protocol: Between Tenants
+          </h2>
+          <div className="richtext">
+            <p>
+              Turnover is the cheapest inspection window you will ever have.
+              The unit is empty, the walls are bare, the closets are open,
+              and anything you find now costs less than the same problem found
+              by the next tenant — who will report it as an emergency on a
+              Friday night.
+            </p>
+            <ol className="steps">
+              <li className="reveal">
+                <span className="step-n" aria-hidden="true">
+                  1
+                </span>
+                <div>
+                  <strong>Walk every room with a nose and a flashlight.</strong>
+                  <p style={{ margin: "4px 0 0" }}>
+                    Musty smell in the basement, attic, or closets; staining
+                    or bubbling paint around windows and ceilings; soft or
+                    swollen baseboards; condensation on windows. Open every
+                    closet on an exterior wall and check the back wall.
+                  </p>
+                </div>
+              </li>
+              <li className="reveal">
+                <span className="step-n" aria-hidden="true">
+                  2
+                </span>
+                <div>
+                  <strong>Test the ventilation.</strong>
+                  <p style={{ margin: "4px 0 0" }}>
+                    Hold toilet paper to each bath fan grille while it runs —
+                    if it will not hold, the fan is undersized or vented wrong.
+                    Confirm fans vent outside, not into the attic. Check the
+                    HVAC drain pan and condensate line.
+                  </p>
+                </div>
+              </li>
+              <li className="reveal">
+                <span className="step-n" aria-hidden="true">
+                  3
+                </span>
+                <div>
+                  <strong>Open every under-sink cabinet.</strong>
+                  <p style={{ margin: "4px 0 0" }}>
+                    Damp or swollen cabinet floors, slow drips at the P-trap
+                    or supply connections — check with dry hands, and run the
+                    faucet while watching, since leaks often only show under
+                    pressure.
+                  </p>
+                </div>
+              </li>
+              <li className="reveal">
+                <span className="step-n" aria-hidden="true">
+                  4
+                </span>
+                <div>
+                  <strong>Moisture-meter anything suspicious.</strong>
+                  <p style={{ margin: "4px 0 0" }}>
+                    A meter reading turns a suspicion into a scope. If a wall
+                    reads wet, do not paint over it — paint traps the growth
+                    behind the coating and the next tenant finds it for you.
+                  </p>
+                </div>
+              </li>
+              <li className="reveal">
+                <span className="step-n" aria-hidden="true">
+                  5
+                </span>
+                <div>
+                  <strong>File the walk-through.</strong>
+                  <p style={{ margin: "4px 0 0" }}>
+                    Photos and notes, dated, in the unit file. A clean
+                    turnover record is the baseline that proves the next
+                    complaint is new — and it is the document an owner asks
+                    for when a tenant reports a problem six months in.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      {/* Tenant-caused moisture */}
+      <section className="block alt" aria-labelledby="tenant-caused">
+        <div className="wrap">
+          <span className="eyebrow reveal">The hard conversation</span>
+          <h2 id="tenant-caused" className="reveal">
+            When the Tenant Causes the Moisture
+          </h2>
+          <div className="richtext">
+            <p>
+              Not every mold problem is a building defect. Some of it is
+              behavior: a bath fan that never runs, laundry dried indoors
+              without ventilation, windows kept shut in a humid unit, furniture
+              pushed tight against a cold exterior wall. The responsibility
+              follows the cause, not the size — mold from a building defect is
+              a landlord responsibility under Ohio law, and mold from tenant
+              behavior is a different conversation. But either way, document
+              the cause.
+            </p>
+            <p>
+              The conversation works best as education, not accusation. Most
+              tenants have never been told that a bathroom produces gallons
+              of water vapor per shower, or that running the fan during every
+              shower and for 30 minutes after is what keeps the grout dry, or
+              that drying laundry indoors without ventilation adds that
+              moisture to the room. A one-page move-in sheet covering the fan,
+              the humidity range (keep indoor relative humidity below 60%,
+              ideally 30–50% per EPA guidance), and the air gap behind
+              furniture on exterior walls prevents more mold than any
+              inspection — and it gives you a document to point at if the
+              conversation ever becomes a dispute.
+            </p>
+            <p>
+              When in doubt, treat the moisture source as the owner's problem
+              to investigate. Investigating first and assigning responsibility
+              second is cheaper than the reverse: if the "tenant behavior"
+              turns out to be a bath fan venting into the attic, you have lost
+              two weeks arguing about a building defect.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Portfolio budgeting */}
+      <section className="block" aria-labelledby="portfolio-budget">
+        <div className="wrap">
+          <span className="eyebrow reveal">Step 5 · general guidance</span>
+          <h2 id="portfolio-budget" className="reveal">
+            Budgeting Mold Work Across a Portfolio
+          </h2>
+          <div className="richtext">
+            <p>
+              One mold job is a repair. Twenty mold jobs a year is a budget
+              line, and managers who treat it as a surprise every time lose
+              money to it. The numbers are not mysterious: typical residential
+              remediation commonly falls in the $1,500–$3,500 range, basement
+              jobs often run $3,000–$10,000+, and HomeAdvisor's 2026 data puts
+              the national typical range at $1,223–$3,757. Your jobs will be
+              priced on their own scopes, but those ranges are enough to set
+              a reserve per unit per year and stop treating every job as an
+              emergency.
+            </p>
+            <h3>Where the money actually goes</h3>
+            <ul>
+              <li>
+                <strong>Small, fast jobs are cheap; late jobs are not.</strong>{" "}
+                A problem caught at turnover or at the first complaint is a
+                contained job. The same problem found six months later, after
+                the growth spread behind a wall and the porous materials need
+                removing, is a bigger scope, a longer timeline, and a vacant
+                unit.
+              </li>
+              <li>
+                <strong>Phone-quote jobs are where budgets die.</strong> Never
+                authorize work on a phone quote alone — at portfolio scale,
+                the phone-quote jobs are the ones that come back as change
+                orders, disputes, and second remediations. Demand a written
+                scope with fixed pricing before authorizing any job.
+              </li>
+              <li>
+                <strong>Clearance testing is not overhead.</strong> The
+                written clearance report — visual inspection, moisture
+                readings back in normal range, spore counts against an outdoor
+                baseline — is the document that closes the case, supports the
+                insurance claim, and protects the owner at sale. Skipping it
+                saves a little now and costs the file later.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Owner approval */}
+      <section className="block alt" aria-labelledby="owner-approval">
+        <div className="wrap">
+          <span className="eyebrow reveal">Step 6 · general guidance</span>
+          <h2 id="owner-approval" className="reveal">
+            Working With Owners: Getting Approval Fast
+          </h2>
+          <div className="richtext">
+            <p>
+              Owners hate surprises more than they hate invoices. The approval
+              that takes a week is the one that arrives as "there's mold in
+              unit 4" with no photos, no cause, and no number. The approval
+              that takes a day arrives as a one-page summary: the tenant's
+              complaint, your visit photos, the likely moisture source, the
+              vendor's written scope with a fixed price, and your
+              recommendation. Owners approve documents, not alarms.
+            </p>
+            <p>
+              Three habits make approvals fast. First, keep two or three
+              vetted vendors, so every job above a threshold you set gets
+              competitive scopes and no single vendor is a pricing monopoly.
+              Second, separate the roles: the inspector who finds the mold
+              should ideally not be the contractor paid to remove it,
+              especially when you are approving spend on someone else's
+              building. Third, report the moisture-source repair alongside
+              the mold cleanup — owners understand "the pipe is fixed and the
+              mold is gone" far better than "the mold is gone," because the
+              first sentence answers the question that actually worries them:
+              will it come back?
+            </p>
+            <p>
+              And when the owner eventually sells the building, the case files
+              you kept — complaint, photos, scope, invoice, clearance, repair
+              evidence — convert "there was mold in the rentals" into
+              documented professional handling. That file is worth more than
+              the remediation itself.
             </p>
           </div>
         </div>

@@ -40,6 +40,21 @@ const FAQS = [
     answer:
       "If anyone in your home has symptoms that are worse indoors and better away from home — persistent coughing, wheezing, sneezing, watery eyes, or asthma flare-ups — that's the pattern health agencies describe as worth discussing with your doctor. We can assess and remediate the building; a doctor assesses the person. This page is not medical advice.",
   },
+  {
+    question: "Are children more affected by mold than adults?",
+    answer:
+      "Health agencies flag children as one of the groups more likely to react to mold, along with people with asthma or mold allergies, people with weakened immune systems, and older adults. The pattern to watch is the same for everyone: symptoms that are worse at home and ease up away from home. If you notice that pattern in a child, talk to your doctor about the child and to a qualified inspector about the building.",
+  },
+  {
+    question: "Can mold exposure cause asthma?",
+    answer:
+      "The EPA's research links living with damp, moldy indoor conditions to a higher risk of asthma and other breathing problems — as much as 50% higher, according to EPA research as reported by The Conversation. That is a population-level research finding, not a diagnosis of any one person. If anyone in your home has asthma that flares indoors, discuss it with your doctor and get the moisture problem in the home assessed.",
+  },
+  {
+    question: "Is it safe to stay in the house while mold remediation is happening?",
+    answer:
+      "It depends on the size of the job and who lives there. For a small contained job, staying is usually fine if the work area is sealed off and you are not in a sensitive group. For larger jobs, HVAC contamination, or a household member with asthma, severe allergies, or a weakened immune system, the safer choice is to stay elsewhere until the work and clearance testing are done. Ask the remediator what containment they will use and whether anyone should leave during the work.",
+  },
 ];
 
 export default function MoldHealthPage() {
@@ -246,6 +261,296 @@ export default function MoldHealthPage() {
               conversation belongs with your doctor, not with a remediator and
               not with this page. We're experts in buildings; doctors are
               experts in people. Use the right one for each job.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Symptom patterns */}
+      <section className="block alt" aria-labelledby="symptom-patterns">
+        <div className="wrap">
+          <span className="eyebrow reveal">General guidance</span>
+          <h2 id="symptom-patterns" className="reveal">
+            Symptom Patterns Worth Noticing
+          </h2>
+          <div className="richtext">
+            <p>
+              No single symptom proves mold is the cause of anything. Health
+              agencies describe a familiar set of reactions — sneezing, watery
+              or itchy eyes, a runny nose, coughing, wheezing, and asthma
+              flare-ups — and the useful part is not the list, it is the
+              pattern. A cold gets better in a week. A reaction tied to a
+              building follows the building: worse in the evenings and
+              overnight at home, better at work or school, better again on
+              vacation, worse within a day or two of coming back.
+            </p>
+            <p>
+              That pattern is worth paying attention to for three reasons.
+              First, it separates a building problem from a seasonal allergy
+              or a passing illness, because the trigger travels with the
+              location rather than the calendar. Second, it gives your doctor
+              something concrete to work with — "worse at home, better away"
+              is a far more useful report than "I feel bad sometimes." Third,
+              it tells you where to look: if symptoms track one room, the
+              moisture problem is probably in or near that room, and a
+              moisture-meter survey can confirm it without opening walls.
+            </p>
+            <h3>What to write down before you call anyone</h3>
+            <p>
+              A short log turns a vague worry into usable information. For
+              each person in the household, note the symptom, when it started,
+              where it is worst, and whether it eases away from home. Note
+              the rooms involved and any musty smell, visible growth, or
+              recent water event in those rooms. Bring that log to your
+              doctor and to your inspector — both of them will ask for it,
+              and having it written down keeps the conversation about facts
+              instead of impressions.
+            </p>
+            <p>
+              One caution from the CDC line that frames this whole page:
+              because effects depend on the person, two people in the same
+              house can have completely different experiences with the same
+              mold. One person feeling fine does not mean the other person's
+              symptoms are unrelated, and one person's symptoms do not mean
+              everyone in the house is at the same risk. Judge each person's
+              situation on its own, and keep the building conversation and
+              the health conversation separate — the inspector assesses the
+              building, the doctor assesses the people.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Children and asthma */}
+      <section className="block" aria-labelledby="children-asthma">
+        <div className="wrap">
+          <span className="eyebrow reveal">General guidance</span>
+          <h2 id="children-asthma" className="reveal">
+            Children, Asthma, and the Home
+          </h2>
+          <div className="richtext">
+            <p>
+              Children show up on every health agency list of groups more
+              likely to react to mold, alongside people with asthma or mold
+              allergies, people with weakened immune systems, and older
+              adults. The EPA research behind this page links damp, moldy
+              indoor conditions to a higher risk of asthma and other
+              breathing problems — as much as 50% higher, according to EPA
+              research as reported by The Conversation. That is a
+              population-level finding, not a prediction about any one child,
+              but it is the reason a moldy bedroom deserves faster action
+              than a moldy storage room.
+            </p>
+            <p>
+              In practice, children's bedrooms deserve the same checks as
+              any other room, plus one extra: the closet. Closets on exterior
+              walls are a classic hiding spot, because clothes and boxes
+              block airflow and the wall behind them condenses quietly in
+              winter — and a child sleeping a few feet from a damp closet
+              wall breathes that air all night. Pull stored items away from
+              the exterior wall, leave an air gap, and check the back wall
+              and baseboard for musty smell or staining. Our{" "}
+              <Link href="/guides/room-by-room/">
+                room-by-room guide
+              </Link>{" "}
+              covers closets and the other common hiding spots in detail.
+            </p>
+            <p>
+              If a child in the home has asthma, the stakes of the moisture
+              question go up. Asthma flare-ups that track the home — worse
+              at night, better at school, worse again after a rainy week —
+              are exactly the pattern worth raising with the child's doctor,
+              and worth pairing with a professional moisture assessment of
+              the home. The doctor manages the asthma; the inspector finds
+              the moisture feeding the mold. Neither job substitutes for the
+              other, and both should happen promptly rather than one after
+              the other.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* After a flood or major leak */}
+      <section className="block alt" aria-labelledby="after-flood">
+        <div className="wrap">
+          <span className="eyebrow reveal">General guidance</span>
+          <h2 id="after-flood" className="reveal">
+            After a Flood or Major Leak: Health-Smart First Steps
+          </h2>
+          <div className="richtext">
+            <p>
+              A flood or a major leak is when the health guidance on this
+              page matters most, because the 24–48 hour window is running
+              from the moment materials get wet. The EPA's rule is that mold
+              can germinate in that window, so the first two days after a
+              water event are the days that decide whether you have a drying
+              job or a remediation job.
+            </p>
+            <ul>
+              <li>
+                <strong>Stop the water first, then dry.</strong> Shut off
+                the source, remove standing water, and get air moving.
+                Everything that stays wet past 48 hours is a candidate for
+                removal rather than drying.
+              </li>
+              <li>
+                <strong>Protect yourself while you work.</strong> The same
+                precautions as a small cleanup apply at larger scale: gloves,
+                an N95 respirator, and eye protection, with ventilation. Flood
+                water may carry contaminants beyond mold, so treat wet
+                materials with care and wash up thoroughly afterward.
+              </li>
+              <li>
+                <strong>Porous materials that stayed wet go out.</strong>{" "}
+                Drywall, insulation, carpet, and ceiling tiles that were
+                soaked generally need to be cut out and discarded — scrubbing
+                does not reach the growth inside them.
+              </li>
+              <li>
+                <strong>Keep sensitive people out of the wet area.</strong>{" "}
+                Anyone with asthma, severe allergies, or a weakened immune
+                system should not be in the room while wet materials are
+                being handled, because disturbing them releases spores into
+                the air.
+              </li>
+              <li>
+                <strong>Document everything as you go.</strong> Photos of
+                the water, the wet materials, and what was removed — with
+                dates — are the records an insurer asks for and the records
+                a future buyer will want to see.
+              </li>
+            </ul>
+            <p>
+              If the wet area is large, the water came through the HVAC
+              system, or mold is already visible across a wide area, this is
+              a professional job, not a weekend cleanup. The same bright
+              lines apply as anywhere else on this page: larger than about
+              10 square feet, inside walls or ductwork, or anyone sensitive
+              in the home means calling a qualified remediator.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Reducing exposure while waiting */}
+      <section className="block" aria-labelledby="reduce-exposure">
+        <div className="wrap">
+          <span className="eyebrow reveal">General guidance</span>
+          <h2 id="reduce-exposure" className="reveal">
+            Reducing Exposure While Remediation Is Scheduled
+          </h2>
+          <div className="richtext">
+            <p>
+              Remediation is rarely same-day. Between the inspection and the
+              job, there are sensible ways to lower exposure without making
+              the problem worse — and a few things to avoid.
+            </p>
+            <h3>What helps</h3>
+            <ul>
+              <li>
+                <strong>Control humidity.</strong> Keep indoor relative
+                humidity below 60%, ideally 30–50% per EPA guidance. A
+                dehumidifier in a damp basement or a bathroom fan that
+                actually vents outside both reduce the moisture mold needs
+                to keep growing.
+              </li>
+              <li>
+                <strong>Ventilate the affected room.</strong> Fresh air and
+                air movement reduce spore concentration in the room, even
+                though ventilation alone never fixes the growth.
+              </li>
+              <li>
+                <strong>Keep the room closed off if you can.</strong>{" "}
+                Closing the door to an affected room and avoiding storing
+                clean laundry or bedding in it limits how much of the house
+                is exposed.
+              </li>
+              <li>
+                <strong>Sleep elsewhere if symptoms track the bedroom.</strong>{" "}
+                If the pattern points at one room, moving sleeping
+                arrangements until the job is done is a reasonable,
+                low-cost step.
+              </li>
+            </ul>
+            <h3>What does not help — and can hurt</h3>
+            <ul>
+              <li>
+                <strong>Do not dry-scrub or vacuum visible growth.</strong>{" "}
+                Disturbing a colony without containment throws spores into
+                the air and spreads them through the house.
+              </li>
+              <li>
+                <strong>Do not run an ozone machine.</strong> The EPA's
+                Guide to Air Cleaners in the Home says to avoid portable air
+                cleaners that intentionally produce ozone, because ozone is a
+                lung irritant. Ozone does not fix a moisture problem.
+              </li>
+              <li>
+                <strong>Do not paint over it.</strong> Mildew-resistant
+                paint protects the paint film itself — it does not reach mold
+                growing behind the coating, and painting over active growth
+                just traps it there.
+              </li>
+            </ul>
+            <p>
+              These are stopgaps, not solutions. The fix is still the same:
+              remove the mold, fix the moisture source, and verify the work
+              afterward. Our{" "}
+              <Link href="/guides/proper-scope/">
+                proper scope-of-work guide
+              </Link>{" "}
+              explains what that job should include, so you can judge the
+              quote when it arrives.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Talking to your doctor */}
+      <section className="block alt" aria-labelledby="doctor-visit">
+        <div className="wrap">
+          <span className="eyebrow reveal">General guidance</span>
+          <h2 id="doctor-visit" className="reveal">
+            Talking to Your Doctor: What to Bring
+          </h2>
+          <div className="richtext">
+            <p>
+              A doctor's visit about mold goes better when you arrive with
+              facts instead of a general worry. The doctor cannot assess the
+              building, and the inspector cannot assess you — so each of
+              them needs the half of the story they can act on.
+            </p>
+            <ul>
+              <li>
+                <strong>Your symptom log:</strong> who has symptoms, what
+                they are, when they started, and whether they ease away from
+                home. The home-versus-away pattern is the single most useful
+                detail.
+              </li>
+              <li>
+                <strong>Who is in a sensitive group:</strong> asthma or mold
+                allergy, weakened immune system, young children, older
+                adults in the home.
+              </li>
+              <li>
+                <strong>What is known about the building:</strong> where the
+                mold or musty smell is, any recent leak or flood, and
+                whether an inspection has been done. Bring the inspection
+                report if you have one — not for the doctor to interpret the
+                building, but so the exposure picture is complete.
+              </li>
+              <li>
+                <strong>What you have already done:</strong> whether the
+                moisture source is fixed, whether remediation is scheduled,
+                and whether anyone has changed sleeping arrangements.
+              </li>
+            </ul>
+            <p>
+              And the honest boundary, one more time: this page is
+              educational, not medical advice. If symptoms worry you, that
+              conversation belongs with your doctor, not with a remediator
+              and not with a website. We are experts in buildings; doctors
+              are experts in people. Use the right one for each job.
             </p>
           </div>
         </div>

@@ -137,6 +137,40 @@ export const atticMoldRemoval: PillarContent = {
         "After any roof repair, have the attic inspected — leaks leave mold behind even after the drip stops.",
       ],
     },
+    { type: "h2", text: "How Long Does Attic Mold Remediation Take?" },
+    {
+      type: "p",
+      text: "A typical attic takes one to three days: day one for containment and insulation removal, day two for HEPA treatment and antimicrobial application, with verification on completion. Whole-attic jobs with insulation replacement can run four to five days. You will have a firm schedule in writing before work begins, and you can stay in the house throughout — the attic is sealed under negative-air containment, so spores cannot enter your living space during the work. Winter is actually an ideal time for attic work: crews are not booked out like spring, and finding the moisture source is easier because ice dams and condensation patterns are visible. Containment and negative-air systems work identically year-round, so waiting until spring only lets the colony grow for months.",
+    },
+    { type: "h2", text: "Attic Ventilation: The Fix That Stops Mold Returning" },
+    {
+      type: "p",
+      text: "Removing the mold is only half the job. The other half is fixing the ventilation, because an attic that cannot breathe will grow mold again no matter how thoroughly it was cleaned. The fix is a balanced system — air in low, air out high — and it is usually straightforward:",
+    },
+    {
+      type: "list",
+      items: [
+        "Clear soffit vents — insulation stuffed against the eaves chokes off intake air, and moist air has nowhere to go. Baffles keep the airflow path open.",
+        "Add or restore a continuous ridge vent so warm, moist air has an exit at the peak of the roof.",
+        "Vent every bath and kitchen exhaust to the exterior — never into the attic. Every hot shower pumps warm, wet air directly onto cold roof decking.",
+        "Seal attic air leaks: the hatch, can lights, and plumbing and wire penetrations, so warm house air stops condensing on cold nails and sheathing all winter.",
+        "Keep attic humidity under 50% — a $15 hygrometer tells you where you stand, and the EPA recommends 30 to 50 percent indoors.",
+      ],
+    },
+    {
+      type: "p",
+      text: "This is step five of our protocol for a reason: remediation without repair is just a pause button. Jobs that return are almost always jobs where someone treated the mold but left the misrouted bath vent, the blocked soffits, or the unsealed hatch in place.",
+    },
+    { type: "h2", text: "What Happens During Your Free Attic Inspection" },
+    {
+      type: "p",
+      text: "A certified inspector examines the full attic with moisture meters and thermal imaging, maps every affected area, and identifies the moisture source — the roof leak, the misrouted vent, the blocked soffits — so the quote fixes the cause, not just the symptom. You get a written findings report with photos before any work begins, and the inspection costs you nothing: no trip charge, no obligation. If your attic is clean, we will tell you so plainly, in writing. A clean result is genuinely good news, not a failed sales call — you will still leave with your moisture readings, a humidity assessment, and specific prevention advice for your home. Inspections are typically scheduled within 24 to 48 hours, and emergency situations — an active roof leak with visible growth, or a real-estate deadline — get same-day priority.",
+    },
+    { type: "h2", text: "Attic Mold When Buying or Selling a Home" },
+    {
+      type: "p",
+      text: "Attic mold shows up in home sales more often than almost any other mold problem, because it is hidden: a buyer’s inspector finds staining on the sheathing, and suddenly the sale is on hold. This is one of the situations where testing earns its keep — when you need documented proof for a real-estate transaction. Our inspection documents the cause thoroughly, which is exactly what buyers, sellers, and their agents need to see: what grew, why it grew, and what was fixed. For sellers, a documented remediation with post-remediation verification and a written warranty turns a deal-breaker into a closed file. For buyers, the same paperwork is the difference between inheriting someone else’s moisture problem and buying a home whose attic was actually fixed. Either way, the rule is the same as for any attic job: remove the mold, fix the moisture source, and keep the paper trail.",
+    },
     {
       type: "cta",
       title: "Suspect Attic Mold? Get a Free Inspection.",
@@ -199,6 +233,16 @@ export const atticMoldRemoval: PillarContent = {
       question: "Do you offer attic mold removal near me?",
       answer:
         "Yes — we serve Dayton and surrounding communities in Ohio. Every attic job starts with a free inspection: a certified inspector examines the full attic with moisture meters and thermal imaging, maps every affected area, and gives you a written findings report with photos before any work begins. Inspections are typically scheduled within 24 to 48 hours, and emergency situations get same-day priority.",
+    },
+    {
+      question: "Can attic mold spread to the rest of the house?",
+      answer:
+        "It can — spores move through gaps around plumbing, ductwork, and the attic hatch, and allergy symptoms that ease when you leave the house are a classic sign that spores are reaching your living space. That is why containment is step two of our protocol, before any removal begins: the attic access is sealed with polyethylene barriers and placed under negative air pressure, so spores cannot migrate into your living space during the work. Once the mold is removed and the moisture source is fixed, there is nothing left to spread.",
+    },
+    {
+      question: "Should I fix the roof leak before attic mold remediation?",
+      answer:
+        "The leak and the mold are fixed as one job, in the right order: stop the water, then remediate. Remediation without repair is just a pause button — if the roof still leaks, the sheathing gets wet again and the colony returns. Our protocol puts moisture-source repair at step five, after containment, removal, and treatment, and your written quote lists it as its own line item so you can see exactly what it costs. If the roof itself needs a roofer rather than a remediation crew, your inspector will say so plainly during the free visit.",
     },
   ],
 

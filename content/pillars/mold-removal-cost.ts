@@ -158,6 +158,54 @@ export const moldRemovalCost: PillarContent = {
       type: "stat",
       text: "Most U.S. homeowners pay $1,500 to $3,500 for a typical mold remediation — the middle of the national range, and the most common job size we see. Small contained jobs start around $500; whole-house contamination after major water damage can reach $10,000 to $30,000.",
     },
+    { type: "h2", text: "Mold Removal Cost by Job Size" },
+    {
+      type: "p",
+      text: "If you do not know which room the mold is in yet, size is the next-best way to budget. These are the same published U.S. ranges used across this site, grouped by how much of the home is affected:",
+    },
+    {
+      type: "table",
+      caption: "Mold remediation cost by job size (published U.S. ranges)",
+      head: ["Job size", "Typical Range", "What it usually means"],
+      rows: [
+        ["Small (under 10 sq ft)", "$500 – $1,500", "Contained, localized growth; minimal demolition"],
+        ["Moderate (10–100 sq ft)", "$1,500 – $3,500", "Most common job size; full containment, multi-day work"],
+        ["Large / multi-room", "$3,500 – $8,000+", "Full containment, negative air, extensive material removal"],
+        ["Whole house (severe water damage)", "$10,000 – $30,000", "Structural dry-out, rebuild, and verification"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Size is the single biggest driver of price, ahead of room and severity. Under 10 square feet is a small contained job; over 100 square feet means full containment and multi-day work. But size alone never sets the price: a small patch inside a finished wall costs more than the same patch on bare concrete, because drywall, insulation, and carpet are porous and must be cut out and replaced, while bare concrete and wood are cleaned in place. That is why no honest company quotes an exact price from a phone description — the free inspection exists to measure the area, the materials, and the moisture source, and turn them into one fixed written quote.",
+    },
+    { type: "h2", text: "Costs People Forget to Budget For" },
+    {
+      type: "p",
+      text: "The remediation quote is rarely the whole bill. These are the line items homeowners most often discover after the fact — every one of them already appears on this site, and every one of them should be in the quote before you sign:",
+    },
+    {
+      type: "list",
+      items: [
+        "Clearance testing — independent third-party verification after the job, typically $150 to $500. It is the cheapest insurance that the work actually held, and a quote with no clearance line is a quote that skips verification.",
+        "The moisture fix — sump pump installation $1,000 to $2,500, interior French drains $3,000 to $7,000, a bath vent reroute $300 to $600 per vent. If the leak, drainage, or ventilation repair is not in the quote, the mold will return and you will pay twice.",
+        "Insulation replacement — blown-in insulation adds $1.50 to $3.50 per square foot after remediation, and it is quoted as a separate line item.",
+        "Drywall removal and replacement — $1,000 to $2,900 per affected area, plus the rebuild of any finished space that was opened up.",
+        "Structural repair — soft joists, rotted subfloor, or sheathing replacement turns a remediation job into a remediation-plus-repair job, and your inspector will say so plainly during the free visit.",
+        "Lab sampling, when warranted — air or surface samples run $75 to $150 each, and we confirm every sample and its exact cost in writing before collecting anything.",
+      ],
+    },
+    { type: "h2", text: "How to Keep Your Mold Removal Cost Down" },
+    {
+      type: "list",
+      items: [
+        "Act within 24 to 48 hours of a water event — that is the window the EPA cites for mold beginning to grow after water exposure. Get standing water extracted, run fans and a dehumidifier immediately, and call for an inspection even if everything looks dry on the surface.",
+        "Fix the water source first — a $300 vent reroute or a repaired leak today is a $3,500 remediation you never need.",
+        "Get itemized quotes and compare them line by line: containment, removal, treatment, moisture fix, and clearance testing should each appear as its own line, with one fixed total. A low quote that skips containment or clearance testing is not cheaper — it is incomplete.",
+        "Do not skip the moisture fix to save money — remediation without fixing the water source is a temporary cleanup, and the second job costs more than the first.",
+        "For a tiny patch on a hard surface — under about 10 square feet on tile, glass, or metal — DIY with an N95 mask and gloves is reasonable, per the EPA's own guidance. Anything bigger, anything inside walls, or any home with asthma sufferers needs professional containment-based remediation.",
+        "Use the free inspection — it costs nothing, carries no obligation, and turns published national ranges into one fixed written quote for your home, valid for 30 days.",
+      ],
+    },
     {
       type: "cta",
       title: "Get Your Exact Price — Free Inspection.",
@@ -215,6 +263,16 @@ export const moldRemovalCost: PillarContent = {
       question: "Can I get an exact price without an inspection?",
       answer:
         "No — and be wary of anyone who offers one. An exact price requires knowing the area, the extent, the materials involved, and the moisture source, and none of that can be determined from a phone description. The free inspection exists precisely for this: a certified inspector maps everything and hands you one fixed written quote. Until then, the ranges on this page are the honest answer.",
+    },
+    {
+      question: "Why is mold removal so expensive?",
+      answer:
+        "Because a real remediation is six jobs in one: inspection and moisture mapping, containment under negative-air pressure with HEPA filtration, controlled removal of mold-rooted materials in sealed bags, HEPA vacuuming and antimicrobial treatment of every remaining surface, elimination of the moisture source, and clearance verification with a complete photo log and written warranty. Containment equipment, HEPA filtration, protective gear, disposal, and the moisture fix all cost real money — and a quote that skips any of them is not cheaper, it is incomplete. The price also reflects what is being protected: your home's structure and the air your family breathes.",
+    },
+    {
+      question: "What is the cheapest way to remove mold?",
+      answer:
+        "For a tiny patch on a hard surface — under about 10 square feet on tile, glass, or metal — DIY with an N95 mask, gloves, and eye protection is reasonable, per the EPA's own guidance. For anything bigger, anything inside walls, or any home with asthma sufferers, the cheapest option is a professional job done once: containment-based remediation with the moisture source fixed. The most expensive mold removal is always the second one — the job that follows a cheap cleanup that skipped containment, skipped the moisture fix, or skipped verification, and let the colony come back.",
     },
   ],
 

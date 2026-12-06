@@ -90,6 +90,16 @@ const FAQS: { q: string; aHtml: string }[] = [
     aHtml:
       "We claim no Springboro tornado, because none was confirmed. The May 25, 2011 tornadoes that night were near Centerville (EF0) and Liberty Township (EF1) — metro context, not a Springboro event — and the May 27, 2019 EF3 ran from Riverside to Xenia Township. Springboro's storm credential is the June 23, 2016 microburst: straight-line winds up to 80 mph through Settlers Walk. That distinction is what keeps our account honest.",
   },
+  {
+    q: "Our house sits near Clear Creek — does that mean flood risk?",
+    aHtml:
+      "Springboro is named for its springs and sits on Clear Creek, but no city-level flood figure is claimed on this page — check the specific address. The real water risk in most Springboro houses is not a river story; it is roof valleys, grading, sump failure, and plumbing — the same mechanisms the trade's own Springboro framing names (basements, attics, behind drywall).",
+  },
+  {
+    q: "What does the free inspection include in Springboro?",
+    aHtml:
+      "A certified inspection maps moisture, samples air and surfaces where warranted, and ends with a written remediation protocol and an exact quote — no obligation. In Springboro that usually means the finished basement first, then the attic: roof valleys and wind-lifted shingles from the 2016 microburst's Settlers Walk swath, and the water-heater pan and supply lines in a 1990s–2000s house. If there is no mold, we say so.",
+  },
 ];
 
 export default function SpringboroPage() {
@@ -459,16 +469,204 @@ export default function SpringboroPage() {
           </h2>
           <p className="lede reveal">
             We serve homes across Springboro — Downtown Springboro and
-            Main Street, the 1815 Clear Creek settlement core, the
-            Settlers Walk neighborhood, and the Five Points and Lytle
-            areas, along the State Route 73 corridor alike. Serving the
+            Main Street, the 1815 Clear Creek settlement core with its
+            historical marker at 700 S Main Street, the Settlers Walk
+            neighborhood, and the Five Points and Lytle areas, along
+            the State Route 73 corridor alike. Serving the
             wider Dayton area from our{" "}
             <Link href="/ohio/dayton/">Dayton hub →</Link>
           </p>
         </div>
       </section>
 
-      {/* 8 — FAQ */}
+      {/* 8 — The 1815 town */}
+      <section className="block" aria-labelledby="quaker-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">Springboro, Ohio</span>
+          <h2 id="quaker-h" className="reveal">
+            The 1815 Town on Clear Creek
+          </h2>
+          <p className="lede reveal">
+            Before the subdivisions, there was the creek. Springboro
+            was platted in 1815 as &ldquo;Springborough&rdquo; by
+            Jonathan Wright, a Quaker miller and surveyor from
+            Pennsylvania, on the banks of Clear Creek — settled by
+            Quaker families who came by way of the Little Miami River,
+            in a town named for its springs. Clearcreek Township was
+            formed in October 1815 from parts of Wayne and Franklin
+            Townships, and the Ohio historical marker at 700 S Main
+            Street records the town as a Quaker community and a safe
+            haven on the Underground Railroad.
+          </p>
+          <p className="reveal">
+            The springs were not scenery — they were the economy. The
+            springs and Clear Creek powered the saw, grist, and
+            woolen mills that gave the settlement its reason to
+            exist, and by 1840 the town counted 417 residents. One
+            detail from Jesse Wright&apos;s 1915 centennial address
+            says a lot about the place: Springboro grew up with no
+            railroad connection, a town that arrived on its own terms
+            and stayed small for a century before the subdivisions
+            came.
+          </p>
+          <p className="reveal">
+            That is the other Springboro, and it is worth keeping
+            straight: the 1815 core along Main Street and State
+            Route 73 — the historic east-west corridor through the
+            old town — is a footnote in the housing numbers at 2.6%
+            pre-1939, but it is the whole of the town&apos;s identity.
+            The mold story lives in the subdivisions; the name on the
+            sign lives on Clear Creek.
+          </p>
+        </div>
+      </section>
+
+      {/* 9 — The numbers behind the newest town */}
+      <section className="block alt" aria-labelledby="numbers-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">The Full Housing Picture</span>
+          <h2 id="numbers-h" className="reveal">
+            Springboro by the Numbers You Haven&apos;t Seen Yet
+          </h2>
+          <p className="lede reveal">
+            The 1990–2009 cohort is the headline, but the rest of the
+            decade table fills out the town: 1.4% of homes were built
+            in the 1950s, 5.6% in the 1960s, 15.2% in the 1970s, 7.2%
+            in the 1980s, 10.2% in the 2010s, and 2.0% in 2020 or
+            later. The old-town core, pre-1939, is 2.6% — a footnote,
+            not the story — and the 1970s cohort at 15.2% is the only
+            older block of any size.
+          </p>
+          <p className="reveal">
+            The people match the housing: the Census July 1, 2024
+            estimate puts Springboro at 19,646 residents, up from
+            19,062 at the 2020 census, across 7,020 households at
+            2.83 persons per household. The median age is 36.8 on the
+            DataUSA 2024 profile, and 28.7% of residents are under
+            18 — the family town, in numbers as well as in feel.
+          </p>
+          <p className="reveal">
+            And the money: median household income $119,659 (DataUSA,
+            2024), median owner-occupied value $357,800, median gross
+            rent $1,203. Growth is the backstory — 17,409 people in
+            2010, up 41% since the 2000 census — a town that was
+            mostly built in one generation, and that generation of
+            houses is now 17–36 years old.
+          </p>
+        </div>
+      </section>
+
+      {/* 10 — The franchise gap */}
+      <section className="block" aria-labelledby="franchise-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">Why This Page Exists</span>
+          <h2 id="franchise-h" className="reveal">
+            Why the Franchise Page Isn&apos;t a Springboro Page
+          </h2>
+          <p className="lede reveal">
+            Springboro is the one pilot town where a national trade
+            name already carries the town in its franchise title:
+            SERVPRO of Middletown / Springboro. Its mold page
+            explicitly addresses newer Springboro builds, and
+            Springboro basements, attics, and behind-drywall growth —
+            the same mechanisms this page names. That is a stronger
+            trade voice than the first five pilot towns faced.
+          </p>
+          <p className="reveal">
+            But look closer and the gap is still there. The franchise
+            office is in Middletown, at 4645 Emerald Way — not
+            Springboro — and the page pairs Springboro with
+            Middletown, framing it as the newer half of a two-town
+            franchise. No Springboro-only mold page was found in this
+            research pass: every Springboro mention sits inside a
+            Middletown-paired franchise page or a metro service list.
+          </p>
+          <p className="reveal">
+            A page written only for Springboro — the 1815 Quaker town,
+            the 1990s subdivisions aging into first failures, the
+            Settlers Walk microburst, the owner-family buyer — is
+            still unclaimed, and it is the only page that can say
+            &ldquo;new does not mean dry&rdquo; with this town&apos;s
+            own numbers.
+          </p>
+        </div>
+      </section>
+
+      {/* 11 — The first-failure checklist */}
+      <section className="block alt" aria-labelledby="checklist-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">Know What to Check</span>
+          <h2 id="checklist-h" className="reveal">
+            The First-Failure Checklist for a 1990s–2000s House
+          </h2>
+          <p className="lede reveal">
+            A Springboro house does not fail like a 1950s house. It
+            fails at the parts that were new when the subdivision was
+            built and are now at end of life. Walk this list before
+            you call anyone — it is the fastest way to find the water
+            that is feeding the mold.
+          </p>
+          <p className="reveal">
+            <strong>Roof valleys and shingles.</strong> The 1990s
+            roof is the first thing to age out: valleys that collect
+            water, shingles lifted by the 2016 microburst&apos;s
+            Settlers Walk swath, flashing that has worked loose over
+            twenty-eight winters. A valley that leaks slowly feeds an
+            attic for seasons before anyone sees a stain.
+          </p>
+          <p className="reveal">
+            <strong>Water heater and supply lines.</strong> The
+            original water heater and its pan, and the original supply
+            lines, are past their service window in a 1990s–2000s
+            house. A pan that overflowed once, a supply line that
+            wept for a month, a shutoff that no longer shuts off —
+            each one is a finished-basement leak waiting behind
+            drywall.
+          </p>
+          <p className="reveal">
+            <strong>Sump, grading, and the finished basement.</strong>{" "}
+            A sump that quit during a spring storm, subdivision
+            grading that pushes stormwater toward the foundation, and
+            a finished lower level that hides the first leak behind
+            drywall. Check the sump by pouring in a bucket of water
+            and watching it cycle; check the grade by looking at
+            where the ground meets the foundation after rain.
+          </p>
+        </div>
+      </section>
+
+      {/* 12 — What the inspection covers */}
+      <section className="block" aria-labelledby="inspection-cover-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">The Visit</span>
+          <h2 id="inspection-cover-h" className="reveal">
+            What a Free Inspection Covers in Springboro
+          </h2>
+          <p className="lede reveal">
+            A certified inspection maps moisture, samples air and
+            surfaces where warranted, and ends with a written
+            remediation protocol and an exact quote — no obligation.
+            If there is no mold, we say so.
+          </p>
+          <p className="reveal">
+            In Springboro the inspection usually starts in the
+            finished basement — moisture readings behind the drywall,
+            plumbing condition, seepage entry points, and sump and
+            drainage condition — then the attic, where first-generation
+            roofs at end of life and wind-lifted shingles from the
+            2016 microburst let water in slowly for seasons.
+          </p>
+          <p className="reveal">
+            After the inspection, the job follows the same certified
+            protocol on every house: containment, removal, treatment,
+            moisture fix, verification — photo-documented at every
+            step, so you see exactly what was found and what was
+            fixed, even if you never enter the work zone yourself.
+          </p>
+        </div>
+      </section>
+
+      {/* 13 — FAQ */}
       <section className="block" aria-labelledby="faq-h">
         <div className="wrap">
           <span className="eyebrow reveal">Springboro Questions</span>

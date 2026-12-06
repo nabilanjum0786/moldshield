@@ -125,6 +125,18 @@ export default async function StormCountyPage({
       q: "Can I just bleach the mold after the water recedes?",
       aHtml: `<p>No — bleach whitens mold on hard surfaces but <strong>does not make soaked porous materials safe</strong>. Drywall, carpet, and insulation that stayed wet more than 48 hours must be removed and discarded; cleaning them is not enough. Floodwater is also contaminated, so hard surfaces need soap, water, and disinfectant — not bleach alone.</p>`,
     },
+    {
+      q: "How long after a flash flood before mold starts growing?",
+      aHtml: `<p>The EPA says mold can begin growing within <strong>24–48 hours</strong> of water exposure — and the clock starts when the water stops, not when you notice the damage. That is why the first two days are decisive: extract the water, run dehumidifiers, and remove porous materials that can't dry in that window. Waiting a week turns a drying job into a remediation job.</p>`,
+    },
+    {
+      q: "My basement flooded but the river never rose — is that a flood claim?",
+      aHtml: `<p>Usually your insurer treats it as one anyway. Standard homeowners policies typically <strong>exclude flood damage</strong>, and a basement full of stormwater is generally treated as flood damage even when the river stayed in its banks; sewer backups are often a separate question entirely. The bucket it falls in decides the claim — ask your adjuster exactly where your damage lands, and check whether you carry separate flood coverage, before you pay for remediation out of pocket.</p>`,
+    },
+    {
+      q: "Should I run the HVAC after a flood?",
+      aHtml: `<p><strong>Not until the ductwork has been checked.</strong> Floodwater in or near the system, and mold growing in ducts, gets spread through the whole house the first time the HVAC runs — musty air from the vents is often the first sign. If water reached the HVAC or the ductwork, keep the system off and get it assessed before you turn it back on.</p>`,
+    },
   ];
 
   return (
@@ -367,6 +379,308 @@ export default async function StormCountyPage({
           </div>
         </div>
       </section>
+
+      {/* ── Why floodwater means mold ── */}
+      <section className="block alt" aria-labelledby="why-mold-h">
+        <div className="wrap" style={{ maxWidth: 860 }}>
+          <span className="eyebrow">The science</span>
+          <h2 id="why-mold-h">Why Floodwater Means Mold, Not Just Mess</h2>
+          <div className="richtext">
+            <p className="speakable">
+              Floodwater is not clean water. It carries sewage,
+              chemicals, and bacteria — and it soaks the materials
+              mold eats: drywall, carpet, insulation, wood. The
+              EPA&apos;s rule is the whole story in one line: mold can
+              begin growing within 24–48 hours of water exposure.
+            </p>
+            <p>
+              The clock starts when the water stops, not when you
+              notice the damage. A wall that looks dry on the outside
+              can be wet inside for days, and mold grows where you
+              can&apos;t see it — behind baseboards, inside wall
+              cavities, under flooring. That is why the first 48 hours
+              decide whether this stays a drying job or becomes a
+              remediation job.
+            </p>
+            <p>
+              And bleach is not the answer for soaked porous
+              materials. Bleach whitens mold on hard surfaces but does
+              not make soaked drywall and carpet safe — those must be
+              removed and discarded. Floodwater is contaminated, so
+              hard surfaces need soap, water, and disinfectant — not
+              bleach alone.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── The 48-hour clock, hour by hour ── */}
+      <section className="block" aria-labelledby="clock-h">
+        <div className="wrap" style={{ maxWidth: 860 }}>
+          <span className="eyebrow">The timeline</span>
+          <h2 id="clock-h">The 48-Hour Clock, Hour by Hour</h2>
+          <div className="richtext">
+            <p className="speakable">
+              The checklist above is the what. This is the when — the
+              same actions, sequenced against the EPA&apos;s 24–48
+              hour window.
+            </p>
+            <ol className="steps">
+              <li>
+                <span className="step-n" aria-hidden="true">1</span>
+                <div>
+                  <strong>0–6 hours: safety first, then document</strong>
+                  <p style={{ margin: "8px 0 0" }}>
+                    Turn off electricity at the breaker if water
+                    reached outlets or wiring. Never wade through
+                    floodwater you can&apos;t see the bottom of — it
+                    hides debris, chemicals, and live electrical
+                    hazards. Photograph and video every room, wall,
+                    appliance, and waterline before cleanup begins:
+                    once it&apos;s cleaned, the &ldquo;before&rdquo;
+                    proof is gone. Save receipts for every emergency
+                    expense.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span className="step-n" aria-hidden="true">2</span>
+                <div>
+                  <strong>6–24 hours: get the water out, get the air moving</strong>
+                  <p style={{ margin: "8px 0 0" }}>
+                    Pump, wet-vac, or mop out standing water the same
+                    day. Move soaked rugs, furniture, and boxes
+                    outside or to a dry area. Open windows and doors
+                    if the outside air is drier than inside. Run
+                    dehumidifiers and fans continuously — the drying
+                    takes longer than the cleaning, so plan for it.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span className="step-n" aria-hidden="true">3</span>
+                <div>
+                  <strong>24–48 hours: cut out what can&apos;t dry</strong>
+                  <p style={{ margin: "8px 0 0" }}>
+                    Carpet, drywall, and insulation that can&apos;t dry
+                    in that window must be cut out and discarded —
+                    cleaning them is not enough. This is the step
+                    people skip, and it is the step that decides
+                    whether mold comes back. If anything stayed wet
+                    more than 48 hours, assume it needs removal, not
+                    cleaning.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span className="step-n" aria-hidden="true">4</span>
+                <div>
+                  <strong>48–72 hours: inspect what you can&apos;t see</strong>
+                  <p style={{ margin: "8px 0 0" }}>
+                    Look for discoloration creeping up drywall from
+                    the waterline, dark spots behind baseboards,
+                    warping or soft spots in floors and lower wall
+                    sections, and musty air from vents the first time
+                    the HVAC runs. Don&apos;t paint over suspect
+                    areas — paint seals mold in, it doesn&apos;t kill
+                    it.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Where mold hides ── */}
+      <section className="block alt" aria-labelledby="hides-h">
+        <div className="wrap" style={{ maxWidth: 860 }}>
+          <span className="eyebrow">After the water&apos;s gone</span>
+          <h2 id="hides-h">Where Mold Hides After a Flood</h2>
+          <div className="richtext">
+            <p className="speakable">
+              Drying the visible water is half the job. Mold grows
+              where you can&apos;t see it — watch for these hiding
+              places over the next week:
+            </p>
+            <ul>
+              <li>
+                <strong>Behind baseboards and inside wall cavities.</strong>{" "}
+                The musty smell with no visible source is the giveaway
+                — if you can smell it but can&apos;t see it, it&apos;s
+                behind something.
+              </li>
+              <li>
+                <strong>Under flooring and behind carpet edges.</strong>{" "}
+                Water wicks upward into floors and lower wall sections;
+                warping or soft spots mark where it went.
+              </li>
+              <li>
+                <strong>Inside insulation.</strong> Insulation soaks
+                and stays wet long after the room looks dry — and it
+                cannot be cleaned back to safe.
+              </li>
+              <li>
+                <strong>In ductwork.</strong> Musty air from vents
+                the first time the HVAC runs after the event means
+                ducts spread spores through the whole house.
+              </li>
+            </ul>
+            <p>
+              That is the moment for a moisture map, not another round
+              of mopping. A certified inspection finds the source
+              before walls come down — and if there is no mold, we say
+              so.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Basement, attic, crawl space ── */}
+      <section className="block" aria-labelledby="parts-h">
+        <div className="wrap" style={{ maxWidth: 860 }}>
+          <span className="eyebrow">Room by room</span>
+          <h2 id="parts-h">
+            The Basement, the Attic, and the Crawl Space After a Flood
+          </h2>
+          <div className="richtext">
+            <p className="speakable">
+              One storm hits three parts of the house three different
+              ways — and each one grows mold on its own schedule.
+            </p>
+            <p>
+              <strong>The basement</strong> is the lowest point, the
+              first to flood, and the last to dry. Groundwater pressure
+              pushes water through foundation cracks, cove joints, and
+              porous concrete — the most common basement mold engine
+              there is — and the sump pump that should have handled it
+              sits dead when the power goes out in the same storm that
+              caused the flooding. Preparation is the only defense:
+              sump pumps with battery backup, sealed foundation
+              cracks, and humidity control.
+            </p>
+            <p>
+              <strong>The attic</strong> takes the same storm from
+              above. Lifted shingles, cracked flashing, and punctured
+              decking let water in slowly — a drip, not a flood — and
+              attics are dark, warm in summer, and poorly ventilated
+              in many older homes, so moist air trapped against roof
+              sheathing condenses on the cold wood with no drying
+              cycle. Dayton&apos;s version of this story is the 2019
+              tornadoes: months after the storms, homeowners were
+              still discovering attic mold as insurance disputes
+              dragged on.{" "}
+              <Link href="/stories/tornado-mold-dayton/">
+                Read the tornado story <Icon name="arrow" />
+              </Link>
+            </p>
+            <p>
+              <strong>The crawl space</strong> is the quietest of the
+              three. Summer humidity and damp soil keep it wet for
+              months, and floodwater that reaches it stays there —
+              there is no window to open and no sun to dry it. We
+              remediate the mold, then address the moisture with
+              encapsulation, drainage correction, and
+              dehumidification, because a crawl space that stays damp
+              will simply regrow what was removed.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── What to do with soaked belongings ── */}
+      <section className="block alt" aria-labelledby="salvage-h">
+        <div className="wrap" style={{ maxWidth: 860 }}>
+          <span className="eyebrow">Salvage</span>
+          <h2 id="salvage-h">What to Do With Soaked Belongings</h2>
+          <div className="richtext">
+            <p className="speakable">
+              Not everything wet is ruined — but the line between
+              salvage and disposal is the 48-hour rule and the
+              material.
+            </p>
+            <p>
+              Hard, non-porous items — metal, glass, hard plastic,
+              sealed wood — can usually be cleaned: scrub with soap
+              and water, then disinfect. Soft, porous items — carpet
+              and padding, upholstered furniture, mattresses, drywall,
+              insulation — that stayed wet more than 48 hours must be
+              removed and discarded. Cleaning them is not enough, and
+              bleach whitens the stain while the roots survive
+              untouched inside the material.
+            </p>
+            <p>
+              Move soaked rugs, furniture, and boxes outside or to a
+              dry area the same day, and keep receipts for everything
+              you throw away — your insurer needs the record even for
+              what you discarded. Photograph it before it goes: an
+              undocumented loss is a denied claim waiting to happen.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Montgomery County context (only county with a verified event) ── */}
+      {r.countySlug === "montgomery-county" && (
+        <section className="block" aria-labelledby="moco-h">
+          <div className="wrap" style={{ maxWidth: 860 }}>
+            <span className="eyebrow">Dayton context</span>
+            <h2 id="moco-h">
+              Montgomery County&apos;s Flood Story Didn&apos;t Start on June 7
+            </h2>
+            <div className="richtext">
+              <p className="speakable">
+                This page is built from one verified event — the June
+                7, 2026 flash flood — but Montgomery County&apos;s
+                flood story didn&apos;t start that evening. Dayton
+                built the finest flood-control system in America after
+                1913, and its basements still flood.
+              </p>
+              <p>
+                The Great Dayton Flood of March 21–26, 1913 put
+                downtown Dayton under up to 20 feet of water after
+                8–11 inches of rain fell in three days: an estimated
+                360 people died, and damage topped $100 million in
+                1913 dollars. The answer was the Miami Conservancy
+                District — five dry dams, 43 miles of levees, and
+                river-channel improvements built 1918–1922 for over
+                $32 million — which has protected Dayton from a repeat
+                of 1913 more than 1,500 times. It handles river
+                flooding, not the localized flash floods and
+                stormwater failures that still fill basements.{" "}
+                <Link href="/stories/dayton-flood-history/">
+                  Why Dayton basements still flood{" "}
+                  <Icon name="arrow" />
+                </Link>
+              </p>
+              <p>
+                The tornadoes are part of the same story. The Memorial
+                Day 2019 outbreak damaged roofs across the county, and
+                months later homeowners were still discovering attic
+                mold as insurance disputes dragged on — the Dayton
+                Daily News reported a Bellbrook resident saying
+                &ldquo;people are just now starting to realize we have
+                all this mold in our attic.&rdquo; The Ohio Department
+                of Insurance received 47 complaints from
+                tornado-damaged homeowners; the state sided with
+                homeowners in 13.
+              </p>
+              <p>
+                And the recent record keeps adding entries. In May
+                2026, Dayton recorded 6.73 inches of rain in days
+                against a typical May total of about 4 inches, and the
+                Great Miami River hit about 30 feet, closing Miami
+                Valley walking paths and canoe rentals. In September
+                2026, parts of Dayton saw up to 6 inches of rain in
+                hours, and flash flooding shattered a basement window
+                and sent water rushing in. The dams hold back the
+                river. Nothing holds back groundwater pressure or a
+                backed-up floor drain except preparation.
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ── Triage tool (embedded, not a dead link) ── */}
       <section className="block alt" aria-labelledby="triage-h">

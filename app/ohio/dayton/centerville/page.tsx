@@ -79,6 +79,16 @@ const FAQS: { q: string; aHtml: string }[] = [
     aHtml:
       "Visible growth means remediate; smell with no visible source, a real-estate deal, or a doctor's order means test first. In Centerville that distinction matters because so much growth sits behind finished drywall: testing and moisture mapping find the source, so remediation removes the mold and fixes the water that fed it, instead of just cleaning what is visible.",
   },
+  {
+    q: "Do you serve Washington Township addresses too?",
+    aHtml:
+      "Yes — city and township addresses alike. Centerville the city and Washington Township overlap heavily, and a postal 'Centerville, OH' address does not settle which government, tax, or service area a parcel sits in. We serve both, and we never claim a Centerville city service — a permit, for example — for a township address without checking first.",
+  },
+  {
+    q: "What does the free inspection include in Centerville?",
+    aHtml:
+      "A certified inspection maps moisture, samples air and surfaces where warranted, and ends with a written remediation protocol and an exact quote — no obligation. In Centerville that usually means the finished basement first: moisture readings behind drywall, sump and culvert condition, and the entry points the water used. If there is no mold, we say so.",
+  },
 ];
 
 export default function CentervillePage() {
@@ -475,7 +485,10 @@ export default function CentervillePage() {
             Dayton Mall, along Far Hills Avenue (SR 48), Franklin Street
             (SR 725), and Wilmington Pike alike. Local landmarks include
             Uptown Centerville, Stubbs Park, Benham&apos;s Grove,
-            Silvercreek Park, and Holes Creek Park, with Centerville City
+            Silvercreek Park, and Holes Creek Park, along with
+            Rosewood Park, Rooks Ravine Park, Stringtown Park, and
+            Stansel Park — home to a restored springhouse — and the
+            Austin Landing area on the west edge, with Centerville City
             Schools the school-driven demand driver in every buyer guide.
           </p>
           <p className="reveal" style={{ fontSize: 15, color: "var(--muted)" }}>
@@ -486,7 +499,188 @@ export default function CentervillePage() {
         </div>
       </section>
 
-      {/* 8 — FAQ */}
+      {/* 8 — The city–township line */}
+      <section className="block" aria-labelledby="boundary-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">A Local Complication</span>
+          <h2 id="boundary-h" className="reveal">
+            The City–Township Line That Confuses Every Address
+          </h2>
+          <p className="lede reveal">
+            Centerville the city and Washington Township overlap heavily,
+            and a postal &ldquo;Centerville, OH&rdquo; address does not
+            settle which government, tax, or service area a parcel sits
+            in. Two houses on the same street can sit under different
+            rules, and the address on the envelope will not tell you
+            which one you are in.
+          </p>
+          <p className="reveal">
+            We serve Centerville and Washington Township, city and
+            township addresses alike — and we never claim a Centerville
+            city service, a permit for example, for a township address
+            without checking first. That is a trust line, not a sales
+            line: the inspection, the scope, and the moisture fix are
+            the same either way, because what changes across the line
+            is paperwork, not water.
+          </p>
+          <p className="reveal">
+            If you are buying, selling, or clearing a house here, the
+            practical step is the same one this page keeps returning
+            to: get the moisture mapped and the scope written down,
+            and let the documentation — not the mailing address —
+            decide what the house needs.
+          </p>
+        </div>
+      </section>
+
+      {/* 9 — Holes Creek */}
+      <section className="block alt" aria-labelledby="holes-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">The Watershed</span>
+          <h2 id="holes-h" className="reveal">
+            Holes Creek: The Watershed Behind the Seepage
+          </h2>
+          <p className="lede reveal">
+            Centerville&apos;s water story has a name and a map: the
+            Holes Creek watershed, 27.13 square miles between
+            Centerville and Kettering, with headwaters reaching into
+            Clearcreek Township in Warren County — and Holes Creek
+            itself feeding the Great Miami River.
+          </p>
+          <p className="reveal">
+            In 2024 the watershed got a state-endorsed plan: version
+            1.0 of the Holes Creek plan was approved May 1, 2024, and
+            the Ohio EPA endorsed it May 9, 2024, jointly funded by
+            Washington Township and the Centerville-Washington Park
+            District. The plan targets exactly two problems — urban
+            runoff and streambank erosion — which are the honest
+            versions of Centerville&apos;s water story.
+          </p>
+          <p className="reveal">
+            Read that plan and the basement story lines up: the risk
+            is runoff that has nowhere to go, not a river coming over
+            its banks. A yard that ponds, a ditch that stays full, a
+            culvert that never drains — that is the water that finds
+            the basement, and it is the water the plan was written
+            about.
+          </p>
+        </div>
+      </section>
+
+      {/* 10 — Who owns the ditch */}
+      <section className="block" aria-labelledby="ditch-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">The Free Fix</span>
+          <h2 id="ditch-h" className="reveal">
+            Who Owns the Ditch, the Culvert, and the Drain
+          </h2>
+          <p className="lede reveal">
+            The city of Centerville&apos;s own stormwater page puts the
+            practical part on the homeowner: property owners keep open
+            ditches mowed and driveway culverts clear, and roof and
+            foundation drains into the sanitary sewer are prohibited.
+            Yard-drain permits go through Public Works. The city
+            maintains the public storm sewer — the ditch by your
+            driveway is yours.
+          </p>
+          <p className="reveal">
+            A clogged private culvert is a free fix that can prevent a
+            wet basement, and it is worth checking before the next big
+            rain: walk the ditch, clear the culvert, and look at where
+            the downspouts discharge and whether the grade slopes
+            toward the foundation or away from it. None of that needs
+            a contractor, and all of it beats discovering the failure
+            as a musty smell behind finished drywall.
+          </p>
+          <p className="reveal">
+            That is also why the first leak behind finished drywall is
+            so often a drainage failure outside, not a plumbing failure
+            inside. Water that cannot leave the ditch finds the
+            basement, and the basement that reads as a family room
+            hides it until the inspection opens the wall.
+          </p>
+        </div>
+      </section>
+
+      {/* 11 — The rest of the decade table */}
+      <section className="block alt" aria-labelledby="decades-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">The Full Housing Picture</span>
+          <h2 id="decades-h" className="reveal">
+            Centerville by Decade: The Rest of the Table
+          </h2>
+          <p className="lede reveal">
+            The 1960–1979 boom is the headline, but the rest of the
+            decade table fills out the town: 6.4% of homes were built
+            in the 1950s, 13.3% in the 1980s, 14.1% in the 1990s, 8.6%
+            in the 2000s, 4.6% in the 2010s, and 1.9% in 2020 or
+            later. Only 2.8% of homes predate 1940 — this is a
+            post-war suburb with a small historic core, not an old
+            town with a new edge.
+          </p>
+          <p className="reveal">
+            The median construction year is 1977 on the point2homes
+            table, and 1978 on the 2020–24 American Community Survey
+            vintage — two cuts of the same data telling the same
+            story, not a disagreement to resolve. Either way, the
+            typical Centerville house is approaching fifty, and its
+            original waterproofing, sump, and plumbing are older
+            still.
+          </p>
+          <p className="reveal">
+            The housing mix matters too: 55.6% detached single-family,
+            13% attached (duplex or townhouse), and about 24.5% in
+            large apartment complexes. The detached majority is where
+            the finished-basement story lives; the apartment share is
+            where move-in and move-out discovery lives — a different
+            trigger, same moisture, same fix.
+          </p>
+          <p className="reveal">
+            And the people: the Census July 1, 2024 estimate puts
+            Centerville at 26,311 residents, up from 24,240 at the
+            2020 census, with vacant homes at only 3.1%. The median
+            owner-occupied home value is $287,200 and median gross
+            rent $1,270 — and 19.2% of households have someone aged
+            65 or over living alone, which is why so many Centerville
+            jobs begin with a family clearing a parent&apos;s house.
+          </p>
+        </div>
+      </section>
+
+      {/* 12 — What the inspection covers */}
+      <section className="block" aria-labelledby="inspection-cover-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">The Visit</span>
+          <h2 id="inspection-cover-h" className="reveal">
+            What a Free Inspection Covers in Centerville
+          </h2>
+          <p className="lede reveal">
+            A certified inspection maps moisture, samples air and
+            surfaces where warranted, and ends with a written
+            remediation protocol and an exact quote — no obligation.
+            If there is no mold, we say so.
+          </p>
+          <p className="reveal">
+            In Centerville the inspection usually starts in the
+            finished basement: moisture readings behind the drywall,
+            sump condition, culvert and ditch condition, and the entry
+            points the water used. Then the attic, where heavy-rain
+            intrusion through aging roofs grows unseen in sheathing
+            and insulation for months, and the crawl space where one
+            exists, where summer humidity and damp soil keep the
+            ground below the house wet.
+          </p>
+          <p className="reveal">
+            After the inspection, the job follows the same certified
+            protocol on every house: containment, removal, treatment,
+            moisture fix, verification — photo-documented at every
+            step, so you see exactly what was found and what was
+            fixed, even if you never enter the work zone yourself.
+          </p>
+        </div>
+      </section>
+
+      {/* 13 — FAQ */}
       <section className="block" aria-labelledby="faq-h">
         <div className="wrap">
           <span className="eyebrow reveal">Centerville Questions</span>
