@@ -8,9 +8,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold Remediation Licensing by State: Who Requires a License | ${siteConfig.brandName}`,
+  title: `Mold Remediation Licensing by State: Who Requires a License`,
   description:
-    "Which states require a mold remediation license — Texas, Florida, Louisiana, New York verified, plus where Ohio and Maryland stand — and how to verify any contractor.",
+    "Which states require a mold remediation license — Texas, Florida, Louisiana, New York verified, plus Ohio and Maryland — and how to verify any contractor.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/state-licensing/` },
 };
 

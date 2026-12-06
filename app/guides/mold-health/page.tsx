@@ -8,9 +8,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold and Your Health: What the Science Actually Says | ${siteConfig.brandName}`,
+  title: `Mold and Your Health: What the Science Actually Says`,
   description:
-    "What health agencies actually say about mold exposure — the CDC's key honesty line, the EPA's dampness and asthma research, and safe-handling basics. No scare tactics.",
+    "What health agencies actually say about mold exposure — the CDC's key honesty line, the EPA's dampness and asthma research, and safe-handling basics.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/mold-health/` },
 };
 

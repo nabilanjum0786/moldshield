@@ -44,7 +44,7 @@ export const metadata: Metadata = {
       "Mold Removal Company in Centerville, OH | Centerville Mold Remediation — Costs & Booking",
   },
   description:
-    "Mold removal company in Centerville, OH: almost half the city was built in 1960–1979, and its finished basements hide mold until an inspection finds it. Centerville is not a flood town — it seeps like a 1970s suburb. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.",
+    "Mold removal company in Centerville, OH: almost half the city was built in 1960–1979. Attic, basement, crawl space & black mold removal. Free inspections.",
   alternates: { canonical: URL },
 };
 

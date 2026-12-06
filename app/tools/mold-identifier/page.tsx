@@ -5,7 +5,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { VisualIdentifier } from "@/components/VisualIdentifier";
 
 export const metadata: Metadata = {
-  title: `What Does Black Mold Look Like? Free Visual Identifier | ${siteConfig.brandName}`,
+  title: `What Does Black Mold Look Like? Free Visual Identifier`,
   description:
     "Free guided tool: describe what you're seeing and find out what it's most consistent with — black mold, mildew, efflorescence, soot, or wood rot.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/mold-identifier/` },

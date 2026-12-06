@@ -7,7 +7,7 @@ import { HubHero } from "@/components/hub";
 import { JsonLd, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `About Us | ${siteConfig.brandName}`,
+  title: `About Us`,
   description:
     "Who we are: certified mold remediation specialists who publish real prices, fix moisture causes, and document every job with photos.",
   alternates: { canonical: `${siteConfig.siteUrl}/about/` },

@@ -7,9 +7,9 @@ import { QuoteChecker } from "@/components/QuoteChecker";
 import { Icon } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: `Free Remediation Quote Checker — Spot Red Flags | ${siteConfig.brandName}`,
+  title: `Free Remediation Quote Checker — Spot Red Flags`,
   description:
-    "Paste a mold remediation quote and check it for structural red flags: missing containment, no moisture-source fix, no clearance testing, flat pricing, pressure tactics. Free keyword-based check.",
+    "Paste a mold remediation quote and check it for red flags: missing containment, no moisture-source fix, no clearance testing, flat pricing, pressure tactics.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/quote-checker/` },
 };
 

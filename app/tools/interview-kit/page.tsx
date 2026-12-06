@@ -5,9 +5,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { PrintButton } from "@/components/PrintButton";
 
 export const metadata: Metadata = {
-  title: `10 Questions to Ask Before Hiring a Mold Remediator | ${siteConfig.brandName}`,
+  title: `10 Questions to Ask Before Hiring a Mold Remediator`,
   description:
-    "Free printable checklist: the 10 questions that separate real mold professionals from handymen with a spray bottle — what a good answer sounds like, and the red flags that mean walk away.",
+    "Free printable checklist: the 10 questions that separate real mold professionals from handymen with a spray bottle — what a good answer sounds like.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/interview-kit/` },
 };
 

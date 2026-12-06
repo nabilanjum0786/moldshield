@@ -5,7 +5,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { MoistureDetective } from "@/components/MoistureDetective";
 
 export const metadata: Metadata = {
-  title: `Moisture Detective: Find Where the Water Is Coming From (Free) | ${siteConfig.brandName}`,
+  title: `Moisture Detective: Find Where the Water Is Coming From (Free)`,
   description:
     "Free interactive tool: tap the problem room, answer a few questions, and get the likely moisture sources to investigate — in the order worth checking.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/moisture-detective/` },

@@ -43,7 +43,7 @@ export const metadata: Metadata = {
       "Mold Removal Company in Huber Heights, OH | Huber Heights Mold Remediation — Costs & Booking",
   },
   description:
-    "Mold removal company in Huber Heights, OH: half the city was built in 1960–1979 by one developer, and the city council record documents sewer backups and drainage fights. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.",
+    "Mold removal company in Huber Heights, OH: half the city was built in 1960–1979 by one developer. Attic, basement, crawl space & black mold removal.",
   alternates: { canonical: URL },
 };
 

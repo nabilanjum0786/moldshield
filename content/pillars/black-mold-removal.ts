@@ -11,7 +11,7 @@ export const blackMoldRemoval: PillarContent = {
   name: "Black Mold Removal",
   metaTitle: "Black Mold Removal | Stachybotrys Experts, Honest Answers, Fair Pricing",
   metaDescription:
-    "Professional black mold removal services near you: what Stachybotrys really is, honest health facts from the CDC, testing vs remediation, containment protocol, and transparent pricing. Free inspections, 24/7 response.",
+    "Professional black mold removal services near you: what Stachybotrys really is, CDC health facts, testing vs remediation, and containment. Free inspections.",
   heroAnswer:
     "Black mold removal is the professional remediation of Stachybotrys chartarum — a dark mold that grows on consistently wet drywall, wood, and other cellulose materials. Certified technicians seal the area under negative-air containment, safely remove contaminated materials, HEPA-filter every surface, and eliminate the moisture source. The CDC advises handling it like any indoor mold: remove it promptly, and never disturb large growth yourself.",
   areaServed: ["Ohio", "Dayton"],

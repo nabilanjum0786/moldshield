@@ -65,7 +65,7 @@ export const metadata: Metadata = {
       "Mold Removal Company in Sidney, OH | Sidney Mold Remediation — Costs & Booking",
   },
   description:
-    "Mold removal company in Sidney, OH: the Shelby County seat and the northernmost town in our service area — laid out in 1819 on the west bank of the Great Miami, built on the canal, kept by the factories — with 62.4% of homes built before 1980 and a 22.1% pre-war core. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.",
+    "Mold removal company in Sidney, OH: the Shelby County seat, laid out in 1819 on the Great Miami. Attic, basement, crawl space & black mold removal.",
   alternates: { canonical: URL },
 };
 

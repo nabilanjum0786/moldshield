@@ -57,7 +57,7 @@ export const metadata: Metadata = {
       "Mold Removal Company in Piqua, OH | Piqua Mold Remediation — Costs & Booking",
   },
   description:
-    "Mold removal company in Piqua, OH: the oldest town in our service area — median build 1953, 77.0% of homes built before 1980, 36.4% pre-1939 — and the town of the 1913 flood's deadliest day, 44 lives lost in Shawnee. Piqua was built on the river, drowned by the river, and rebuilt against it. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.",
+    "Mold removal company in Piqua, OH: median build 1953, 77.0% of homes built before 1980. Attic, basement, crawl space & black mold removal. Free inspections.",
   alternates: { canonical: URL },
 };
 

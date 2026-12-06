@@ -8,7 +8,7 @@ import { Icon } from "@/components/icons";
 import { JsonLd, howToSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Our Mold Remediation Process | ${siteConfig.brandName}`,
+  title: `Our Mold Remediation Process`,
   description:
     "How certified mold remediation works: inspection, containment, removal, HEPA treatment, moisture repair, and verification. Photo-documented at every step.",
   alternates: { canonical: `${siteConfig.siteUrl}/process/` },

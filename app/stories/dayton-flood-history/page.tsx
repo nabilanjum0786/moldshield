@@ -8,9 +8,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Why Dayton Basements Flood: From the 1913 Flood to Today | ${siteConfig.brandName}`,
+  title: `Why Dayton Basements Flood: From the 1913 Flood to Today`,
   description:
-    "The 1913 Great Dayton Flood, the Miami Conservancy District it created, and why Dayton basements still flood — and grow mold — despite the best flood-control system in the country.",
+    "The 1913 Great Dayton Flood, the Miami Conservancy District it created, and why Dayton basements still flood — and grow mold — despite the flood-control system.",
   alternates: { canonical: `${siteConfig.siteUrl}/stories/dayton-flood-history/` },
 };
 

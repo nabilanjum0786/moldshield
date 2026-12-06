@@ -8,9 +8,9 @@ import { FaqAccordion } from "@/components/FaqAccordion";
 import { Icon } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: `Free Mold Weather Alerts | ${siteConfig.brandName}`,
+  title: `Free Mold Weather Alerts`,
   description:
-    "Free email alerts when mold risk spikes near your ZIP: high-risk humid windows, post-flood 48-hour checklists, and seasonal prep reminders. No spam, unsubscribe anytime.",
+    "Free email alerts when mold risk spikes near your ZIP: high-risk humid windows, post-flood 48-hour checklists, and seasonal prep reminders. No spam.",
   alternates: { canonical: `${siteConfig.siteUrl}/alerts/` },
 };
 

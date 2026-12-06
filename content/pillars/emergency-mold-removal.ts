@@ -12,7 +12,7 @@ export const emergencyMoldRemoval: PillarContent = {
   name: "Emergency Mold Removal",
   metaTitle: "Emergency Mold Removal | 24/7 Response, Same-Day Priority",
   metaDescription:
-    "Emergency mold removal for burst pipes, flooding, and sewage backups: 24/7 phone response, same-day priority, contained removal, and verified clearance. Free inspections, fixed written quotes.",
+    "Emergency mold removal for burst pipes, flooding, and sewage backups: 24/7 response, same-day priority, contained removal, verified clearance. Free inspections.",
   heroAnswer:
     "Emergency mold removal is rapid-response remediation when mold follows a sudden water event — a burst pipe, flooding, a sewage backup, or storm damage — or when growth is spreading fast enough to threaten your home or health. Our phone is answered 24/7, true emergencies get same-day priority, and every job starts with a free inspection and a fixed written quote before any work begins.",
   areaServed: ["Ohio", "Dayton"],

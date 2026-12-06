@@ -5,9 +5,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { PrintButton } from "@/components/PrintButton";
 
 export const metadata: Metadata = {
-  title: `7-Day Humidity Log — Free Printable Tracker | ${siteConfig.brandName}`,
+  title: `7-Day Humidity Log — Free Printable Tracker`,
   description:
-    "Free printable 7-day humidity log: track morning and evening readings in 3 rooms with a $10 hygrometer, and learn what the numbers mean for mold risk (EPA: keep indoor humidity below 60%, ideally 30–50%).",
+    "Free printable 7-day humidity log: track morning and evening readings in 3 rooms with a $10 hygrometer (EPA: below 60%, ideally 30–50%).",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/humidity-log/` },
 };
 

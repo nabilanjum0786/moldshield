@@ -47,7 +47,7 @@ export const metadata: Metadata = {
       "Mold Removal Company in Fairborn, OH | Fairborn Mold Remediation — Costs & Booking",
   },
   description:
-    "Mold removal company in Fairborn, OH: the town that moved for the Huffman Dam, then merged in 1950 — and 61.4% of its homes predate 1980. In the most renter-heavy town in our service area, the discovery is often a move-in inspection or a landlord's leak. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.",
+    "Mold removal company in Fairborn, OH: the town that moved for the Huffman Dam, then merged in 1950. Attic, basement, crawl space & black mold removal.",
   alternates: { canonical: URL },
 };
 

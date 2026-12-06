@@ -13,7 +13,7 @@ export const moldRemovalCost: PillarContent = {
   name: "Mold Removal Cost",
   metaTitle: "Mold Removal Cost 2026 | Prices by Room, Size & Severity",
   metaDescription:
-    "What mold removal costs in 2026: published national ranges by room and job size, what drives the price, and how to read a quote. Free inspection for your exact written quote.",
+    "What mold removal costs in 2026: published national ranges by room and job size, what drives the price, and how to read a quote. Free inspection.",
   heroAnswer:
     "Mold removal cost depends on three things: where the mold is, how big the affected area is, and whether the moisture source needs fixing too. Most U.S. homeowners pay $1,500 to $3,500 for a typical remediation, with small contained jobs from $500 and whole-house projects reaching $10,000 to $30,000. The ranges on this page come from published 2026 national data — your free inspection turns them into one fixed written quote for your home.",
   areaServed: ["Ohio", "Dayton"],

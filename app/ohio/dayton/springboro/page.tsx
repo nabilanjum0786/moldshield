@@ -50,7 +50,7 @@ export const metadata: Metadata = {
       "Mold Removal Company in Springboro, OH | Springboro Mold Remediation — Costs & Booking",
   },
   description:
-    "Mold removal company in Springboro, OH: the newest town in our service area — 56.0% of homes built in 1990–2009, median build 1996 — and the most owner-occupied, at 88.9%. Springboro looks new; its roofs, pipes, and basements are not new anymore. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.",
+    "Mold removal company in Springboro, OH: the newest town in our service area — median build 1996. Attic, basement, crawl space & black mold removal.",
   alternates: { canonical: URL },
 };
 

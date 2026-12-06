@@ -21,7 +21,7 @@ export function Header() {
       <div className="header-inner">
         <Link className="logo" href="/" aria-label={`${siteConfig.brandName} home`}>
           <span className="logo-mark" aria-hidden="true">
-            <Icon name="shield" />
+            <Icon name="drop-shield" />
           </span>
           MoldMelt
         </Link>

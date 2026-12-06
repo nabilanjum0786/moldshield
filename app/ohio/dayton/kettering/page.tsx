@@ -41,7 +41,7 @@ export const metadata: Metadata = {
       "Mold Removal Company in Kettering, OH | Kettering Mold Remediation — Costs & Booking",
   },
   description:
-    "Mold removal company in Kettering, OH: 85.5% of Kettering homes predate 1980, and the city itself documents creek flooding into basements. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.",
+    "Mold removal company in Kettering, OH: 85.5% of homes predate 1980. Attic, basement, crawl space & black mold removal. Free inspections.",
   alternates: { canonical: URL },
 };
 

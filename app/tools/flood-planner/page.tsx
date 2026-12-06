@@ -5,7 +5,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { FloodPlanner } from "@/components/FloodPlanner";
 
 export const metadata: Metadata = {
-  title: `14-Day Flood Recovery Planner (Free) | ${siteConfig.brandName}`,
+  title: `14-Day Flood Recovery Planner (Free)`,
   description:
     "Free day-by-day flood recovery plan: what to do each day for 14 days after a water event, anchored on the EPA 24–48 hour mold rule. Printable.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/flood-planner/` },

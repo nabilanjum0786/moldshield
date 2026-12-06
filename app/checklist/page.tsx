@@ -6,7 +6,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { CHECKLIST_ITEM_COUNT } from "@/components/checklist-data";
 
 export const metadata: Metadata = {
-  title: `Free Mold Inspection Checklist | ${siteConfig.brandName}`,
+  title: `Free Mold Inspection Checklist`,
   description: `Free printable room-by-room mold inspection checklist (${CHECKLIST_ITEM_COUNT} checks, built from EPA guidance). Enter your email to download.`,
   alternates: { canonical: `${siteConfig.siteUrl}/checklist/` },
 };

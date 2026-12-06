@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CtaBand } from "@/components/CtaBand";
 
 export const metadata: Metadata = {
-  title: `Mold Risk Score Methodology — How We Calculate It | ${siteConfig.brandName}`,
+  title: `Mold Risk Score Methodology — How We Calculate It`,
   description:
     "Full transparency: the exact formula, weights, data sources, and limitations behind the Mold Risk Score (0–100). What the score is — and what it is not.",
   alternates: { canonical: `${siteConfig.siteUrl}/methodology/` },

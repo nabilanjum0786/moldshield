@@ -10,7 +10,7 @@ export const moldInspectionTesting: PillarContent = {
   name: "Mold Inspection & Testing",
   metaTitle: "Mold Inspection & Testing | Free Certified Inspection",
   metaDescription:
-    "Mold inspection near me — certified inspection and testing: moisture mapping, air & surface sampling, and a written remediation protocol. Free visual inspection. Honest answers, fixed quotes.",
+    "Mold inspection near me — certified inspection and testing: moisture mapping, air & surface sampling, written remediation protocol. Free visual inspection.",
   heroAnswer:
     "A professional mold inspection is a certified assessment of your home for mold growth and the moisture feeding it. It includes a room-by-room visual examination, moisture mapping with meters and thermal imaging, targeted air and surface sampling sent to an accredited lab, and a written report with photos and a remediation protocol. It answers three questions: is there mold, where is the moisture coming from, and what will fix it.",
   areaServed: ["Ohio", "Dayton"],

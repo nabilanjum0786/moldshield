@@ -8,9 +8,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold Playbook for Property Managers: Intake, Documentation, Vendors | ${siteConfig.brandName}`,
+  title: `Mold Playbook for Property Managers: Intake, Documentation, Vendors`,
   description:
-    "A property manager's mold playbook: tenant complaint intake protocol, documentation standards, multi-unit moisture patterns, vendor vetting, and Ohio landlord obligations.",
+    "A property manager's mold playbook: tenant complaint intake, documentation standards, moisture patterns, vendor vetting, and Ohio landlord obligations.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/property-managers/` },
 };
 

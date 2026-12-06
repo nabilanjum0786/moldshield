@@ -8,9 +8,9 @@ import { Icon } from "@/components/icons";
 import { JsonLd, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold Guides: Myths, Home Types, Licensing, and More | ${siteConfig.brandName}`,
+  title: `Mold Guides: Myths, Home Types, Licensing, and More`,
   description:
-    "Sourced, no-nonsense guides: mold myths debunked, mold risk by home type, room-by-room inspection, buying a home with mold, state licensing, and what a proper remediation scope includes.",
+    "Sourced, no-nonsense guides: mold myths debunked, mold risk by home type, room-by-room inspection, buying a home with mold, and state licensing.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/` },
 };
 

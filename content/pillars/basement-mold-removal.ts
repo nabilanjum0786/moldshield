@@ -10,7 +10,7 @@ export const basementMoldRemoval: PillarContent = {
   name: "Basement Mold Removal",
   metaTitle: "Basement Mold Removal | Certified Remediation & Moisture Control",
   metaDescription:
-    "Professional basement mold removal: inspection, HEPA remediation, drywall removal, sump pump and drainage fixes. Transparent pricing, free inspections, 24/7 response.",
+    "Professional basement mold removal: inspection, HEPA remediation, drywall removal, sump pump and drainage fixes. Transparent pricing, free inspections.",
   heroAnswer:
     "Basement mold removal is the professional remediation of mold growing on foundation walls, floor joists, and drywall — most often caused by foundation seepage, hydrostatic pressure, sump pump failures, or chronic high humidity. Certified technicians contain the area, remove contaminated porous materials, HEPA-treat masonry and wood, then fix the moisture source with drainage or dehumidification so the mold cannot return.",
   areaServed: ["Ohio", "Dayton"],

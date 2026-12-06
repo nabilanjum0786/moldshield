@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Selling a Home With Mold (Ohio): Disclosure, Inspection Strategy, Negotiation | ${siteConfig.brandName}`,
+  title: `Selling a Home With Mold (Ohio): Disclosure, Inspection Strategy, Negotiation`,
   description:
     "Ohio's mold disclosure rule, pre-listing inspection strategy, why deals die at inspection, and whether to remediate before listing or credit the buyer.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/selling-home/` },

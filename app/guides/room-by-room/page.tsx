@@ -8,9 +8,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Where Mold Hides: Room-by-Room Inspection Guide | ${siteConfig.brandName}`,
+  title: `Where Mold Hides: Room-by-Room Inspection Guide`,
   description:
-    "The five most common indoor mold locations — bathroom, window sills, HVAC vents, exterior-wall closets, under sinks. What causes it, what to look for, and your first action in each spot.",
+    "The five most common indoor mold locations — bathroom, window sills, HVAC vents, exterior-wall closets, under sinks. Your first action in each spot.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/room-by-room/` },
 };
 

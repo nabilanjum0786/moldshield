@@ -10,7 +10,7 @@ export const atticMoldRemoval: PillarContent = {
   name: "Attic Mold Removal",
   metaTitle: "Attic Mold Removal | Certified Specialists, Transparent Pricing",
   metaDescription:
-    "Professional attic mold removal near you: inspection, HEPA remediation, insulation replacement and moisture fixes. Transparent pricing, free inspections, 24/7 response.",
+    "Professional attic mold removal near you: inspection, HEPA remediation, insulation replacement and moisture fixes. Transparent pricing, free inspections.",
   heroAnswer:
     "Attic mold removal is the professional remediation of mold colonies growing on roof sheathing, rafters, and insulation — most often caused by roof leaks, ice dams, bathroom vents exhausting into the attic, or poor ventilation. Certified technicians contain the area, remove contaminated insulation, HEPA-vacuum and treat every surface, then fix the moisture source so the mold cannot return.",
   areaServed: ["Ohio", "Dayton"],

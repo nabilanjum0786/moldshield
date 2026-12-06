@@ -3,7 +3,7 @@ import { siteConfig } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: `Terms of Service | ${siteConfig.brandName}`,
+  title: `Terms of Service`,
   description: `Terms of service for ${siteConfig.brandName}.`,
   alternates: { canonical: `${siteConfig.siteUrl}/terms/` },
 };

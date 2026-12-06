@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MoldMelt logo">
+  <title>MoldMelt</title>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#0f2e26"/>
+  <path d="M156 118 Q206 100 256 96 Q306 100 356 118 L356 248 Q356 322 256 408 Q156 322 156 248 Z" fill="#f59e0b"/>
+  <path d="M256 160 C290 210 310 240 310 268 A54 54 0 1 1 202 268 C202 240 222 210 256 160 Z" fill="#0f2e26"/>
+</svg>

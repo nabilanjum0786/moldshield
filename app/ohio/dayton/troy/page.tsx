@@ -53,7 +53,7 @@ export const metadata: Metadata = {
       "Mold Removal Company in Troy, OH | Troy Mold Remediation — Costs & Booking",
   },
   description:
-    "Mold removal company in Troy, OH: the Miami County seat, built on the Great Miami River in 1807 — 60.6% of homes built before 1980, median build 1972, 26,305 residents. The river built the town, flooded the town, and now the town is built against it. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.",
+    "Mold removal company in Troy, OH: the Miami County seat, built on the Great Miami River in 1807. Attic, basement, crawl space & black mold removal.",
   alternates: { canonical: URL },
 };
 

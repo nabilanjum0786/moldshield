@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold Myths, Debunked: Black Mold, Bleach, Ozone Machines | ${siteConfig.brandName}`,
+  title: `Mold Myths, Debunked: Black Mold, Bleach, Ozone Machines`,
   description:
     "Black mold, bleach, ozone machines, mold-resistant paint — what the EPA and CDC actually say about common mold myths, and what to do instead.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/mold-myths/` },

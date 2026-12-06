@@ -6,7 +6,7 @@ import { RiskScoreWidget } from "@/components/RiskScoreWidget";
 import { computeRiskScore, riskSummary } from "@/lib/risk-score";
 
 export const metadata: Metadata = {
-  title: `Mold Risk Score — Dayton, OH Demo | ${siteConfig.brandName}`,
+  title: `Mold Risk Score — Dayton, OH Demo`,
   description:
     "See the mold risk score in action: a live demo for Dayton, Ohio, computed from verified Open-Meteo humidity and NOAA rainfall data fetched 2026-10-06.",
   alternates: { canonical: `${siteConfig.siteUrl}/risk-score/` },

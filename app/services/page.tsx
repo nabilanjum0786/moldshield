@@ -9,9 +9,9 @@ import { JsonLd, speakableSchema } from "@/lib/schema";
 import { Faq } from "@/components/content";
 
 export const metadata: Metadata = {
-  title: `Mold Remediation Services | ${siteConfig.brandName}`,
+  title: `Mold Remediation Services`,
   description:
-    "Seven certified mold remediation specialties: attic, crawl space, basement, black mold removal, inspection & testing, emergency mold removal, and mold removal costs. Free inspections, transparent pricing.",
+    "Seven mold remediation specialties: attic, crawl space, basement, black mold, inspection & testing, emergency removal, and costs. Free inspections.",
   alternates: { canonical: `${siteConfig.siteUrl}/services/` },
 };
 

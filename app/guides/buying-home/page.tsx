@@ -8,9 +8,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Buying a Home with Mold: Disclosure Rules and Negotiation Guide | ${siteConfig.brandName}`,
+  title: `Buying a Home with Mold: Disclosure Rules and Negotiation Guide`,
   description:
-    "How mold disclosure works when buying a home (including Ohio's disclosure form), what to do when an inspection finds mold, and how to negotiate remediation before closing.",
+    "How mold disclosure works when buying a home (including Ohio's disclosure form), what to do when an inspection finds mold, and how to negotiate before closing.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/buying-home/` },
 };
 

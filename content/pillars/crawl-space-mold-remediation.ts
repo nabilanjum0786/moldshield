@@ -10,7 +10,7 @@ export const crawlSpaceMoldRemediation: PillarContent = {
   name: "Crawl Space Mold Remediation",
   metaTitle: "Crawl Space Mold Remediation | Encapsulation & Moisture Control",
   metaDescription:
-    "Local crawl space mold removal and remediation: HEPA removal, antimicrobial treatment, and encapsulation with vapor barrier + dehumidifier. Transparent pricing, free inspections.",
+    "Local crawl space mold removal and remediation: HEPA removal, antimicrobial treatment, and encapsulation with vapor barrier + dehumidifier. Free inspections.",
   heroAnswer:
     "Crawl space mold remediation is the professional removal of mold growing on floor joists, subflooring, and foundation walls in the crawl space beneath your home — caused by ground moisture, poor drainage, missing vapor barriers, and trapped humidity. Technicians contain the area, HEPA-vacuum and treat every surface, then fix the moisture with encapsulation, drainage, or a dehumidifier so the mold cannot return.",
   areaServed: ["Ohio", "Dayton"],

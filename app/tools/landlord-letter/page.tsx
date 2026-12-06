@@ -5,7 +5,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { LandlordLetterGenerator } from "@/components/LandlordLetterGenerator";
 
 export const metadata: Metadata = {
-  title: `Free Landlord Mold Complaint Letter Generator (Ohio) | ${siteConfig.brandName}`,
+  title: `Free Landlord Mold Complaint Letter Generator (Ohio)`,
   description:
     "Generate a formal mold complaint letter to your landlord citing Ohio Revised Code §5321.04. Free, printable, ready in 2 minutes.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/landlord-letter/` },

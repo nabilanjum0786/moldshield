@@ -3,7 +3,7 @@ import { siteConfig } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: `Privacy Policy | ${siteConfig.brandName}`,
+  title: `Privacy Policy`,
   description: `Privacy policy for ${siteConfig.brandName}.`,
   alternates: { canonical: `${siteConfig.siteUrl}/privacy/` },
 };

@@ -43,7 +43,7 @@ export const metadata: Metadata = {
       "Mold Removal Company in Beavercreek, OH | Beavercreek Mold Remediation — Costs & Booking",
   },
   description:
-    "Mold removal company in Beavercreek, OH: the 2019 EF3 tornado tore roofs off hundreds of homes, and the city's first stormwater study in 40 years found $15+ million in failing culverts and streams. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.",
+    "Mold removal company in Beavercreek, OH: the 2019 EF3 tornado tore roofs off hundreds of homes. Attic, basement, crawl space & black mold removal.",
   alternates: { canonical: URL },
 };
 

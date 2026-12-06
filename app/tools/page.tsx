@@ -6,9 +6,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { Icon, type IconName } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: `Free Mold Tools | ${siteConfig.brandName}`,
+  title: `Free Mold Tools`,
   description:
-    "Free interactive mold tools: moisture detective, quote checker, landlord complaint letter generator, insurance coverage checker, visual mold identifier, 14-day flood recovery planner, pro interview kit, humidity log, and dew-point interpreter.",
+    "Free interactive mold tools: moisture detective, quote checker, landlord letter generator, insurance checker, mold identifier, and flood recovery planner.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/` },
 };
 

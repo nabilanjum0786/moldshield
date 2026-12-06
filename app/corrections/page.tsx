@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Correction Log | ${siteConfig.brandName}`,
+  title: `Correction Log`,
   description: `How ${siteConfig.brandName} handles mistakes: when our reviewers change a page for accuracy, the change is logged here publicly with the date, what changed, and why.`,
   alternates: { canonical: `${siteConfig.siteUrl}/corrections/` },
 };

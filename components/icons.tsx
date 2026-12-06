@@ -8,6 +8,7 @@ export type IconName =
   | "check"
   | "arrow"
   | "shield"
+  | "drop-shield"
   | "clock"
   | "pin"
   | "home";
@@ -38,6 +39,20 @@ const PATHS: Record<IconName, { sw: number; body: React.ReactNode }> = {
       <>
         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
         <path d="M9 12l2 2 4-4" />
+      </>
+    ),
+  },
+  // MoldMelt brand mark: shield outline + filled water droplet (moisture = the cause).
+  "drop-shield": {
+    sw: 2,
+    body: (
+      <>
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        <path
+          d="M12 8.6c1.7 2.2 2.9 3.6 2.9 4.9a2.9 2.9 0 1 1-5.8 0c0-1.3 1.2-2.7 2.9-4.9z"
+          fill="currentColor"
+          stroke="none"
+        />
       </>
     ),
   },

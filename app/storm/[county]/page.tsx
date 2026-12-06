@@ -48,8 +48,8 @@ export async function generateMetadata({
   if (!r) return {};
   const place = r.stateAbbr ? `${r.countyName}, ${r.stateAbbr}` : r.countyName;
   return {
-    title: `${r.eventType} in ${place} — 48-Hour Mold Action Plan | ${siteConfig.brandName}`,
-    description: `A ${r.eventType.toLowerCase()} hit ${place} on ${formatDate(r.eventDate)}. What to do in the first 24–72 hours so it doesn't become a mold problem — EPA-anchored checklist, insurance guidance, and a free mold triage.`,
+    title: `${r.eventType} in ${place} — 48-Hour Mold Action Plan`,
+    description: `A ${r.eventType.toLowerCase()} hit ${place} on ${formatDate(r.eventDate)}. What to do in the first 24–72 hours — EPA-anchored checklist and a free mold triage.`,
     alternates: { canonical: `${siteConfig.siteUrl}/storm/${r.countySlug}/` },
   };
 }

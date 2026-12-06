@@ -7,7 +7,7 @@ import { Icon } from "@/components/icons";
 import { JsonLd, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Contact Us | ${siteConfig.brandName}`,
+  title: `Contact Us`,
   description:
     "Contact our mold remediation team: 24/7 phone line, free inspection booking, and emergency response for water damage and visible mold.",
   alternates: { canonical: `${siteConfig.siteUrl}/contact/` },

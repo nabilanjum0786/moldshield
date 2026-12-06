@@ -29,7 +29,7 @@ import { DisclosureNotice } from "@/components/DisclosureNotice";
 export const metadata: Metadata = {
   title: `Mold Remediation Across America | ${siteConfig.brandName}`,
   description:
-    "Honest mold remediation guidance for American homeowners — attic, crawl space, basement and black mold removal. Free inspections, transparent 2026 pricing, 24/7 response.",
+    "Honest mold remediation guidance for American homeowners — attic, crawl space, basement and black mold removal. Free inspections, 2026 pricing, 24/7 response.",
   alternates: { canonical: `${siteConfig.siteUrl}/` },
 };
 

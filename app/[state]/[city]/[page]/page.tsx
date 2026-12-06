@@ -69,8 +69,8 @@ export async function generateMetadata({
   if (pillars[pSlug]) {
     const pillar = pillars[pSlug];
     return {
-      title: `${pillar.name} in ${city.name}, ${state.name} | ${siteConfig.brandName}`,
-      description: `${pillar.name} in ${city.name}, ${state.name}: certified specialists, free inspections, transparent 2026 pricing. ${pillar.metaDescription}`,
+      title: `${pillar.name} in ${city.name}, ${state.name}`,
+      description: `${pillar.name} in ${city.name}, ${state.name} — certified specialists, free inspections, transparent 2026 pricing.`,
       alternates: { canonical: base },
     };
   }

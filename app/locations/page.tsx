@@ -13,7 +13,7 @@ import { JsonLd, speakableSchema } from "@/lib/schema";
  * data layer grows.
  */
 export const metadata: Metadata = {
-  title: `All Service Locations | ${siteConfig.brandName}`,
+  title: `All Service Locations`,
   description:
     "Everywhere we remediate mold: browse all states, cities, and towns we serve, each with local mold-risk detail and free inspections.",
   alternates: { canonical: `${siteConfig.siteUrl}/locations/` },

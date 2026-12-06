@@ -7,7 +7,7 @@ import { Icon } from "@/components/icons";
 import { DewPointInterpreter } from "@/components/DewPointInterpreter";
 
 export const metadata: Metadata = {
-  title: `Dew-Point Interpreter — When Will Condensation Start? | ${siteConfig.brandName}`,
+  title: `Dew-Point Interpreter — When Will Condensation Start?`,
   description:
     "Enter a temperature and humidity reading and see the dew point instantly: which surfaces will sweat, your EPA humidity band, and what to do about it.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/dew-point/` },

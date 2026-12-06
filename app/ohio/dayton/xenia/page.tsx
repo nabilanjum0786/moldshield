@@ -62,7 +62,7 @@ export const metadata: Metadata = {
       "Mold Removal Company in Xenia, OH | Xenia Mold Remediation — Costs & Booking",
   },
   description:
-    "Mold removal company in Xenia, OH: the Greene County seat — named for hospitality in 1803, rebuilt twice after the 1974 F5 and the 2000 F4 on nearly the same track — with 71.4% of homes built before 1980 and the 1970s cohort alone at 23.0%. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.",
+    "Mold removal company in Xenia, OH: rebuilt twice after the 1974 F5 and the 2000 F4 tornadoes. Attic, basement, crawl space & black mold removal.",
   alternates: { canonical: URL },
 };
 

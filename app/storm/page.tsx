@@ -11,7 +11,7 @@ import { Icon } from "@/components/icons";
  */
 
 export const metadata: Metadata = {
-  title: `Storm Response: 48-Hour Mold Action Plans | ${siteConfig.brandName}`,
+  title: `Storm Response: 48-Hour Mold Action Plans`,
   description:
     "After a flood or severe storm, mold can start in 24–48 hours. County-by-county action plans built from verified NOAA storm event data.",
   alternates: { canonical: `${siteConfig.siteUrl}/storm/` },

@@ -8,9 +8,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `The 2019 Tornadoes Are Still Growing Mold in Dayton Attics | ${siteConfig.brandName}`,
+  title: `The 2019 Tornadoes Are Still Growing Mold in Dayton Attics`,
   description:
-    "Months after the 2019 Memorial Day tornadoes, Dayton homeowners discovered mold in their attics — and insurance disputes kept repairs waiting. A Dayton story, sourced from local reporting.",
+    "Months after the 2019 Memorial Day tornadoes, Dayton homeowners discovered mold in their attics — and insurance disputes kept repairs waiting.",
   alternates: { canonical: `${siteConfig.siteUrl}/stories/tornado-mold-dayton/` },
 };
 

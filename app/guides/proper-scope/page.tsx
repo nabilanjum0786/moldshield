@@ -8,9 +8,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `What a Proper Mold Remediation Scope Includes | ${siteConfig.brandName}`,
+  title: `What a Proper Mold Remediation Scope Includes`,
   description:
-    "The scope-of-work template: containment, negative air, HEPA, removal vs treatment, moisture-source repair, clearance testing, documentation, warranty. Hold any contractor to this.",
+    "The scope-of-work template: containment, negative air, HEPA, removal vs treatment, moisture-source repair, clearance testing, and documentation.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/proper-scope/` },
 };
 

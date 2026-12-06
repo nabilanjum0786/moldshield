@@ -4,7 +4,7 @@ import { siteConfig } from "@/lib/site-config";
 import { EmbedClient } from "./embed-client";
 
 export const metadata: Metadata = {
-  title: `Mold Risk Score Embed | ${siteConfig.brandName}`,
+  title: `Mold Risk Score Embed`,
   description:
     "Embeddable mold risk score widget for realtors and home inspectors. Free to embed with attribution.",
   alternates: { canonical: `${siteConfig.siteUrl}/embed/risk-score/` },
