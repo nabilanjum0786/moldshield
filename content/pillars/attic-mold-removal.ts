@@ -10,7 +10,7 @@ export const atticMoldRemoval: PillarContent = {
   name: "Attic Mold Removal",
   metaTitle: "Attic Mold Removal | Certified Specialists, Transparent Pricing",
   metaDescription:
-    "Professional attic mold removal: inspection, HEPA remediation, insulation replacement and moisture fixes. Transparent pricing, free inspections, 24/7 response.",
+    "Professional attic mold removal near you: inspection, HEPA remediation, insulation replacement and moisture fixes. Transparent pricing, free inspections, 24/7 response.",
   heroAnswer:
     "Attic mold removal is the professional remediation of mold colonies growing on roof sheathing, rafters, and insulation — most often caused by roof leaks, ice dams, bathroom vents exhausting into the attic, or poor ventilation. Certified technicians contain the area, remove contaminated insulation, HEPA-vacuum and treat every surface, then fix the moisture source so the mold cannot return.",
   areaServed: ["Ohio", "Dayton"],
@@ -194,6 +194,11 @@ export const atticMoldRemoval: PillarContent = {
       question: "How fast can you get someone to my house?",
       answer:
         "Inspections are typically scheduled within 24 to 48 hours, and emergency situations — active roof leak with visible growth, real-estate deadline — get same-day priority. Call before noon and we can usually have an inspector to you the next morning.",
+    },
+    {
+      question: "Do you offer attic mold removal near me?",
+      answer:
+        "Yes — we serve Dayton and surrounding communities in Ohio. Every attic job starts with a free inspection: a certified inspector examines the full attic with moisture meters and thermal imaging, maps every affected area, and gives you a written findings report with photos before any work begins. Inspections are typically scheduled within 24 to 48 hours, and emergency situations get same-day priority.",
     },
   ],
 

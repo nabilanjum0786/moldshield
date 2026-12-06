@@ -45,7 +45,7 @@ export function Footer() {
             <span className="logo-mark" style={{ background: "#315d54" }} aria-hidden="true">
               <Icon name="shield" />
             </span>
-            MoldShield
+            MoldMelt
           </Link>
           <p style={{ fontSize: 12.5, color: "#8ca8a1", lineHeight: 1.55, margin: 0 }}>
             Clear answers for healthier-feeling homes

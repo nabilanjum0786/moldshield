@@ -31,16 +31,26 @@ const CARD_COPY: Record<string, { text: string; linkLabel: string; icon: "shield
     linkLabel: "Inspection & testing",
     icon: "clock",
   },
+  "emergency-mold-removal": {
+    text: "Burst pipe, flooding, or sewage backup — when mold is spreading fast, our phone is answered 24/7 and true emergencies get same-day priority.",
+    linkLabel: "Emergency mold removal",
+    icon: "clock",
+  },
+  "mold-removal-cost": {
+    text: "What does remediation actually cost? Published 2026 national ranges by room and job size — plus a free inspection for your exact quote.",
+    linkLabel: "Mold removal cost",
+    icon: "shield",
+  },
 };
 
-/** Services grid (§4) — 5 pillar cards + house-diagram infographic. */
+/** Services grid (§4) — 7 pillar cards + house-diagram infographic. */
 export function ServicesGrid() {
   return (
     <section className="block" aria-labelledby="services-h">
       <div className="wrap">
         <span className="eyebrow reveal">Our Services</span>
         <h2 id="services-h" className="reveal">
-          Five Specialties. One Honest Process.
+          Seven Specialties. One Honest Process.
         </h2>
         <p className="lede reveal">
           Every job follows the same protocol: containment, removal, treatment,

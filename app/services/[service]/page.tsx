@@ -157,6 +157,8 @@ const PILLAR_TOOLS: Record<string, string[]> = {
   ],
   "black-mold-removal": ["mold-identifier", "triage", "mold-myths", "quote-checker"],
   "mold-inspection-testing": ["checklist", "humidity-log", "interview-kit", "quote-checker"],
+  "emergency-mold-removal": ["triage", "flood-planner", "quote-checker", "cost-estimator"],
+  "mold-removal-cost": ["cost-estimator", "quote-checker", "interview-kit", "triage"],
 };
 
 export async function generateStaticParams() {

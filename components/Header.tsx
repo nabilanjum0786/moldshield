@@ -23,7 +23,7 @@ export function Header() {
           <span className="logo-mark" aria-hidden="true">
             <Icon name="shield" />
           </span>
-          MoldShield
+          MoldMelt
         </Link>
         <nav className="main-nav" aria-label="Main navigation">
           <Link href="/services/">Services</Link>

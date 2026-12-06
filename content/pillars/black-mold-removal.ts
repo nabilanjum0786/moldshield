@@ -11,7 +11,7 @@ export const blackMoldRemoval: PillarContent = {
   name: "Black Mold Removal",
   metaTitle: "Black Mold Removal | Stachybotrys Experts, Honest Answers, Fair Pricing",
   metaDescription:
-    "Professional black mold (Stachybotrys) removal: what it really is, honest health facts from the CDC, testing vs remediation, containment protocol, and transparent pricing. Free inspections, 24/7 response.",
+    "Professional black mold removal services near you: what Stachybotrys really is, honest health facts from the CDC, testing vs remediation, containment protocol, and transparent pricing. Free inspections, 24/7 response.",
   heroAnswer:
     "Black mold removal is the professional remediation of Stachybotrys chartarum — a dark mold that grows on consistently wet drywall, wood, and other cellulose materials. Certified technicians seal the area under negative-air containment, safely remove contaminated materials, HEPA-filter every surface, and eliminate the moisture source. The CDC advises handling it like any indoor mold: remove it promptly, and never disturb large growth yourself.",
   areaServed: ["Ohio", "Dayton"],
@@ -228,6 +228,16 @@ export const blackMoldRemoval: PillarContent = {
       question: "What happens if black mold is left untreated?",
       answer:
         "It spreads and the damage compounds. A colony fed by an ongoing leak keeps consuming drywall, wood framing, and insulation — a $1,500 remediation becomes structural repair costing many times more. Occupants with allergies or asthma keep breathing elevated spore levels the whole time. Mold never improves on its own, and every month of delay means a bigger job. Fixing the moisture source early is always the cheapest option.",
+    },
+    {
+      question: "Do you offer black mold removal near me?",
+      answer:
+        "Yes — we serve Dayton and surrounding communities in Ohio. Every job starts with a free inspection: a certified inspector maps the affected areas with moisture meters and thermal imaging, traces the water source, and gives you a written findings report with photos before any work is discussed. Our phone is answered 24/7 for emergencies, and routine inspections are typically scheduled within 24 to 48 hours.",
+    },
+    {
+      question: "What do professional black mold removal services include?",
+      answer:
+        "A professional service follows a documented protocol, not a spray-and-pray visit: inspection and moisture mapping, containment under negative-air pressure with HEPA filtration, controlled removal of mold-rooted materials in sealed bags, HEPA vacuuming and antimicrobial treatment of every remaining surface, elimination of the moisture source, and clearance verification with a complete photo log and written warranty. If a quote skips containment or clearance testing, it is not a professional service — it is a cleanup that will call you back.",
     },
   ],
 

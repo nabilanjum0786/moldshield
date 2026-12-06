@@ -10,7 +10,7 @@ export const crawlSpaceMoldRemediation: PillarContent = {
   name: "Crawl Space Mold Remediation",
   metaTitle: "Crawl Space Mold Remediation | Encapsulation & Moisture Control",
   metaDescription:
-    "Professional crawl space mold remediation: HEPA removal, antimicrobial treatment, and encapsulation with vapor barrier + dehumidifier. Transparent pricing, free inspections.",
+    "Local crawl space mold removal and remediation: HEPA removal, antimicrobial treatment, and encapsulation with vapor barrier + dehumidifier. Transparent pricing, free inspections.",
   heroAnswer:
     "Crawl space mold remediation is the professional removal of mold growing on floor joists, subflooring, and foundation walls in the crawl space beneath your home — caused by ground moisture, poor drainage, missing vapor barriers, and trapped humidity. Technicians contain the area, HEPA-vacuum and treat every surface, then fix the moisture with encapsulation, drainage, or a dehumidifier so the mold cannot return.",
   areaServed: ["Ohio", "Dayton"],
@@ -168,6 +168,11 @@ export const crawlSpaceMoldRemediation: PillarContent = {
         "After any plumbing leak or heavy storm, check the crawl space within days — mold starts fast and hides well.",
       ],
     },
+    { type: "h2", text: "Crawl Space Mold Treatment and Removal Inside the Space" },
+    {
+      type: "p",
+      text: "Crawl space mold treatment means more than spraying a surface you can barely reach. Our crews work inside the crawl space itself — HEPA-vacuuming joists and subfloor, treating every surface with an EPA-registered antimicrobial, and sealing residual staining with a mold-inhibiting encapsulant — then fixing the moisture that grew the mold in the first place. That inside-the-space work is what local crawl space mold removal actually is: not a fogger pushed through the access hatch, but mold in crawl space removal done by hand inside the space itself, followed by the vapor barrier, drainage, or dehumidifier that keeps it from returning. And because crawl space mold removal cost varies so widely with access height and standing water, every job starts with a free inspection and one fixed written quote — the ranges on this page are the honest starting point, not the final price.",
+    },
     {
       type: "cta",
       title: "Suspect Crawl Space Mold? Get a Free Inspection.",
@@ -225,6 +230,16 @@ export const crawlSpaceMoldRemediation: PillarContent = {
       question: "How fast can you get someone to my house?",
       answer:
         "Inspections are typically scheduled within 24 to 48 hours. True emergencies — standing water in the crawl space, a burst pipe, or a real-estate closing deadline — get same-day priority. Call in the morning and we can usually have an inspector with a camera in your crawl space by the next day, with a written quote in your hands before we leave.",
+    },
+    {
+      question: "What do crawl space mold encapsulation services include?",
+      answer:
+        "A full encapsulation service seals your crawl space against moisture: a 20-mil reinforced vapor barrier across the floor and up the walls, sealed foundation vents, sealed penetrations around pipes and ducts, and a properly sized dehumidifier with continuous drain. It typically costs $5,000 to $15,000 depending on size and whether drainage or a sump pump is needed. Encapsulation is the permanent fix — remediation removes the mold that is there today; encapsulation removes the conditions that grew it.",
+    },
+    {
+      question: "Do you offer local crawl space mold removal near me?",
+      answer:
+        "Yes — we serve Dayton and surrounding communities in Ohio, and every crawl space job starts with a free local inspection: a trained inspector enters your crawl space with moisture meters and a camera, maps the affected areas, and hands you a written findings report with photos and a fixed quote. If the crawl space is clean, we will tell you so — the inspection costs you nothing either way.",
     },
   ],
 

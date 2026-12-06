@@ -281,6 +281,11 @@ export const basementMoldRemoval: PillarContent = {
       answer:
         "Yes, in nearly all cases. The work zone is sealed under negative-air containment and basement HVAC returns are blocked off, so spores can't migrate upstairs during the work. You'll hear equipment during the day. We only recommend temporary relocation for severe whole-house contamination, which your inspector will flag honestly during the free visit if it applies.",
     },
+    {
+      question: "How much does basement mold removal cost for a finished basement?",
+      answer:
+        "Finished basements cost more than unfinished ones: $3,000 to $10,000 or more, versus $500 to $3,500 for a moderate unfinished-area job. The difference is the materials — drywall, insulation, and carpet are porous, so affected sections must be cut out and replaced rather than cleaned. Flooding-related jobs in finished basements run higher still, often $6,000 to $15,000. Your free inspection produces an exact written quote with remediation and reconstruction as separate line items.",
+    },
   ],
 
   processSteps: [

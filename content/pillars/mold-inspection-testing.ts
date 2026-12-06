@@ -10,7 +10,7 @@ export const moldInspectionTesting: PillarContent = {
   name: "Mold Inspection & Testing",
   metaTitle: "Mold Inspection & Testing | Free Certified Inspection",
   metaDescription:
-    "Certified mold inspection with moisture mapping, air & surface sampling, and a written remediation protocol. Free visual inspection. Honest answers, fixed quotes.",
+    "Mold inspection near me — certified inspection and testing: moisture mapping, air & surface sampling, and a written remediation protocol. Free visual inspection. Honest answers, fixed quotes.",
   heroAnswer:
     "A professional mold inspection is a certified assessment of your home for mold growth and the moisture feeding it. It includes a room-by-room visual examination, moisture mapping with meters and thermal imaging, targeted air and surface sampling sent to an accredited lab, and a written report with photos and a remediation protocol. It answers three questions: is there mold, where is the moisture coming from, and what will fix it.",
   areaServed: ["Ohio", "Dayton"],
@@ -173,6 +173,11 @@ export const moldInspectionTesting: PillarContent = {
       type: "p",
       text: "Three possible outcomes, all handled honestly. One: we find mold — you get the written protocol and fixed quote, and you decide. Take it to other contractors; the report is yours. Two: we find moisture but no mold yet — you get a prevention plan (ventilation, drainage, humidity targets) that costs far less than remediation later. Three: we find nothing — we tell you so, plainly, and the inspection cost you nothing. A clean bill of health is a good outcome, not a failed sales call.",
     },
+    { type: "h2", text: "Mold Inspection Near Me" },
+    {
+      type: "p",
+      text: "Mold inspection and testing is one service, not two separate visits: the inspection finds the mold and the moisture feeding it, and testing — air or surface samples sent to an accredited lab — is added only where the evidence points. Homeowners searching for mold testing near me usually need one of two things: confirmation that hidden mold exists, or documented proof for a sale, a claim, or a clearance check — and both start with the inspection, not the lab. We serve Dayton and surrounding communities in Ohio, and the same free-inspection promise applies whether you need a residential mold inspection for a family home, a pre-purchase inspection before closing, or post-remediation verification after someone else's work. If you are comparing companies, the question that matters most is the one in our FAQ below: what separates the best mold inspection company from the rest is whether the inspection can stand on its own — written findings, photos, and moisture readings delivered before any work quote exists.",
+    },
     {
       type: "cta",
       title: "Get Your Free Mold Inspection.",
@@ -230,6 +235,21 @@ export const moldInspectionTesting: PillarContent = {
       question: "Do I need testing after the remediation is finished?",
       answer:
         "Post-remediation verification is how you prove the job worked — a visual re-inspection, fresh moisture readings, and optional third-party air sampling compared against the original baseline. We recommend it for every job, and it's often required for real-estate transactions and insurance claims. It typically costs $200 to $500, and we'd rather you verify independently than take our word for it.",
+    },
+    {
+      question: "Do you offer a free mold inspection near me?",
+      answer:
+        "Yes. Our visual inspection and moisture mapping are completely free — no trip charge, no obligation — for homeowners in Dayton and surrounding Ohio communities. If lab testing is warranted, samples run $75 to $150 each and we confirm every sample and its exact cost in writing before collecting anything. A free inspection never turns into a surprise invoice.",
+    },
+    {
+      question: "What is professional mold testing?",
+      answer:
+        "Professional mold testing means air or surface samples collected by a trained inspector and analyzed by an accredited independent lab — with an outdoor control sample taken the same day for comparison. It is different from a DIY test kit, which can tell you mold exists (you probably already know that) but cannot diagnose the moisture source or produce documentation an insurer or buyer will accept. We recommend testing only when it adds value: hidden mold, real-estate transactions, health questions, or post-remediation clearance.",
+    },
+    {
+      question: "How do I choose the best mold inspection company?",
+      answer:
+        "Judge by process, not promises. The inspection should produce written findings, photos, and moisture readings before any work quote exists — and the report should be yours to take to competing contractors. The lab should be independent and accredited, not the company's own opinion. And the company should welcome a second opinion and offer independent post-remediation verification. Any company whose 'inspection' is a five-minute walkthrough ending in a pressure quote has told you everything you need to know.",
     },
   ],
 

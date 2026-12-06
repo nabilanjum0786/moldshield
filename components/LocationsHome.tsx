@@ -67,7 +67,7 @@ export function CitiesCarousel() {
               <h3>
                 {c.name}, {c.state === "ohio" ? "OH" : c.state.toUpperCase()}
               </h3>
-              <p>Miami Valley&apos;s mold remediation hub — all 5 services.</p>
+              <p>Miami Valley&apos;s mold remediation hub — all 7 services.</p>
               <Link className="more" href={`/${c.state}/${c.slug}/`}>
                 Mold remediation in {c.name}
                 <Icon name="arrow" />

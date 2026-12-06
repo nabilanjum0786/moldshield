@@ -5,8 +5,8 @@
 // ─────────────────────────────────────────────────────────────
 
 export const siteConfig = {
-  // BRAND FINALIZED 2026-10-07 (nabil): MoldShield — domain moldshield.us
-  brandName: "MoldShield",
+  // BRAND FINALIZED 2026-12-06 (nabil): MoldMelt — domain moldmelt.com
+  brandName: "MoldMelt",
   tagline: "America's Mold Remediation Specialists",
 
   // PHONE STRATEGY (nabil 2026-10-06): ONE site-wide number for the entire
@@ -65,6 +65,20 @@ export const services = [
     shortName: "Mold Inspection",
     blurb:
       "Not sure it's mold? Certified inspection with moisture mapping, air and surface sampling, and a written remediation protocol.",
+  },
+  {
+    slug: "emergency-mold-removal",
+    name: "Emergency Mold Removal",
+    shortName: "Emergency Mold",
+    blurb:
+      "Burst pipe, flooding, or sewage backup with mold spreading fast — 24/7 phone response with same-day priority for true emergencies.",
+  },
+  {
+    slug: "mold-removal-cost",
+    name: "Mold Removal Cost",
+    shortName: "Removal Cost",
+    blurb:
+      "What mold remediation actually costs by room, size, and severity — published 2026 national ranges, plus a free inspection for your exact written quote.",
   },
 ] as const;
 

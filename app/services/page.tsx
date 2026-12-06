@@ -10,7 +10,7 @@ import { JsonLd, speakableSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: `Mold Remediation Services | ${siteConfig.brandName}`,
   description:
-    "Five certified mold remediation specialties: attic, crawl space, basement, black mold removal, plus inspection & testing. Free inspections, transparent pricing.",
+    "Seven certified mold remediation specialties: attic, crawl space, basement, black mold removal, inspection & testing, emergency mold removal, and mold removal costs. Free inspections, transparent pricing.",
   alternates: { canonical: `${siteConfig.siteUrl}/services/` },
 };
 
@@ -24,13 +24,13 @@ export default function ServicesIndexPage() {
       />
       <HubHero
         h1="Mold Remediation Services"
-        answer="Five specialties, one certified process: containment, removal, treatment, moisture fix, verification. Every service starts with a free inspection and ends with a written quote — pick your problem area below."
+        answer="Seven specialties, one certified process: containment, removal, treatment, moisture fix, verification. Every service starts with a free inspection and ends with a written quote — pick your problem area below."
       />
       <section className="block" aria-labelledby="services-h">
         <div className="wrap">
           <span className="eyebrow reveal">What We Do</span>
           <h2 id="services-h" className="reveal">
-            Five Specialties. One Certified Process.
+            Seven Specialties. One Certified Process.
           </h2>
           <div className="grid cols-3" style={{ marginTop: 26 }}>
             {services.map((s, i) => (
