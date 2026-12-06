@@ -424,6 +424,15 @@ table.cmp tbody tr:hover{background:#f2f8f6}
 
 table.cmp tr:last-child td{border-bottom:0}
 
+/* base table — bare <table> on services/tools/methodology/guides pages.
+   Without this they render as unstyled run-together text. */
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff}
+table thead th{background:var(--ink);color:#fff;text-align:left;padding:12px 16px;font-weight:700}
+table tbody td{border:1px solid var(--line);padding:12px 16px;color:#2b3d37;vertical-align:top}
+table tbody tr:nth-child(even){background:#f7faf9}
+figcaption{font-weight:700;margin-bottom:8px;color:var(--ink);font-size:14.5px}
+.table-scroll{overflow-x:auto}
+
 /* ================= FAQ accordion — v3 minimal ================= */
 .faq-item{border-top:1px solid var(--line);transition:background .25s ease}
 
@@ -631,6 +640,16 @@ section[id]{scroll-margin-top:90px}
 .richtext .step-n{flex:0 0 38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px}
 .richtext .steps strong{color:var(--ink)}
 
+/* general procedure steps — used outside .richtext (e.g. /services).
+   Card per step, amber number badge, vertical connector line: a proper
+   procedure visual, not a plain numbered list. */
+.steps{margin:18px 0;padding:0;display:grid;gap:14px;list-style:none}
+.steps>li{list-style:none;display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow-sm);position:relative}
+.steps>li:not(:last-child)::after{content:"";position:absolute;left:38px;top:58px;bottom:-14px;width:2px;background:var(--amber);opacity:.55}
+.steps .step-n{flex:0 0 38px;height:38px;border-radius:50%;background:var(--amber);color:#332000;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px;position:relative;z-index:1}
+.steps strong{color:var(--ink);font-size:17px}
+.steps .step-label{display:block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-dark);margin-bottom:2px}
+
 /* ---------- print: checklist page ---------- */
 .print-box{display:none}
 @media print{
@@ -748,8 +767,12 @@ a.more{color:#7fb8ab}
 section.block.alt{background:#0e332c}
 .trust-strip{background:#0e332c}
 
+/* hero text was dark-on-dark: .hero sets color:var(--ink) and --ink is
+   never lifted in dark mode. Lift it, and the answer box with it. */
+.hero{color:#eaf5f1}
+
 /* callouts: yellow tints → dark amber tints */
-.answer{background:#164e43;border-color:#2a5c50}
+.answer{background:#164e43;border-color:#2a5c50;color:#eaf5f1}
 .answer strong{color:#f2f8f6}
 .qa-callout{background:#2a2110;border-color:#6b5b2e}
 .qa-callout .a .heo{color:#d8c98a}
@@ -769,6 +792,11 @@ section.block.alt{background:#0e332c}
 .tool-card.amber-tint{background:#2a2110;border-color:#6b5b2e}
 .tool-icon{background:rgba(255,255,255,.08);color:#7fb8ab}
 .text-link{color:#eaf5f1}
+table{background:#123f36}
+table thead th{background:#0e332c;color:#eaf5f1}
+table tbody td{color:#c7dad5}
+table tbody tr:nth-child(even){background:#164e43}
+figcaption{color:#9db8b0}
 table.cmp{background:#123f36}
 table.cmp tbody tr:hover{background:#164e43}
 .faq-q{color:#eaf5f1}
@@ -788,6 +816,10 @@ table.cmp tbody tr:hover{background:#164e43}
 /* step numbers were dark-on-dark — amber now */
 .step-num{background:#f59e0b;color:#332000}
 .timeline-v3 .step-number{background:#f59e0b;color:#332000}
+.steps>li{background:#123f36;border-color:#2a5c50}
+.steps strong{color:#f2f8f6}
+.steps p{color:#c7dad5}
+.steps .step-label{color:#ffd98a}
 
 /* dark card deepened so it still stands out */
 .dark-card{background:linear-gradient(135deg,#071e1b,#0e332c)}
