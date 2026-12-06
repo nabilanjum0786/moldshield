@@ -35,10 +35,10 @@ export const metadata: Metadata = {
 
 /**
  * Homepage — v3 "Clear air" flow:
- * hero → disclosure → town ticker → orient (tools) → stats → services
+ * hero → town ticker → orient (tools) → stats → services
  * → checklist → process → before/after → problems/mold-types/compare
  * → impact stats → season calendar → location carousels → why/not-sure
- * → FAQ hub → final CTA.
+ * → FAQ hub → final CTA → disclosure (end of page, above footer).
  * All locked blueprint sections preserved, one unified design system.
  */
 export default function HomePage() {
@@ -52,8 +52,6 @@ export default function HomePage() {
       />
       {/* Hero — v3 */}
       <Hero />
-      {/* Early disclosure — before any marketing content */}
-      <DisclosureNotice variant="short" />
       {/* Town ticker marquee */}
       <TownTicker />
       {/* Orient: quiz + estimator */}
@@ -99,6 +97,10 @@ export default function HomePage() {
         }
         sub="Call for a calm, no-pressure conversation about what you're seeing at home. Free inspection, written quote, zero obligation."
       />
+      {/* Disclosure — end of page, above the footer (trust first, disclosure last) */}
+      <div className="wrap" style={{ marginTop: 24, marginBottom: 24 }}>
+        <DisclosureNotice variant="short" />
+      </div>
     </>
   );
 }

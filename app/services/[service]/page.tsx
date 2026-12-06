@@ -233,11 +233,6 @@ export default async function ServicePillarPage({
         </div>
       </section>
 
-      {/* Lead-gen disclosure — early, not buried */}
-      <div className="wrap" style={{ marginTop: 24 }}>
-        <DisclosureNotice variant="short" />
-      </div>
-
       {/* How urgent is your situation? — severity tiers mirror triage-engine.ts */}
       <section className="block" aria-labelledby="urgency-h">
         <div className="wrap">
@@ -381,6 +376,10 @@ export default async function ServicePillarPage({
         title={`Get Your Free ${pillar.name} Inspection`}
         sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
       />
+      {/* Disclosure — end of page, above the footer (trust first, disclosure last) */}
+      <div className="wrap" style={{ marginTop: 24, marginBottom: 24 }}>
+        <DisclosureNotice variant="short" />
+      </div>
     </>
   );
 }
