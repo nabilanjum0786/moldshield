@@ -215,7 +215,12 @@ export default function ServicesIndexPage() {
             What Each Service Covers
           </h2>
 
-          <h3 className="reveal">Attic Mold Removal</h3>
+          <article className="card reveal" style={{ marginTop: 18 }}>
+            <div className="card-ic">
+              <Icon name="shield" />
+            </div>
+            <h3>Attic Mold Removal</h3>
+
           <p className="reveal">
             Your attic is the most common place for hidden mold in an
             American home, and most homeowners have no idea it is there.
@@ -239,8 +244,13 @@ export default function ServicesIndexPage() {
               Attic Mold Removal <Icon name="arrow" />
             </Link>
           </p>
+          </article>
+          <article className="card reveal" style={{ marginTop: 18 }}>
+            <div className="card-ic">
+              <Icon name="drop-shield" />
+            </div>
+            <h3>Crawl Space Mold Remediation</h3>
 
-          <h3 className="reveal">Crawl Space Mold Remediation</h3>
           <p className="reveal">
             Damp crawl spaces are mold factories: bare earth constantly
             releases water vapor upward, and without a sealed vapor barrier
@@ -264,8 +274,13 @@ export default function ServicesIndexPage() {
               Crawl Space Mold Remediation <Icon name="arrow" />
             </Link>
           </p>
+          </article>
+          <article className="card reveal" style={{ marginTop: 18 }}>
+            <div className="card-ic">
+              <Icon name="shield" />
+            </div>
+            <h3>Basement Mold Removal</h3>
 
-          <h3 className="reveal">Basement Mold Removal</h3>
           <p className="reveal">
             Foundation seepage, flooding, and high humidity feed basement
             mold — and a basement problem rarely stays in the basement.
@@ -288,8 +303,13 @@ export default function ServicesIndexPage() {
               Basement Mold Removal <Icon name="arrow" />
             </Link>
           </p>
+          </article>
+          <article className="card reveal" style={{ marginTop: 18 }}>
+            <div className="card-ic">
+              <Icon name="shield" />
+            </div>
+            <h3>Black Mold Removal</h3>
 
-          <h3 className="reveal">Black Mold Removal</h3>
           <p className="reveal">
             Black mold — Stachybotrys chartarum — is a dark greenish-black
             mold that grows on consistently wet wood and drywall, and it
@@ -312,8 +332,13 @@ export default function ServicesIndexPage() {
               Black Mold Removal <Icon name="arrow" />
             </Link>
           </p>
+          </article>
+          <article className="card reveal" style={{ marginTop: 18 }}>
+            <div className="card-ic">
+              <Icon name="check" />
+            </div>
+            <h3>Mold Inspection &amp; Testing</h3>
 
-          <h3 className="reveal">Mold Inspection &amp; Testing</h3>
           <p className="reveal">
             Not sure it is mold? A certified inspection is where every job
             starts — and where a surprising number of jobs end, because if
@@ -337,8 +362,13 @@ export default function ServicesIndexPage() {
               Mold Inspection &amp; Testing <Icon name="arrow" />
             </Link>
           </p>
+          </article>
+          <article className="card reveal" style={{ marginTop: 18 }}>
+            <div className="card-ic">
+              <Icon name="clock" />
+            </div>
+            <h3>Emergency Mold Removal</h3>
 
-          <h3 className="reveal">Emergency Mold Removal</h3>
           <p className="reveal">
             Burst pipe, flooding, or sewage backup with mold spreading fast
             — that is when the phone matters most. Our phone is answered
@@ -361,8 +391,13 @@ export default function ServicesIndexPage() {
               Emergency Mold Removal <Icon name="arrow" />
             </Link>
           </p>
+          </article>
+          <article className="card reveal" style={{ marginTop: 18 }}>
+            <div className="card-ic">
+              <Icon name="shield" />
+            </div>
+            <h3>Mold Removal Cost</h3>
 
-          <h3 className="reveal">Mold Removal Cost</h3>
           <p className="reveal">
             What mold remediation actually costs depends on three things:
             where the mold is, how big the affected area is, and whether the
@@ -382,6 +417,7 @@ export default function ServicesIndexPage() {
               Mold Removal Cost <Icon name="arrow" />
             </Link>
           </p>
+          </article>
         </div>
       </section>
 
