@@ -11,7 +11,7 @@ export function TrustStrip() {
     },
     {
       value: "30–50%",
-      label: "ideal indoor humidity — above 60% is the danger zone",
+      label: "ideal indoor humidity: above 60% is the danger zone",
       source: "Source: EPA guidance",
     },
     {
@@ -96,7 +96,7 @@ export function StatCards() {
     {
       big: "$5.6B/yr",
       text: "mold-related infections cost the US yearly; asthma adds ~$16.8B",
-      src: "Reported via industry analysis citing Journal of Environmental and Public Health + CDC — secondary source",
+      src: "Reported via industry analysis citing Journal of Environmental and Public Health + CDC, secondary source",
     },
   ];
   return (
@@ -134,8 +134,7 @@ export function StatCards() {
         >
           <p style={{ margin: 0 }}>
             <strong>A note on the big numbers:</strong> the CDC&apos;s
-            often-quoted ~$19B/year figure covers <em>all fungal infections</em>{" "}
-            — not mold specifically. We label it exactly that way, because
+            often-quoted ~$19B/year figure covers <em>all fungal infections</em>, not mold specifically. We label it exactly that way, because
             &ldquo;the mold cost&rdquo; would be dishonest.{" "}
             <span className="src-note">
               Source: CDC fungal-disease burden estimates.

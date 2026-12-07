@@ -10,7 +10,7 @@ import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: `Mold and Your Health: What the Science Actually Says`,
   description:
-    "What health agencies actually say about mold exposure — the CDC's key honesty line, the EPA's dampness and asthma research, and safe-handling basics.",
+    "What health agencies actually say about mold exposure: the CDC's key honesty line, the EPA's dampness and asthma research, and safe-handling basics.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/mold-health/` },
 };
 
@@ -18,27 +18,27 @@ const FAQS = [
   {
     question: "Can mold make my family sick?",
     answer:
-      "It can, in some people. The CDC's key line is that excessive exposure to mold-contaminated materials can cause adverse health effects in susceptible persons regardless of the type of mold. Reactions vary widely by individual sensitivity — some people feel nothing, others develop allergy symptoms, asthma flare-ups, or breathing problems. The EPA also links damp, moldy indoor spaces to higher asthma risk. This is general health information, not medical advice — talk to your doctor about your symptoms.",
+      "It can, in some people. The CDC's key line is that excessive exposure to mold-contaminated materials can cause adverse health effects in susceptible persons regardless of the type of mold. Reactions vary widely by individual sensitivity: some people feel nothing, others develop allergy symptoms, asthma flare-ups, or breathing problems. The EPA also links damp, moldy indoor spaces to higher asthma risk. This is general health information, not medical advice. Talk to your doctor about your symptoms.",
   },
   {
     question: "Is black mold really dangerous?",
     answer:
-      "Only one mold, Stachybotrys chartarum, is the true 'black mold,' and the CDC's position is that health effects depend on the person's sensitivity, not just the mold type. What matters is whether susceptible people are exposed — not the color. Any visible mold patch deserves to be cleaned up and its moisture source fixed, whatever color it is.",
+      "Only one mold, Stachybotrys chartarum, is the true 'black mold,' and the CDC's position is that health effects depend on the person's sensitivity, not just the mold type. What matters is whether susceptible people are exposed, not the color. Any visible mold patch deserves to be cleaned up and its moisture source fixed, whatever color it is.",
   },
   {
     question: "Can I clean up a small patch of mold myself?",
     answer:
-      "For small areas — a widely cited EPA guideline draws the line around 10 square feet — homeowners can generally handle cleanup themselves with basic protection: gloves, an N95 respirator, eye protection, and ventilation. Porous materials that stay wet usually need to be removed, not wiped. Call a professional for larger areas, HVAC contamination, or mold inside walls. This is general guidance from EPA materials, not a personal recommendation.",
+      "For small areas (a widely cited EPA guideline draws the line around 10 square feet) homeowners can generally handle cleanup themselves with basic protection: gloves, an N95 respirator, eye protection, and ventilation. Porous materials that stay wet usually need to be removed, not wiped. Call a professional for larger areas, HVAC contamination, or mold inside walls. This is general guidance from EPA materials, not a personal recommendation.",
   },
   {
     question: "Will a mold test tell me whether it's dangerous?",
     answer:
-      "Not really. Tests can identify the mold type, but per the CDC, health effects depend on the exposed person's sensitivity regardless of type — so a lab result doesn't determine how worried you should be. Testing is most useful for documenting a problem (e.g., for a real-estate transaction or insurance) or finding hidden mold, not for diagnosing health risk. Talk to your doctor about health concerns, and a qualified inspector about the building problem.",
+      "Not really. Tests can identify the mold type, but per the CDC, health effects depend on the exposed person's sensitivity regardless of type, so a lab result doesn't determine how worried you should be. Testing is most useful for documenting a problem (e.g., for a real-estate transaction or insurance) or finding hidden mold, not for diagnosing health risk. Talk to your doctor about health concerns, and a qualified inspector about the building problem.",
   },
   {
     question: "When should I talk to my doctor about mold?",
     answer:
-      "If anyone in your home has symptoms that are worse indoors and better away from home — persistent coughing, wheezing, sneezing, watery eyes, or asthma flare-ups — that's the pattern health agencies describe as worth discussing with your doctor. We can assess and remediate the building; a doctor assesses the person. This page is not medical advice.",
+      "If anyone in your home has symptoms that are worse indoors and better away from home (persistent coughing, wheezing, sneezing, watery eyes, or asthma flare-ups) that's the pattern health agencies describe as worth discussing with your doctor. We can assess and remediate the building; a doctor assesses the person. This page is not medical advice.",
   },
   {
     question: "Are children more affected by mold than adults?",
@@ -48,7 +48,7 @@ const FAQS = [
   {
     question: "Can mold exposure cause asthma?",
     answer:
-      "The EPA's research links living with damp, moldy indoor conditions to a higher risk of asthma and other breathing problems — as much as 50% higher, according to EPA research as reported by The Conversation. That is a population-level research finding, not a diagnosis of any one person. If anyone in your home has asthma that flares indoors, discuss it with your doctor and get the moisture problem in the home assessed.",
+      "The EPA's research links living with damp, moldy indoor conditions to a higher risk of asthma and other breathing problems, as much as 50% higher, according to EPA research as reported by The Conversation. That is a population-level research finding, not a diagnosis of any one person. If anyone in your home has asthma that flares indoors, discuss it with your doctor and get the moisture problem in the home assessed.",
   },
   {
     question: "Is it safe to stay in the house while mold remediation is happening?",
@@ -76,7 +76,7 @@ export default function MoldHealthPage() {
       />
       <HubHero
         h1="Mold and Your Health: What the Science Actually Says"
-        answer="Most mold-health writing online is either scare tactics or dismissal. The science is calmer than both: mold exposure affects susceptible people, the reaction depends on the person, and the fix is the same either way — remove the mold and fix the moisture feeding it. This page is educational, not medical advice."
+        answer="Most mold-health writing online is either scare tactics or dismissal. The science is calmer than both: mold exposure affects susceptible people, the reaction depends on the person, and the fix is the same either way: remove the mold and fix the moisture feeding it. This page is educational, not medical advice."
       />
 
       {/* The honesty line — SOURCED */}
@@ -95,14 +95,11 @@ export default function MoldHealthPage() {
             <blockquote className="speakable">
               "Excessive exposure to mold-contaminated materials can cause
               adverse health effects in susceptible persons regardless of the
-              type of mold or the extent of contamination." — CDC, "Mold
-              Prevention Strategies and Possible Health Effects," 2006
+              type of mold or the extent of contamination." (CDC, "Mold Prevention Strategies and Possible Health Effects," 2006)
             </blockquote>
             <p>
               Read that twice, because it corrects two common myths at once.
-              First: health effects depend on the <strong>person</strong> — your
-              sensitivity, your asthma history, your immune status — not just
-              the mold. A black, fuzzy patch in a healthy adult may cause
+              First: health effects depend on the <strong>person</strong> (your sensitivity, your asthma history, your immune status), not just the mold. A black, fuzzy patch in a healthy adult may cause
               nothing; the same patch in an asthmatic child may cause a
               flare-up. Second: "regardless of the type" means the mold's color
               or species isn't the decision-maker. The industry's obsession with
@@ -128,9 +125,7 @@ export default function MoldHealthPage() {
               Conversation), living with damp, moldy indoor conditions can raise
               the risk of asthma and other breathing problems by as much as
               50%. In our research we also documented that an estimated 47–50%
-              of US homes have some mold or dampness problem — citing a KFF
-              Health News report quoting Harvard T.H. Chan School of Public
-              Health research — so this isn't a rare edge case; it's a common
+              of US homes have some mold or dampness problem (citing a KFF Health News report quoting Harvard T.H. Chan School of Public Health research), so this isn't a rare edge case; it's a common
               housing condition. (
               <a
                 href="https://kffhealthnews.org/public-health/mold-health-crisis-natural-disasters-public-health/"
@@ -148,8 +143,7 @@ export default function MoldHealthPage() {
               The EPA's practical guidance is equally plain: keep indoor
               relative humidity below 60% (ideally 30–50%), and dry wet
               materials within 24–48 hours, because mold can germinate in that
-              window. The health risk and the building guidance point the same
-              direction — control moisture, and the mold problem never starts.
+              window. The health risk and the building guidance point the same direction: control moisture, and the mold problem never starts.
             </p>
           </div>
         </div>
@@ -160,7 +154,7 @@ export default function MoldHealthPage() {
         <div className="wrap">
           <span className="eyebrow reveal">General guidance</span>
           <h2 id="sensitive-groups" className="reveal">
-            Who Is More Sensitive — and How You'd Notice
+            Who Is More Sensitive, and How You'd Notice
           </h2>
           <div className="richtext">
             <p>
@@ -173,9 +167,7 @@ export default function MoldHealthPage() {
             <p>
               The most useful signal is the <strong>pattern</strong>, not any
               single symptom. Health agencies describe reactions like sneezing,
-              watery eyes, coughing, and asthma flare-ups — and the telling
-              pattern is when they're worse at home and ease up at school, at
-              work, or on vacation. If you notice that pattern in your
+              watery eyes, coughing, and asthma flare-ups, and the telling pattern is when they're worse at home and ease up at school, at work, or on vacation. If you notice that pattern in your
               household, the answer isn't a mold test from the hardware store;
               it's two parallel conversations: one with your doctor about the
               people, one with a qualified inspector about the building.
@@ -194,10 +186,7 @@ export default function MoldHealthPage() {
           <div className="richtext">
             <p>
               A widely cited EPA guideline draws the homeowner-vs-professional
-              line around <strong>10 square feet</strong>: areas larger than
-              that — and mold in HVAC systems or inside walls — are best
-              handled by professionals regardless of what you're willing to
-              tackle. Below that line, EPA's cleanup materials describe basic
+              line around <strong>10 square feet</strong>: areas larger than that (and mold in HVAC systems or inside walls) are best handled by professionals regardless of what you're willing to tackle. Below that line, EPA's cleanup materials describe basic
               precautions for do-it-yourself cleanup:
             </p>
             <ul>
@@ -217,9 +206,7 @@ export default function MoldHealthPage() {
                 of getting wet.
               </li>
               <li>
-                <strong>Skip the bleach myth:</strong> bleach whitens mold on
-                porous surfaces without removing the roots — and it doesn't fix
-                the moisture that fed it.
+                <strong>Skip the bleach myth:</strong> bleach whitens mold on porous surfaces without removing the roots, and it doesn't fix the moisture that fed it.
               </li>
             </ul>
             <p>
@@ -243,12 +230,10 @@ export default function MoldHealthPage() {
             <ul>
               <li>The affected area is larger than about 10 square feet.</li>
               <li>
-                Mold is in the HVAC system or ductwork — disturbing it spreads
-                spores through the whole house.
+                Mold is in the HVAC system or ductwork: disturbing it spreads spores through the whole house.
               </li>
               <li>
-                Mold is behind walls, under floors, or above ceilings — you
-                can't assess what you can't see.
+                Mold is behind walls, under floors, or above ceilings: you can't assess what you can't see.
               </li>
               <li>The moisture source is still active (ongoing leak, flood).</li>
               <li>
@@ -275,11 +260,7 @@ export default function MoldHealthPage() {
           </h2>
           <div className="richtext">
             <p>
-              No single symptom proves mold is the cause of anything. Health
-              agencies describe a familiar set of reactions — sneezing, watery
-              or itchy eyes, a runny nose, coughing, wheezing, and asthma
-              flare-ups — and the useful part is not the list, it is the
-              pattern. A cold gets better in a week. A reaction tied to a
+              No single symptom proves mold is the cause of anything. Health agencies describe a familiar set of reactions (sneezing, watery or itchy eyes, a runny nose, coughing, wheezing, and asthma flare-ups), and the useful part is not the list, it is the pattern. A cold gets better in a week. A reaction tied to a
               building follows the building: worse in the evenings and
               overnight at home, better at work or school, better again on
               vacation, worse within a day or two of coming back.
@@ -288,9 +269,7 @@ export default function MoldHealthPage() {
               That pattern is worth paying attention to for three reasons.
               First, it separates a building problem from a seasonal allergy
               or a passing illness, because the trigger travels with the
-              location rather than the calendar. Second, it gives your doctor
-              something concrete to work with — "worse at home, better away"
-              is a far more useful report than "I feel bad sometimes." Third,
+              location rather than the calendar. Second, it gives your doctor something concrete to work with: "worse at home, better away" is a far more useful report than "I feel bad sometimes." Third,
               it tells you where to look: if symptoms track one room, the
               moisture problem is probably in or near that room, and a
               moisture-meter survey can confirm it without opening walls.
@@ -301,9 +280,7 @@ export default function MoldHealthPage() {
               each person in the household, note the symptom, when it started,
               where it is worst, and whether it eases away from home. Note
               the rooms involved and any musty smell, visible growth, or
-              recent water event in those rooms. Bring that log to your
-              doctor and to your inspector — both of them will ask for it,
-              and having it written down keeps the conversation about facts
+              recent water event in those rooms. Bring that log to your doctor and to your inspector, both of them will ask for it, and having it written down keeps the conversation about facts
               instead of impressions.
             </p>
             <p>
@@ -313,9 +290,7 @@ export default function MoldHealthPage() {
               mold. One person feeling fine does not mean the other person's
               symptoms are unrelated, and one person's symptoms do not mean
               everyone in the house is at the same risk. Judge each person's
-              situation on its own, and keep the building conversation and
-              the health conversation separate — the inspector assesses the
-              building, the doctor assesses the people.
+              situation on its own, and keep the building conversation and the health conversation separate: the inspector assesses the building, the doctor assesses the people.
             </p>
           </div>
         </div>
@@ -333,10 +308,7 @@ export default function MoldHealthPage() {
               Children show up on every health agency list of groups more
               likely to react to mold, alongside people with asthma or mold
               allergies, people with weakened immune systems, and older
-              adults. The EPA research behind this page links damp, moldy
-              indoor conditions to a higher risk of asthma and other
-              breathing problems — as much as 50% higher, according to EPA
-              research as reported by The Conversation. That is a
+              adults. The EPA research behind this page links damp, moldy indoor conditions to a higher risk of asthma and other breathing problems, as much as 50% higher, according to EPA research as reported by The Conversation. That is a
               population-level finding, not a prediction about any one child,
               but it is the reason a moldy bedroom deserves faster action
               than a moldy storage room.
@@ -345,9 +317,7 @@ export default function MoldHealthPage() {
               In practice, children's bedrooms deserve the same checks as
               any other room, plus one extra: the closet. Closets on exterior
               walls are a classic hiding spot, because clothes and boxes
-              block airflow and the wall behind them condenses quietly in
-              winter — and a child sleeping a few feet from a damp closet
-              wall breathes that air all night. Pull stored items away from
+              block airflow and the wall behind them condenses quietly in winter, and a child sleeping a few feet from a damp closet wall breathes that air all night. Pull stored items away from
               the exterior wall, leave an air gap, and check the back wall
               and baseboard for musty smell or staining. Our{" "}
               <Link href="/guides/room-by-room/">
@@ -357,9 +327,7 @@ export default function MoldHealthPage() {
             </p>
             <p>
               If a child in the home has asthma, the stakes of the moisture
-              question go up. Asthma flare-ups that track the home — worse
-              at night, better at school, worse again after a rainy week —
-              are exactly the pattern worth raising with the child's doctor,
+              question go up. Asthma flare-ups that track the home (worse at night, better at school, worse again after a rainy week) are exactly the pattern worth raising with the child's doctor,
               and worth pairing with a professional moisture assessment of
               the home. The doctor manages the asthma; the inspector finds
               the moisture feeding the mold. Neither job substitutes for the
@@ -403,8 +371,7 @@ export default function MoldHealthPage() {
               <li>
                 <strong>Porous materials that stayed wet go out.</strong>{" "}
                 Drywall, insulation, carpet, and ceiling tiles that were
-                soaked generally need to be cut out and discarded — scrubbing
-                does not reach the growth inside them.
+                soaked generally need to be cut out and discarded. Scrubbing does not reach the growth inside them.
               </li>
               <li>
                 <strong>Keep sensitive people out of the wet area.</strong>{" "}
@@ -414,10 +381,7 @@ export default function MoldHealthPage() {
                 the air.
               </li>
               <li>
-                <strong>Document everything as you go.</strong> Photos of
-                the water, the wet materials, and what was removed — with
-                dates — are the records an insurer asks for and the records
-                a future buyer will want to see.
+                <strong>Document everything as you go.</strong> Photos of the water, the wet materials, and what was removed (with dates) are the records an insurer asks for and the records a future buyer will want to see.
               </li>
             </ul>
             <p>
@@ -442,8 +406,7 @@ export default function MoldHealthPage() {
           <div className="richtext">
             <p>
               Remediation is rarely same-day. Between the inspection and the
-              job, there are sensible ways to lower exposure without making
-              the problem worse — and a few things to avoid.
+              job, there are sensible ways to lower exposure without making the problem worse, and a few things to avoid.
             </p>
             <h3>What helps</h3>
             <ul>
@@ -472,7 +435,7 @@ export default function MoldHealthPage() {
                 low-cost step.
               </li>
             </ul>
-            <h3>What does not help — and can hurt</h3>
+            <h3>What does not help, and can hurt</h3>
             <ul>
               <li>
                 <strong>Do not dry-scrub or vacuum visible growth.</strong>{" "}
@@ -486,9 +449,7 @@ export default function MoldHealthPage() {
                 lung irritant. Ozone does not fix a moisture problem.
               </li>
               <li>
-                <strong>Do not paint over it.</strong> Mildew-resistant
-                paint protects the paint film itself — it does not reach mold
-                growing behind the coating, and painting over active growth
+                <strong>Do not paint over it.</strong> Mildew-resistant paint protects the paint film itself. It does not reach mold growing behind the coating, and painting over active growth
                 just traps it there.
               </li>
             </ul>
@@ -516,9 +477,7 @@ export default function MoldHealthPage() {
           <div className="richtext">
             <p>
               A doctor's visit about mold goes better when you arrive with
-              facts instead of a general worry. The doctor cannot assess the
-              building, and the inspector cannot assess you — so each of
-              them needs the half of the story they can act on.
+              facts instead of a general worry. The doctor cannot assess the building, and the inspector cannot assess you, so each of them needs the half of the story they can act on.
             </p>
             <ul>
               <li>
@@ -535,9 +494,7 @@ export default function MoldHealthPage() {
               <li>
                 <strong>What is known about the building:</strong> where the
                 mold or musty smell is, any recent leak or flood, and
-                whether an inspection has been done. Bring the inspection
-                report if you have one — not for the doctor to interpret the
-                building, but so the exposure picture is complete.
+                whether an inspection has been done. Bring the inspection report if you have one, not for the doctor to interpret the building, but so the exposure picture is complete.
               </li>
               <li>
                 <strong>What you have already done:</strong> whether the
@@ -560,7 +517,7 @@ export default function MoldHealthPage() {
 
       <CtaBand
         title="Concerned about mold in your home?"
-        sub="Free inspection with documented findings — we'll tell you exactly what's there and what it takes to fix it. No scare tactics, no obligation."
+        sub="Free inspection with documented findings, we'll tell you exactly what's there and what it takes to fix it. No scare tactics, no obligation."
       />
     </>
   );

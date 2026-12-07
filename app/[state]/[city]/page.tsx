@@ -71,7 +71,7 @@ export default async function CityHubPage({
   if (city.population != null) {
     stats.push({
       value: formatPopulation(city.population),
-      label: `residents in ${city.name} — every home a potential job`,
+      label: `residents in ${city.name}: every home a potential job`,
       source: "Source: US Census",
     });
   }
@@ -85,7 +85,7 @@ export default async function CityHubPage({
   if (city.annualRainfallIn != null) {
     stats.push({
       value: `${city.annualRainfallIn} in`,
-      label: "average annual rainfall — water is mold's invitation",
+      label: "average annual rainfall: water is mold's invitation",
       source: "Source: NOAA climate normals",
     });
   }
@@ -152,7 +152,7 @@ export default async function CityHubPage({
           </h2>
           <p className="reveal">
             AI-generated illustrations of the three most common jobs. These
-            are illustrative images — not photos of our work — so you know
+            are illustrative images (not photos of our work), so you know
             what proper remediation looks like.
           </p>
           <div className="grid cols-3" style={{ marginTop: 26 }}>
@@ -221,15 +221,15 @@ export default async function CityHubPage({
           {city.housingNote && <p className="lede reveal">{city.housingNote}</p>}
           <p className="reveal">
             We serve {city.neighborhoods.join(", ")} and the surrounding
-            communities — every visit follows the same certified protocol:
+            communities: every visit follows the same certified protocol:
             containment, removal, treatment, moisture fix, verification.
           </p>
           <QaCallout q={`How do I know if my ${city.name} home has a mold problem?`}>
             Musty odors that survive cleaning, visible spots on ceilings or
-            walls, allergy symptoms that ease when you leave the house — any of
+            walls, allergy symptoms that ease when you leave the house. Any of
             these earns a free inspection.{" "}
             <span className="heo">
-              Your house is the experiment — track where symptoms ease.
+              Your house is the experiment: track where symptoms ease.
             </span>
             <br />
             <Link href="/services/mold-inspection-testing/">
@@ -260,7 +260,7 @@ export default async function CityHubPage({
           <div className="wrap">
             <span className="eyebrow reveal">Dayton Stories</span>
             <h2 id="dayton-stories-h" className="reveal">
-              Dayton&apos;s Mold Stories — Written for Locals
+              Dayton&apos;s Mold Stories: Written for Locals
             </h2>
             <div className="grid cols-2" style={{ marginTop: 26 }}>
               <div className="card reveal">
@@ -284,7 +284,7 @@ export default async function CityHubPage({
                 </h3>
                 <p>
                   After the 1913 Great Flood, Dayton invented modern flood
-                  control — but basements still flood. What the floodplain
+                  control, but basements still flood. What the floodplain
                   means for your home, and the warning signs to watch for.
                 </p>
                 <Link className="more" href="/stories/dayton-flood-history/">
@@ -295,7 +295,7 @@ export default async function CityHubPage({
                 <h3>Montgomery County storm response: 48-hour action plan</h3>
                 <p>
                   Built from a verified June 7, 2026 NOAA flash-flood event in
-                  Montgomery County — your 24–72 hour mold checklist,
+                  Montgomery County: your 24–72 hour mold checklist,
                   insurance guidance, and a free mold triage.
                 </p>
                 <Link className="more" href="/storm/montgomery-county/">
@@ -331,7 +331,7 @@ export default async function CityHubPage({
       <ServicesStrip
         eyebrow="Our Services"
         title={`Mold Services in ${city.name}`}
-        lede="Attic, basement, crawl space, black mold, and inspection — all five available city-wide, same protocol on every job."
+        lede="Attic, basement, crawl space, black mold, and inspection, all five available city-wide, same protocol on every job."
         hrefFor={(serviceSlug) => `/${state.slug}/${city.slug}/${serviceSlug}/`}
         alt
       />
@@ -372,7 +372,7 @@ export default async function CityHubPage({
 
       <CtaBand
         title={`Free Mold Inspection in ${city.name}`}
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );

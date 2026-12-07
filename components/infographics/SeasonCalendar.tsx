@@ -3,7 +3,7 @@ export function SeasonCalendar() {
   return (
     <svg role="img" aria-labelledby="seas-title-SeasonCalendar seas-desc-SeasonCalendar" viewBox="0 0 720 300" style={{background:"#fff",border:"1px solid var(--line)",borderRadius:"14px",boxShadow:"var(--shadow-sm)"}}>
       <title id="seas-title-SeasonCalendar">Seasonal mold risk calendar</title>
-      <desc id="seas-desc-SeasonCalendar">Four-season calendar: winter — ice dams, condensation, pipe bursts; spring — flooding, snowmelt seepage; summer — humidity, AC condensate; fall — leaf-clogged gutters, pre-winter leaks.</desc>
+      <desc id="seas-desc-SeasonCalendar">Four-season calendar: winter: ice dams, condensation, pipe bursts; spring: flooding, snowmelt seepage; summer: humidity, AC condensate; fall: leaf-clogged gutters, pre-winter leaks.</desc>
       <g fontFamily="system-ui,sans-serif">
         <g>
           <rect x="14" y="20" width="162" height="260" rx="12" fill="#dbeafe"/>

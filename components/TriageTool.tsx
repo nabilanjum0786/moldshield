@@ -87,7 +87,7 @@ export function TriageTool() {
     <div className="tool reveal" id="triage">
       <h3>
         <Icon name="shield" />
-        Mold Emergency Triage — How Urgent Is Yours?
+        Mold Emergency Triage: How Urgent Is Yours?
       </h3>
       <p className="micro">
         Eight questions. One honest verdict: handle it yourself, call within
@@ -336,8 +336,7 @@ export function TriageTool() {
       )}
 
       <p className="disclaimer">
-        This tool can&apos;t diagnose mold or replace an inspection — it tells
-        you how urgently to get one. Thresholds: EPA 24–48h drying rule and
+        This tool can&apos;t diagnose mold or replace an inspection. It tells you how urgently to get one. Thresholds: EPA 24–48h drying rule and
         ~10 sq ft guidance; health guidance per CDC 2006 (susceptible persons).
       </p>
     </div>

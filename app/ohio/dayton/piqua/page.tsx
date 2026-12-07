@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Piqua, OH | Piqua Mold Remediation — Costs & Booking",
+      "Mold Removal Company in Piqua, OH | Piqua Mold Remediation: Costs & Booking",
   },
   description:
     "Mold removal company in Piqua, OH: median build 1953, 77.0% of homes built before 1980. Attic, basement, crawl space & black mold removal. Free inspections.",
@@ -64,39 +64,39 @@ export const metadata: Metadata = {
 
 const FAQS: { q: string; aHtml: string }[] = [
   {
-    q: "Our house was built before 1940 — is that why this keeps coming back?",
+    q: "Our house was built before 1940: is that why this keeps coming back?",
     aHtml:
-      "That is the Piqua-first question, and the numbers back it: 36.4% of Piqua homes were built in 1939 or earlier — the largest pre-war core in our service area — and the median Piqua home was built in 1953, the oldest median build year in our service area. Age is the mechanism, not a diagnosis: original pipes, roofs, and basement walls at end of life. A pre-war basement that has been damp for decades, or a 1950s plumbing stack at end of life, will keep regrowing mold until the water source is found — so the fix has to find the water, not just clean the spot.",
+      "That is the Piqua-first question, and the numbers back it: 36.4% of Piqua homes were built in 1939 or earlier (the largest pre-war core in our service area), and the median Piqua home was built in 1953, the oldest median build year in our service area. Age is the mechanism, not a diagnosis: original pipes, roofs, and basement walls at end of life. A pre-war basement that has been damp for decades, or a 1950s plumbing stack at end of life, will keep regrowing mold until the water source is found, so the fix has to find the water, not just clean the spot.",
   },
   {
     q: "Does Piqua flood? Should I worry about the river?",
     aHtml:
-      "Plainly: the Great Miami drowned Shawnee in March 1913 — 44 people died in Piqua, the highest single-town death toll in the flood's Miami Valley story — and the town has lived behind Miami Conservancy District levees (finished 1922) with Lockington Dam upstream ever since. The river is history and a water-table neighbor, not a current flood claim. The real risk in most Piqua houses is roof, grading, sump, and plumbing water. Check the specific address.",
+      "Plainly: the Great Miami drowned Shawnee in March 1913 (44 people died in Piqua, the highest single-town death toll in the flood's Miami Valley story), and the town has lived behind Miami Conservancy District levees (finished 1922) with Lockington Dam upstream ever since. The river is history and a water-table neighbor, not a current flood claim. The real risk in most Piqua houses is roof, grading, sump, and plumbing water. Check the specific address.",
   },
   {
-    q: "We live in Shawnee / Rossville — does the old flood matter for my basement?",
+    q: "We live in Shawnee / Rossville: does the old flood matter for my basement?",
     aHtml:
-      "It matters as mechanism, not as a verdict on your house. Shawnee, on the east bank, is the neighborhood the 1913 flood erased to its foundations under as much as 24 feet of water, and the river bend is why the water table matters here — but a moisture reading decides the individual house, not the neighborhood's history. Rossville, on the northeast side of the river off North County Road 25-A, carries its own history as the first local African-American settlement, from the Randolph freed slaves of 1833. Either way, the inspection starts with a reading, not a story.",
+      "It matters as mechanism, not as a verdict on your house. Shawnee, on the east bank, is the neighborhood the 1913 flood erased to its foundations under as much as 24 feet of water, and the river bend is why the water table matters here, but a moisture reading decides the individual house, not the neighborhood's history. Rossville, on the northeast side of the river off North County Road 25-A, carries its own history as the first local African-American settlement, from the Randolph freed slaves of 1833. Either way, the inspection starts with a reading, not a story.",
   },
   {
-    q: "Our house is in the historic district — does that change the job?",
+    q: "Our house is in the historic district: does that change the job?",
     aHtml:
-      "The inspection is targeted — moisture readings and a written scope — not a tear-out. That matters in Piqua because the Piqua-Caldwell Historic District holds 256 buildings on the National Register (1985), with a median build year of 1942, and downtown's 23-block National Register section is the old core. Old fabric is worked around, not demolished on day one. No preservation rule is claimed; the scope says what comes out and what stays.",
+      "The inspection is targeted (moisture readings and a written scope), not a tear-out. That matters in Piqua because the Piqua-Caldwell Historic District holds 256 buildings on the National Register (1985), with a median build year of 1942, and downtown's 23-block National Register section is the old core. Old fabric is worked around, not demolished on day one. No preservation rule is claimed; the scope says what comes out and what stays.",
   },
   {
     q: "How much does mold removal cost in Piqua?",
     aHtml:
-      "The published market framing is $10–$25 per square foot for professional remediation, with metro sources also quoting $500 to $10,000+ by job type and location. Those are market ranges, not a quote for your home — and in Piqua the cost door matters more than anywhere else in our service area, because the median owner-occupied value here is $138,600, the lowest in our service area. Your free inspection produces the exact written price for your house, once the affected area, the location, and the moisture source are known.",
+      "The published market framing is $10–$25 per square foot for professional remediation, with metro sources also quoting $500 to $10,000+ by job type and location. Those are market ranges, not a quote for your home, and in Piqua the cost door matters more than anywhere else in our service area, because the median owner-occupied value here is $138,600, the lowest in our service area. Your free inspection produces the exact written price for your house, once the affected area, the location, and the moisture source are known.",
   },
   {
     q: "Do I need mold testing before removal?",
     aHtml:
-      "Visible growth means remediate; smell with no visible source, a real-estate deal, or a doctor's order means test first. In Piqua that distinction matters because so much growth sits in pre-war basements, behind old walls, or in an attic fed by a slow roof leak — testing and moisture mapping find the source, so remediation removes the mold and fixes the water that fed it, instead of just cleaning what is visible.",
+      "Visible growth means remediate; smell with no visible source, a real-estate deal, or a doctor's order means test first. In Piqua that distinction matters because so much growth sits in pre-war basements, behind old walls, or in an attic fed by a slow roof leak, testing and moisture mapping find the source, so remediation removes the mold and fixes the water that fed it, instead of just cleaning what is visible.",
   },
   {
-    q: "I rent — the leak is the landlord's, but the mold is in my home. What do I do?",
+    q: "I rent: the leak is the landlord's, but the mold is in my home. What do I do?",
     aHtml:
-      "Document the leak and the growth, tell the landlord in writing, and get an inspection scope you can hand over. Piqua's renter share is 34.6% — among the highest in our service area — so this is a full-sentence Piqua question, not a footnote. We give no legal advice; the inspection gives you a written, professional scope to put in front of the landlord.",
+      "Document the leak and the growth, tell the landlord in writing, and get an inspection scope you can hand over. Piqua's renter share is 34.6% (among the highest in our service area), so this is a full-sentence Piqua question, not a footnote. We give no legal advice; the inspection gives you a written, professional scope to put in front of the landlord.",
   },
 ];
 
@@ -108,7 +108,7 @@ export default function PiquaPage() {
           serviceSchema({
             serviceName: "Mold Removal in Piqua, OH",
             description:
-              "Mold remediation in Piqua, Ohio — attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "Mold remediation in Piqua, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
             url: URL,
             areaServed: ["Piqua", "Dayton", "Ohio"],
           }),
@@ -126,8 +126,8 @@ export default function PiquaPage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Piqua, OH — Local Crew, Up-Front Prices"
-        answer="Piqua was built on the river, drowned by the river, and rebuilt against it — and its houses are old enough to remember all three. Surveyed in 1807 as Washington, renamed Piqua in 1816, incorporated in 1823, this is the oldest town in our service area: median build 1953, 77.0% of homes built before 1980, and the 1913 flood's deadliest day, when 44 people died in Shawnee. We remediate attic, basement, crawl space, and black mold across Piqua with free inspections, transparent market pricing, and photo-documented work."
+        h1="Mold Remediation in Piqua, OH: Local Crew, Up-Front Prices"
+        answer="Piqua was built on the river, drowned by the river, and rebuilt against it, and its houses are old enough to remember all three. Surveyed in 1807 as Washington, renamed Piqua in 1816, incorporated in 1823, this is the oldest town in our service area: median build 1953, 77.0% of homes built before 1980, and the 1913 flood's deadliest day, when 44 people died in Shawnee. We remediate attic, basement, crawl space, and black mold across Piqua with free inspections, transparent market pricing, and photo-documented work."
       />
 
       {/* Piqua by the numbers */}
@@ -149,7 +149,7 @@ export default function PiquaPage() {
             <div className="stat reveal" data-delay="2">
               <div className="num">1953</div>
               <div className="lbl">
-                median construction year of a Piqua home — the
+                median construction year of a Piqua home, the
                 oldest in our service area
               </div>
               <div className="src">Source: point2homes</div>
@@ -157,7 +157,7 @@ export default function PiquaPage() {
             <div className="stat reveal" data-delay="3">
               <div className="num">36.4%</div>
               <div className="lbl">
-                of Piqua homes built in 1939 or earlier — the
+                of Piqua homes built in 1939 or earlier, the
                 largest pre-war core in our service area
               </div>
               <div className="src">Source: point2homes</div>
@@ -176,7 +176,7 @@ export default function PiquaPage() {
             The River Town That Remembers
           </h2>
           <p className="lede reveal">
-            Piqua is older than the town it lost the county seat to —
+            Piqua is older than the town it lost the county seat to,
             and it remembers it. The land was entered by John Manning
             and Mathew Caldwell and formally surveyed by Armstrong
             Brandon in 1807, when the town had seven houses and was
@@ -199,7 +199,7 @@ export default function PiquaPage() {
             flood erased to its foundations. And Piqua works: Hartzell
             Propeller and French Oil Mill Machinery anchor a
             manufacturing base, and the town sits north of Dayton on
-            I-75 — about 27 miles up the river from the city it once
+            I-75, about 27 miles up the river from the city it once
             rivaled.
           </p>
           <QaCallout q="Why does a town's memory matter for mold?">
@@ -208,7 +208,7 @@ export default function PiquaPage() {
             median build year of 1942, a pre-war core of 36.4%, and a
             river bend that has flooded it nine times before 1913.{" "}
             <span className="heo">
-              Mold follows water — find the water, and you&apos;ve found
+              Mold follows water: find the water, and you&apos;ve found
               the mold&apos;s address.
             </span>
             <br />
@@ -226,23 +226,23 @@ export default function PiquaPage() {
         <div className="wrap">
           <span className="eyebrow reveal">The Housing Stock</span>
           <h2 id="stock-h" className="reveal">
-            The Pilot&apos;s Oldest Town — Not Aging Into Failure,
+            The Pilot&apos;s Oldest Town: Not Aging Into Failure,
             Old for a Generation
           </h2>
           <p className="lede reveal">
             Piqua has the oldest median build year in our service area (1953)
-            — older than Kettering (1961), Fairborn (1970), and Troy
-            (1972) — and its pre-war core is the largest in our service area:
+            (older than Kettering (1961), Fairborn (1970), and Troy
+            (1972)), and its pre-war core is the largest in our service area:
             36.4% of homes predate 1939, against Troy&apos;s 15.7% and
             Springboro&apos;s 2.6%. In total, 77.0% of homes were built
             before 1980 (7,174 of 9,311), second only to Kettering&apos;s
-            85.5% — but with a much older center of gravity: 46.4%
+            85.5%, but with a much older center of gravity: 46.4%
             predate 1950. And almost nothing is new: only 7.7% of homes
             were built after 1999.
           </p>
           <p className="reveal">
             Piqua is not aging into its first failures the way
-            Springboro is — it has been old for a generation. The
+            Springboro is. It has been old for a generation. The
             discovery moment here is not a 1990s roof; it is a pre-war
             basement that has been damp for decades, a 1950s plumbing
             stack at end of life, or a historic-district house whose
@@ -261,7 +261,7 @@ export default function PiquaPage() {
         <div className="wrap">
           <span className="eyebrow reveal">The River Story</span>
           <h2 id="flood-h" className="reveal">
-            The Pilot&apos;s Deadliest Flood — and the Levee Sequel
+            The Pilot&apos;s Deadliest Flood, and the Levee Sequel
           </h2>
           <p className="lede reveal">
             March 22–25, 1913: rain fell steadily all weekend, then in
@@ -277,30 +277,30 @@ export default function PiquaPage() {
             rushing homes and debris.
           </p>
           <p className="reveal">
-            Forty-four people died in Piqua — the highest single-town
+            Forty-four people died in Piqua, the highest single-town
             death toll in the flood&apos;s Miami Valley story, and the
             deadliest flood fact in our service area. Most of the town was on
             the west side; Shawnee, completely submerged, is where most
             of the deaths occurred. The river&apos;s discharge hit
             70,000 cubic feet per second against a channel capacity of
-            25,000 — roughly a 1-in-500 event. This was not Piqua&apos;s
+            25,000, roughly a 1-in-500 event. This was not Piqua&apos;s
             first flood: the river flooded Piqua nine times between
             1805 and 1905, and after the 1898 record of 41 inches the
             levees were repaired but not enlarged, leaving the town
             unprepared. The sequel: Miami Conservancy District levees
             and dams built from 1917, Piqua&apos;s levees finished in
             1922 with dirt dredged from the channel, Lockington Dam
-            just north of town regulating Loramie Creek — and downtown
+            just north of town regulating Loramie Creek, and downtown
             buildings still carrying historical markers showing the
             high point of the 1913 waters. Flood refugees were
             sustained at the Fort Piqua Hotel&apos;s fourth-floor
-            restaurant, and the hotel — built 1890–91, now the public
-            library, rededicated October 19, 2008 — never closed during
+            restaurant, and the hotel (built 1890–91, now the public
+            library, rededicated October 19, 2008), never closed during
             the flood despite a flooded basement and first floor. The
             flood story is history and a water-table neighbor, not a
             current flood claim: basement water in Piqua today is the
-            ordinary kind — grading, sump, plumbing, and the
-            river&apos;s high water table near the bend — stated as
+            ordinary kind: grading, sump, plumbing, and the
+            river&apos;s high water table near the bend, stated as
             mechanism, not a measured rate.
           </p>
         </div>
@@ -311,25 +311,25 @@ export default function PiquaPage() {
         <div className="wrap">
           <span className="eyebrow reveal">The Storm Story</span>
           <h2 id="storm-h" className="reveal">
-            No Piqua Tornado — and This Page Does Not Borrow One
+            No Piqua Tornado, and This Page Does Not Borrow One
           </h2>
           <p className="lede reveal">
             No Piqua-city tornado touchdown was confirmed in the
             research pass, and we do not invent one. The
             nearest confirmed tornado is the May 24, 2017 EF1, five
-            miles southeast of Piqua along Deweese Road — 90 mph, a
+            miles southeast of Piqua along Deweese Road (90 mph, a
             0.35-mile path, maple trees snapped and a barn moved off
-            its foundation — near, not in. The other Miami County
+            its foundation), near, not in. The other Miami County
             tornadoes in the record are all metro context: the June 8,
             2022 EF2 from West Milton through Tipp City to Casstown;
             the April 1, 2023 EF0 from Laura through Troy&apos;s north
             side (the same night&apos;s tornado warning listed Piqua
-            on radar indication only — a warning is not a touchdown);
+            on radar indication only, a warning is not a touchdown);
             and the May 27, 2019 EF3 from Riverside to Xenia Township.
           </p>
           <p className="reveal">
-            Piqua&apos;s storm credential is the river, not the sky —
-            a deliberate honesty differentiator against Troy, which
+            Piqua&apos;s storm credential is the river, not the sky.
+            A deliberate honesty differentiator against Troy, which
             has two city tornadoes to tell. Wind-lifted shingles and
             slow roof leaks are still a real mechanism in Piqua, stated
             generally and without a borrowed tornado date. Piqua&apos;s
@@ -363,7 +363,7 @@ export default function PiquaPage() {
             with flashing and valleys at end of life, feeding
             sheathing mold for years unseen. We remove the growth with
             HEPA-filtered equipment, treat the surface, and fix the
-            cause — roof-leak repair, ventilation, and air sealing — so
+            cause (roof-leak repair, ventilation, and air sealing), so
             it does not return with the next storm.{" "}
             <Link className="more" href="/ohio/dayton/attic-mold-removal/">
               Attic mold removal in Dayton <Icon name="arrow" />
@@ -378,7 +378,7 @@ export default function PiquaPage() {
             high water table, and humid summers keep them damp for
             months. We remediate the mold, then address the moisture
             with encapsulation, drainage correction, and
-            dehumidification — because a crawl space that stays damp
+            dehumidification, because a crawl space that stays damp
             will simply regrow what was removed.{" "}
             <Link
               className="more"
@@ -393,12 +393,12 @@ export default function PiquaPage() {
           </h3>
           <p className="reveal">
             This is Piqua&apos;s signature job: pre-war and 1950s
-            basements in the center of town, where the first leak — a
+            basements in the center of town, where the first leak (a
             roof valley, a plumbing stack at end of life, a sump that
-            quit, or river-valley groundwater — has had decades to
-            work. Basement work here starts with the water — plumbing
+            quit, or river-valley groundwater) has had decades to
+            work. Basement work here starts with the water (plumbing
             condition, seepage entry points, and sump and drainage
-            condition — then containment, removal, treatment, and a
+            condition), then containment, removal, treatment, and a
             moisture fix that matches the source.{" "}
             <Link className="more" href="/ohio/dayton/basement-mold-removal/">
               Basement mold removal in Dayton <Icon name="arrow" />
@@ -409,7 +409,7 @@ export default function PiquaPage() {
             Black Mold Remediation in Piqua
           </h3>
           <p className="reveal">
-            Stachybotrys chartarum — the mold behind the health scares —
+            Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
             materials that Piqua&apos;s old basements provide. We work
             under certified containment with negative-air pressure,
@@ -451,14 +451,14 @@ export default function PiquaPage() {
             What Mold Remediation Costs in Piqua
           </h2>
           <p className="lede reveal">
-            These are published market ranges — not our prices. Your
+            These are published market ranges, not our prices. Your
             free inspection produces the exact written quote for your
             home. The market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation, with
             metro sources also quoting $500 to $10,000+ by job type and
             location. In Piqua the cost door matters more than anywhere
             else in our service area: the median owner-occupied value here is
-            $138,600, the lowest in our service area — so the range leads, the
+            $138,600, the lowest in our service area, so the range leads, the
             written scope follows, and the promise is &ldquo;find the
             water first.&rdquo;
           </p>
@@ -488,9 +488,9 @@ export default function PiquaPage() {
           <p className="reveal" style={{ marginTop: 18 }}>
             What moves the price in a Piqua home: the affected area
             in square feet; the location (attic, crawl space, or
-            basement); whether the moisture source needs fixing — a
+            basement); whether the moisture source needs fixing (a
             roof valley, a plumbing stack, a sump, or grading and
-            drainage correction — and not just the mold itself; how
+            drainage correction) and not just the mold itself; how
             much old material must come out; and whether
             verification testing is included. A small attic patch and
             a pre-war basement found during a renovation are different
@@ -500,7 +500,7 @@ export default function PiquaPage() {
           <p className="disclaimer reveal">
             Ranges: published national market data plus metro-source
             ranges. Piqua pricing is confirmed at your free
-            inspection — no obligation, written quote.
+            inspection, no obligation, written quote.
           </p>
         </div>
       </section>
@@ -513,7 +513,7 @@ export default function PiquaPage() {
             Areas We Serve in Piqua
           </h2>
           <p className="lede reveal">
-            We serve homes across Piqua — Downtown Piqua and Main
+            We serve homes across Piqua: Downtown Piqua and Main
             Street, the Piqua-Caldwell Historic District, Shawnee on
             the east bank, Rossville on the northeast side of the
             river, Water and Main Streets, and the northeast newer
@@ -544,7 +544,7 @@ export default function PiquaPage() {
 
       <CtaBand
         title="Free Mold Inspection in Piqua"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );

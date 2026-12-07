@@ -26,6 +26,38 @@ export function organizationSchema() {
   };
 }
 
+/**
+ * LocalBusiness schema WITHOUT a fake address, ratings, or reviews.
+ * The site publishes no street address, so the address field is omitted
+ * entirely. areaServed is the whole United States, matching the site's own
+ * tagline ("America's Mold Remediation Specialists") and the layout title
+ * ("Mold Remediation Across America"). Phone is the placeholder from
+ * site-config until the Lead Smart number is assigned.
+ */
+export function localBusinessSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    name: siteConfig.brandName,
+    url: siteConfig.siteUrl,
+    slogan: siteConfig.tagline,
+    description:
+      "Honest mold remediation guidance for American homeowners. Attic, crawl space, basement and black mold removal with transparent pricing and free inspections.",
+    email: siteConfig.email,
+    telephone: siteConfig.phoneDisplay,
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      opens: "00:00",
+      closes: "23:59",
+    },
+    areaServed: {
+      "@type": "Country",
+      name: "United States",
+    },
+  };
+}
+
 /** Service schema WITHOUT a fake address — areaServed carries the geography. */
 export function serviceSchema(opts: {
   serviceName: string;

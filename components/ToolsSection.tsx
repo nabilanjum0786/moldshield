@@ -50,7 +50,7 @@ export function ToolsSection() {
           <div>
             <h3>The 60% Rule: Humidity Is the Real Enemy</h3>
             <p>
-              Mold doesn&apos;t need a flood — it needs sustained moisture. The
+              Mold doesn&apos;t need a flood. It needs sustained moisture. The
               EPA&apos;s guidance is simple: keep indoor relative humidity{" "}
               <strong>below 60%, ideally 30–50%</strong>. Above 60%, you&apos;re
               in the danger zone where mold germinates within 24–48 hours of a

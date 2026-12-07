@@ -58,7 +58,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
       redCount: 0,
       yellowCount: 0,
       summary:
-        "Nothing to check yet — paste the quote text above (copy it or type the line items) and hit the button.",
+        "Nothing to check yet. Paste the quote text above (copy it or type the line items) and hit the button.",
     };
   }
 
@@ -81,14 +81,14 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     "zipper door",
   ];
   if (hasAny(lower, containmentWords)) {
-    passed.push("Containment mentioned — the work zone gets isolated.");
+    passed.push("Containment mentioned: the work zone gets isolated.");
   } else {
     flags.push({
       id: "no-containment",
       severity: "red",
       title: "No containment mentioned",
       explanation:
-        "Containment (plastic barriers, negative air) keeps spores from spreading through the house while moldy material is torn out. Industry practice (the IICRC S520 concepts) always isolates the work zone — without it, removal can contaminate clean rooms.",
+        "Containment (plastic barriers, negative air) keeps spores from spreading through the house while moldy material is torn out. Industry practice (the IICRC S520 concepts) always isolates the work zone. Without it, removal can contaminate clean rooms.",
     });
   }
 
@@ -106,14 +106,14 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     "fix the",
   ];
   if (hasAny(lower, sourceWords)) {
-    passed.push("Moisture-source repair mentioned — the cause gets fixed.");
+    passed.push("Moisture-source repair mentioned: the cause gets fixed.");
   } else {
     flags.push({
       id: "no-source-fix",
       severity: "red",
       title: "No moisture-source fix mentioned",
       explanation:
-        "Mold always comes back if the water source isn't fixed — EPA guidance is blunt: dry wet materials within 24–48 hours and fix the leak first. A quote that only cleans, without repairing the cause, is half a job.",
+        "Mold always comes back if the water source isn't fixed. EPA guidance is blunt: dry wet materials within 24–48 hours and fix the leak first. A quote that only cleans, without repairing the cause, is half a job.",
     });
   }
 
@@ -129,14 +129,14 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     "independent inspection",
   ];
   if (hasAny(lower, verifyWords)) {
-    passed.push("Post-remediation verification mentioned — proof it worked.");
+    passed.push("Post-remediation verification mentioned: proof it worked.");
   } else {
     flags.push({
       id: "no-clearance",
       severity: "red",
       title: "No post-remediation verification mentioned",
       explanation:
-        "Clearance testing — ideally by an independent third party, not the company that did the work — is the only real proof the job worked. Without it, you're taking the crew's word for it.",
+        "Clearance testing (ideally by an independent third party, not the company that did the work) is the only real proof the job worked. Without it, you're taking the crew's word for it.",
     });
   }
 
@@ -162,10 +162,10 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
       severity: "red",
       title: "Single lump-sum price, no itemized scope",
       explanation:
-        "One total with no line items means you can't compare what's included — or check that everything promised was actually done. Itemized scope is how you hold a contractor to the work. (We never judge whether a price is 'too high' — that varies by job.)",
+        "One total with no line items means you can't compare what's included, or check that everything promised was actually done. Itemized scope is how you hold a contractor to the work. (We never judge whether a price is 'too high'; that varies by job.)",
     });
   } else {
-    passed.push("Itemized pricing — scope broken into line items.");
+    passed.push("Itemized pricing: scope broken into line items.");
   }
 
   // ── RED (e) — pressure tactics (fires on PRESENCE, not absence) ──
@@ -188,7 +188,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
       severity: "red",
       title: "High-pressure sales language",
       explanation:
-        "Legitimate remediators don't need 'today only' discounts — mold doesn't negotiate, and you shouldn't have to either. Get two more quotes and compare line items before signing anything.",
+        "Legitimate remediators don't need 'today only' discounts. Mold doesn't negotiate, and you shouldn't have to either. Get two more quotes and compare line items before signing anything.",
     });
   } else {
     passed.push("No high-pressure language spotted.");
@@ -213,7 +213,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
       severity: "red",
       title: "No license or insurance mentioned",
       explanation:
-        "You want a licensed, insured company — if something goes wrong (damaged drywall, a worker hurt on your property), insurance is what protects you. Ask for proof in writing, not just a logo on a truck.",
+        "You want a licensed, insured company. If something goes wrong (damaged drywall, a worker hurt on your property), insurance is what protects you. Ask for proof in writing, not just a logo on a truck.",
     });
   }
 
@@ -235,7 +235,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
       severity: "yellow",
       title: "Vague treatment language, no removal steps",
       explanation:
-        "Spraying or fogging without physically removing moldy material treats the surface, not the problem — industry guidance centers on removal plus HEPA cleanup, with fogging as a supplement at best.",
+        "Spraying or fogging without physically removing moldy material treats the surface, not the problem. Industry guidance centers on removal plus HEPA cleanup, with fogging as a supplement at best.",
     });
   } else if (hasAny(lower, removalWords)) {
     passed.push("Removal steps described, not just spraying/fogging.");
@@ -255,14 +255,14 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     "begin",
   ];
   if (hasAny(lower, timelineWords)) {
-    passed.push("Timeline mentioned — you can plan around the work.");
+    passed.push("Timeline mentioned: you can plan around the work.");
   } else {
     flags.push({
       id: "no-timeline",
       severity: "yellow",
       title: "No written timeline",
       explanation:
-        "A quote with no start date, duration, or completion date gives you no way to hold the contractor to a schedule — or plan around the drying time remediation needs.",
+        "A quote with no start date, duration, or completion date gives you no way to hold the contractor to a schedule, or plan around the drying time remediation needs.",
     });
   }
 
@@ -272,14 +272,14 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
   let summary: string;
   if (redCount === 0 && yellowCount === 0) {
     summary =
-      "No structural red flags found — this quote mentions containment, moisture-source repair, verification, and the other basics we check for. Still compare it against two more quotes before signing.";
+      "No structural red flags found. This quote mentions containment, moisture-source repair, verification, and the other basics we check for. Still compare it against two more quotes before signing.";
   } else {
     summary = `This quote raised ${redCount} red flag${
       redCount === 1 ? "" : "s"
     } and ${yellowCount} yellow flag${yellowCount === 1 ? "" : "s"}.`;
     if (redCount > 0) {
       summary +=
-        " Red flags are structural problems — ask the contractor about each one in writing before you sign.";
+        " Red flags are structural problems. Ask the contractor about each one in writing before you sign.";
     } else {
       summary +=
         " No red flags, but the yellow items are worth asking about.";

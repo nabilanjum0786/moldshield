@@ -30,8 +30,39 @@ export default function LocationsPage() {
       />
       <HubHero
         h1="All Service Locations"
-        answer="Every state, city, and town we serve — each location page carries local mold-risk detail, real pricing ranges, and the same certified process: free inspection, transparent pricing, photo-documented work."
+        answer="Every state, city, and town we serve: each location page carries local mold-risk detail, real pricing ranges, and the same certified process: free inspection, transparent pricing, photo-documented work."
       />
+
+      {/* Before/after image: AI illustration, honestly labeled */}
+      <section className="block" aria-label="Service locations before and after">
+        <div className="wrap">
+          <figure style={{ margin: 0 }}>
+            <div
+              style={{
+                position: "relative",
+                borderRadius: "var(--radius)",
+                overflow: "hidden",
+              }}
+            >
+              <img
+                src="/images/hubs/locations-before-after.webp"
+                alt="AI-generated illustration of a house exterior, before and after: mold-stained siding and a neglected yard on the left, clean siding and a tidy yard on the right."
+                width={1920}
+                height={1280}
+                loading="lazy"
+                style={{ width: "100%", height: "auto", display: "block" }}
+              />
+              <span className="ba-tag before">BEFORE</span>
+              <span className="ba-tag after">AFTER</span>
+            </div>
+            <p className="src-note" style={{ marginTop: 10 }}>
+              AI-generated illustration of a home exterior, before and after.
+              Illustrative image, not a photo of a real job.
+            </p>
+          </figure>
+        </div>
+      </section>
+
       <section className="block" aria-labelledby="loc-h">
         <div className="wrap">
           <span className="eyebrow reveal">Coverage Map</span>

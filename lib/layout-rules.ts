@@ -111,19 +111,19 @@ const OLD_HOUSE_YEAR = 1960;
 /** Human-readable archetype descriptions for template use (copy-safe). */
 export const ARCHETYPE_DESCRIPTIONS: Record<LayoutArchetype, string> = {
   "flood-prone":
-    "Storm and flood recovery drives this market — roof damage, flooding, " +
+    "Storm and flood recovery drives this market: roof damage, flooding, " +
     "and water-intrusion remediation lead the page.",
   "humid-subtropical":
-    "Warm, damp air year-round — AC condensate, plumbing humidity, and " +
+    "Warm, damp air year-round: AC condensate, plumbing humidity, and " +
     "basement moisture are the top mold drivers here.",
   "cold-climate":
-    "Cold winters meet older housing — attic condensation and ice-dam " +
+    "Cold winters meet older housing: attic condensation and ice-dam " +
     "moisture cycles lead this market.",
   dry:
-    "Low outdoor moisture — plumbing leaks and roof failures, not humidity, " +
+    "Low outdoor moisture: plumbing leaks and roof failures, not humidity, " +
     "cause most mold calls here.",
   mixed:
-    "Balanced layout — either the data is incomplete or no single climate " +
+    "Balanced layout: either the data is incomplete or no single climate " +
     "driver dominates, so all major mold sources share the page.",
 };
 
@@ -228,7 +228,7 @@ export function resolveLayout(s: TownLayoutSignals): LayoutResolution {
       contentPriority: PRIORITY["mixed"],
       notes:
         "No layout signals available (humidity, rainfall, flood risk, HDD all " +
-        "unknown). Balanced layout used — classification will re-resolve once " +
+        "unknown). Balanced layout used. Classification will re-resolve once " +
         "the data pipeline fills the signals. Never guessed.",
     };
   }
@@ -274,7 +274,7 @@ export function resolveLayout(s: TownLayoutSignals): LayoutResolution {
       contentPriority: PRIORITY["dry"],
       notes:
         `Only ${s.annualRainfallIn} in/yr rainfall with RH below the EPA 60% ` +
-        `line — ambient moisture is a minor driver. Plumbing leaks lead.`,
+        `line: ambient moisture is a minor driver. Plumbing leaks lead.`,
     };
   }
 
@@ -282,7 +282,7 @@ export function resolveLayout(s: TownLayoutSignals): LayoutResolution {
     archetype: "mixed",
     contentPriority: PRIORITY["mixed"],
     notes:
-      `Signals (${facts.join(", ")}) matched no archetype rule — no single ` +
+      `Signals (${facts.join(", ")}) matched no archetype rule. No single ` +
       `climate driver dominates. Balanced layout used rather than inventing ` +
       `a classification.`,
   };

@@ -36,11 +36,11 @@ export function AlertSignup({ compact = false }: { compact?: boolean }) {
 
   function validate(): string | null {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim()))
-      return "That email doesn't look right — mind checking it?";
+      return "That email doesn't look right. Mind checking it?";
     if (!/^\d{5}$/.test(zip.trim()))
       return "Please enter a 5-digit ZIP code.";
     if (!prefs.highRisk && !prefs.postFlood && !prefs.seasonal)
-      return "Pick at least one alert type — otherwise there's nothing to send you.";
+      return "Pick at least one alert type. Otherwise there's nothing to send you.";
     return null;
   }
 
@@ -68,7 +68,7 @@ export function AlertSignup({ compact = false }: { compact?: boolean }) {
       setStatus("done");
     } catch {
       setStatus("error");
-      setError("Something went wrong — please try again in a moment.");
+      setError("Something went wrong. Please try again in a moment.");
     }
   }
 
@@ -89,7 +89,7 @@ export function AlertSignup({ compact = false }: { compact?: boolean }) {
         </div>
         <p style={{ margin: "8px 0 0", fontSize: 14.5, color: "#cfe3dd" }}>
           We&apos;ll email <strong>{email.trim()}</strong> when mold risk spikes
-          near ZIP <strong>{zip.trim()}</strong>. Unsubscribe anytime — every
+          near ZIP <strong>{zip.trim()}</strong>. Unsubscribe anytime. Every
           alert has a link.
         </p>
       </div>
@@ -147,7 +147,7 @@ export function AlertSignup({ compact = false }: { compact?: boolean }) {
         {(
           [
             ["highRisk", "High-risk windows", "Sustained humid spells and post-storm conditions near your ZIP."],
-            ["postFlood", "Post-flood 48-hour checklist", "Sent after flooding near your ZIP — the critical drying window."],
+            ["postFlood", "Post-flood 48-hour checklist", "Sent after flooding near your ZIP: the critical drying window."],
             ["seasonal", "Seasonal prep reminders", "Fall attic prep and spring AC checks, matched to your climate."],
           ] as [keyof Prefs, string, string][]
         ).map(([key, label, blurb]) => (

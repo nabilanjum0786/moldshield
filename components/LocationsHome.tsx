@@ -23,7 +23,7 @@ export function StatesCarousel() {
           States We Serve
         </h2>
         <p className="lede reveal">
-          Every live state is rendered below — no hidden slides. More states
+          Every live state is rendered below. No hidden slides. More states
           unlock as coverage expands.
         </p>
         <Carousel label="States carousel">
@@ -67,7 +67,7 @@ export function CitiesCarousel() {
               <h3>
                 {c.name}, {c.state === "ohio" ? "OH" : c.state.toUpperCase()}
               </h3>
-              <p>Miami Valley&apos;s mold remediation hub — all 7 services.</p>
+              <p>Miami Valley&apos;s mold remediation hub: all 7 services.</p>
               <Link className="more" href={`/${c.state}/${c.slug}/`}>
                 Mold remediation in {c.name}
                 <Icon name="arrow" />

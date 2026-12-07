@@ -10,7 +10,7 @@ import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: `Mold Myths, Debunked: Black Mold, Bleach, Ozone Machines`,
   description:
-    "Black mold, bleach, ozone machines, mold-resistant paint — what the EPA and CDC actually say about common mold myths, and what to do instead.",
+    "Black mold, bleach, ozone machines, mold-resistant paint: what the EPA and CDC actually say about common mold myths, and what to do instead.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/mold-myths/` },
 };
 
@@ -18,7 +18,7 @@ const FAQS = [
   {
     question: "Is black mold really dangerous?",
     answer:
-      "The mold people call \"black mold\" is usually Stachybotrys chartarum, which can produce mycotoxins. But the CDC's line is that health effects depend on the person's sensitivity, not just the mold type or color — many black-looking molds (like Cladosporium) are nontoxic. Treat any indoor mold as worth fixing; don't panic over color, and don't ignore growth either.",
+      "The mold people call \"black mold\" is usually Stachybotrys chartarum, which can produce mycotoxins. But the CDC's line is that health effects depend on the person's sensitivity, not just the mold type or color. Many black-looking molds (like Cladosporium) are nontoxic. Treat any indoor mold as worth fixing; don't panic over color, and don't ignore growth either.",
   },
   {
     question: "Does bleach kill mold?",
@@ -28,12 +28,12 @@ const FAQS = [
   {
     question: "Do ozone machines kill mold?",
     answer:
-      "No. The EPA's Guide to Air Cleaners in the Home says to avoid portable air cleaners that intentionally produce ozone, because ozone is a lung irritant. The EPA also notes that air cleaners do not address the cause of mold — a moisture problem must be fixed for mold to stop growing. HEPA filtration, not ozone, is the safe air-cleaning approach.",
+      "No. The EPA's Guide to Air Cleaners in the Home says to avoid portable air cleaners that intentionally produce ozone, because ozone is a lung irritant. The EPA also notes that air cleaners do not address the cause of mold: a moisture problem must be fixed for mold to stop growing. HEPA filtration, not ozone, is the safe air-cleaning approach.",
   },
   {
     question: "Does mildew-resistant paint prevent mold?",
     answer:
-      "Mildew-resistant paint protects the paint film itself from mildew — it does not stop mold from growing behind the wall or on the underlying material. Consumer Reports found nearly all tested paints resist mildew because of added chemicals, but paint is not a remediation method. Clean and remove existing mold first, fix the moisture source, and never paint over active mold.",
+      "Mildew-resistant paint protects the paint film itself from mildew. It does not stop mold from growing behind the wall or on the underlying material. Consumer Reports found nearly all tested paints resist mildew because of added chemicals, but paint is not a remediation method. Clean and remove existing mold first, fix the moisture source, and never paint over active mold.",
   },
   {
     question: "Can I clean up mold myself?",
@@ -43,17 +43,17 @@ const FAQS = [
   {
     question: "Does a dehumidifier fix a mold problem?",
     answer:
-      "A dehumidifier helps with the moisture side — it can hold indoor relative humidity below 60% (ideally 30–50%, per EPA guidance), which slows new growth. But it does not remove existing mold, it does not reach mold inside walls or porous materials, and it does not fix a leak. Think of it as prevention after the real job is done, not a substitute for remediation.",
+      "A dehumidifier helps with the moisture side: it can hold indoor relative humidity below 60% (ideally 30–50%, per EPA guidance), which slows new growth. But it does not remove existing mold, it does not reach mold inside walls or porous materials, and it does not fix a leak. Think of it as prevention after the real job is done, not a substitute for remediation.",
   },
   {
     question: "Should I get my home tested for mold?",
     answer:
-      "Testing is useful for documenting a problem or finding hidden mold — for a real-estate transaction, an insurance claim, or when you can smell mold but can't see it. What testing does not do is tell you whether the mold is dangerous: per the CDC, health effects depend on the exposed person's sensitivity regardless of type. If you can already see the mold and know the moisture source, testing rarely changes what needs to happen next.",
+      "Testing is useful for documenting a problem or finding hidden mold: for a real-estate transaction, an insurance claim, or when you can smell mold but can't see it. What testing does not do is tell you whether the mold is dangerous: per the CDC, health effects depend on the exposed person's sensitivity regardless of type. If you can already see the mold and know the moisture source, testing rarely changes what needs to happen next.",
   },
   {
     question: "Can mold come back after remediation?",
     answer:
-      "Yes — if the moisture source was not fixed. Mold without a fixed cause always returns, which is why a proper remediation scope either includes the moisture-source repair or documents a referral for it. If a treated spot keeps coming back, the moisture is still there: a leak, drainage, condensation, or a bath fan venting into the attic. Find the water and the mold stops.",
+      "Yes, if the moisture source was not fixed. Mold without a fixed cause always returns, which is why a proper remediation scope either includes the moisture-source repair or documents a referral for it. If a treated spot keeps coming back, the moisture is still there: a leak, drainage, condensation, or a bath fan venting into the attic. Find the water and the mold stops.",
   },
 ];
 
@@ -76,7 +76,7 @@ export default function MoldMythsPage() {
       />
       <HubHero
         h1="Mold Myths, Debunked"
-        answer="The internet is full of confident, wrong mold advice. Every myth below is answered with what the EPA and CDC actually say — with sources — so you can tell the difference between a real fix and a half-fix that wastes your money."
+        answer="The internet is full of confident, wrong mold advice. Every myth below is answered with what the EPA and CDC actually say (with sources) so you can tell the difference between a real fix and a half-fix that wastes your money."
       />
 
       {/* Myth 1 — black mold */}
@@ -100,15 +100,12 @@ export default function MoldMythsPage() {
               green. The CDC's key honesty line (from its June 2006 report on
               mold and health) is that excessive exposure to
               mold-contaminated materials can cause adverse health effects in
-              susceptible persons <strong>regardless of the type of mold</strong>{" "}
-              — in other words, effects depend on the person's sensitivity, not
-              just the species or its color. The vast majority of molds are not
+              susceptible persons <strong>regardless of the type of mold</strong>. In other words, effects depend on the person's sensitivity, not just the species or its color. The vast majority of molds are not
               hazardous.
             </p>
             <blockquote className="speakable">
               <strong>The takeaway:</strong> treat any indoor mold as worth
-              fixing, and fix the moisture feeding it. Don't panic over color —
-              and don't ignore a growing patch just because it's "not black."
+              fixing, and fix the moisture feeding it. Don't panic over color, and don't ignore a growing patch just because it's "not black."
             </blockquote>
             <p>
               See our full breakdown of the common indoor molds in our{" "}
@@ -139,8 +136,7 @@ export default function MoldMythsPage() {
               <strong>not recommended as a routine practice during mold cleanup</strong>
               ." Bleach can kill surface mold on hard, non-porous surfaces like
               tile or glass. But mold anchors itself with root-like filaments
-              (hyphae) that burrow into porous materials — drywall, wood,
-              grout, insulation — where liquid bleach cannot follow. Worse,
+              (hyphae) that burrow into porous materials (drywall, wood, grout, insulation) where liquid bleach cannot follow. Worse,
               household bleach is roughly 90% water: the chlorine stays on the
               surface and evaporates while the water soaks in, adding the very
               moisture the colony feeds on. The stain fades; the organism
@@ -154,9 +150,7 @@ export default function MoldMythsPage() {
               )
             </p>
             <blockquote className="speakable">
-              <strong>The takeaway:</strong> small mold on hard surfaces — scrub
-              with detergent and water, then dry completely. Mold on porous
-              materials — remove and replace the material. And dead spores are
+              <strong>The takeaway:</strong> small mold on hard surfaces: scrub with detergent and water, then dry completely. Mold on porous materials: remove and replace the material. And dead spores are
               still allergenic, so physical removal matters more than chemical
               killing.
             </blockquote>
@@ -182,9 +176,7 @@ export default function MoldMythsPage() {
               air cleaners and furnace filters that intentionally produce ozone,
               because ozone is a lung irritant that can trigger coughing, chest
               pain, and asthma. The same guide notes that no portable air
-              cleaner solves a mold problem on its own, because "mold is caused
-              by a water or moisture problem in the building" — the moisture
-              source must be removed for the mold to stop. Ozone levels high
+              cleaner solves a mold problem on its own, because "mold is caused by a water or moisture problem in the building." The moisture source must be removed for the mold to stop. Ozone levels high
               enough to kill mold are also high enough to damage your lungs and
               building materials. (
               <a
@@ -197,8 +189,7 @@ export default function MoldMythsPage() {
             </p>
             <blockquote className="speakable">
               <strong>The takeaway:</strong> for air cleaning during or after
-              remediation, use HEPA filtration — it captures airborne spores
-              without adding a lung irritant to your air. No machine replaces
+              remediation, use HEPA filtration: it captures airborne spores without adding a lung irritant to your air. No machine replaces
               fixing the moisture source.
             </blockquote>
           </div>
@@ -219,8 +210,7 @@ export default function MoldMythsPage() {
             </p>
             <p>
               <strong>The reality:</strong> paints labeled mildew-resistant
-              protect the <strong>paint film itself</strong> — the mildewcide
-              additives keep mildew from growing on the dried coating. Consumer
+              protect the <strong>paint film itself</strong>: the mildewcide additives keep mildew from growing on the dried coating. Consumer
               Reports found nearly every paint they tested resisted mildew for
               this reason. But no paint reaches the mold growing inside the
               drywall or framing behind the coating, and painting over active
@@ -236,8 +226,7 @@ export default function MoldMythsPage() {
             <blockquote className="speakable">
               <strong>The takeaway:</strong> use mildew-resistant paint in
               bathrooms and laundry rooms as a finishing touch <em>after</em>{" "}
-              the mold is gone and the moisture is fixed. Never paint over
-              existing mold — remove it first, always.
+              the mold is gone and the moisture is fixed. Never paint over existing mold. Remove it first, always..
             </blockquote>
           </div>
         </div>
@@ -258,8 +247,7 @@ export default function MoldMythsPage() {
             <p>
               <strong>The reality:</strong> a test can identify the mold type,
               and it can confirm that mold is present where you cannot see it.
-              What it cannot do is grade the danger — because the CDC's key
-              line is that excessive exposure to mold-contaminated materials
+              What it cannot do is grade the danger, because the CDC's key line is that excessive exposure to mold-contaminated materials
               can cause adverse health effects in susceptible persons{" "}
               <strong>regardless of the type of mold</strong>. Health effects
               depend on the exposed person's sensitivity, not on the species
@@ -270,9 +258,7 @@ export default function MoldMythsPage() {
             </p>
             <blockquote className="speakable">
               <strong>The takeaway:</strong> testing is most useful for
-              documenting a problem — a real-estate transaction, an insurance
-              claim — or for finding hidden mold when you can smell it but
-              cannot see it. It is not a danger meter. If you can already see
+              documenting a problem (a real-estate transaction, an insurance claim) or for finding hidden mold when you can smell it but cannot see it. It is not a danger meter. If you can already see
               the mold and know the moisture source, testing rarely changes
               what needs to happen next: remove the mold, fix the moisture,
               verify the work.
@@ -291,13 +277,12 @@ export default function MoldMythsPage() {
           <div className="richtext">
             <p>
               <strong>The claim:</strong> fog the house with a treatment and
-              the mold is gone — no tearing anything out.
+              the mold is gone. No tearing anything out..
             </p>
             <p>
               <strong>The reality:</strong> dry fogging reaches inaccessible
               areas as a supplement, never as a standalone fix. It does not
-              remove dead spores, and dead spores are still allergenic — so
-              physical removal matters more than chemical killing. It does
+              remove dead spores, and dead spores are still allergenic, so physical removal matters more than chemical killing. It does
               not remove contaminated porous materials like drywall,
               insulation, or carpet, where mold roots (hyphae) burrow beyond
               the reach of any spray. And it does not fix the moisture source,
@@ -307,9 +292,7 @@ export default function MoldMythsPage() {
               leak keeps feeding it.
             </p>
             <blockquote className="speakable">
-              <strong>The takeaway:</strong> fogging has a place inside a
-              proper remediation — as a supplement after containment, removal,
-              and HEPA cleaning. As the whole job, it is the most expensive
+              <strong>The takeaway:</strong> fogging has a place inside a proper remediation: as a supplement after containment, removal, and HEPA cleaning. As the whole job, it is the most expensive
               way to learn that the mold is still there. Hold any contractor
               to our{" "}
               <Link href="/guides/proper-scope/">
@@ -331,27 +314,21 @@ export default function MoldMythsPage() {
           </h2>
           <div className="richtext">
             <p>
-              <strong>The claim:</strong> mold is a housekeeping problem — clean
-              homes do not get it.
+              <strong>The claim:</strong> mold is a housekeeping problem. Clean homes do not get it..
             </p>
             <p>
               <strong>The reality:</strong> mold needs three things: moisture,
-              a food source, and time. The food source is ordinary building
-              material — drywall paper, wood, dust — which exists in every
-              home, clean or not. The deciding factor is moisture, and
+              a food source, and time. The food source is ordinary building material (drywall paper, wood, dust) which exists in every home, clean or not. The deciding factor is moisture, and
               moisture does not check your cleaning habits: a roof leak, a
               slow plumbing drip under a slab, a bath fan venting into the
               attic, or condensation on a cold wall will feed mold in the
               tidiest house on the street. In our research we documented that
               an estimated 47–50% of US homes have some mold or dampness
-              problem — citing a KFF Health News report quoting Harvard T.H.
-              Chan School of Public Health research — which is not the profile
-              of a rare housekeeping failure. It is the profile of a common
+              problem (citing a KFF Health News report quoting Harvard T.H. Chan School of Public Health research) which is not the profile of a rare housekeeping failure. It is the profile of a common
               housing condition.
             </p>
             <blockquote className="speakable">
-              <strong>The takeaway:</strong> cleanliness helps — dust is mold
-              food, and a clean, dry home is a harder place for mold to start.
+              <strong>The takeaway:</strong> cleanliness helps: dust is mold food, and a clean, dry home is a harder place for mold to start.
               But no amount of cleaning stops a leak. If mold keeps coming
               back in a clean home, the problem is water, not housekeeping.
             </blockquote>
@@ -371,9 +348,7 @@ export default function MoldMythsPage() {
               <strong>The claim:</strong> no visible mold means no mold problem.
             </p>
             <p>
-              <strong>The reality:</strong> most of the mold in a house is
-              exactly where you cannot see it — inside wall cavities, under
-              flooring, above ceilings, and in ductwork. If you can smell mold
+              <strong>The reality:</strong> most of the mold in a house is exactly where you cannot see it: inside wall cavities, under flooring, above ceilings, and in ductwork. If you can smell mold
               but cannot see it, it is behind something. That musty, earthy
               smell is volatile compounds the mold releases, and it travels
               through gaps too small to see through. The other giveaway is the
@@ -382,9 +357,7 @@ export default function MoldMythsPage() {
               room.
             </p>
             <blockquote className="speakable">
-              <strong>The takeaway:</strong> do not tear open walls yourself —
-              a moisture meter survey by a professional finds the source
-              without demolition guesswork. And do not let a clean-looking
+              <strong>The takeaway:</strong> do not tear open walls yourself: a moisture meter survey by a professional finds the source without demolition guesswork. And do not let a clean-looking
               room overrule your nose: the smell test is your early warning
               system, and it is usually right.
             </blockquote>
@@ -409,21 +382,15 @@ export default function MoldMythsPage() {
               and the mold problem is solved.
             </p>
             <p>
-              <strong>The reality:</strong> a dehumidifier does one useful
-              thing — it pulls moisture out of the air, which can hold indoor
-              relative humidity below 60% (ideally 30–50%, per EPA guidance)
+              <strong>The reality:</strong> a dehumidifier does one useful thing: it pulls moisture out of the air, which can hold indoor relative humidity below 60% (ideally 30–50%, per EPA guidance)
               and slow new growth. What it does not do is remove existing mold,
               reach mold inside walls or porous materials, or fix a leak. A
               dehumidifier running next to a dripping pipe is drying the air
-              while the pipe keeps wetting the wall. It is prevention, not
-              remediation — the right tool for keeping a fixed room dry, and
-              the wrong tool for fixing a moldy one.
+              while the pipe keeps wetting the wall. It is prevention, not remediation: the right tool for keeping a fixed room dry, and the wrong tool for fixing a moldy one.
             </p>
             <blockquote className="speakable">
               <strong>The takeaway:</strong> buy the dehumidifier after the
-              remediation, not instead of it. Fix the moisture source, remove
-              the mold, verify the work — then let the dehumidifier hold the
-              room in the 30–50% range so the problem never comes back.
+              remediation, not instead of it. Fix the moisture source, remove the mold, verify the work, then let the dehumidifier hold the room in the 30–50% range so the problem never comes back.
             </blockquote>
           </div>
         </div>
@@ -439,26 +406,19 @@ export default function MoldMythsPage() {
           <div className="richtext">
             <p>
               Every myth on this page shares the same shape: a single product
-              or a single test promises to replace the actual job. Bleach,
-              paint, ozone, fogging, a dehumidifier, a lab report — each one
-              does something real, and each one is sold as if it does
-              everything. The test that catches all of them is one question:
+              or a single test promises to replace the actual job. Bleach, paint, ozone, fogging, a dehumidifier, a lab report: each one does something real, and each one is sold as if it does everything. The test that catches all of them is one question:
               does this fix the moisture source and remove the mold? If the
               answer is no, it is a supplement being sold as a solution.
             </p>
             <p>
               The second tell is the source. The EPA and CDC publish plain,
-              free guidance — the EPA's mold pages, the CDC's 2006 review,
-              the EPA's Guide to Air Cleaners in the Home — and none of it
-              recommends a miracle product. When a claim contradicts the
+              free guidance (the EPA's mold pages, the CDC's 2006 review, the EPA's Guide to Air Cleaners in the Home) and none of it recommends a miracle product. When a claim contradicts the
               agencies or comes only from the company selling the product,
               treat it as a sales pitch until a neutral source confirms it.
               And the third tell is the promise itself: any fix that claims
               to work without removing contaminated porous materials, without
               containment, or without drying is skipping the steps that make
-              remediation work. No method works without fixing the moisture
-              source first — that is why the EPA's 24–48 hour drying rule
-              comes before every product and every technique.
+              remediation work. No method works without fixing the moisture source first, that is why the EPA's 24–48 hour drying rule comes before every product and every technique.
             </p>
           </div>
         </div>
@@ -488,8 +448,7 @@ export default function MoldMythsPage() {
               The arithmetic is straightforward. Typical residential
               remediation commonly falls in the $1,500–$3,500 range, and
               HomeAdvisor's 2026 data puts the national typical range at
-              $1,223–$3,757 — but those figures assume a job scoped once and
-              done once. A half-fix followed by a real remediation costs the
+              $1,223–$3,757. But those figures assume a job scoped once and done once. A half-fix followed by a real remediation costs the
               half-fix plus the full job, and a second round of growth often
               means more material removed than the first round would have
               needed. The cheapest quote that skips containment, clearance,
@@ -497,7 +456,7 @@ export default function MoldMythsPage() {
               will ever buy, because you will pay for it twice.
             </p>
             <p>
-              The way out is not a better product — it is a better process.
+              The way out is not a better product. It is a better process..
               A written scope with the ten items in our{" "}
               <Link href="/guides/proper-scope/">
                 proper scope-of-work guide
@@ -514,7 +473,7 @@ export default function MoldMythsPage() {
 
       <CtaBand
         title="Tried a half-fix that didn't work?"
-        sub="Bleach, paint, fogging — if the spot keeps coming back, there's a moisture source hiding somewhere. We'll find it, scope it, and give you a written plan. Free inspection."
+        sub="Bleach, paint, fogging: if the spot keeps coming back, there's a moisture source hiding somewhere. We'll find it, scope it, and give you a written plan. Free inspection."
       />
     </>
   );

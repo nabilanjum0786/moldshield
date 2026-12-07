@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Centerville, OH | Centerville Mold Remediation — Costs & Booking",
+      "Mold Removal Company in Centerville, OH | Centerville Mold Remediation: Costs & Booking",
   },
   description:
     "Mold removal company in Centerville, OH: almost half the city was built in 1960–1979. Attic, basement, crawl space & black mold removal. Free inspections.",
@@ -51,14 +51,14 @@ export const metadata: Metadata = {
 
 const FAQS: { q: string; aHtml: string }[] = [
   {
-    q: "We found mold during the home inspection — can the sale still close?",
+    q: "We found mold during the home inspection. Can the sale still close?",
     aHtml:
       "Yes, with a documented remediation scope and clearance. This is Centerville's most likely conversion moment: with 85.3% of residents in the same house a year earlier and nearly a third of residents aged 65 and over, mold here is often found at a pre-sale inspection, a downsizing move, or when adult children clear a parent's house. Get the scope in writing, fix the moisture source first, and keep documentation the buyer's lender and inspector can read.",
   },
   {
-    q: "My basement smells musty but I can't see mold — is it behind the drywall?",
+    q: "My basement smells musty but I can't see mold. Is it behind the drywall?",
     aHtml:
-      "Often, yes — that is the finished-basement mechanism. Almost half of Centerville was built in 1960–1979, and those basements were commonly finished later into living space. Finished drywall hides the first leak, the first musty smell, and the growth behind the wall. An inspection maps the moisture and finds the source before walls come down; visible growth means remediate, smell with no visible source means test first.",
+      "Often, yes, that is the finished-basement mechanism. Almost half of Centerville was built in 1960–1979, and those basements were commonly finished later into living space. Finished drywall hides the first leak, the first musty smell, and the growth behind the wall. An inspection maps the moisture and finds the source before walls come down; visible growth means remediate, smell with no visible source means test first.",
   },
   {
     q: "How much does mold removal cost in Centerville?",
@@ -68,12 +68,12 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "Does Centerville flood?",
     aHtml:
-      "Not like a river town. First Street rates Centerville's flood risk minor: only 182 properties, 1.7%, are at risk over the next 30 years. The basement risk here is seepage, sump failure, clogged culverts, and aging plumbing — not creek overflow. Check the specific address rather than buying a flood story for the whole town.",
+      "Not like a river town. First Street rates Centerville's flood risk minor: only 182 properties, 1.7%, are at risk over the next 30 years. The basement risk here is seepage, sump failure, clogged culverts, and aging plumbing, not creek overflow. Check the specific address rather than buying a flood story for the whole town.",
   },
   {
     q: "Who maintains the ditch or culvert by my driveway?",
     aHtml:
-      "You do, per the city of Centerville's own stormwater page: property owners keep open ditches mowed and driveway culverts clear, and roof and foundation drains into the sanitary sewer are prohibited. The city maintains the public storm sewer. A clogged private culvert is a free fix that can prevent a wet basement — check it before the next big rain.",
+      "You do, per the city of Centerville's own stormwater page: property owners keep open ditches mowed and driveway culverts clear, and roof and foundation drains into the sanitary sewer are prohibited. The city maintains the public storm sewer. A clogged private culvert is a free fix that can prevent a wet basement. Check it before the next big rain.",
   },
   {
     q: "Do I need mold testing before removal?",
@@ -83,12 +83,12 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "Do you serve Washington Township addresses too?",
     aHtml:
-      "Yes — city and township addresses alike. Centerville the city and Washington Township overlap heavily, and a postal 'Centerville, OH' address does not settle which government, tax, or service area a parcel sits in. We serve both, and we never claim a Centerville city service — a permit, for example — for a township address without checking first.",
+      "Yes, city and township addresses alike. Centerville the city and Washington Township overlap heavily, and a postal 'Centerville, OH' address does not settle which government, tax, or service area a parcel sits in. We serve both, and we never claim a Centerville city service (a permit, for example) for a township address without checking first.",
   },
   {
     q: "What does the free inspection include in Centerville?",
     aHtml:
-      "A certified inspection maps moisture, samples air and surfaces where warranted, and ends with a written remediation protocol and an exact quote — no obligation. In Centerville that usually means the finished basement first: moisture readings behind drywall, sump and culvert condition, and the entry points the water used. If there is no mold, we say so.",
+      "A certified inspection maps moisture, samples air and surfaces where warranted, and ends with a written remediation protocol and an exact quote, no obligation. In Centerville that usually means the finished basement first: moisture readings behind drywall, sump and culvert condition, and the entry points the water used. If there is no mold, we say so.",
   },
 ];
 
@@ -100,7 +100,7 @@ export default function CentervillePage() {
           serviceSchema({
             serviceName: "Mold Removal in Centerville, OH",
             description:
-              "Mold remediation in Centerville, Ohio — attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "Mold remediation in Centerville, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
             url: URL,
             areaServed: ["Centerville", "Dayton", "Ohio"],
           }),
@@ -118,8 +118,8 @@ export default function CentervillePage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Centerville, OH — Local Crew, Up-Front Prices"
-        answer="Centerville doesn't flood like a river town — it seeps like a 1970s suburb. Almost half the city was built in 1960–1979, those basements got finished into family rooms, and the mold behind the drywall is usually found at an inspection, not by the owner. We remediate attic, basement, crawl space, and black mold across Centerville with free inspections, transparent market pricing, and photo-documented work."
+        h1="Mold Remediation in Centerville, OH: Local Crew, Up-Front Prices"
+        answer="Centerville doesn't flood like a river town. It seeps like a 1970s suburb. Almost half the city was built in 1960–1979, those basements got finished into family rooms, and the mold behind the drywall is usually found at an inspection, not by the owner. We remediate attic, basement, crawl space, and black mold across Centerville with free inspections, transparent market pricing, and photo-documented work."
       />
 
       {/* Centerville by the numbers */}
@@ -148,7 +148,7 @@ export default function CentervillePage() {
             <div className="stat reveal" data-delay="3">
               <div className="num">1.7%</div>
               <div className="lbl">
-                of properties at flood risk over 30 years — minor risk
+                of properties at flood risk over 30 years, minor risk
               </div>
               <div className="src">Source: First Street</div>
             </div>
@@ -168,7 +168,7 @@ export default function CentervillePage() {
           <p className="lede reveal">
             Centerville&apos;s mold story is the 1970s suburban boom, not
             ancient housing: only 2.8% of homes predate 1940, while 18.8%
-            were built in 1960–1969 and 29.4% in 1970–1979 — 48.2% of the
+            were built in 1960–1969 and 29.4% in 1970–1979, 48.2% of the
             city in twenty years, with a median construction year of
             1977. Those basements are now 45 to 65 years old, and
             Centerville listings routinely sell the finished lower level
@@ -178,7 +178,7 @@ export default function CentervillePage() {
           <p className="reveal">
             That finishing is the mechanism. Finished drywall hides the
             first leak, the first musty smell, and the mold behind the
-            wall — the same finished-basement lie as in other Dayton
+            wall, the same finished-basement lie as in other Dayton
             suburbs, but here it sits on a suburban-boom housing stock,
             not a single-builder template. A basement that reads as a
             family room at the walkthrough can hide extensive growth
@@ -193,7 +193,7 @@ export default function CentervillePage() {
             symptoms that ease when you leave the house all earn a free
             inspection.{" "}
             <span className="heo">
-              Mold follows water — find the water, and you&apos;ve found
+              Mold follows water: find the water, and you&apos;ve found
               the mold&apos;s address.
             </span>
             <br />
@@ -211,12 +211,12 @@ export default function CentervillePage() {
         <div className="wrap">
           <span className="eyebrow reveal">The Water Story</span>
           <h2 id="flood-h" className="reveal">
-            Not a Flood Town — a Seeping Suburb
+            Not a Flood Town: a Seeping Suburb
           </h2>
           <p className="lede reveal">
             Say it plainly, because it builds trust: Centerville
             doesn&apos;t flood like a river town. First Street rates its
-            flood risk minor, with only 182 properties — 1.7% — at risk
+            flood risk minor, with only 182 properties (1.7%), at risk
             over the next 30 years. Do not buy a river-flooding story
             for this town. The real water story is urban runoff and
             streambank erosion in the Holes Creek watershed, a 27.13
@@ -230,7 +230,7 @@ export default function CentervillePage() {
             driveway culverts clear, and roof and foundation drains into
             the sanitary sewer are prohibited. Groundwater, failed sump
             systems, clogged culverts, and aging plumbing are the
-            mechanisms here — not creek overflow. A clogged private
+            mechanisms here, not creek overflow. A clogged private
             culvert is a free fix that prevents a wet basement, and it
             is the kind of useful fact no metro service list will give
             you.
@@ -238,7 +238,7 @@ export default function CentervillePage() {
           <p className="reveal">
             That is also why we carry no borrowed storm story.
             No Centerville-specific tornado was confirmed in this
-            research pass — the May 27, 2019 EF3 ran from Riverside to
+            research pass: the May 27, 2019 EF3 ran from Riverside to
             Xenia Township, and it is metro context for the night Dayton
             was hit, not a Centerville event. Centerville&apos;s storm
             story is the ordinary one: heavy-rain intrusion into aging
@@ -255,9 +255,9 @@ export default function CentervillePage() {
             Found at the Inspection, Not by the Owner
           </h2>
           <p className="lede reveal">
-            Centerville is the oldest population in our service area — median
+            Centerville is the oldest population in our service area (median
             age 48.8 years, 29.5% aged 65 and over, 35.0% of households
-            single-person — and its most stay-put market: 85.3% of
+            single-person), and its most stay-put market: 85.3% of
             residents lived in the same house one year earlier, with a
             67.0% owner-occupied rate. People live with a musty basement
             for years, then the mold is found at a pre-sale inspection,
@@ -270,7 +270,7 @@ export default function CentervillePage() {
             homeowner with a wet floor today. The answer for an
             inspection find is the same as for any other find: scope in
             writing, moisture source fixed first, and documentation the
-            buyer&apos;s lender and inspector can read — because a sale
+            buyer&apos;s lender and inspector can read, because a sale
             can still close with a documented remediation scope and
             clearance, and it stalls without one.
           </p>
@@ -278,7 +278,7 @@ export default function CentervillePage() {
             If you are selling, buying, or clearing a Centerville home
             and the inspection mentions mold, do not let the word alone
             decide the deal. Get the moisture mapped, the scope written,
-            and the source fixed — then the clearance letter does the
+            and the source fixed, then the clearance letter does the
             talking.
           </p>
         </div>
@@ -289,7 +289,7 @@ export default function CentervillePage() {
         <div className="wrap">
           <span className="eyebrow reveal">Why Centerville Looks This Way</span>
           <h2 id="limestone-h" className="reveal">
-            Ohio&apos;s Limestone Town — Identity, Not the Mold Risk
+            Ohio&apos;s Limestone Town: Identity, Not the Mold Risk
           </h2>
           <p className="lede reveal">
             Centerville&apos;s identity is stone, and it is worth one
@@ -297,7 +297,7 @@ export default function CentervillePage() {
             homes from local limestone; at one point in the 19th century
             nearly 100 stone buildings lined local streets and
             homesteads, and about 30 such homes still stand in the town
-            center — described locally as the largest collection of
+            center, described locally as the largest collection of
             early limestone buildings in the state of Ohio. Uptown
             Centerville, the historic core at SR 48 and SR 725, is where
             that history lives, under the city motto &ldquo;Progress,
@@ -305,8 +305,8 @@ export default function CentervillePage() {
           </p>
           <p className="reveal">
             Use that flavor sparingly, and never backwards: the limestone
-            houses are the minority here — only 2.8% of homes predate
-            1940 — so they are not the mold risk. The risk is the 1970s
+            houses are the minority here (only 2.8% of homes predate
+            1940), so they are not the mold risk. The risk is the 1970s
             suburb around them. And keep the dates straight, because
             Centerville&apos;s history has two of them: recognized by
             the state in 1803 and platted in 1805, incorporated as a town
@@ -337,7 +337,7 @@ export default function CentervillePage() {
             intrusion through aging roofs, growing unseen in sheathing
             and insulation for months. We remove the growth with
             HEPA-filtered equipment, treat the surface, and fix the cause
-            — roof-leak repair, ventilation, and air sealing — so it
+            (roof-leak repair, ventilation, and air sealing), so it
             does not return with the next storm.{" "}
             <Link className="more" href="/ohio/dayton/attic-mold-removal/">
               Attic mold removal in Dayton <Icon name="arrow" />
@@ -352,8 +352,8 @@ export default function CentervillePage() {
             and damp soil keep them wet for months, and the same aging
             drainage that troubles basements troubles the ground below
             the house. We remediate the mold, then address the moisture
-            with encapsulation, drainage correction, and dehumidification
-            — because a crawl space that stays damp will simply regrow
+            with encapsulation, drainage correction, and dehumidification,
+            because a crawl space that stays damp will simply regrow
             what was removed.{" "}
             <Link
               className="more"
@@ -370,9 +370,9 @@ export default function CentervillePage() {
             This is Centerville&apos;s signature job: 1970s basements
             finished into family rooms, with original waterproofing,
             failing sumps, clogged culverts, and aging plumbing behind
-            the drywall. Basement work here starts with the water — sump
+            the drywall. Basement work here starts with the water: sump
             condition, discharge routing, culvert and ditch condition,
-            and entry points — then containment, removal, treatment, and
+            and entry points, then containment, removal, treatment, and
             a moisture fix that matches the source.{" "}
             <Link className="more" href="/ohio/dayton/basement-mold-removal/">
               Basement mold removal in Dayton <Icon name="arrow" />
@@ -383,7 +383,7 @@ export default function CentervillePage() {
             Black Mold Remediation in Centerville
           </h3>
           <p className="reveal">
-            Stachybotrys chartarum — the mold behind the health scares —
+            Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
             materials that Centerville&apos;s finished basements provide.
             We work under certified containment with negative-air
@@ -424,7 +424,7 @@ export default function CentervillePage() {
             What Mold Remediation Costs in Centerville
           </h2>
           <p className="lede reveal">
-            These are published market ranges — not our prices. Your
+            These are published market ranges, not our prices. Your
             free inspection produces the exact written quote for your
             home. The market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation, with
@@ -457,8 +457,8 @@ export default function CentervillePage() {
           <p className="reveal" style={{ marginTop: 18 }}>
             What moves the price in a Centerville home: the affected area
             in square feet; the location (attic, crawl space, or finished
-            basement); whether the moisture source needs fixing — a sump
-            system, drainage correction, or a culvert fix — and not just
+            basement); whether the moisture source needs fixing: a sump
+            system, drainage correction, or a culvert fix, and not just
             the mold itself; how much finished material must come out;
             and whether verification testing is included. A small attic
             patch and a finished basement found at inspection are
@@ -468,7 +468,7 @@ export default function CentervillePage() {
           <p className="disclaimer reveal">
             Ranges: published national market data plus metro-source
             ranges. Centerville pricing is confirmed at your free
-            inspection — no obligation, written quote.
+            inspection, no obligation, written quote.
           </p>
         </div>
       </section>
@@ -481,7 +481,7 @@ export default function CentervillePage() {
             Areas We Serve in Centerville
           </h2>
           <p className="lede reveal">
-            We serve homes across Centerville — Yankee Trace, Rose
+            We serve homes across Centerville: Yankee Trace, Rose
             Estates, Sweeney Place, and the central established
             neighborhoods, from South Centerville toward Springboro to
             East Centerville toward I-675 and West Centerville near
@@ -490,7 +490,7 @@ export default function CentervillePage() {
             Uptown Centerville, Stubbs Park, Benham&apos;s Grove,
             Silvercreek Park, and Holes Creek Park, along with
             Rosewood Park, Rooks Ravine Park, Stringtown Park, and
-            Stansel Park — home to a restored springhouse — and the
+            Stansel Park (home to a restored springhouse), and the
             Austin Landing area on the west edge, with Centerville City
             Schools the school-driven demand driver in every buyer guide.
           </p>
@@ -519,7 +519,7 @@ export default function CentervillePage() {
           </p>
           <p className="reveal">
             We serve Centerville and Washington Township, city and
-            township addresses alike — and we never claim a Centerville
+            township addresses alike, and we never claim a Centerville
             city service, a permit for example, for a township address
             without checking first. That is a trust line, not a sales
             line: the inspection, the scope, and the moisture fix are
@@ -530,7 +530,7 @@ export default function CentervillePage() {
             If you are buying, selling, or clearing a house here, the
             practical step is the same one this page keeps returning
             to: get the moisture mapped and the scope written down,
-            and let the documentation — not the mailing address —
+            and let the documentation (not the mailing address)
             decide what the house needs.
           </p>
         </div>
@@ -547,7 +547,7 @@ export default function CentervillePage() {
             Centerville&apos;s water story has a name and a map: the
             Holes Creek watershed, 27.13 square miles between
             Centerville and Kettering, with headwaters reaching into
-            Clearcreek Township in Warren County — and Holes Creek
+            Clearcreek Township in Warren County, and Holes Creek
             itself feeding the Great Miami River.
           </p>
           <p className="reveal">
@@ -555,15 +555,15 @@ export default function CentervillePage() {
             1.0 of the Holes Creek plan was approved May 1, 2024, and
             the Ohio EPA endorsed it May 9, 2024, jointly funded by
             Washington Township and the Centerville-Washington Park
-            District. The plan targets exactly two problems — urban
-            runoff and streambank erosion — which are the honest
+            District. The plan targets exactly two problems (urban
+            runoff and streambank erosion), which are the honest
             versions of Centerville&apos;s water story.
           </p>
           <p className="reveal">
             Read that plan and the basement story lines up: the risk
             is runoff that has nowhere to go, not a river coming over
             its banks. A yard that ponds, a ditch that stays full, a
-            culvert that never drains — that is the water that finds
+            culvert that never drains, that is the water that finds
             the basement, and it is the water the plan was written
             about.
           </p>
@@ -583,7 +583,7 @@ export default function CentervillePage() {
             ditches mowed and driveway culverts clear, and roof and
             foundation drains into the sanitary sewer are prohibited.
             Yard-drain permits go through Public Works. The city
-            maintains the public storm sewer — the ditch by your
+            maintains the public storm sewer: the ditch by your
             driveway is yours.
           </p>
           <p className="reveal">
@@ -617,14 +617,14 @@ export default function CentervillePage() {
             decade table fills out the town: 6.4% of homes were built
             in the 1950s, 13.3% in the 1980s, 14.1% in the 1990s, 8.6%
             in the 2000s, 4.6% in the 2010s, and 1.9% in 2020 or
-            later. Only 2.8% of homes predate 1940 — this is a
+            later. Only 2.8% of homes predate 1940. This is a
             post-war suburb with a small historic core, not an old
             town with a new edge.
           </p>
           <p className="reveal">
             The median construction year is 1977 on the point2homes
             table, and 1978 on the 2020–24 American Community Survey
-            vintage — two cuts of the same data telling the same
+            vintage, two cuts of the same data telling the same
             story, not a disagreement to resolve. Either way, the
             typical Centerville house is approaching fifty, and its
             original waterproofing, sump, and plumbing are older
@@ -635,7 +635,7 @@ export default function CentervillePage() {
             13% attached (duplex or townhouse), and about 24.5% in
             large apartment complexes. The detached majority is where
             the finished-basement story lives; the apartment share is
-            where move-in and move-out discovery lives — a different
+            where move-in and move-out discovery lives, a different
             trigger, same moisture, same fix.
           </p>
           <p className="reveal">
@@ -643,7 +643,7 @@ export default function CentervillePage() {
             Centerville at 26,311 residents, up from 24,240 at the
             2020 census, with vacant homes at only 3.1%. The median
             owner-occupied home value is $287,200 and median gross
-            rent $1,270 — and 19.2% of households have someone aged
+            rent $1,270, and 19.2% of households have someone aged
             65 or over living alone, which is why so many Centerville
             jobs begin with a family clearing a parent&apos;s house.
           </p>
@@ -660,7 +660,7 @@ export default function CentervillePage() {
           <p className="lede reveal">
             A certified inspection maps moisture, samples air and
             surfaces where warranted, and ends with a written
-            remediation protocol and an exact quote — no obligation.
+            remediation protocol and an exact quote, no obligation.
             If there is no mold, we say so.
           </p>
           <p className="reveal">
@@ -676,7 +676,7 @@ export default function CentervillePage() {
           <p className="reveal">
             After the inspection, the job follows the same certified
             protocol on every house: containment, removal, treatment,
-            moisture fix, verification — photo-documented at every
+            moisture fix, verification, photo-documented at every
             step, so you see exactly what was found and what was
             fixed, even if you never enter the work zone yourself.
           </p>
@@ -703,7 +703,7 @@ export default function CentervillePage() {
 
       <CtaBand
         title="Free Mold Inspection in Centerville"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );

@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Fairborn, OH | Fairborn Mold Remediation — Costs & Booking",
+      "Mold Removal Company in Fairborn, OH | Fairborn Mold Remediation: Costs & Booking",
   },
   description:
     "Mold removal company in Fairborn, OH: the town that moved for the Huffman Dam, then merged in 1950. Attic, basement, crawl space & black mold removal.",
@@ -54,14 +54,14 @@ export const metadata: Metadata = {
 
 const FAQS: { q: string; aHtml: string }[] = [
   {
-    q: "I'm renting and found mold — who pays for removal?",
+    q: "I'm renting and found mold. Who pays for removal?",
     aHtml:
-      "Start with documentation, not demolition. Photograph it, notify your landlord or property manager in writing, and get the moisture source scoped — removal without the source fixed comes back. This page gives no legal advice: what the lease says and what the documented scope shows decide who pays. What we can do is inspect, map the moisture, and put the scope in writing so the landlord has something real to act on.",
+      "Start with documentation, not demolition. Photograph it, notify your landlord or property manager in writing, and get the moisture source scoped, removal without the source fixed comes back. This page gives no legal advice: what the lease says and what the documented scope shows decide who pays. What we can do is inspect, map the moisture, and put the scope in writing so the landlord has something real to act on.",
   },
   {
-    q: "We're moving in / moving out — can you document the mold for the handover?",
+    q: "We're moving in / moving out. Can you document the mold for the handover?",
     aHtml:
-      "Yes — that is Fairborn's most common conversion moment. With Wright-Patterson Air Force Base next door and Wright State University inside the city limits, houses here change hands often, and every handover is a discovery: a move-in inspection, a maintenance request that sat too long, or a PCS move. A written scope, moisture readings, and before-and-after documentation give the landlord, the tenant, or the incoming family the same readable record.",
+      "Yes, that is Fairborn's most common conversion moment. With Wright-Patterson Air Force Base next door and Wright State University inside the city limits, houses here change hands often, and every handover is a discovery: a move-in inspection, a maintenance request that sat too long, or a PCS move. A written scope, moisture readings, and before-and-after documentation give the landlord, the tenant, or the incoming family the same readable record.",
   },
   {
     q: "How much does mold removal cost in Fairborn?",
@@ -71,32 +71,32 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "Does Fairborn flood?",
     aHtml:
-      "Not as a river town — and the honest answer starts with why Fairborn exists at all. Old Osborn was moved out of the Huffman Dam basin after the Great Dayton Flood of March 1913, and the Miami Conservancy District's dams now hold the region's rivers back. Today's risk in a Fairborn house is basement seepage, storm-water intrusion, and aging plumbing — not a river story. We claim no city-level flood figure; check the specific address.",
+      "Not as a river town, and the honest answer starts with why Fairborn exists at all. Old Osborn was moved out of the Huffman Dam basin after the Great Dayton Flood of March 1913, and the Miami Conservancy District's dams now hold the region's rivers back. Today's risk in a Fairborn house is basement seepage, storm-water intrusion, and aging plumbing, not a river story. We claim no city-level flood figure; check the specific address.",
   },
   {
-    q: "My house is from the 1950s — is the basement the problem?",
+    q: "My house is from the 1950s. Is the basement the problem?",
     aHtml:
       "It is the first place to look. 37.0% of Fairborn was built in 1950–1969, and those basements are now 55–75 years old, with aging plumbing and later finishes that hide the first leak. An inspection finds the source before walls come down: visible growth means remediate, smell with no visible source means test first.",
   },
   {
     q: "Do I need mold testing before removal?",
     aHtml:
-      "Visible growth means remediate; smell with no visible source, a real-estate deal, or a doctor's order means test first. In Fairborn that distinction matters because so much growth sits behind finished walls and under sinks in rentals, unreported for months — testing and moisture mapping find the source, so remediation removes the mold and fixes the water that fed it, instead of just cleaning what is visible.",
+      "Visible growth means remediate; smell with no visible source, a real-estate deal, or a doctor's order means test first. In Fairborn that distinction matters because so much growth sits behind finished walls and under sinks in rentals, unreported for months. Testing and moisture mapping find the source, so remediation removes the mold and fixes the water that fed it, instead of just cleaning what is visible.",
   },
   {
     q: "Is there a Fairborn tornado I should worry about for mold?",
     aHtml:
-      "We claim no Fairborn tornado, because none was confirmed. The May 27, 2019 EF3 ran from Riverside to Xenia Township — metro context, not a Fairborn event — and Fairborn that night was under a tornado warning with radar-indicated rotation, not a confirmed touchdown. Fairborn's storm story is the ordinary one: heavy-rain intrusion into aging roofs and basements, and sewer backups after heavy rainfall.",
+      "We claim no Fairborn tornado, because none was confirmed. The May 27, 2019 EF3 ran from Riverside to Xenia Township (metro context, not a Fairborn event), and Fairborn that night was under a tornado warning with radar-indicated rotation, not a confirmed touchdown. Fairborn's storm story is the ordinary one: heavy-rain intrusion into aging roofs and basements, and sewer backups after heavy rainfall.",
   },
   {
-    q: "I'm a landlord — what documentation do you provide?",
+    q: "I'm a landlord. What documentation do you provide?",
     aHtml:
-      "A written scope, moisture readings, and before-and-after documentation — the same readable record for the landlord, the tenant, or the incoming family. In Fairborn that paper trail matters more than most towns: with nearly half the homes rented and houses changing hands around the base and the university, every handover is a discovery, and a documented scope keeps it from becoming a dispute. We give no legal advice; what the lease says and what the documented scope shows decide who pays.",
+      "A written scope, moisture readings, and before-and-after documentation, the same readable record for the landlord, the tenant, or the incoming family. In Fairborn that paper trail matters more than most towns: with nearly half the homes rented and houses changing hands around the base and the university, every handover is a discovery, and a documented scope keeps it from becoming a dispute. We give no legal advice; what the lease says and what the documented scope shows decide who pays.",
   },
   {
     q: "What does the free inspection include in Fairborn?",
     aHtml:
-      "A certified inspection maps moisture, samples air and surfaces where warranted, and ends with a written remediation protocol and an exact quote — no obligation. In Fairborn that usually means the 1950s–60s basement first — aging plumbing, later finishes hiding the first leak, and sump and drainage condition — then the attic, where flat-roof additions pond water and leak at seams. If there is no mold, we say so.",
+      "A certified inspection maps moisture, samples air and surfaces where warranted, and ends with a written remediation protocol and an exact quote, no obligation. In Fairborn that usually means the 1950s–60s basement first: aging plumbing, later finishes hiding the first leak, and sump and drainage condition, then the attic, where flat-roof additions pond water and leak at seams. If there is no mold, we say so.",
   },
 ];
 
@@ -108,7 +108,7 @@ export default function FairbornPage() {
           serviceSchema({
             serviceName: "Mold Removal in Fairborn, OH",
             description:
-              "Mold remediation in Fairborn, Ohio — attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "Mold remediation in Fairborn, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
             url: URL,
             areaServed: ["Fairborn", "Dayton", "Ohio"],
           }),
@@ -126,8 +126,8 @@ export default function FairbornPage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Fairborn, OH — Local Crew, Up-Front Prices"
-        answer="Fairborn is the town that moved — and its houses still carry that history. After the Great Dayton Flood of 1913, old Osborn was moved out of the Huffman Dam basin, then merged with Fairfield in 1950. Today 61.4% of Fairborn homes predate 1980, nearly half are rented, and the mold is usually found at a move-in inspection or in a landlord's leak. We remediate attic, basement, crawl space, and black mold across Fairborn with free inspections, transparent market pricing, and photo-documented work."
+        h1="Mold Remediation in Fairborn, OH: Local Crew, Up-Front Prices"
+        answer="Fairborn is the town that moved, and its houses still carry that history. After the Great Dayton Flood of 1913, old Osborn was moved out of the Huffman Dam basin, then merged with Fairfield in 1950. Today 61.4% of Fairborn homes predate 1980, nearly half are rented, and the mold is usually found at a move-in inspection or in a landlord's leak. We remediate attic, basement, crawl space, and black mold across Fairborn with free inspections, transparent market pricing, and photo-documented work."
       />
 
       {/* Fairborn by the numbers */}
@@ -156,7 +156,7 @@ export default function FairbornPage() {
             <div className="stat reveal" data-delay="3">
               <div className="num">48.8%</div>
               <div className="lbl">
-                of Fairborn homes renter-occupied — the most renter-heavy town in our service area
+                of Fairborn homes renter-occupied, the most renter-heavy town in our service area
               </div>
               <div className="src">Source: Census QuickFacts</div>
             </div>
@@ -171,22 +171,22 @@ export default function FairbornPage() {
         <div className="wrap">
           <span className="eyebrow reveal">Fairborn, Ohio</span>
           <h2 id="moved-h" className="reveal">
-            The Town That Moved — Then Merged
+            The Town That Moved: Then Merged
           </h2>
           <p className="lede reveal">
             Fairborn did not exist as one town until January 1, 1950, when
-            Osborn and Fairfield merged — &ldquo;Fair&rdquo; from Fairfield,
+            Osborn and Fairfield merged: &ldquo;Fair&rdquo; from Fairfield,
             &ldquo;born&rdquo; from Osborn. And Osborn itself had already
             moved once: after the Great Dayton Flood of March 1913, the
             Miami Conservancy District&apos;s Huffman Dam project put old
             Osborn inside a flood-control basin, so the town moved
             itself. The move began in 1921/1922, took about two years, and
-            relocated hundreds of houses — sources differ on the exact
+            relocated hundreds of houses. Sources differ on the exact
             count, so we pick none of them.
           </p>
           <p className="reveal">
             Many of those original Osborn houses still stand in
-            Fairborn&apos;s Osborn Historic District — moved houses on
+            Fairborn&apos;s Osborn Historic District, moved houses on
             1920s foundations, now a century old. That is Fairborn-only
             flavor no competitor page carries, and it is a mechanism
             worth a closer look, not a measured claim: a house moved in
@@ -194,7 +194,7 @@ export default function FairbornPage() {
             structure older still, re-set, re-plumbed, and re-graded by
             hand. Moved-house basements and crawl spaces deserve a
             closer look at the sill, the grade, and the old plumbing
-            runs — but we never sell &ldquo;moved houses get more
+            runs, but we never sell &ldquo;moved houses get more
             mold,&rdquo; because that rate was not measured.
           </p>
           <QaCallout q="Why does a town that moved matter for mold?">
@@ -204,7 +204,7 @@ export default function FairbornPage() {
             in today&apos;s houses is the ordinary one: aging plumbing,
             basement seepage, and storm-water intrusion.{" "}
             <span className="heo">
-              Mold follows water — find the water, and you&apos;ve found
+              Mold follows water: find the water, and you&apos;ve found
               the mold&apos;s address.
             </span>
             <br />
@@ -222,13 +222,13 @@ export default function FairbornPage() {
         <div className="wrap">
           <span className="eyebrow reveal">The Housing Stock</span>
           <h2 id="bulge-h" className="reveal">
-            1950s–60s, Not Ancient — and 55–75 Years Old Now
+            1950s–60s, Not Ancient, and 55–75 Years Old Now
           </h2>
           <p className="lede reveal">
             Fairborn is an older-housing town, but its bulge is the
             1950s–60s, not the 1970s boom of Centerville or the
             brick-ranch template of Huber Heights: 18.7% of homes were
-            built in 1950–1959 and 18.2% in 1960–1969 — 37.0% of the city
+            built in 1950–1959 and 18.2% in 1960–1969, 37.0% of the city
             in two decades, with a median construction year of 1970 and
             61.4% of all homes predating 1980. Only 55.6% of homes are
             1-unit detached; the rest is heavily small-multi-unit and
@@ -236,8 +236,8 @@ export default function FairbornPage() {
             this town&apos;s mold story, not a footnote.
           </p>
           <p className="reveal">
-            That combination — 1950s–60s stock, now 55–75 years old, with
-            nearly half the homes rented — is why the discovery moment
+            That combination (1950s–60s stock, now 55–75 years old, with
+            nearly half the homes rented) is why the discovery moment
             here is different. The youngest town in our service area (median age
             35.7, only 16.4% aged 65 and over) is also its most
             affordable owner market so far (median owner-occupied value
@@ -257,7 +257,7 @@ export default function FairbornPage() {
           </h2>
           <p className="lede reveal">
             In Fairborn, the discovery is often a move-in inspection, a
-            maintenance request that sat too long, or a PCS move — not
+            maintenance request that sat too long, or a PCS move, not
             just an owner with a wet basement. Wright-Patterson Air
             Force Base sits next door and Wright State University sits
             inside the city limits, so arrivals and departures are
@@ -268,12 +268,12 @@ export default function FairbornPage() {
           </p>
           <p className="reveal">
             This page speaks to tenants, landlords, and property
-            managers as well as owners — and it never promises a tenant
+            managers as well as owners, and it never promises a tenant
             a remedy it cannot deliver. Scope first, documentation
             second, and the landlord&apos;s fix first: removal without
             the source fixed comes back. A written scope, moisture
             readings, and before-and-after documentation are what a
-            landlord, a tenant, or an incoming family can all read —
+            landlord, a tenant, or an incoming family can all read,
             and what keeps a handover from becoming a dispute.
           </p>
         </div>
@@ -284,13 +284,13 @@ export default function FairbornPage() {
         <div className="wrap">
           <span className="eyebrow reveal">The Storm Story</span>
           <h2 id="storm-h" className="reveal">
-            No Fairborn Tornado — and That Honesty Is the Point
+            No Fairborn Tornado, and That Honesty Is the Point
           </h2>
           <p className="lede reveal">
             Say it plainly, because it builds trust: no Fairborn
             tornado is claimed by us, because none was
             confirmed. The May 27, 2019 EF3 ran from Riverside to Xenia
-            Township, 10 miles at 135–140 mph — metro context, not a
+            Township, 10 miles at 135–140 mph, metro context, not a
             Fairborn event. Fairborn that night was under a tornado
             warning with radar-indicated rotation over the town, not a
             confirmed touchdown, and Fairborn&apos;s Cemex Reserve park
@@ -302,7 +302,7 @@ export default function FairbornPage() {
           <p className="reveal">
             Fairborn&apos;s storm story is the ordinary one: heavy-rain
             intrusion into aging roofs and basements, and sewer backups
-            after heavy rainfall — the same mechanisms PuroClean&apos;s
+            after heavy rainfall, the same mechanisms PuroClean&apos;s
             own Dayton framing names for older homes with aging
             plumbing, finished-basement flooding, storm-water intrusion,
             and sewer backups. A page that invents a tornado would sell
@@ -334,7 +334,7 @@ export default function FairbornPage() {
             over 1950s–60s stock, growing unseen in sheathing and
             insulation for months. We remove the growth with
             HEPA-filtered equipment, treat the surface, and fix the
-            cause — roof-leak repair, ventilation, and air sealing — so
+            cause (roof-leak repair, ventilation, and air sealing), so
             it does not return with the next storm.{" "}
             <Link className="more" href="/ohio/dayton/attic-mold-removal/">
               Attic mold removal in Dayton <Icon name="arrow" />
@@ -345,12 +345,12 @@ export default function FairbornPage() {
             Crawl Space Mold Remediation in Fairborn
           </h3>
           <p className="reveal">
-            Where Fairborn homes have crawl spaces — including under
-            moved Osborn houses re-set a century ago — summer humidity
+            Where Fairborn homes have crawl spaces (including under
+            moved Osborn houses re-set a century ago), summer humidity
             and damp soil keep them wet for months, and old plumbing runs
             and grade problems feed the damp. We remediate the mold,
             then address the moisture with encapsulation, drainage
-            correction, and dehumidification — because a crawl space
+            correction, and dehumidification, because a crawl space
             that stays damp will simply regrow what was removed.{" "}
             <Link
               className="more"
@@ -365,11 +365,11 @@ export default function FairbornPage() {
           </h3>
           <p className="reveal">
             This is Fairborn&apos;s signature job: 1950s–60s basements,
-            aging plumbing, and later finishes hiding the first leak —
+            aging plumbing, and later finishes hiding the first leak,
             often found at a move-in inspection or after a maintenance
             request sat too long. Basement work here starts with the
-            water — plumbing condition, seepage entry points, and
-            sump and drainage condition — then containment, removal,
+            water: plumbing condition, seepage entry points, and
+            sump and drainage condition, then containment, removal,
             treatment, and a moisture fix that matches the source.{" "}
             <Link className="more" href="/ohio/dayton/basement-mold-removal/">
               Basement mold removal in Dayton <Icon name="arrow" />
@@ -380,7 +380,7 @@ export default function FairbornPage() {
             Black Mold Remediation in Fairborn
           </h3>
           <p className="reveal">
-            Stachybotrys chartarum — the mold behind the health scares —
+            Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
             materials that Fairborn&apos;s finished-over basements and
             rental bathrooms provide. We work under certified
@@ -400,7 +400,7 @@ export default function FairbornPage() {
           <p className="reveal">
             Not sure it is mold? In a town where so much growth sits
             behind walls and under sinks in rentals, unreported for
-            months, uncertainty is the normal starting point — and it is
+            months, uncertainty is the normal starting point, and it is
             exactly what a handover inspection is for. A certified
             inspection maps moisture, samples air and surfaces where
             warranted, and ends with a written remediation protocol and
@@ -423,7 +423,7 @@ export default function FairbornPage() {
             What Mold Remediation Costs in Fairborn
           </h2>
           <p className="lede reveal">
-            These are published market ranges — not our prices. Your
+            These are published market ranges, not our prices. Your
             free inspection produces the exact written quote for your
             home. The market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation, with
@@ -456,8 +456,8 @@ export default function FairbornPage() {
           <p className="reveal" style={{ marginTop: 18 }}>
             What moves the price in a Fairborn home: the affected area
             in square feet; the location (attic, crawl space, or
-            basement); whether the moisture source needs fixing — aging
-            plumbing, a flat-roof leak, or drainage correction — and not
+            basement); whether the moisture source needs fixing: aging
+            plumbing, a flat-roof leak, or drainage correction, and not
             just the mold itself; how much finished material must come
             out; and whether verification testing is included. A small
             attic patch and a rental basement found at move-in are
@@ -467,7 +467,7 @@ export default function FairbornPage() {
           <p className="disclaimer reveal">
             Ranges: published national market data plus metro-source
             ranges. Fairborn pricing is confirmed at your free
-            inspection — no obligation, written quote.
+            inspection, no obligation, written quote.
           </p>
         </div>
       </section>
@@ -480,7 +480,7 @@ export default function FairbornPage() {
             Areas We Serve in Fairborn
           </h2>
           <p className="lede reveal">
-            We serve homes across Fairborn — Downtown Fairborn and Main
+            We serve homes across Fairborn: Downtown Fairborn and Main
             Street, the Osborn Historic District, the Wright State
             University area, and the base-adjacent neighborhoods near
             Wright-Patterson Air Force Base, along Colonel Glenn
@@ -499,7 +499,7 @@ export default function FairbornPage() {
             Two Villages, One City: The 28 Years Between
           </h2>
           <p className="lede reveal">
-            Fairborn did not exist as one town until January 1, 1950 —
+            Fairborn did not exist as one town until January 1, 1950,
             but the two halves lived side by side as separate villages
             for 28 years before that. After old Osborn moved out of
             the Huffman Dam basin, Osborn and Fairfield co-existed
@@ -509,7 +509,7 @@ export default function FairbornPage() {
           </p>
           <p className="reveal">
             The move itself began in 1921/1922 and took about two
-            years, relocating hundreds of houses — sources differ on
+            years, relocating hundreds of houses. Sources differ on
             the exact count, giving nearly 200 in one account, 243 in
             another, and nearly 400 in a third, so we pick none of
             them and say hundreds. Many of those original Osborn
@@ -524,7 +524,7 @@ export default function FairbornPage() {
             Fairfield side that grew up alongside them. A house moved
             in 1922 sits on a foundation poured a century ago, under
             a structure older still, re-set, re-plumbed, and re-graded
-            by hand — which is why moved-house basements and crawl
+            by hand, which is why moved-house basements and crawl
             spaces deserve a closer look at the sill, the grade, and
             the old plumbing runs.
           </p>
@@ -552,14 +552,14 @@ export default function FairbornPage() {
             Fairborn at 35,105 residents, up from 34,510 at the 2020
             census, across 15,911 households at 2.14 persons per
             household. Median household income is $61,751 (DataUSA,
-            2024) — the pilot&apos;s most affordable owner market so
+            2024), the pilot&apos;s most affordable owner market so
             far, at a $175,000 median owner-occupied value and $977
             median gross rent.
           </p>
           <p className="reveal">
             The housing mix is the rental layer in numbers: only
             55.6% of homes are 1-unit detached, and the rest is
-            heavily small-multi-unit and apartment stock — 6.4%
+            heavily small-multi-unit and apartment stock: 6.4%
             2-unit, 6.5% 3–4 unit, 10.4% 5–9 unit, and 9.2% 10–19
             unit. That is not a footnote to Fairborn&apos;s mold
             story; with 48.8% of homes renter-occupied, it is the
@@ -577,7 +577,7 @@ export default function FairbornPage() {
           </h2>
           <p className="lede reveal">
             In Fairborn, the discovery is often a move-in inspection,
-            a maintenance request that sat too long, or a PCS move —
+            a maintenance request that sat too long, or a PCS move,
             not just an owner with a wet basement. Wright-Patterson
             Air Force Base sits next door and Wright State University
             sits inside the city limits, so arrivals and departures
@@ -590,7 +590,7 @@ export default function FairbornPage() {
             The paper trail is what turns a discovery into a fix. A
             written scope, moisture readings, and before-and-after
             documentation give the landlord, the tenant, or the
-            incoming family the same readable record — and what keeps
+            incoming family the same readable record, and what keeps
             a handover from becoming a dispute. Photograph it, notify
             the landlord or property manager in writing, and get the
             moisture source scoped before anyone talks about who
@@ -599,7 +599,7 @@ export default function FairbornPage() {
           </p>
           <p className="reveal">
             This page speaks to tenants, landlords, and property
-            managers as well as owners — and it never promises a
+            managers as well as owners, and it never promises a
             tenant a remedy it cannot deliver. Scope first,
             documentation second, and the landlord&apos;s fix first.
             What the lease says and what the documented scope shows
@@ -618,8 +618,8 @@ export default function FairbornPage() {
           </h2>
           <p className="lede reveal">
             Downtown Fairborn and Main Street are the town&apos;s
-            center — the city&apos;s Hometown Heroes banner program
-            runs along Main Street — and the Osborn Historic District
+            center (the city&apos;s Hometown Heroes banner program
+            runs along Main Street), and the Osborn Historic District
             is where the moved town still stands: original Osborn
             houses, relocated in 1921/1922, on foundations poured a
             century ago. The Wright State University area, at 3640
@@ -633,8 +633,8 @@ export default function FairbornPage() {
             else: Cemex Reserve park, a wetlands and prairies park in
             Fairborn, received Beavercreek&apos;s tornado yard debris
             after the May 27, 2019 storms. That is an honest
-            Fairborn-adjacent fact — the debris came here, the tornado
-            did not — and it is the only place this page names the
+            Fairborn-adjacent fact (the debris came here, the tornado
+            did not), and it is the only place this page names the
             park. Fairborn&apos;s own storm story stays the ordinary
             one: heavy-rain intrusion into aging roofs and basements,
             and sewer backups after heavy rainfall.
@@ -652,13 +652,13 @@ export default function FairbornPage() {
           <p className="lede reveal">
             A certified inspection maps moisture, samples air and
             surfaces where warranted, and ends with a written
-            remediation protocol and an exact quote — no obligation.
+            remediation protocol and an exact quote, no obligation.
             If there is no mold, we say so.
           </p>
           <p className="reveal">
             In Fairborn the inspection usually starts in the
-            1950s–60s basement — aging plumbing, later finishes hiding
-            the first leak, and sump and drainage condition — then
+            1950s–60s basement: aging plumbing, later finishes hiding
+            the first leak, and sump and drainage condition, then
             the attic, where flat-roof additions pond water and leak
             at seams and aging roofs over mid-century stock grow
             unseen in sheathing and insulation, and the crawl space
@@ -668,7 +668,7 @@ export default function FairbornPage() {
           <p className="reveal">
             After the inspection, the job follows the same certified
             protocol on every house: containment, removal, treatment,
-            moisture fix, verification — photo-documented at every
+            moisture fix, verification, photo-documented at every
             step, so you see exactly what was found and what was
             fixed, even if you never enter the work zone yourself.
           </p>
@@ -695,7 +695,7 @@ export default function FairbornPage() {
 
       <CtaBand
         title="Free Mold Inspection in Fairborn"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );

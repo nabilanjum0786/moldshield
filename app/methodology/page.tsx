@@ -5,9 +5,9 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CtaBand } from "@/components/CtaBand";
 
 export const metadata: Metadata = {
-  title: `Mold Risk Score Methodology — How We Calculate It`,
+  title: `Mold Risk Score Methodology: How We Calculate It`,
   description:
-    "Full transparency: the exact formula, weights, data sources, and limitations behind the Mold Risk Score (0–100). What the score is — and what it is not.",
+    "Full transparency: the exact formula, weights, data sources, and limitations behind the Mold Risk Score (0–100). What the score is, and what it is not.",
   alternates: { canonical: `${siteConfig.siteUrl}/methodology/` },
 };
 
@@ -69,7 +69,7 @@ export default function MethodologyPage() {
         <p style={{ fontSize: 16, lineHeight: 1.7 }}>
           The Mold Risk Score is a 0–100 snapshot of how favorable local
           conditions are for mold growth. It is computed from real public
-          datasets — never from estimates, never from invented numbers. When a
+          datasets, never from estimates, never from invented numbers. When a
           dataset is unavailable, its driver is marked{" "}
           <strong>pending</strong>, the remaining drivers absorb its weight,
           and the score is labeled <strong>partial data</strong>. We would
@@ -130,7 +130,7 @@ export default function MethodologyPage() {
             <tr style={{ borderBottom: "1px solid #eee" }}>
               <td style={{ padding: "8px 6px" }}><strong>Flood risk</strong></td>
               <td style={{ padding: "8px 6px" }}>15%</td>
-              <td style={{ padding: "8px 6px" }}>Conditional — it only matters when flooding actually happens — so it weighs less than the ever-present humidity drivers.</td>
+              <td style={{ padding: "8px 6px" }}>Conditional (it only matters when flooding actually happens), so it weighs less than the ever-present humidity drivers.</td>
             </tr>
             <tr>
               <td style={{ padding: "8px 6px" }}><strong>Older housing stock</strong></td>
@@ -148,7 +148,7 @@ export default function MethodologyPage() {
 
       <Section id="subscores" title="2. Driver subscore mappings">
         <p style={{ fontSize: 15, lineHeight: 1.7 }}>
-          Mappings are deliberately coarse — whole bands, not fake precision.
+          Mappings are deliberately coarse: whole bands, not fake precision.
           Each reflects the same EPA-anchored intuition used across our site:
           below ~50% relative humidity is comfortable, 50–60% is watchful, and
           above 60% is the mold-risk zone (EPA guidance: keep indoor RH below
@@ -173,7 +173,7 @@ export default function MethodologyPage() {
           These bands are <strong>editorial, not scientific thresholds</strong>.
           No public-health body publishes a 0–100 mold-risk scale; we chose
           round, memorable cutoffs so the number is interpretable at a glance.
-          A score of 59 vs. 61 is not a meaningful difference — both mean
+          A score of 59 vs. 61 is not a meaningful difference, both mean
           roughly the same thing.
         </p>
       </Section>
@@ -182,25 +182,25 @@ export default function MethodologyPage() {
         <SourceRow
           name="Open-Meteo Forecast API"
           url="https://open-meteo.com/en/docs"
-          status="Live — verified 2026-10-06"
+          status="Live: verified 2026-10-06"
           use="Current relative humidity (hourly) and the 7-day daily-max RH outlook. No API key required. Free tier: 10,000 calls/day."
         />
         <SourceRow
           name="NOAA Access Data Service"
           url="https://www.ncei.noaa.gov/access/services/data/v1"
-          status="Live — verified 2026-10-06"
+          status="Live: verified 2026-10-06"
           use="Annual rainfall from the Global Summary of the Month dataset, nearest airport station (e.g. Dayton Intl USW00003812). No token required."
         />
         <SourceRow
           name="FEMA National Risk Index"
           url="https://hazards.fema.gov/nri/"
-          status="Pending — unreachable 2026-10-06"
+          status="Pending: unreachable 2026-10-06"
           use="Planned: flood-risk percentile per county. When checked, the endpoint returned empty replies from our environment, so the driver stays pending rather than showing unverified numbers."
         />
         <SourceRow
           name="US Census Bureau API (ACS 5-year)"
           url="https://www.census.gov/data/developers/data-sets.html"
-          status="Pending — key required"
+          status="Pending: key required"
           use="Planned: % of housing units built before 1980 (table B25034). The API now requires a free key, which we have not set up yet. Fields stay null until then."
         />
         <p style={{ fontSize: 14, color: "#555", marginTop: 12 }}>
@@ -214,10 +214,10 @@ export default function MethodologyPage() {
       <Section id="limitations" title="5. Limitations">
         <ul style={{ fontSize: 15, lineHeight: 1.9, paddingLeft: 20 }}>
           <li><strong>Outdoor weather ≠ indoor conditions.</strong> The score uses outdoor humidity and rainfall; your home's actual risk depends on ventilation, HVAC, plumbing, and building envelope. Indoor RH can differ dramatically from outdoor RH.</li>
-          <li><strong>Partial scores are weaker.</strong> With flood and housing-age drivers pending, today's score leans entirely on weather. It will sharpen as drivers come online — the partial-data notice says so explicitly.</li>
+          <li><strong>Partial scores are weaker.</strong> With flood and housing-age drivers pending, today's score leans entirely on weather. It will sharpen as drivers come online, the partial-data notice says so explicitly.</li>
           <li><strong>Weather is a snapshot.</strong> A dry week does not mean a dry year, and one wet week does not mean you have mold. The score describes conditions, not outcomes.</li>
-          <li><strong>Geography is coarse.</strong> Scores are computed per city/metro from the nearest weather station and apply broadly to the area — microclimates and individual homes vary.</li>
-          <li><strong>Bands are editorial.</strong> See §3 — the cutoffs are our choice for readability, not a scientific standard.</li>
+          <li><strong>Geography is coarse.</strong> Scores are computed per city/metro from the nearest weather station and apply broadly to the area. Microclimates and individual homes vary.</li>
+          <li><strong>Bands are editorial.</strong> See §3: the cutoffs are our choice for readability, not a scientific standard.</li>
         </ul>
       </Section>
 
@@ -225,7 +225,7 @@ export default function MethodologyPage() {
         <ul style={{ fontSize: 15, lineHeight: 1.9, paddingLeft: 20 }}>
           <li><strong>Not a professional assessment.</strong> It is not an inspection, not a test result, and not a substitute for a certified mold inspector or industrial hygienist.</li>
           <li><strong>Not a health claim.</strong> The score says nothing about whether anyone will get sick. Health questions belong to your doctor and, for indoor air, a qualified assessor.</li>
-          <li><strong>Not a prediction.</strong> A high score does not mean you have mold; a low score does not mean you cannot. It describes how favorable conditions are — nothing more.</li>
+          <li><strong>Not a prediction.</strong> A high score does not mean you have mold; a low score does not mean you cannot. It describes how favorable conditions are. Nothing more.</li>
           <li><strong>Not financial or insurance advice.</strong> Do not use the score to price a home, file a claim, or negotiate anything.</li>
         </ul>
         <p style={{ fontSize: 15, lineHeight: 1.7 }}>
@@ -233,7 +233,7 @@ export default function MethodologyPage() {
           <Link href="/services/mold-inspection-testing/" style={{ color: TEAL, fontWeight: 600 }}>
             professional mold inspection
           </Link>{" "}
-          — or, for urgent situations, our{" "}
+          , or, for urgent situations, our{" "}
           <Link href="/tools/" style={{ color: TEAL, fontWeight: 600 }}>
             free triage tool
           </Link>{" "}
@@ -243,14 +243,14 @@ export default function MethodologyPage() {
 
       <Section id="changelog" title="7. Change log">
         <ul style={{ fontSize: 14, lineHeight: 1.9, paddingLeft: 20 }}>
-          <li><strong>2026-10-06</strong> — Score launched. Live drivers: Open-Meteo humidity + 7-day outlook, NOAA annual rainfall. Pending: FEMA flood risk (endpoint unreachable from our environment), Census housing age (API key not yet set up).</li>
+          <li><strong>2026-10-06</strong>: Score launched. Live drivers: Open-Meteo humidity + 7-day outlook, NOAA annual rainfall. Pending: FEMA flood risk (endpoint unreachable from our environment), Census housing age (API key not yet set up).</li>
         </ul>
       </Section>
 
       <div style={{ marginTop: 24 }}>
         <CtaBand
           title="The score is a starting point. An inspection is the answer."
-          sub="Free inspection, transparent pricing, photo-documented work — when you're ready for the human part."
+          sub="Free inspection, transparent pricing, photo-documented work, when you're ready for the human part."
         />
       </div>
     </div>

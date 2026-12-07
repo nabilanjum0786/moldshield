@@ -85,7 +85,7 @@ function HouseDiagram({
       <svg
         viewBox="0 0 420 340"
         role="group"
-        aria-label="House diagram — tap a room"
+        aria-label="House diagram: tap a room"
         style={{ width: "100%", maxWidth: 460, height: "auto", display: "block", margin: "0 auto" }}
       >
         {/* house outline (hand-drawn wobble approximated with mid-point offsets) */}
@@ -236,19 +236,18 @@ export function MoistureDetective() {
     <div className="tool reveal" id="moisture-detective">
       <h3>
         <Icon name="home" />
-        Moisture Detective — Where Is the Water Coming From?
+        Moisture Detective: Where Is the Water Coming From?
       </h3>
       <p className="micro">
         Tap the room with the problem, answer a few quick questions, and get
-        the likely moisture sources to investigate — in the order worth
-        checking.
+        the likely moisture sources to investigate, in the order worth checking.
       </p>
 
       {/* Step 1: room picker */}
       {!room && (
         <div id="md-rooms" style={{ marginTop: 18 }}>
           <p style={{ fontWeight: 700, fontSize: 15, marginBottom: 12 }}>
-            Step 1 — Where&apos;s the problem?
+            Step 1: Where&apos;s the problem?
           </p>
           <HouseDiagram selected={room} onSelect={pickRoom} />
           <div
@@ -287,7 +286,7 @@ export function MoistureDetective() {
             }}
           >
             <span style={{ fontSize: 13, color: "var(--muted)" }}>
-              {ROOMS.find((r) => r.id === room)?.label} — Question {idx + 1}{" "}
+              {ROOMS.find((r) => r.id === room)?.label}: Question {idx + 1}{" "}
               of {questions.length}
             </span>
             <button
@@ -364,7 +363,7 @@ export function MoistureDetective() {
               style={{ display: "flex", alignItems: "center", gap: 10 }}
             >
               <Icon name="check" />
-              Likely causes to investigate — {result.roomLabel}
+              Likely causes to investigate: {result.roomLabel}
             </div>
             <p style={{ margin: "10px 0 0", fontSize: 14.5 }}>
               {NOT_A_DIAGNOSIS}
@@ -483,7 +482,7 @@ export function MoistureDetective() {
       )}
 
       <p className="disclaimer">
-        This tool suggests where to look — it can&apos;t diagnose your house.
+        This tool suggests where to look. It can&apos;t diagnose your house.
         Work down the list, rule each cause out, and fix the moisture source
         before treating any mold.
       </p>

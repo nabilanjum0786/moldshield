@@ -19,13 +19,13 @@ const GUIDES = [
     slug: "mold-myths",
     name: "Mold Myths, Debunked",
     blurb:
-      "Black mold panic, bleach, ozone machines, 'mold-resistant' paint — what the EPA and CDC actually say, with sources.",
+      "Black mold panic, bleach, ozone machines, 'mold-resistant' paint: what the EPA and CDC actually say, with sources.",
   },
   {
     slug: "home-types",
     name: "Mold Risk by Home Type",
     blurb:
-      "Why 1960s slab ranches, 1920s brick homes, and manufactured homes each grow mold differently — and what to check in each.",
+      "Why 1960s slab ranches, 1920s brick homes, and manufactured homes each grow mold differently, and what to check in each.",
   },
   {
     slug: "room-by-room",
@@ -51,6 +51,18 @@ const GUIDES = [
     blurb:
       "The 10-item scope-of-work template: containment, negative air, HEPA, clearance testing, documentation, warranty. Hold any contractor to this.",
   },
+  {
+    slug: "tenant-rights-mold",
+    name: "Tenant Rights and Mold",
+    blurb:
+      "Can you break a lease because of mold? Can you withhold rent? Written notice first, the warranty of habitability, and the painted-over mold cover-up.",
+  },
+  {
+    slug: "mold-removal-companies-compared",
+    name: "Mold Removal Companies, Compared",
+    blurb:
+      "National chains, local specialists, and MoldMelt's model, built only on the Rochester seed research. How to choose, and what company type does not tell you.",
+  },
 ];
 
 export default function GuidesIndexPage() {
@@ -61,8 +73,39 @@ export default function GuidesIndexPage() {
       <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Guides" }]} />
       <HubHero
         h1="Mold Guides"
-        answer="Sourced, plain-language guides for homeowners — every factual claim carries a source or is labeled as general guidance. No myths, no invented statistics."
+        answer="Sourced, plain-language guides for homeowners: every factual claim carries a source or is labeled as general guidance. No myths, no invented statistics."
       />
+
+      {/* Before/after image: AI illustration, honestly labeled */}
+      <section className="block" aria-label="Mold guides before and after">
+        <div className="wrap">
+          <figure style={{ margin: 0 }}>
+            <div
+              style={{
+                position: "relative",
+                borderRadius: "var(--radius)",
+                overflow: "hidden",
+              }}
+            >
+              <img
+                src="/images/hubs/guides-before-after.webp"
+                alt="AI-generated illustration of a homeowner reading a guide, before and after: a worried homeowner in a mold-stained room on the left, the same homeowner relaxed in a clean bright room on the right."
+                width={1920}
+                height={1280}
+                loading="lazy"
+                style={{ width: "100%", height: "auto", display: "block" }}
+              />
+              <span className="ba-tag before">BEFORE</span>
+              <span className="ba-tag after">AFTER</span>
+            </div>
+            <p className="src-note" style={{ marginTop: 10 }}>
+              AI-generated illustration of a homeowner reading a guide, before
+              and after. Illustrative image, not a photo of a real job.
+            </p>
+          </figure>
+        </div>
+      </section>
+
       <section className="block" aria-labelledby="guides-h">
         <div className="wrap">
           <h2 id="guides-h" className="reveal" style={{ marginBottom: 24 }}>
@@ -123,7 +166,7 @@ export default function GuidesIndexPage() {
               <p>
                 Months after the 2019 Memorial Day tornadoes, Dayton
                 homeowners were still discovering attic mold (Dayton Daily
-                News, 2019). Why storm damage hides — and what to check now.
+                News, 2019). Why storm damage hides, and what to check now.
               </p>
               <Link className="more" href="/stories/tornado-mold-dayton/">
                 Read the story <Icon name="arrow" />
@@ -136,7 +179,7 @@ export default function GuidesIndexPage() {
               </h3>
               <p>
                 After the 1913 Great Flood, Dayton invented modern flood
-                control — but basements still flood. What the floodplain
+                control, but basements still flood. What the floodplain
                 means for your home.
               </p>
               <Link className="more" href="/stories/dayton-flood-history/">

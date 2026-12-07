@@ -68,7 +68,7 @@ export function EmbedClient() {
             margin: "0 0 12px",
           }}
         >
-          Sample data — Dayton, OH (Open-Meteo + NOAA, fetched 2026-10-06).
+          Sample data: Dayton, OH (Open-Meteo + NOAA, fetched 2026-10-06).
           Pass your own numbers as query params to score any place. See{" "}
           <a
             href="/methodology/"

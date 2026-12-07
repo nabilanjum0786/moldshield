@@ -133,8 +133,7 @@ export function Footer() {
           <p style={{ marginTop: 8 }}>
             Statistics on this page are cited to their sources (EPA, CDC,
             HomeAdvisor, Angi, KFF Health News, NIH). Health information is
-            educational, not medical advice — consult a professional for
-            diagnosis.
+            educational, not medical advice. Consult a professional for diagnosis.
           </p>
         </div>
       </div>

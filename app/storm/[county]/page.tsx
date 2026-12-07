@@ -48,8 +48,8 @@ export async function generateMetadata({
   if (!r) return {};
   const place = r.stateAbbr ? `${r.countyName}, ${r.stateAbbr}` : r.countyName;
   return {
-    title: `${r.eventType} in ${place} — 48-Hour Mold Action Plan`,
-    description: `A ${r.eventType.toLowerCase()} hit ${place} on ${formatDate(r.eventDate)}. What to do in the first 24–72 hours — EPA-anchored checklist and a free mold triage.`,
+    title: `${r.eventType} in ${place}: 48-Hour Mold Action Plan`,
+    description: `A ${r.eventType.toLowerCase()} hit ${place} on ${formatDate(r.eventDate)}. What to do in the first 24–72 hours: EPA-anchored checklist and a free mold triage.`,
     alternates: { canonical: `${siteConfig.siteUrl}/storm/${r.countySlug}/` },
   };
 }
@@ -66,12 +66,12 @@ function formatDate(iso: string): string {
 /** EPA-anchored 24–72h checklist. Generic and honest — no invented deadlines. */
 const CHECKLIST: { name: string; text: string }[] = [
   {
-    name: "Safety first — don't enter standing water",
-    text: "Turn off electricity at the breaker if water reached outlets or wiring. Never wade through floodwater you can't see the bottom of — it hides debris, chemicals, and live electrical hazards. Wear waterproof boots, gloves, and an N95 respirator before any cleanup.",
+    name: "Safety first: don't enter standing water",
+    text: "Turn off electricity at the breaker if water reached outlets or wiring. Never wade through floodwater you can't see the bottom of: it hides debris, chemicals, and live electrical hazards. Wear waterproof boots, gloves, and an N95 respirator before any cleanup.",
   },
   {
     name: "Document damage before you touch anything",
-    text: "Photograph and video every room, wall, appliance, and waterline before cleanup begins. Your insurer needs 'before' evidence — once it's cleaned, that proof is gone. Save receipts for every emergency expense.",
+    text: "Photograph and video every room, wall, appliance, and waterline before cleanup begins. Your insurer needs 'before' evidence, once it's cleaned, that proof is gone. Save receipts for every emergency expense.",
   },
   {
     name: "Get the water out fast",
@@ -79,15 +79,15 @@ const CHECKLIST: { name: string; text: string }[] = [
   },
   {
     name: "Dry everything within 24–48 hours (the EPA rule)",
-    text: "Run dehumidifiers and fans continuously. The EPA warns mold can begin growing in 24–48 hours — the clock starts when the water stops. Carpet, drywall, and insulation that can't dry in that window must be cut out and discarded.",
+    text: "Run dehumidifiers and fans continuously. The EPA warns mold can begin growing in 24–48 hours, the clock starts when the water stops. Carpet, drywall, and insulation that can't dry in that window must be cut out and discarded.",
   },
   {
-    name: "Clean and disinfect — floodwater is contaminated",
-    text: "Floodwater carries sewage, chemicals, and bacteria. Scrub hard non-porous surfaces with soap and water, then disinfect. Bleach whitens mold on surfaces but does not make porous materials safe — remove, don't bleach, soaked drywall and carpet.",
+    name: "Clean and disinfect: floodwater is contaminated",
+    text: "Floodwater carries sewage, chemicals, and bacteria. Scrub hard non-porous surfaces with soap and water, then disinfect. Bleach whitens mold on surfaces but does not make porous materials safe: remove, don't bleach, soaked drywall and carpet.",
   },
   {
     name: "Call your insurer BEFORE remediation starts",
-    text: "Notify your insurer promptly — then document everything. Know what's covered: standard homeowners policies typically exclude flood damage, so check your policy (and any separate flood coverage) before paying for remediation out of pocket.",
+    text: "Notify your insurer promptly, then document everything. Know what's covered: standard homeowners policies typically exclude flood damage, so check your policy (and any separate flood coverage) before paying for remediation out of pocket.",
   },
 ];
 
@@ -110,32 +110,32 @@ export default async function StormCountyPage({
 
   const faqs = [
     {
-      q: `My home flooded in ${place} — how fast do I need to act?`,
+      q: `My home flooded in ${place}, how fast do I need to act?`,
       aHtml: `<p>The EPA says mold can begin growing within <strong>24–48 hours</strong> of water exposure. That makes the first two days decisive: extract water, run dehumidifiers, and remove porous materials (carpet, drywall, insulation) that can't dry in that window. Waiting a week turns a drying job into a remediation job.</p>`,
     },
     {
       q: "Should I call my insurance company before the mold remediation company?",
-      aHtml: `<p><strong>Yes — call your insurer first.</strong> Report the loss promptly, document everything with photos before cleanup, and understand your coverage before authorizing paid work. Standard homeowners policies typically exclude flood damage, so ask specifically whether your policy (or a separate flood policy) covers this event.</p>`,
+      aHtml: `<p><strong>Yes, call your insurer first.</strong> Report the loss promptly, document everything with photos before cleanup, and understand your coverage before authorizing paid work. Standard homeowners policies typically exclude flood damage, so ask specifically whether your policy (or a separate flood policy) covers this event.</p>`,
     },
     {
       q: "Does homeowners insurance cover mold after a flood?",
-      aHtml: `<p>Usually only if the mold resulted from a <strong>covered peril</strong> (like a burst pipe) — not from flooding or neglected maintenance, which standard policies typically exclude. Flood damage generally needs separate flood coverage. Check your policy wording and ask your adjuster directly; keep every receipt either way.</p>`,
+      aHtml: `<p>Usually only if the mold resulted from a <strong>covered peril</strong> (like a burst pipe), not from flooding or neglected maintenance, which standard policies typically exclude. Flood damage generally needs separate flood coverage. Check your policy wording and ask your adjuster directly; keep every receipt either way.</p>`,
     },
     {
       q: "Can I just bleach the mold after the water recedes?",
-      aHtml: `<p>No — bleach whitens mold on hard surfaces but <strong>does not make soaked porous materials safe</strong>. Drywall, carpet, and insulation that stayed wet more than 48 hours must be removed and discarded; cleaning them is not enough. Floodwater is also contaminated, so hard surfaces need soap, water, and disinfectant — not bleach alone.</p>`,
+      aHtml: `<p>No, bleach whitens mold on hard surfaces but <strong>does not make soaked porous materials safe</strong>. Drywall, carpet, and insulation that stayed wet more than 48 hours must be removed and discarded; cleaning them is not enough. Floodwater is also contaminated, so hard surfaces need soap, water, and disinfectant, not bleach alone.</p>`,
     },
     {
       q: "How long after a flash flood before mold starts growing?",
-      aHtml: `<p>The EPA says mold can begin growing within <strong>24–48 hours</strong> of water exposure — and the clock starts when the water stops, not when you notice the damage. That is why the first two days are decisive: extract the water, run dehumidifiers, and remove porous materials that can't dry in that window. Waiting a week turns a drying job into a remediation job.</p>`,
+      aHtml: `<p>The EPA says mold can begin growing within <strong>24–48 hours</strong> of water exposure, and the clock starts when the water stops, not when you notice the damage. That is why the first two days are decisive: extract the water, run dehumidifiers, and remove porous materials that can't dry in that window. Waiting a week turns a drying job into a remediation job.</p>`,
     },
     {
-      q: "My basement flooded but the river never rose — is that a flood claim?",
-      aHtml: `<p>Usually your insurer treats it as one anyway. Standard homeowners policies typically <strong>exclude flood damage</strong>, and a basement full of stormwater is generally treated as flood damage even when the river stayed in its banks; sewer backups are often a separate question entirely. The bucket it falls in decides the claim — ask your adjuster exactly where your damage lands, and check whether you carry separate flood coverage, before you pay for remediation out of pocket.</p>`,
+      q: "My basement flooded but the river never rose, is that a flood claim?",
+      aHtml: `<p>Usually your insurer treats it as one anyway. Standard homeowners policies typically <strong>exclude flood damage</strong>, and a basement full of stormwater is generally treated as flood damage even when the river stayed in its banks; sewer backups are often a separate question entirely. The bucket it falls in decides the claim: ask your adjuster exactly where your damage lands, and check whether you carry separate flood coverage, before you pay for remediation out of pocket.</p>`,
     },
     {
       q: "Should I run the HVAC after a flood?",
-      aHtml: `<p><strong>Not until the ductwork has been checked.</strong> Floodwater in or near the system, and mold growing in ducts, gets spread through the whole house the first time the HVAC runs — musty air from the vents is often the first sign. If water reached the HVAC or the ductwork, keep the system off and get it assessed before you turn it back on.</p>`,
+      aHtml: `<p><strong>Not until the ductwork has been checked.</strong> Floodwater in or near the system, and mold growing in ducts, gets spread through the whole house the first time the HVAC runs, musty air from the vents is often the first sign. If water reached the HVAC or the ductwork, keep the system off and get it assessed before you turn it back on.</p>`,
     },
   ];
 
@@ -256,7 +256,7 @@ export default async function StormCountyPage({
                   </a>
                 </>
               ) : null}
-              . Event details are quoted from the official record — not written
+              . Event details are quoted from the official record, not written
               or embellished by us.
             </p>
           </div>
@@ -305,7 +305,7 @@ export default async function StormCountyPage({
                   <strong>Notify your insurer promptly</strong>
                   <p style={{ margin: "8px 0 0" }}>
                     Call as soon as it&apos;s safe. We don&apos;t quote state-specific
-                    deadlines because they vary by policy —{" "}
+                    deadlines because they vary by policy,{" "}
                     <strong>check your policy</strong> and ask your adjuster
                     directly what your reporting window is.
                   </p>
@@ -316,7 +316,7 @@ export default async function StormCountyPage({
                 <div>
                   <strong>Document everything</strong>
                   <p style={{ margin: "8px 0 0" }}>
-                    Photos of every waterline, damaged item, and room — before
+                    Photos of every waterline, damaged item, and room: before
                     and during cleanup. Keep receipts for pumps, dehumidifiers,
                     hotels, and emergency repairs. An undocumented loss is a
                     denied claim waiting to happen.
@@ -329,7 +329,7 @@ export default async function StormCountyPage({
                   <strong>Know what flood means for coverage</strong>
                   <p style={{ margin: "8px 0 0" }}>
                     Standard homeowners policies typically <strong>exclude</strong>{" "}
-                    flood damage — it usually needs separate flood coverage.
+                    flood damage, it usually needs separate flood coverage.
                     Mold from a covered peril (a burst pipe) is treated
                     differently than mold after a flood. Ask your adjuster
                     exactly which bucket your damage falls in.
@@ -349,11 +349,11 @@ export default async function StormCountyPage({
           <div className="richtext">
             <p className="speakable">
               Drying the visible water is half the job. Mold grows where you
-              can&apos;t see it — watch for these signs over the next week:
+              can&apos;t see it: watch for these signs over the next week:
             </p>
             <ul>
               <li>
-                <strong>Musty smell</strong> that wasn&apos;t there before — if you
+                <strong>Musty smell</strong> that wasn&apos;t there before: if you
                 can smell it but can&apos;t see it, it&apos;s behind something
                 (baseboards, drywall, under flooring).
               </li>
@@ -363,7 +363,7 @@ export default async function StormCountyPage({
               </li>
               <li>
                 <strong>Musty air from vents</strong> the first time the HVAC
-                runs after the event — ducts spread spores through the whole
+                runs after the event, ducts spread spores through the whole
                 house.
               </li>
               <li>
@@ -372,7 +372,7 @@ export default async function StormCountyPage({
               </li>
             </ul>
             <p>
-              Don&apos;t paint over suspect areas — paint seals mold in, it doesn&apos;t
+              Don&apos;t paint over suspect areas, paint seals mold in, it doesn&apos;t
               kill it. If anything stayed wet more than 48 hours, assume it
               needs removal, not cleaning.
             </p>
@@ -388,7 +388,7 @@ export default async function StormCountyPage({
           <div className="richtext">
             <p className="speakable">
               Floodwater is not clean water. It carries sewage,
-              chemicals, and bacteria — and it soaks the materials
+              chemicals, and bacteria, and it soaks the materials
               mold eats: drywall, carpet, insulation, wood. The
               EPA&apos;s rule is the whole story in one line: mold can
               begin growing within 24–48 hours of water exposure.
@@ -397,7 +397,7 @@ export default async function StormCountyPage({
               The clock starts when the water stops, not when you
               notice the damage. A wall that looks dry on the outside
               can be wet inside for days, and mold grows where you
-              can&apos;t see it — behind baseboards, inside wall
+              can&apos;t see it: behind baseboards, inside wall
               cavities, under flooring. That is why the first 48 hours
               decide whether this stays a drying job or becomes a
               remediation job.
@@ -405,9 +405,9 @@ export default async function StormCountyPage({
             <p>
               And bleach is not the answer for soaked porous
               materials. Bleach whitens mold on hard surfaces but does
-              not make soaked drywall and carpet safe — those must be
+              not make soaked drywall and carpet safe: those must be
               removed and discarded. Floodwater is contaminated, so
-              hard surfaces need soap, water, and disinfectant — not
+              hard surfaces need soap, water, and disinfectant, not
               bleach alone.
             </p>
           </div>
@@ -421,7 +421,7 @@ export default async function StormCountyPage({
           <h2 id="clock-h">The 48-Hour Clock, Hour by Hour</h2>
           <div className="richtext">
             <p className="speakable">
-              The checklist above is the what. This is the when — the
+              The checklist above is the what. This is the when: the
               same actions, sequenced against the EPA&apos;s 24–48
               hour window.
             </p>
@@ -433,7 +433,7 @@ export default async function StormCountyPage({
                   <p style={{ margin: "8px 0 0" }}>
                     Turn off electricity at the breaker if water
                     reached outlets or wiring. Never wade through
-                    floodwater you can&apos;t see the bottom of — it
+                    floodwater you can&apos;t see the bottom of: it
                     hides debris, chemicals, and live electrical
                     hazards. Photograph and video every room, wall,
                     appliance, and waterline before cleanup begins:
@@ -452,7 +452,7 @@ export default async function StormCountyPage({
                     day. Move soaked rugs, furniture, and boxes
                     outside or to a dry area. Open windows and doors
                     if the outside air is drier than inside. Run
-                    dehumidifiers and fans continuously — the drying
+                    dehumidifiers and fans continuously, the drying
                     takes longer than the cleaning, so plan for it.
                   </p>
                 </div>
@@ -463,7 +463,7 @@ export default async function StormCountyPage({
                   <strong>24–48 hours: cut out what can&apos;t dry</strong>
                   <p style={{ margin: "8px 0 0" }}>
                     Carpet, drywall, and insulation that can&apos;t dry
-                    in that window must be cut out and discarded —
+                    in that window must be cut out and discarded,
                     cleaning them is not enough. This is the step
                     people skip, and it is the step that decides
                     whether mold comes back. If anything stayed wet
@@ -482,7 +482,7 @@ export default async function StormCountyPage({
                     warping or soft spots in floors and lower wall
                     sections, and musty air from vents the first time
                     the HVAC runs. Don&apos;t paint over suspect
-                    areas — paint seals mold in, it doesn&apos;t kill
+                    areas, paint seals mold in, it doesn&apos;t kill
                     it.
                   </p>
                 </div>
@@ -500,14 +500,14 @@ export default async function StormCountyPage({
           <div className="richtext">
             <p className="speakable">
               Drying the visible water is half the job. Mold grows
-              where you can&apos;t see it — watch for these hiding
+              where you can&apos;t see it: watch for these hiding
               places over the next week:
             </p>
             <ul>
               <li>
                 <strong>Behind baseboards and inside wall cavities.</strong>{" "}
                 The musty smell with no visible source is the giveaway
-                — if you can smell it but can&apos;t see it, it&apos;s
+                , if you can smell it but can&apos;t see it, it&apos;s
                 behind something.
               </li>
               <li>
@@ -517,7 +517,7 @@ export default async function StormCountyPage({
               </li>
               <li>
                 <strong>Inside insulation.</strong> Insulation soaks
-                and stays wet long after the room looks dry — and it
+                and stays wet long after the room looks dry, and it
                 cannot be cleaned back to safe.
               </li>
               <li>
@@ -529,7 +529,7 @@ export default async function StormCountyPage({
             <p>
               That is the moment for a moisture map, not another round
               of mopping. A certified inspection finds the source
-              before walls come down — and if there is no mold, we say
+              before walls come down, and if there is no mold, we say
               so.
             </p>
           </div>
@@ -546,14 +546,14 @@ export default async function StormCountyPage({
           <div className="richtext">
             <p className="speakable">
               One storm hits three parts of the house three different
-              ways — and each one grows mold on its own schedule.
+              ways, and each one grows mold on its own schedule.
             </p>
             <p>
               <strong>The basement</strong> is the lowest point, the
               first to flood, and the last to dry. Groundwater pressure
               pushes water through foundation cracks, cove joints, and
-              porous concrete — the most common basement mold engine
-              there is — and the sump pump that should have handled it
+              porous concrete (the most common basement mold engine
+              there is) and the sump pump that should have handled it
               sits dead when the power goes out in the same storm that
               caused the flooding. Preparation is the only defense:
               sump pumps with battery backup, sealed foundation
@@ -562,7 +562,7 @@ export default async function StormCountyPage({
             <p>
               <strong>The attic</strong> takes the same storm from
               above. Lifted shingles, cracked flashing, and punctured
-              decking let water in slowly — a drip, not a flood — and
+              decking let water in slowly (a drip, not a flood) and
               attics are dark, warm in summer, and poorly ventilated
               in many older homes, so moist air trapped against roof
               sheathing condenses on the cold wood with no drying
@@ -577,7 +577,7 @@ export default async function StormCountyPage({
             <p>
               <strong>The crawl space</strong> is the quietest of the
               three. Summer humidity and damp soil keep it wet for
-              months, and floodwater that reaches it stays there —
+              months, and floodwater that reaches it stays there,
               there is no window to open and no sun to dry it. We
               remediate the mold, then address the moisture with
               encapsulation, drainage correction, and
@@ -595,16 +595,16 @@ export default async function StormCountyPage({
           <h2 id="salvage-h">What to Do With Soaked Belongings</h2>
           <div className="richtext">
             <p className="speakable">
-              Not everything wet is ruined — but the line between
+              Not everything wet is ruined, but the line between
               salvage and disposal is the 48-hour rule and the
               material.
             </p>
             <p>
-              Hard, non-porous items — metal, glass, hard plastic,
-              sealed wood — can usually be cleaned: scrub with soap
-              and water, then disinfect. Soft, porous items — carpet
+              Hard, non-porous items (metal, glass, hard plastic,
+              sealed wood) can usually be cleaned: scrub with soap
+              and water, then disinfect. Soft, porous items (carpet
               and padding, upholstered furniture, mattresses, drywall,
-              insulation — that stayed wet more than 48 hours must be
+              insulation) that stayed wet more than 48 hours must be
               removed and discarded. Cleaning them is not enough, and
               bleach whitens the stain while the roots survive
               untouched inside the material.
@@ -612,7 +612,7 @@ export default async function StormCountyPage({
             <p>
               Move soaked rugs, furniture, and boxes outside or to a
               dry area the same day, and keep receipts for everything
-              you throw away — your insurer needs the record even for
+              you throw away, your insurer needs the record even for
               what you discarded. Photograph it before it goes: an
               undocumented loss is a denied claim waiting to happen.
             </p>
@@ -630,8 +630,8 @@ export default async function StormCountyPage({
             </h2>
             <div className="richtext">
               <p className="speakable">
-                This page is built from one verified event — the June
-                7, 2026 flash flood — but Montgomery County&apos;s
+                This page is built from one verified event (the June
+                7, 2026 flash flood) but Montgomery County&apos;s
                 flood story didn&apos;t start that evening. Dayton
                 built the finest flood-control system in America after
                 1913, and its basements still flood.
@@ -642,9 +642,9 @@ export default async function StormCountyPage({
                 8–11 inches of rain fell in three days: an estimated
                 360 people died, and damage topped $100 million in
                 1913 dollars. The answer was the Miami Conservancy
-                District — five dry dams, 43 miles of levees, and
+                District (five dry dams, 43 miles of levees, and
                 river-channel improvements built 1918–1922 for over
-                $32 million — which has protected Dayton from a repeat
+                $32 million) which has protected Dayton from a repeat
                 of 1913 more than 1,500 times. It handles river
                 flooding, not the localized flash floods and
                 stormwater failures that still fill basements.{" "}
@@ -657,7 +657,7 @@ export default async function StormCountyPage({
                 The tornadoes are part of the same story. The Memorial
                 Day 2019 outbreak damaged roofs across the county, and
                 months later homeowners were still discovering attic
-                mold as insurance disputes dragged on — the Dayton
+                mold as insurance disputes dragged on, the Dayton
                 Daily News reported a Bellbrook resident saying
                 &ldquo;people are just now starting to realize we have
                 all this mold in our attic.&rdquo; The Ohio Department
@@ -688,7 +688,7 @@ export default async function StormCountyPage({
           <span className="eyebrow">Free tool</span>
           <h2 id="triage-h">Mold Emergency Triage: is this a call-a-pro situation?</h2>
           <p style={{ color: "var(--muted)" }}>
-            Answer a few questions about what you&apos;re seeing — you&apos;ll get an
+            Answer a few questions about what you&apos;re seeing: you&apos;ll get an
             honest GREEN / YELLOW / RED verdict on how urgent this is.
           </p>
           <div style={{ marginTop: 20 }}>
@@ -734,7 +734,7 @@ export default async function StormCountyPage({
 
       <CtaBand
         title={`Water got in? Don't wait for the smell.`}
-        sub={`Free inspection in ${place} — we'll moisture-map the damage and tell you honestly whether it's a drying job or a remediation job.`}
+        sub={`Free inspection in ${place}: we'll moisture-map the damage and tell you honestly whether it's a drying job or a remediation job.`}
       />
     </>
   );

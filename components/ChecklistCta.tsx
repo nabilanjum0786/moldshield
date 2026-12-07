@@ -49,7 +49,7 @@ export function ChecklistCta() {
             </h2>
             <p style={{ margin: 0, color: "var(--muted)", fontSize: 15 }}>
               {CHECKLIST_ITEM_COUNT} checks, 8 rooms, built from EPA guidance.
-              Walk your home like a pro — free download with your email.
+              Walk your home like a pro. Free download with your email.
             </p>
           </div>
         </div>

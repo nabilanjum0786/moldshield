@@ -31,7 +31,7 @@ export default function LandlordLetterPage() {
             className="speakable"
             style={{ maxWidth: 660, color: "var(--muted)", fontSize: 17 }}
           >
-            Ohio landlords must keep rentals fit and habitable — including
+            Ohio landlords must keep rentals fit and habitable, including
             fixing mold from building defects and plumbing failures (Ohio
             Revised Code §5321.04). Put it in writing: a formal letter gets
             attention that phone calls don&apos;t.
@@ -43,7 +43,7 @@ export default function LandlordLetterPage() {
       </section>
       <CtaBand
         title="Landlord won't act? Document it, then call us."
-        sub="A free inspection gives you a written professional assessment — the strongest evidence a tenant can have."
+        sub="A free inspection gives you a written professional assessment, the strongest evidence a tenant can have."
       />
     </>
   );

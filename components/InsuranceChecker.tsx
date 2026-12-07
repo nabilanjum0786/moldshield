@@ -24,15 +24,15 @@ const CAUSES: { value: Cause; label: string }[] = [
 ];
 
 const SPEEDS: { value: Speed; label: string }[] = [
-  { value: "sudden", label: "Sudden — hours to a couple of days" },
-  { value: "gradual", label: "Gradual — weeks or months" },
+  { value: "sudden", label: "Sudden: hours to a couple of days" },
+  { value: "gradual", label: "Gradual: weeks or months" },
   { value: "unsure", label: "Not sure" },
 ];
 
 const ACTED: { value: Acted; label: string }[] = [
-  { value: "yes", label: "Yes — within 48 hours" },
-  { value: "no", label: "No — longer than that" },
-  { value: "just", label: "It just happened — acting now" },
+  { value: "yes", label: "Yes: within 48 hours" },
+  { value: "no", label: "No: longer than that" },
+  { value: "just", label: "It just happened: acting now" },
 ];
 
 const LEVEL_STYLE: Record<CoverageLevel, { bg: string; fg: string }> = {
@@ -83,11 +83,10 @@ export function InsuranceChecker() {
     <div className="tool reveal" id="insurance-checker">
       <h3>
         <Icon name="shield" />
-        Will Insurance Cover My Mold? — Coverage Checker
+        Will Insurance Cover My Mold? Coverage Checker
       </h3>
       <p className="micro">
-        Three questions. An honest read on where your claim likely stands —
-        and what to do next.
+        Three questions. An honest read on where your claim likely stands, and what to do next.
       </p>
 
       {!done ? (
@@ -233,7 +232,7 @@ export function InsuranceChecker() {
               }}
             >
               <Icon name="phone" />
-              Get a documented inspection — {siteConfig.phoneDisplay}
+              Get a documented inspection: {siteConfig.phoneDisplay}
             </a>
             <Link className="more" href="/checklist/">
               Free mold inspection checklist
@@ -260,7 +259,7 @@ export function InsuranceChecker() {
       )}
 
       <p className="disclaimer">
-        General guidance only — not a coverage determination. Only your policy
+        General guidance only, not a coverage determination. Only your policy
         documents and your insurer can decide a claim. When in doubt, file and
         let the adjuster decide; documenting early never hurts.
       </p>

@@ -42,8 +42,8 @@ export default function CorrectionsPage() {
             <p>
               We&apos;d rather admit a mistake than let it stand. Every page
               on {siteConfig.brandName} is reviewed by a human editor, and
-              when a reviewer changes a page for accuracy — a wrong number,
-              an outdated guideline, a misleading claim — the change is
+              when a reviewer changes a page for accuracy (a wrong number,
+              an outdated guideline, a misleading claim), the change is
               logged here publicly with the date, what changed, and why.
             </p>
 
@@ -52,8 +52,8 @@ export default function CorrectionsPage() {
               Every health, safety, and remediation claim on this site is
               checked against primary sources: U.S. EPA mold guidance
               (including the EPA&apos;s mold remediation guidelines) and CDC
-              mold information. Secondary sources — news articles, forums,
-              other blogs — are never treated as authorities. If a claim
+              mold information. Secondary sources (news articles, forums,
+              other blogs) are never treated as authorities. If a claim
               can&apos;t be traced to EPA, CDC, IICRC, or a comparable
               primary source, it doesn&apos;t ship.
             </p>
@@ -65,7 +65,7 @@ export default function CorrectionsPage() {
                   <strong>No corrections logged yet.</strong> When our
                   reviewers change a page for accuracy, it will appear here
                   with the date, what changed, and why. An empty log is the
-                  honest state of this page — we won&apos;t pad it with
+                  honest state of this page. We won&apos;t pad it with
                   cosmetic edits.
                 </p>
               </div>
@@ -73,7 +73,7 @@ export default function CorrectionsPage() {
               <ol>
                 {CORRECTIONS.map((c) => (
                   <li key={`${c.date}-${c.page}`}>
-                    <strong>{c.date}</strong> —{" "}
+                    <strong>{c.date}</strong>:{" "}
                     <a href={c.pageHref}>{c.page}</a>
                     <br />
                     What changed: {c.whatChanged}

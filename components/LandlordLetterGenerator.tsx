@@ -77,7 +77,7 @@ export function LandlordLetterGenerator() {
         Landlord Mold Complaint Letter Generator
       </h3>
       <p className="micro">
-        Fill in the details — get a formal demand letter citing Ohio law,
+        Fill in the details. Get a formal demand letter citing Ohio law,
         ready to print or copy.
       </p>
 
@@ -165,8 +165,8 @@ export function LandlordLetterGenerator() {
                 set("priorRequests", e.target.value as "yes" | "no")
               }
             >
-              <option value="no">No — first formal notice</option>
-              <option value="yes">Yes — reported before, not fixed</option>
+              <option value="no">No (first formal notice)</option>
+              <option value="yes">Yes (reported before, not fixed)</option>
             </select>
           </Field>
           <Field label="Your email (optional)">
@@ -186,7 +186,7 @@ export function LandlordLetterGenerator() {
               style={{ ...inputStyle, minHeight: 70, resize: "vertical" }}
               value={form.priorDetails}
               onChange={(e) => set("priorDetails", e.target.value)}
-              placeholder="e.g. Told the manager by phone on Sept 12 and texted photos on Sept 20 — no action taken."
+              placeholder="e.g. Told the manager by phone on Sept 12 and texted photos on Sept 20. No action taken."
             />
           </Field>
         )}
@@ -255,7 +255,7 @@ export function LandlordLetterGenerator() {
             )}
           </div>
           <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 10 }}>
-            Legal basis: Ohio Revised Code §5321.04(A)(1)–(2) —{" "}
+            Legal basis: Ohio Revised Code §5321.04(A)(1)–(2):
             <a
               href={STATUTE_URL}
               target="_blank"
@@ -271,7 +271,7 @@ export function LandlordLetterGenerator() {
 
       <p className="disclaimer">
         <strong>Not legal advice.</strong> This generator produces a formal
-        notice template citing Ohio law — it is not legal advice and creates
+        notice template citing Ohio law. It is not legal advice and creates
         no attorney–client relationship. For legal questions, consult an Ohio
         tenant-rights attorney. Keep a copy of every notice you send.
       </p>

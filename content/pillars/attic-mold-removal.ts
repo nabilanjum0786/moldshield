@@ -200,6 +200,11 @@ export const atticMoldRemoval: PillarContent = {
         "Not if the moisture source is fixed, which is why source repair is step five of our protocol, not an optional add-on. Mold is a moisture problem wearing a mold costume. Jobs that return are almost always jobs where someone treated the mold but left the roof leak, the misrouted bath vent, or the blocked soffits in place.",
     },
     {
+      question: "My bathroom fan vents into the attic. Is that why I have mold?",
+      answer:
+        "Very possibly. Every hot shower pumps warm, wet air straight onto cold roof decking when the fan exhausts into the attic instead of outside, and that is one of the most common causes of attic mold we find. It is also a code violation in most jurisdictions. The fix is to reroute the vent through the roof or a gable wall so moist air leaves the house entirely (typically $300 to $600 per vent). Remediation without rerouting the vent is a pause button: the mold will return with the next steamy shower. If you can hear your bathroom fan running but cannot see a vent cap on the roof or siding, that is a strong sign the fan is dumping into the attic.",
+    },
+    {
       question: "Does homeowners insurance cover attic mold removal?",
       answer:
         "Sometimes. It depends on the cause. Insurance typically covers mold resulting from a sudden, covered peril (like storm damage to the roof), but excludes mold from long-term neglect or maintenance issues (like a bath vent that was never routed outside). We document the cause thoroughly, which is exactly what adjusters need to see.",

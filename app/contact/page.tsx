@@ -26,7 +26,7 @@ export default function ContactPage() {
 
       <HubHero
         h1="Contact Us"
-        answer={`The fastest way to reach us is the phone — ${siteConfig.hours}. For non-urgent questions, send a message and we'll respond within one business day. Every inquiry starts with a conversation, never a sales pitch.`}
+        answer={`The fastest way to reach us is the phone: ${siteConfig.hours}. For non-urgent questions, send a message and we'll respond within one business day. Every inquiry starts with a conversation, never a sales pitch.`}
       />
 
       <section className="block" aria-label="Contact options">
@@ -69,13 +69,13 @@ export default function ContactPage() {
               </a>
               <p style={{ marginTop: 12, color: "var(--muted)" }}>
                 Emergency? Active leak, visible mold spreading, real-estate
-                deadline — call now, we prioritize same-day.
+                deadline, call now, we prioritize same-day.
               </p>
             </div>
             <div className="card reveal" data-delay="1">
               <h3>Book a Free Inspection</h3>
               <p>
-                Call the number and mention &ldquo;free inspection&rdquo; —
+                Call the number and mention &ldquo;free inspection&rdquo;,
                 we&apos;ll schedule a certified inspector to visit, map
                 moisture, and leave written findings with photos. No
                 obligation, no pressure.
@@ -96,7 +96,7 @@ export default function ContactPage() {
             <h3>Service Area</h3>
             <p>
               Currently serving Dayton, Ohio and surrounding Miami Valley
-              communities —{" "}
+              communities,{" "}
               <Link href="/ohio/dayton/">
                 see all 10 towns we cover <Icon name="arrow" />
               </Link>

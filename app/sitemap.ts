@@ -35,9 +35,48 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "mold-health",
     "selling-home",
     "property-managers",
+    "tenant-rights-mold",
+    "mold-removal-companies-compared",
   ]) {
     urls.push({
       url: `${base}/guides/${g}/`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    });
+  }
+
+  // Utility pages (checklist, risk score, methodology, alerts).
+  for (const u of ["checklist", "risk-score", "methodology", "alerts"]) {
+    urls.push({
+      url: `${base}/${u}/`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    });
+  }
+
+  // Tool pages — one per free tool (see app/tools/page.tsx TOOLS list).
+  urls.push({
+    url: `${base}/tools/`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.6,
+  });
+  for (const t of [
+    "moisture-detective",
+    "landlord-letter",
+    "insurance-checker",
+    "mold-identifier",
+    "flood-planner",
+    "interview-kit",
+    "quote-checker",
+    "humidity-log",
+    "dew-point",
+    "mold-cost-calculator",
+  ]) {
+    urls.push({
+      url: `${base}/tools/${t}/`,
       lastModified: now,
       changeFrequency: "monthly",
       priority: 0.6,

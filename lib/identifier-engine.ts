@@ -66,11 +66,11 @@ export const CANDIDATES: Record<CandidateId, Candidate> = {
     name: "Stachybotrys chartarum (black mold)",
     tagline: "The one behind the health scares",
     description:
-      "Greenish-black, slimy growth that needs constant moisture — typically on drywall, wood, or paper backing after sustained water exposure. It produces mycotoxins, and CDC guidance says health effects hit susceptible people hardest.",
+      "Greenish-black, slimy growth that needs constant moisture, typically on drywall, wood, or paper backing after sustained water exposure. It produces mycotoxins, and CDC guidance says health effects hit susceptible people hardest.",
     tellApart:
-      "Unlike mildew it is slimy rather than powdery, and unlike soot it wipes with a musty odor and sits on water-damaged material — not near vents or fireplaces.",
+      "Unlike mildew it is slimy rather than powdery, and unlike soot it wipes with a musty odor and sits on water-damaged material. Not near vents or fireplaces.",
     nextStep:
-      "Do not disturb a large patch. Get a professional inspection with containment — this is not a DIY scrub job.",
+      "Do not disturb a large patch. Get a professional inspection with containment. This is not a DIY scrub job.",
     isMold: true,
   },
   mildew: {
@@ -78,33 +78,33 @@ export const CANDIDATES: Record<CandidateId, Candidate> = {
     name: "Mildew",
     tagline: "Surface-level, common in bathrooms",
     description:
-      "White, gray, or light-colored powdery or flat growth on damp surfaces — shower grout, windowsills, fabrics. It stays on the surface and is the mildest of the common indoor growths.",
+      "White, gray, or light-colored powdery or flat growth on damp surfaces: shower grout, windowsills, fabrics. It stays on the surface and is the mildest of the common indoor growths.",
     tellApart:
       "Powdery and light-colored, unlike the slimy dark patches of Stachybotrys; unlike efflorescence it grows on grout and fabric, not bare concrete.",
     nextStep:
-      "Small areas can be cleaned with detergent and thorough drying — then fix the ventilation or the moisture keeps bringing it back.",
+      "Small areas can be cleaned with detergent and thorough drying, then fix the ventilation or the moisture keeps bringing it back.",
     isMold: true,
   },
   efflorescence: {
     id: "efflorescence",
     name: "Efflorescence",
-    tagline: "Not mold at all — mineral deposits",
+    tagline: "Not mold at all: mineral deposits",
     description:
-      "White, crusty, salty-looking deposits on concrete, brick, or stone. It's mineral salts left behind when water moves through masonry — a moisture signal, not a mold colony.",
+      "White, crusty, salty-looking deposits on concrete, brick, or stone. It's mineral salts left behind when water moves through masonry. A moisture signal, not a mold colony.",
     tellApart:
       "Crushes to powder between your fingers and has no musty smell. If it dissolves in water, it's efflorescence, not mold.",
     nextStep:
-      "No remediation needed — but the water getting through the masonry does need fixing, or real mold follows.",
+      "No remediation needed. But the water getting through the masonry does need fixing, or real mold follows.",
     isMold: false,
   },
   soot: {
     id: "soot",
     name: "Soot / ghosting",
-    tagline: "Not mold — combustion staining",
+    tagline: "Not mold: combustion staining",
     description:
-      "Flat black staining near HVAC vents, fireplaces, or candles. It's airborne soot particles sticking to walls, not a living colony — it won't be fuzzy or smell musty.",
+      "Flat black staining near HVAC vents, fireplaces, or candles. It's airborne soot particles sticking to walls, not a living colony. It won't be fuzzy or smell musty.",
     tellApart:
-      "Flat and dry with no texture and no musty odor, usually in streaks near air movement — vents, door frames, above candles.",
+      "Flat and dry with no texture and no musty odor, usually in streaks near air movement: vents, door frames, above candles.",
     nextStep:
       "Wipes off with a dry sponge; check HVAC filters and any combustion appliances for the source.",
     isMold: false,
@@ -114,9 +114,9 @@ export const CANDIDATES: Record<CandidateId, Candidate> = {
     name: "Wood-decay fungi (rot)",
     tagline: "Structural threat, not just surface",
     description:
-      "Brown, sometimes fuzzy growth on wood in damp crawl spaces and basements. Unlike surface mold, wood-decay fungi eat the wood itself — this is a structural problem, not a cosmetic one.",
+      "Brown, sometimes fuzzy growth on wood in damp crawl spaces and basements. Unlike surface mold, wood-decay fungi eat the wood itself. This is a structural problem, not a cosmetic one.",
     tellApart:
-      "The wood feels soft, spongy, or crumbly — surface mold leaves wood hard underneath. Probe gently with a screwdriver.",
+      "The wood feels soft, spongy, or crumbly. Surface mold leaves wood hard underneath. Probe gently with a screwdriver.",
     nextStep:
       "Get a professional assessment promptly: rotted framing or joists need repair, not just cleaning.",
     isMold: true,

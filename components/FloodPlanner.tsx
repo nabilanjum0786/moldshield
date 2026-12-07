@@ -35,7 +35,7 @@ export function FloodPlanner() {
         14-Day Flood Recovery Planner
       </h3>
       <p className="micro">
-        Pick the day the water event happened — get a day-by-day action plan
+        Pick the day the water event happened. Get a day-by-day action plan
         anchored on the EPA 24–48h rule.
       </p>
 
@@ -79,7 +79,7 @@ export function FloodPlanner() {
         </div>
         {!valid && (
           <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 8 }}>
-            Please pick a valid date — today or earlier.
+            Please pick a valid date: today or earlier.
           </p>
         )}
       </div>
@@ -180,7 +180,7 @@ export function FloodPlanner() {
       <p className="disclaimer">
         Timings follow EPA guidance (mold can begin within 24–48 hours of
         water exposure; keep indoor humidity below 60%, ideally 30–50%). Every
-        situation differs — when in doubt, get a professional assessment
+        situation differs. When in doubt, get a professional assessment
         rather than waiting out the plan.
       </p>
     </div>

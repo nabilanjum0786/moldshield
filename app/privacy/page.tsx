@@ -28,7 +28,7 @@ export default function PrivacyPage() {
               When you call us or request a free inspection, we collect the
               contact details you provide (name, phone number, address, and
               details about the mold issue). Our interactive tools (cost
-              estimator, risk quiz) run entirely in your browser — your
+              estimator, risk quiz) run entirely in your browser. Your
               answers never leave your device.
             </p>
             <h3>How we use it</h3>

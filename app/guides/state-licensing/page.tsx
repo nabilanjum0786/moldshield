@@ -10,7 +10,7 @@ import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: `Mold Remediation Licensing by State: Who Requires a License`,
   description:
-    "Which states require a mold remediation license — Texas, Florida, Louisiana, New York verified, plus Ohio and Maryland — and how to verify any contractor.",
+    "Which states require a mold remediation license (Texas, Florida, Louisiana, New York verified, plus Ohio and Maryland) and how to verify any contractor.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/state-licensing/` },
 };
 
@@ -18,37 +18,37 @@ const FAQS = [
   {
     question: "Is mold remediation licensed in my state?",
     answer:
-      "Only a few states license mold work specifically. Verified: Texas, Florida, Louisiana, and New York all require state licenses. Ohio and Maryland currently have no dedicated state mold license. If your state isn't on this page, we haven't verified it yet — we won't guess. Check your state labor or consumer-protection agency directly.",
+      "Only a few states license mold work specifically. Verified: Texas, Florida, Louisiana, and New York all require state licenses. Ohio and Maryland currently have no dedicated state mold license. If your state isn't on this page, we haven't verified it yet. We won't guess. Check your state labor or consumer-protection agency directly.",
   },
   {
     question: "What's the difference between a mold license and a certification?",
     answer:
-      "A license is issued by a state government and is legally required to do the work in that state. A certification (like IICRC mold remediation certification) is issued by an industry body and proves training — valuable everywhere, but not a legal requirement. In states with no license, certifications and insurance are your main quality signals.",
+      "A license is issued by a state government and is legally required to do the work in that state. A certification (like IICRC mold remediation certification) is issued by an industry body and proves training, valuable everywhere, but not a legal requirement. In states with no license, certifications and insurance are your main quality signals.",
   },
   {
     question: "Can the same company inspect and remediate my mold?",
     answer:
-      "In Texas and New York, no — the law requires the assessor and the remediator to be separate, so the party diagnosing the problem isn't the one profiting from fixing it. Everywhere else it's legal, but it's still a conflict of interest. For real-estate transactions, use an independent assessor regardless of state.",
+      "In Texas and New York, no, the law requires the assessor and the remediator to be separate, so the party diagnosing the problem isn't the one profiting from fixing it. Everywhere else it's legal, but it's still a conflict of interest. For real-estate transactions, use an independent assessor regardless of state.",
   },
   {
     question: "How do I check a mold contractor's license?",
     answer:
-      "Use your state's official license lookup portal — never the contractor's own website. Texas: TDLR License Search. Florida: DBPR license lookup. New York: NYSDOL licensed mold contractor search. Louisiana: LSLBC license verification. Confirm the license is active, matches the company name on your contract, and covers the work you're hiring for.",
+      "Use your state's official license lookup portal. Never the contractor's own website. Texas: TDLR License Search. Florida: DBPR license lookup. New York: NYSDOL licensed mold contractor search. Louisiana: LSLBC license verification. Confirm the license is active, matches the company name on your contract, and covers the work you're hiring for.",
   },
   {
     question: "If my state has no mold license, how do I know a contractor is qualified?",
     answer:
-      "In states with no dedicated mold license — Ohio is one — certifications, insurance, and a written scope are your quality signals. Look for industry certification such as IICRC mold remediation certification, general liability insurance, a written scope of work with a fixed price, and post-remediation clearance testing by an independent party. A contractor who hands you all four without being asked is showing you how they operate.",
+      "In states with no dedicated mold license (Ohio is one), certifications, insurance, and a written scope are your quality signals. Look for industry certification such as IICRC mold remediation certification, general liability insurance, a written scope of work with a fixed price, and post-remediation clearance testing by an independent party. A contractor who hands you all four without being asked is showing you how they operate.",
   },
   {
     question: "Does a mold license in one state work in another?",
     answer:
-      "No — a license is issued by one state and applies to work in that state. If the job is in Texas, the contractor needs the Texas license; a Florida license does not cover it. Before hiring, confirm the contractor is licensed (or, where no license exists, properly certified and insured) in the state where the work will actually happen, and verify it on that state's official lookup portal.",
+      "No, a license is issued by one state and applies to work in that state. If the job is in Texas, the contractor needs the Texas license; a Florida license does not cover it. Before hiring, confirm the contractor is licensed (or, where no license exists, properly certified and insured) in the state where the work will actually happen, and verify it on that state's official lookup portal.",
   },
   {
     question: "What should I do if a contractor can't show a license or insurance?",
     answer:
-      "Do not hire them. In a licensed state, working without the required license is illegal — and in any state, a contractor who cannot produce a certificate of insurance is asking you to carry their risk. Ask for the license number and the insurance certificate, verify the license on the state regulator's own lookup, and move on to a contractor who hands both over without a fuss.",
+      "Do not hire them. In a licensed state, working without the required license is illegal, and in any state, a contractor who cannot produce a certificate of insurance is asking you to carry their risk. Ask for the license number and the insurance certificate, verify the license on the state regulator's own lookup, and move on to a contractor who hands both over without a fuss.",
   },
 ];
 
@@ -71,7 +71,7 @@ export default function StateLicensingPage() {
       />
       <HubHero
         h1="Mold Licensing, State by State"
-        answer="Only a handful of states license mold work specifically — and in most states, anyone with a van can call themselves a mold remediator. Every row below is verified against a source. States we haven't verified stay off this page rather than risk a wrong claim."
+        answer="Only a handful of states license mold work specifically. And in most states, anyone with a van can call themselves a mold remediator. Every row below is verified against a source. States we haven't verified stay off this page rather than risk a wrong claim."
       />
 
       <section className="block" aria-labelledby="table">
@@ -83,7 +83,7 @@ export default function StateLicensingPage() {
           <div className="richtext">
             <figure>
               <figcaption>
-                Verified as of October 2026. Laws change — confirm with the
+                Verified as of October 2026. Laws change. Confirm with the
                 regulator before hiring.
               </figcaption>
               <table>
@@ -102,7 +102,7 @@ export default function StateLicensingPage() {
                     </td>
                     <td>Yes</td>
                     <td>
-                      Texas Dept. of Licensing and Regulation (TDLR) — Texas
+                      Texas Dept. of Licensing and Regulation (TDLR): Texas
                       Mold Assessment and Remediation Rules (TMARR)
                     </td>
                     <td>
@@ -132,8 +132,7 @@ export default function StateLicensingPage() {
                     </td>
                     <td>Yes</td>
                     <td>
-                      Dept. of Business and Professional Regulation (DBPR) —
-                      Florida Statutes Ch. 468, Part XVI
+                      Dept. of Business and Professional Regulation (DBPR): Florida Statutes Ch. 468, Part XVI
                     </td>
                     <td>
                       Separate Mold Assessor and Mold Remediator licenses;
@@ -182,7 +181,7 @@ export default function StateLicensingPage() {
                     </td>
                     <td>Yes</td>
                     <td>
-                      NY Dept. of Labor (NYSDOL) — Article 32 of the Labor Law
+                      NY Dept. of Labor (NYSDOL): Article 32 of the Labor Law
                     </td>
                     <td>
                       Mold Assessor, Mold Remediation Contractor, and Mold
@@ -203,15 +202,15 @@ export default function StateLicensingPage() {
                       <strong>Maryland</strong>
                     </td>
                     <td>
-                      No — not currently
+                      No, not currently
                     </td>
                     <td>
-                      Maryland Home Improvement Commission (MHIC) — general
+                      Maryland Home Improvement Commission (MHIC): general
                       home-improvement licensing
                     </td>
                     <td>
                       Maryland passed a Mold Remediation Services Act in 2008,
-                      but that subtitle was terminated on July 1, 2019 — no
+                      but that subtitle was terminated on July 1, 2019, no
                       additional mold license is required beyond MHIC
                       licensing, per the Commission's own FAQ. (
                       <a
@@ -228,7 +227,7 @@ export default function StateLicensingPage() {
                       <strong>Ohio</strong> (our launch state)
                     </td>
                     <td>No dedicated state mold license</td>
-                    <td>—</td>
+                    <td>None</td>
                     <td>
                       Ohio has no dedicated state mold remediation license;
                       remediation and containment work alone is not state-licensed
@@ -250,7 +249,7 @@ export default function StateLicensingPage() {
             <p>
               <strong>Not listed?</strong> We have not verified your state yet,
               and we refuse to guess. The row above is the full verified list as
-              of October 2026 — more states will be added only after
+              of October 2026. More states will be added only after
               verification against an official source.
             </p>
           </div>
@@ -292,7 +291,7 @@ export default function StateLicensingPage() {
                   <p style={{ margin: "4px 0 0" }}>
                     General liability at minimum; in Florida, assessors must
                     also carry errors-and-omissions coverage. Ask for the
-                    certificate — real companies hand it over.
+                    certificate: real companies hand it over.
                   </p>
                 </div>
               </li>
@@ -305,7 +304,7 @@ export default function StateLicensingPage() {
                   <p style={{ margin: "4px 0 0" }}>
                     Required by law in Texas and New York; wise everywhere
                     else. A company that diagnoses the problem shouldn't be the
-                    only voice deciding how much repair you need — especially
+                    only voice deciding how much repair you need, especially
                     for real-estate transactions, use an independent assessor.
                   </p>
                 </div>
@@ -321,8 +320,7 @@ export default function StateLicensingPage() {
                     method per area, timeline, price. Hold them to our{" "}
                     <Link href="/guides/proper-scope/">
                       proper scope-of-work template
-                    </Link>{" "}
-                    — anyone who won't put it in writing is telling you
+                    </Link>{" "}: anyone who won't put it in writing is telling you
                     something.
                   </p>
                 </div>
@@ -349,7 +347,7 @@ export default function StateLicensingPage() {
                   <p style={{ margin: "4px 0 0" }}>
                     "Free inspection" that ends in a same-day remediation quote
                     (illegal in Texas), quotes with no written scope, pressure
-                    to sign today, and prices far below everyone else's — Home
+                    to sign today, and prices far below everyone else's. Home
                     Advisor's 2026 data puts typical remediation at{" "}
                     <a
                       href="https://www.homeadvisor.com/cost/environmental-safety/remove-mold-and-toxic-materials/"
@@ -383,7 +381,7 @@ export default function StateLicensingPage() {
               <li>
                 <strong>A license is issued by a state government</strong>{" "}
                 and is legally required to do the work in that state. Texas,
-                Florida, Louisiana, and New York license mold work — in
+                Florida, Louisiana, and New York license mold work, in
                 those states, doing the work without the license is not a
                 paperwork gap, it is unlicensed practice. A license can be
                 checked on the regulator's own lookup portal, and it can be
@@ -393,7 +391,7 @@ export default function StateLicensingPage() {
                 <strong>A certification is issued by an industry body</strong>{" "}
                 and proves training. IICRC mold remediation certification is
                 the one you will see most often. It is valuable everywhere,
-                but it is not a legal requirement — a certified contractor in
+                but it is not a legal requirement. A certified contractor in
                 a licensed state still needs the state license, and an
                 uncertified contractor in an unlicensed state is still
                 legally allowed to work. Certification answers "were they
@@ -403,7 +401,7 @@ export default function StateLicensingPage() {
                 <strong>A registration or business license is not a mold
                 credential at all.</strong> In Ohio, for example, structural
                 or contracting work may need a contractor license, and any
-                business needs its ordinary business registrations — but
+                business needs its ordinary business registrations, but
                 remediation and containment work alone is not state-licensed.
                 A contractor who shows you a business license and calls it a
                 mold license is either confused or hoping you are.
@@ -430,13 +428,13 @@ export default function StateLicensingPage() {
             <p>
               Texas, Florida, Louisiana, and New York arrived at licensing
               from different directions, but their rules share the same
-              three ideas — and those ideas are worth borrowing even if your
+              three ideas, and those ideas are worth borrowing even if your
               state has no license at all.
             </p>
             <h3>Separation of diagnosis and repair</h3>
             <p>
               Texas and New York both require the assessor and the remediator
-              to be separate — the party diagnosing the problem may not be
+              to be separate, the party diagnosing the problem may not be
               the one profiting from fixing it. Florida issues separate Mold
               Assessor and Mold Remediator licenses for the same reason. The
               principle is simple: whoever finds the mold should not be the
@@ -449,7 +447,7 @@ export default function StateLicensingPage() {
               Licensing generally applies at 25+ contiguous square feet in
               Texas, and to work over 10 square feet in Florida and New York.
               Below those thresholds, the law treats the job as small enough
-              for a homeowner to handle — which lines up with the widely
+              for a homeowner to handle, which lines up with the widely
               cited EPA guideline that draws the homeowner-versus-professional
               line around 10 square feet. Size is the trigger in every system.
             </p>
@@ -481,7 +479,7 @@ export default function StateLicensingPage() {
             <p>
               "No dedicated state mold license" does not mean "no rules." It
               means the state has chosen not to license mold work
-              specifically — and the responsibility for vetting the
+              specifically, and the responsibility for vetting the
               contractor shifts entirely onto you.
             </p>
             <p>
@@ -501,7 +499,7 @@ export default function StateLicensingPage() {
             <p>
               Maryland is the cautionary tale in the other direction. The
               state passed a Mold Remediation Services Act in 2008, but that
-              subtitle was terminated on July 1, 2019 — so no additional mold
+              subtitle was terminated on July 1, 2019, so no additional mold
               license is required beyond Maryland Home Improvement Commission
               (MHIC) licensing, per the Commission's own FAQ. A Maryland
               contractor who claims a state mold license is describing a law
@@ -541,7 +539,7 @@ export default function StateLicensingPage() {
               </li>
               <li>
                 <strong>Name match.</strong> The license must match the
-                company name on your contract — not a similarly named
+                company name on your contract, not a similarly named
                 company, not the owner's personal name when the contract is
                 with a company, and not a license borrowed from a different
                 business.
@@ -563,10 +561,9 @@ export default function StateLicensingPage() {
               </li>
             </ul>
             <p>
-              Always use the regulator's own portal — Texas TDLR License
+              Always use the regulator's own portal: Texas TDLR License
               Search, Florida DBPR license lookup, New York NYSDOL licensed
-              mold contractor search, Louisiana LSLBC license verification —
-              never the contractor's own website. A screenshot on a sales
+              mold contractor search, Louisiana LSLBC license verification. Never the contractor's own website. A screenshot on a sales
               page proves nothing; a live result on the regulator's site
               proves everything.
             </p>
@@ -590,7 +587,7 @@ export default function StateLicensingPage() {
             <ul>
               <li>
                 <strong>General liability, at minimum.</strong> This covers
-                damage to your property during the job — a containment
+                damage to your property during the job: a containment
                 failure, a damaged floor, a leak made worse. Ask for the
                 certificate and check that the policy is current and in the
                 company name on your contract.
@@ -613,7 +610,7 @@ export default function StateLicensingPage() {
               Real companies hand over certificates without a fuss. A
               contractor who stalls, shows you an expired certificate, or
               tells you insurance is unnecessary is giving you the most
-              useful information of the whole hiring process — before you have
+              useful information of the whole hiring process, before you have
               spent anything.
             </p>
           </div>
@@ -639,7 +636,7 @@ export default function StateLicensingPage() {
             <p>
               Before hiring for work in a licensed state, confirm the
               contractor is licensed in the state where the work will
-              actually happen — on that state's official lookup portal, not
+              actually happen, on that state's official lookup portal, not
               on the contractor's website. And remember that the separation
               rule travels with the job: in Texas and New York, the assessor
               and the remediator must be separate companies on the same
@@ -648,8 +645,7 @@ export default function StateLicensingPage() {
             <p>
               <strong>Not listed?</strong> We have not verified your state
               yet, and we refuse to guess. The table at the top of this page
-              is the full verified list as of October 2026 — more states
-              will be added only after verification against an official
+              is the full verified list as of October 2026. More states will be added only after verification against an official
               source. Until your state is verified here, check your state
               labor or consumer-protection agency directly.
             </p>
@@ -660,7 +656,7 @@ export default function StateLicensingPage() {
       <Faq items={FAQS} heading="Licensing: Quick Answers" />
 
       <CtaBand
-        title="Licensed, insured, and documented — or it doesn't happen"
+        title="Licensed, insured, and documented, or it doesn't happen"
         sub="That's how we operate in every state we serve. Free inspection, written scope, independent clearance. Check our work against this page."
       />
     </>

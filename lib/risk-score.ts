@@ -217,7 +217,7 @@ export function computeRiskScore(inputs: RiskInputs): RiskScoreResult {
       name: "Flood risk",
       source: "FEMA National Risk Index",
       pendingNote:
-        "Flood data is not yet integrated — the FEMA endpoint was unreachable from our environment when checked (2026-10-06).",
+        "Flood data is not yet integrated: the FEMA endpoint was unreachable from our environment when checked (2026-10-06).",
       value:
         inputs.floodRiskPercentile == null
           ? "Not yet available"

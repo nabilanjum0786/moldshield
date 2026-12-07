@@ -37,8 +37,7 @@ export function BeforeAfter() {
         </h2>
         <p className="lede reveal">
           Illustrative examples of professional mold remediation. These photos
-          show work done by others and are <strong>not our jobs</strong> —
-          they&apos;re here so you know what proper remediation looks like.
+          show work done by others and are <strong>not our jobs</strong>. They&apos;re here so you know what proper remediation looks like.
         </p>
         <Carousel label="Before and after gallery" className="ba-slider">
           {SLOTS.map((s) => (
@@ -56,7 +55,7 @@ export function BeforeAfter() {
               </div>
               <figcaption className="ba-cap">
                 <strong>
-                  Example of professional mold remediation — illustrative
+                  Example of professional mold remediation: illustrative
                   image, not our work.
                 </strong>
                 <br />

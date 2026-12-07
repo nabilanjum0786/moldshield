@@ -18,10 +18,10 @@ const BAND_COLORS: Record<string, { bg: string; fg: string; ring: string }> = {
 };
 
 const RISK_COPY: Record<string, string> = {
-  low: "Cool surfaces can still sweat — single-pane glass is the usual suspect — but your humidity is low enough that it's rarely an issue.",
+  low: "Cool surfaces can still sweat. Single-pane glass is the usual suspect, but your humidity is low enough that it's rarely an issue.",
   moderate:
     "Surfaces just a few degrees cooler than the room can start sweating. First place to look: windows and uninsulated exterior walls on cold mornings.",
-  high: "The dew point is close to room temperature, so even mildly cool surfaces will sweat. Windows, pipes, and bare basement concrete are all at risk — and sustained damp is exactly how mold starts.",
+  high: "The dew point is close to room temperature, so even mildly cool surfaces will sweat. Windows, pipes, and bare basement concrete are all at risk, and sustained damp is exactly how mold starts.",
 };
 
 type Unit = "F" | "C";
@@ -42,7 +42,7 @@ export function DewPointInterpreter() {
   const surfaces = TYPICAL_COLD_SURFACES;
   const sentence = `At ${Math.round(temp)}${tempLabel} and ${Math.round(
     rh
-  )}% RH, any surface colder than about ${Math.round(dpPrimary)}${tempLabel} will sweat — think ${surfaces[0]} in winter, ${surfaces[1]}, or ${surfaces[2]}.`;
+  )}% RH, any surface colder than about ${Math.round(dpPrimary)}${tempLabel} will sweat: think ${surfaces[0]} in winter, ${surfaces[1]}, or ${surfaces[2]}.`;
 
   function setUnitKeepingTemp(u: Unit) {
     if (u === unit) return;
@@ -59,8 +59,7 @@ export function DewPointInterpreter() {
         Dew-Point Interpreter
       </h3>
       <p className="micro">
-        Enter a temperature and a humidity reading — from your hygrometer or
-        your thermostat — and see exactly where condensation will start.
+        Enter a temperature and a humidity reading (from your hygrometer or your thermostat) and see exactly where condensation will start.
       </p>
 
       {/* Inputs */}
@@ -318,10 +317,9 @@ export function DewPointInterpreter() {
       </div>
 
       <p className="disclaimer">
-        Dew point computed with the Magnus formula (a=17.27, b=237.7°C) —
-        verified against published psychrometric tables within 0.5°F.
+        Dew point computed with the Magnus formula (a=17.27, b=237.7°C), verified against published psychrometric tables within 0.5°F.
         Humidity bands follow EPA guidance (keep indoor RH below 60%,
-        ideally 30–50%). This tool can&apos;t diagnose mold — it shows you
+        ideally 30–50%). This tool can&apos;t diagnose mold. It shows you
         where condensation and mold risk start.
       </p>
     </div>

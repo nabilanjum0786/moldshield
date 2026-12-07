@@ -44,7 +44,7 @@ const SEVERITIES: Severity[] = [
     letter: "A",
     name: "Act now",
     verdict: "triage RED",
-    desc: "Sewage water, HVAC contamination, more than ~10 sq ft, or spreading fast — the engine's RED verdict. Don't touch it, don't wait.",
+    desc: "Sewage water, HVAC contamination, more than ~10 sq ft, or spreading fast: the engine's RED verdict. Don't touch it, don't wait.",
     chip: { bg: "#4A0E0E", fg: "#FF8A8A", ring: "rgba(255,138,138,.35)" },
     icon: "shield",
   },
@@ -52,7 +52,7 @@ const SEVERITIES: Severity[] = [
     letter: "B",
     name: "Act this week",
     verdict: "triage YELLOW",
-    desc: "Visible growth or a worsening musty smell — beyond DIY but not an emergency. The engine's YELLOW verdict: a pro should see it within 48 hours.",
+    desc: "Visible growth or a worsening musty smell, beyond DIY but not an emergency. The engine's YELLOW verdict: a pro should see it within 48 hours.",
     chip: { bg: "#4A2E00", fg: "#F5B301", ring: "rgba(245,179,1,.35)" },
     icon: "clock",
   },
@@ -60,7 +60,7 @@ const SEVERITIES: Severity[] = [
     letter: "C",
     name: "Inspect and plan",
     verdict: "triage GREEN",
-    desc: "A small, isolated spot with no spread, no smell, no symptoms — the engine's GREEN verdict. Inspect it, gear up, and plan the fix.",
+    desc: "A small, isolated spot with no spread, no smell, no symptoms: the engine's GREEN verdict. Inspect it, gear up, and plan the fix.",
     chip: { bg: "#0B3D2E", fg: "#7CF5C8", ring: "rgba(124,245,200,.35)" },
     icon: "check",
   },
@@ -73,31 +73,31 @@ const TOOL_CARDS: Record<string, ToolCard> = {
     name: "Mold Emergency Triage",
     href: "/tools/",
     blurb:
-      "Answer 8 questions — get a RED, YELLOW, or GREEN verdict and exactly what to do next.",
+      "Answer 8 questions: get a RED, YELLOW, or GREEN verdict and exactly what to do next.",
   },
   "moisture-detective": {
     name: "Moisture Detective",
     href: "/tools/moisture-detective/",
     blurb:
-      "Tap the problem room, answer a few questions — get the likely moisture sources to investigate, in the order worth checking.",
+      "Tap the problem room, answer a few questions: get the likely moisture sources to investigate, in the order worth checking.",
   },
   "quote-checker": {
     name: "Remediation Quote Checker",
     href: "/tools/quote-checker/",
     blurb:
-      "Paste a remediation quote — get plain-English flags for missing containment, no clearance testing, flat pricing, and pressure tactics.",
+      "Paste a remediation quote: get plain-English flags for missing containment, no clearance testing, flat pricing, and pressure tactics.",
   },
   "interview-kit": {
     name: "Pro Interview Kit",
     href: "/tools/interview-kit/",
     blurb:
-      "The 10 questions to ask before hiring any mold remediator — printable, so no smooth talker slips past.",
+      "The 10 questions to ask before hiring any mold remediator, printable, so no smooth talker slips past.",
   },
   "cost-estimator": {
     name: "Cost Estimator",
     href: "/#tools-h",
     blurb:
-      "A 30-second ballpark from 2026 HomeAdvisor national ranges — your free inspection gives the exact written quote.",
+      "A 30-second ballpark from 2026 HomeAdvisor national ranges, your free inspection gives the exact written quote.",
   },
   "flood-planner": {
     name: "14-Day Flood Recovery Planner",
@@ -109,19 +109,19 @@ const TOOL_CARDS: Record<string, ToolCard> = {
     name: "Dew-Point Interpreter",
     href: "/tools/dew-point/",
     blurb:
-      "Enter a temperature and humidity reading — see exactly which surfaces will sweat, and your EPA humidity band.",
+      "Enter a temperature and humidity reading: see exactly which surfaces will sweat, and your EPA humidity band.",
   },
   "mold-identifier": {
     name: "Visual Mold Identifier",
     href: "/tools/mold-identifier/",
     blurb:
-      "Describe what you're seeing — we'll tell you what it's most consistent with, and what to do next.",
+      "Describe what you're seeing: we'll tell you what it's most consistent with, and what to do next.",
   },
   "mold-myths": {
     name: "Mold Myths, Debunked",
     href: "/guides/mold-myths/",
     blurb:
-      "Black mold, bleach, ozone machines — what the EPA and CDC actually say about common mold myths.",
+      "Black mold, bleach, ozone machines: what the EPA and CDC actually say about common mold myths.",
   },
   checklist: {
     name: "Homeowner's Mold Inspection Checklist",
@@ -133,7 +133,7 @@ const TOOL_CARDS: Record<string, ToolCard> = {
     name: "7-Day Humidity Log",
     href: "/tools/humidity-log/",
     blurb:
-      "Track your home's humidity for a week with a $15 meter — the cheapest early-warning system there is.",
+      "Track your home's humidity for a week with a $15 meter: the cheapest early-warning system there is.",
   },
 };
 
@@ -260,7 +260,7 @@ export default async function ServicePillarPage({
                 <span className="ba-tag after">AFTER</span>
               </div>
               <p className="src-note" style={{ marginTop: 10 }}>
-                AI-generated illustration of {pillar.name.toLowerCase()} —
+                AI-generated illustration of {pillar.name.toLowerCase()}:
                 before and after. Illustrative image, not a photo of a real
                 job.
               </p>
@@ -277,7 +277,7 @@ export default async function ServicePillarPage({
             How Urgent Is Your Situation?
           </h2>
           <p className="lede reveal">
-            Mold jobs fall into three urgency tiers — the same tiers our
+            Mold jobs fall into three urgency tiers: the same tiers our
             triage tool uses to decide what you should do next.
           </p>
           <div className="grid cols-3" style={{ marginTop: 24 }}>
@@ -305,7 +305,7 @@ export default async function ServicePillarPage({
                 >
                   <Icon name={sev.icon} />
                   <span>
-                    {sev.letter} — {sev.name}
+                    {sev.letter}: {sev.name}
                   </span>
                 </div>
                 <p>{sev.desc}</p>
@@ -336,7 +336,7 @@ export default async function ServicePillarPage({
             Tools for This Job
           </h2>
           <p className="lede reveal">
-            Free, no-signup tools that go with {pillar.name.toLowerCase()} —
+            Free, no-signup tools that go with {pillar.name.toLowerCase()},
             built from EPA guidance.
           </p>
           <div className="grid cols-2" style={{ marginTop: 24 }}>
@@ -410,7 +410,7 @@ export default async function ServicePillarPage({
 
       <CtaBand
         title={`Get Your Free ${pillar.name} Inspection`}
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
       {/* Disclosure — end of page, above the footer (trust first, disclosure last) */}
       <div className="wrap" style={{ marginTop: 24, marginBottom: 24 }}>

@@ -4,7 +4,7 @@ import { siteConfig } from "@/lib/site-config";
 import { Header } from "@/components/Header";
 import { Footer, MobileCallBar } from "@/components/Footer";
 import { ScrollEffects } from "@/components/ScrollEffects";
-import { JsonLd, organizationSchema } from "@/lib/schema";
+import { JsonLd, organizationSchema, localBusinessSchema } from "@/lib/schema";
 import "./globals.css";
 
 const jakarta = Plus_Jakarta_Sans({
@@ -34,6 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to main content
         </a>
         <JsonLd data={organizationSchema()} />
+        <JsonLd data={localBusinessSchema()} />
         <Header />
         <main id="main">{children}</main>
         <Footer />

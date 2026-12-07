@@ -5,7 +5,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { PrintButton } from "@/components/PrintButton";
 
 export const metadata: Metadata = {
-  title: `7-Day Humidity Log — Free Printable Tracker`,
+  title: `7-Day Humidity Log: Free Printable Tracker`,
   description:
     "Free printable 7-day humidity log: track morning and evening readings in 3 rooms with a $10 hygrometer (EPA: below 60%, ideally 30–50%).",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/humidity-log/` },
@@ -66,7 +66,7 @@ export default function HumidityLogPage() {
             7-Day Humidity Log
           </h1>
           <p className="lede">
-            Mold needs moisture — and your home&apos;s humidity tells you
+            Mold needs moisture. And your home&apos;s humidity tells you
             where it&apos;s hiding before you can see it. The EPA says keep
             indoor relative humidity <strong>below 60%, ideally 30–50%</strong>.
             This log turns a $10 gadget into an early-warning system.
@@ -88,7 +88,7 @@ export default function HumidityLogPage() {
             <h2 style={{ fontSize: 22 }}>How to use this log</h2>
             <ol style={{ margin: "10px 0 0", paddingLeft: 22 }}>
               <li>
-                Buy an inexpensive digital hygrometer — about $10 at any
+                Buy an inexpensive digital hygrometer, about $10 at any
                 hardware store. No app or batteries beyond AAAs needed.
               </li>
               <li>
@@ -97,7 +97,7 @@ export default function HumidityLogPage() {
               </li>
               <li>
                 Log readings <strong>morning and evening</strong> for 7 days
-                in the 3 rooms you worry about most — bedroom, bathroom, and
+                in the 3 rooms you worry about most: bedroom, bathroom, and
                 basement or crawl space are the usual suspects.
               </li>
             </ol>
@@ -242,7 +242,7 @@ export default function HumidityLogPage() {
                 }}
               >
                 Example row shows a realistic pattern: bedroom fine, bathroom
-                and basement running above 60% — that&apos;s your signal to act
+                and basement running above 60%. That&apos;s your signal to act
                 (see below). Write your own readings in % RH.
               </p>
             </section>
@@ -263,7 +263,7 @@ export default function HumidityLogPage() {
                     background: "#eef7f4",
                   }}
                 >
-                  <strong>30–50% — the safe zone.</strong> This is where the
+                  <strong>30–50%: the safe zone.</strong> This is where the
                   EPA wants your home. Mold struggles to grow here.
                 </p>
                 <p
@@ -276,8 +276,8 @@ export default function HumidityLogPage() {
                     background: "#fffbe9",
                   }}
                 >
-                  <strong>50–60% — the watch zone.</strong> Not dangerous yet,
-                  but trending wrong. Ventilate more — run bathroom and kitchen
+                  <strong>50–60%: the watch zone.</strong> Not dangerous yet,
+                  but trending wrong. Ventilate more: run bathroom and kitchen
                   exhaust fans every time you cook or shower.
                 </p>
                 <p
@@ -290,7 +290,7 @@ export default function HumidityLogPage() {
                     background: "#fdf2f2",
                   }}
                 >
-                  <strong>Above 60% — the mold-risk zone.</strong> Sustained
+                  <strong>Above 60%: the mold-risk zone.</strong> Sustained
                   readings here mean mold can germinate. Run a dehumidifier,
                   check for leaks, and dry any wet materials within 24–48
                   hours (EPA).
@@ -304,8 +304,8 @@ export default function HumidityLogPage() {
                     background: "var(--white)",
                   }}
                 >
-                  <strong>Below 30% — too dry.</strong> Uncomfortable and hard
-                  on woodwork and sinuses. A small humidifier fixes it — but
+                  <strong>Below 30%: too dry.</strong> Uncomfortable and hard
+                  on woodwork and sinuses. A small humidifier fixes it, but
                   don&apos;t overshoot into the watch zone.
                 </p>
               </div>
@@ -321,7 +321,7 @@ export default function HumidityLogPage() {
               <ol style={{ margin: "10px 0 0", paddingLeft: 22 }}>
                 <li>
                   <strong>Ventilate:</strong> run exhaust fans in bathrooms
-                  and kitchen — the cheapest dehumidifier you own.
+                  and kitchen, the cheapest dehumidifier you own.
                 </li>
                 <li>
                   <strong>Dehumidify:</strong> a portable dehumidifier in the
@@ -334,7 +334,7 @@ export default function HumidityLogPage() {
                 </li>
                 <li>
                   <strong>Trust your nose:</strong> if you can smell mustiness
-                  but can&apos;t see mold, it&apos;s behind something — that
+                  but can&apos;t see mold, it&apos;s behind something, that
                   warrants a professional inspection, not guesswork.
                 </li>
               </ol>
@@ -345,7 +345,7 @@ export default function HumidityLogPage() {
                   marginTop: 12,
                 }}
               >
-                Humidity guidance: U.S. EPA — keep indoor relative humidity
+                Humidity guidance: U.S. EPA: keep indoor relative humidity
                 below 60%, ideally 30–50%; dry wet materials within 24–48
                 hours. Health effects of mold vary by person (CDC, 2006).
               </p>
@@ -357,7 +357,7 @@ export default function HumidityLogPage() {
       <div className="no-print">
         <CtaBand
           title="Numbers telling a story you don't like?"
-          sub="A free inspection maps exactly where the moisture is coming from — and what it will take to fix it for good."
+          sub="A free inspection maps exactly where the moisture is coming from, and what it will take to fix it for good."
         />
       </div>
     </>

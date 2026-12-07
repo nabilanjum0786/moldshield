@@ -7,7 +7,7 @@ import { VisualIdentifier } from "@/components/VisualIdentifier";
 export const metadata: Metadata = {
   title: `What Does Black Mold Look Like? Free Visual Identifier`,
   description:
-    "Free guided tool: describe what you're seeing and find out what it's most consistent with — black mold, mildew, efflorescence, soot, or wood rot.",
+    "Free guided tool: describe what you're seeing and find out what it's most consistent with: black mold, mildew, efflorescence, soot, or wood rot.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/mold-identifier/` },
 };
 
@@ -31,7 +31,7 @@ export default function MoldIdentifierPage() {
             className="speakable"
             style={{ maxWidth: 660, color: "var(--muted)", fontSize: 17 }}
           >
-            Not everything dark and fuzzy is black mold — it could be mildew,
+            Not everything dark and fuzzy is black mold, it could be mildew,
             mineral deposits, or soot. Answer five questions and we&apos;ll
             narrow it down honestly.
           </p>
@@ -42,7 +42,7 @@ export default function MoldIdentifierPage() {
       </section>
       <CtaBand
         title="Still not sure? That's what inspections are for."
-        sub="Certified testing is the only way to confirm mold type — and the inspection is free."
+        sub="Certified testing is the only way to confirm mold type, and the inspection is free."
       />
     </>
   );

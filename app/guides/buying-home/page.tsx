@@ -18,37 +18,37 @@ const FAQS = [
   {
     question: "Do sellers have to disclose mold when selling a house?",
     answer:
-      "In Ohio, yes — the Residential Property Disclosure Form specifically asks whether the property has ever been inspected for mold by a qualified inspector, and requires details of any inspection report and remediation. Sellers must disclose known defects in writing. In other states, rules vary: some forms ask about mold directly, others rely on general defect disclosure. Check your state's disclosure form — never assume.",
+      "In Ohio, yes: the Residential Property Disclosure Form specifically asks whether the property has ever been inspected for mold by a qualified inspector, and requires details of any inspection report and remediation. Sellers must disclose known defects in writing. In other states, rules vary: some forms ask about mold directly, others rely on general defect disclosure. Check your state's disclosure form. Never assume.",
   },
   {
     question: "Should I buy a house with mold?",
     answer:
-      "Mold itself is fixable — buyers walk from mold they find, not mold that's handled properly. What matters is: the moisture source is identified, the remediation scope is written and priced by a qualified professional, and post-remediation clearance testing confirms it's resolved. Walk away if the seller won't document any of that.",
+      "Mold itself is fixable. Buyers walk from mold they find, not mold that's handled properly. What matters is: the moisture source is identified, the remediation scope is written and priced by a qualified professional, and post-remediation clearance testing confirms it's resolved. Walk away if the seller won't document any of that.",
   },
   {
     question: "Who pays for mold remediation when buying a home?",
     answer:
-      "It's negotiable. Common outcomes: the seller completes remediation before closing (with documentation and clearance testing), the seller credits you at closing to handle it yourself, or the price is reduced to reflect the cost. Get a written scope and fixed quote first — negotiating without a real number is guessing.",
+      "It's negotiable. Common outcomes: the seller completes remediation before closing (with documentation and clearance testing), the seller credits you at closing to handle it yourself, or the price is reduced to reflect the cost. Get a written scope and fixed quote first. Negotiating without a real number is guessing.",
   },
   {
     question: "What is post-remediation clearance testing?",
     answer:
-      "After remediation, an independent party verifies the work: visual inspection, moisture readings back in normal range, and air or surface samples comparing indoor spore counts to an outdoor baseline. For a real-estate transaction, the clearance report is the document that proves the job was done — lenders and insurers may ask for it.",
+      "After remediation, an independent party verifies the work: visual inspection, moisture readings back in normal range, and air or surface samples comparing indoor spore counts to an outdoor baseline. For a real-estate transaction, the clearance report is the document that proves the job was done. Lenders and insurers may ask for it.",
   },
   {
     question: "What should I look for on a walk-through before I even make an offer?",
     answer:
-      "Use your nose and your eyes: a musty smell in the basement, attic, or closets; staining or bubbling paint around windows and ceilings; soft or swollen baseboards; condensation on windows; and bath fans that don't hold a tissue to the grille. None of these prove a mold problem — but any of them is a reason to ask the seller about past water issues and to make sure your inspector checks the moisture in those spots.",
+      "Use your nose and your eyes: a musty smell in the basement, attic, or closets; staining or bubbling paint around windows and ceilings; soft or swollen baseboards; condensation on windows; and bath fans that don't hold a tissue to the grille. None of these prove a mold problem, but any of them is a reason to ask the seller about past water issues and to make sure your inspector checks the moisture in those spots.",
   },
   {
     question: "Can mold in a house affect my mortgage or insurance?",
     answer:
-      "It can affect the transaction. Lenders and insurers may ask for a post-remediation clearance report before they will proceed, because it is the document that proves the job was done. An unresolved mold flag can also delay closing while the scope and cost are worked out. That is another reason to get a written remediation scope and clearance report early — they keep the deal moving.",
+      "It can affect the transaction. Lenders and insurers may ask for a post-remediation clearance report before they will proceed, because it is the document that proves the job was done. An unresolved mold flag can also delay closing while the scope and cost are worked out. That is another reason to get a written remediation scope and clearance report early. They keep the deal moving.",
   },
   {
     question: "How do I know the remediation was actually done properly?",
     answer:
-      "Ask for the paper trail: the original inspection report, the written remediation scope with a fixed price, the invoices, and the independent clearance report — visual inspection, moisture readings back in normal range, and spore counts compared against an outdoor baseline. A seller who hands you that file has proven the job; a seller who says 'we handled it' with no documents has not.",
+      "Ask for the paper trail: the original inspection report, the written remediation scope with a fixed price, the invoices, and the independent clearance report: visual inspection, moisture readings back in normal range, and spore counts compared against an outdoor baseline. A seller who hands you that file has proven the job; a seller who says 'we handled it' with no documents has not.",
   },
 ];
 
@@ -71,7 +71,7 @@ export default function BuyingHomePage() {
       />
       <HubHero
         h1="Buying a Home with Mold"
-        answer="Mold on an inspection report doesn't have to kill the deal — undocumented mold does. This guide covers how mold disclosure works (verified for Ohio below), what to demand when an inspection finds mold, and how to negotiate so the problem is actually solved before you close. Educational guidance, not legal advice."
+        answer="Mold on an inspection report doesn't have to kill the deal. Undocumented mold does.. This guide covers how mold disclosure works (verified for Ohio below), what to demand when an inspection finds mold, and how to negotiate so the problem is actually solved before you close. Educational guidance, not legal advice."
       />
 
       {/* Ohio disclosure — VERIFIED */}
@@ -86,21 +86,16 @@ export default function BuyingHomePage() {
               Ohio's Residential Property Disclosure Law (ORC Section 5302.30)
               requires sellers of residential property to disclose known
               defects in writing on the state's disclosure form. The form asks
-              specifically about water intrusion — previous or current water
-              leakage, accumulation, excess moisture, or defects below grade —
-              and it asks this question directly:
+              specifically about water intrusion (previous or current water leakage, accumulation, excess moisture, or defects below grade) and it asks this question directly:
             </p>
             <blockquote className="speakable">
               "Have you ever had the property inspected for mold by a qualified
-              inspector?" — with a follow-up requiring details of the
-              inspection report and any remediation undertaken.
+              inspector?" With a follow-up requiring details of the inspection report and any remediation undertaken.
             </blockquote>
             <p>
               If the seller answers yes, they must describe what was found and
               what was done about it. If they answer no but you later discover
-              they knew about a mold problem, that false answer is where legal
-              liability lives — buyers are protected because disclosure is in
-              writing, and sellers are protected once they've disclosed. (
+              they knew about a mold problem, that false answer is where legal liability lives. Buyers are protected because disclosure is in writing, and sellers are protected once they've disclosed. (
               <a
                 href="https://www.lisasiskoteam.com/blog/ohio-residential-property-disclosure-form-guide"
                 rel="noopener noreferrer"
@@ -126,14 +121,12 @@ export default function BuyingHomePage() {
         <div className="wrap">
           <span className="eyebrow reveal">Other states</span>
           <h2 id="other-states" className="reveal">
-            Disclosure Rules Vary by State — Check Yours
+            Disclosure Rules Vary by State: Check Yours
           </h2>
           <div className="richtext">
             <p>
               We verified Ohio because it's our launch state. For other states,
-              we won't guess: mold disclosure requirements differ — some states
-              have mold-specific questions on their disclosure forms, others
-              rely on general "known material defect" language, and the
+              we won't guess: mold disclosure requirements differ: some states have mold-specific questions on their disclosure forms, others rely on general "known material defect" language, and the
               lookback periods and exemptions vary too.
             </p>
             <ul>
@@ -148,8 +141,7 @@ export default function BuyingHomePage() {
               </li>
               <li>
                 <strong>Ask your agent or a local real-estate attorney</strong>{" "}
-                how mold is treated in your state — this guide is educational,
-                not legal advice.
+                how mold is treated in your state. This guide is educational, not legal advice.
               </li>
             </ul>
             <p>
@@ -171,8 +163,7 @@ export default function BuyingHomePage() {
           </h2>
           <div className="richtext">
             <p>
-              An inspector finds mold. Don't panic, don't ignore it — run this
-              sequence:
+              An inspector finds mold. Don't panic, don't ignore it: run this sequence:
             </p>
             <ol className="steps">
               <li className="reveal">
@@ -184,8 +175,7 @@ export default function BuyingHomePage() {
                   <p style={{ margin: "4px 0 0" }}>
                     Where exactly? How extensive? What's the moisture source
                     feeding it? Ask the inspector to document locations with
-                    photos and moisture readings. If testing was done, get the
-                    lab report — not just "mold was found."
+                    photos and moisture readings. If testing was done, get the lab report, not just "mold was found."
                   </p>
                 </div>
               </li>
@@ -218,8 +208,7 @@ export default function BuyingHomePage() {
                     before closing, with documentation and clearance testing;
                     (b) the seller credits you at closing and you manage the
                     job after possession; (c) the price drops by the remediation
-                    cost. Option (a) is cleanest — but only with a written scope
-                    and independent clearance, not "my cousin handled it."
+                    cost. Option (a) is cleanest, but only with a written scope and independent clearance, not "my cousin handled it."
                   </p>
                 </div>
               </li>
@@ -268,15 +257,12 @@ export default function BuyingHomePage() {
             <p>
               The cheapest time to learn about mold is before you make an
               offer, when you can still walk away for free. A walk-through is
-              not an inspection, and it will not find hidden growth — but it
-              will surface the clues that tell you where to look harder.
+              not an inspection, and it will not find hidden growth, but it will surface the clues that tell you where to look harder.
             </p>
             <h3>Use your nose first</h3>
             <p>
               A musty, earthy smell is the earliest warning system a house
-              has. If you can smell mold but cannot see it, it is behind
-              something — inside a wall, under a floor, above a ceiling, or
-              in the ducts. Walk the basement, the attic access, and every
+              has. If you can smell mold but cannot see it, it is behind something: inside a wall, under a floor, above a ceiling, or in the ducts. Walk the basement, the attic access, and every
               closet on an exterior wall, and pay attention to the smell in
               each room separately. A house that smells fine in the living
               room and musty in one bedroom is telling you where the
@@ -285,9 +271,7 @@ export default function BuyingHomePage() {
             <h3>What to look at in every room</h3>
             <ul>
               <li>
-                <strong>Ceilings and upper walls</strong> for staining,
-                bubbling paint, or sagging — signs of a roof or plumbing
-                leak above.
+                <strong>Ceilings and upper walls</strong> for staining, bubbling paint, or sagging: signs of a roof or plumbing leak above.
               </li>
               <li>
                 <strong>Window sills and frames</strong> for black speckling
@@ -300,15 +284,12 @@ export default function BuyingHomePage() {
                 bathrooms and kitchens.
               </li>
               <li>
-                <strong>Under every sink</strong> — open the cabinet, look
-                for a damp or swollen cabinet floor, and check the P-trap
+                <strong>Under every sink</strong>: open the cabinet, look for a damp or swollen cabinet floor, and check the P-trap
                 and supply connections with dry hands.
               </li>
               <li>
                 <strong>The bath fan:</strong> hold toilet paper to the
-                grille while it runs. If it will not hold, the fan is
-                undersized or vented wrong — and the bathroom has been
-                steaming itself for years.
+                grille while it runs. If it will not hold, the fan is undersized or vented wrong, and the bathroom has been steaming itself for years.
               </li>
               <li>
                 <strong>The basement and attic</strong> for white powdery
@@ -320,8 +301,7 @@ export default function BuyingHomePage() {
             <p>
               Ask plainly: has there ever been a water leak, flooding, or a
               mold inspection in this house? Has any remediation been done,
-              and are there invoices or a clearance report? Where does water
-              go in heavy rain — does the basement stay dry? The answers
+              and are there invoices or a clearance report? Where does water go in heavy rain? Does the basement stay dry? The answers
               matter less than whether they exist: a seller with records is
               a seller who has been maintaining the house. Our{" "}
               <Link href="/guides/room-by-room/">
@@ -343,7 +323,7 @@ export default function BuyingHomePage() {
           </h2>
           <div className="richtext">
             <p>
-              "Mold was found" is not a finding — it is a headline. A useful
+              "Mold was found" is not a finding. It is a headline. A useful
               inspection report answers five questions, and if yours does
               not, ask the inspector for the missing pieces before you
               negotiate anything.
@@ -358,15 +338,11 @@ export default function BuyingHomePage() {
               <li>
                 <strong>How extensive?</strong> The approximate area
                 affected, and whether growth is on the surface or inside
-                porous materials. Size decides whether this is a small
-                cleanup or a professional remediation — the widely cited EPA
-                guideline draws the homeowner line around 10 square feet.
+                porous materials. Size decides whether this is a small cleanup or a professional remediation: the widely cited EPA guideline draws the homeowner line around 10 square feet.
               </li>
               <li>
                 <strong>What is the moisture source?</strong> A leak, a
-                drainage problem, condensation, a bath fan venting into the
-                attic — the report should name the cause, not just the
-                growth. Mold without a fixed cause always returns.
+                drainage problem, condensation, a bath fan venting into the attic. The report should name the cause, not just the growth. Mold without a fixed cause always returns.
               </li>
               <li>
                 <strong>What are the moisture readings?</strong> A moisture
@@ -376,8 +352,7 @@ export default function BuyingHomePage() {
               </li>
               <li>
                 <strong>What was tested, if anything?</strong> If samples
-                were taken, the lab report should be attached — but remember
-                the CDC line: health effects depend on the person's
+                were taken, the lab report should be attached, but remember the CDC line: health effects depend on the person's
                 sensitivity regardless of mold type, so a lab result does
                 not determine how worried you should be. Testing is most
                 useful for documentation and finding hidden mold, not for
@@ -386,9 +361,7 @@ export default function BuyingHomePage() {
             </ul>
             <p>
               Keep the report with the rest of your transaction file. If you
-              buy the house, the same document becomes the baseline for your
-              own maintenance — and when you sell someday, it is the first
-              page of the proof that the problem was handled properly.
+              buy the house, the same document becomes the baseline for your own maintenance, and when you sell someday, it is the first page of the proof that the problem was handled properly.
             </p>
           </div>
         </div>
@@ -403,21 +376,16 @@ export default function BuyingHomePage() {
           </h2>
           <div className="richtext">
             <p>
-              When a seller says the mold was already handled, the question
-              is never whether to believe them — it is whether the documents
-              back them up. A complete file has four pieces, and each one
+              When a seller says the mold was already handled, the question is never whether to believe them. It is whether the documents back them up. A complete file has four pieces, and each one
               answers a different question:
             </p>
             <ul>
               <li>
-                <strong>The original inspection report</strong> — what was
-                found, where, and how extensive. This tells you whether the
+                <strong>The original inspection report</strong>: what was found, where, and how extensive. This tells you whether the
                 problem was small or serious.
               </li>
               <li>
-                <strong>The written remediation scope</strong> — areas
-                worked on, materials removed or cleaned, method per area,
-                and a fixed price. This tells you whether the job was a
+                <strong>The written remediation scope</strong>: areas worked on, materials removed or cleaned, method per area, and a fixed price. This tells you whether the job was a
                 real remediation or a spray-and-paint cover-up. Our{" "}
                 <Link href="/guides/proper-scope/">
                   proper scope-of-work guide
@@ -425,13 +393,11 @@ export default function BuyingHomePage() {
                 lists the ten items that scope should contain.
               </li>
               <li>
-                <strong>The invoices</strong> — who did the work, when, and
-                for how much. Invoices tie the scope to a real company on a
+                <strong>The invoices</strong>: who did the work, when, and for how much. Invoices tie the scope to a real company on a
                 real date.
               </li>
               <li>
-                <strong>The clearance report</strong> — independent
-                verification after the work: visual inspection, moisture
+                <strong>The clearance report</strong>: independent verification after the work: visual inspection, moisture
                 readings back in normal range, and spore counts compared
                 against an outdoor baseline. This is the document that
                 proves the job worked.
@@ -441,10 +407,7 @@ export default function BuyingHomePage() {
               Missing pieces are not automatic deal-breakers, but they change
               the negotiation. A scope with no clearance report means you
               should price in your own verification. An invoice with no
-              scope means you cannot tell what was actually done. No
-              documents at all means you are buying an undocumented problem
-              — and you should negotiate as if the remediation still needs
-              to happen, because as far as anyone can prove, it does.
+              scope means you cannot tell what was actually done. No documents at all means you are buying an undocumented problem, and you should negotiate as if the remediation still needs to happen, because as far as anyone can prove, it does.
             </p>
           </div>
         </div>
@@ -468,9 +431,7 @@ export default function BuyingHomePage() {
             <p>
               As a rough anchor, typical residential remediation commonly
               falls in the $1,500–$3,500 range, while basement jobs often
-              run $3,000–$10,000+ because of the area and the drying
-              involved — and HomeAdvisor's 2026 data puts the national
-              typical range at $1,223–$3,757. Your job will be priced on its
+              run $3,000–$10,000+ because of the area and the drying involved. And HomeAdvisor's 2026 data puts the national typical range at $1,223–$3,757. Your job will be priced on its
               own scope, not on any national average, which is exactly why
               you need a written quote for this house before you ask for
               anything.
@@ -480,18 +441,13 @@ export default function BuyingHomePage() {
               <li>
                 <strong>Seller remediates before closing.</strong> Cleanest
                 outcome: the problem is solved, documented, and verified
-                with clearance testing before you take possession. Insist on
-                a written scope and independent clearance — not "my cousin
-                handled it" — and make sure the moisture source repair is
-                documented too, not just the cleanup.
+                with clearance testing before you take possession. Insist on a written scope and independent clearance (not "my cousin handled it") and make sure the moisture source repair is documented too, not just the cleanup.
               </li>
               <li>
                 <strong>Seller credits you at closing.</strong> You manage
                 the job after possession, with your own vendor and your own
                 verification. This works when you want control of the work,
-                but price it from the written quote, not from a guess — and
-                remember the credit has to cover the scope and the
-                clearance, not just the cleaning.
+                but price it from the written quote, not from a guess, and remember the credit has to cover the scope and the clearance, not just the cleaning.
               </li>
               <li>
                 <strong>Price reduction.</strong> Functionally similar to a
@@ -501,9 +457,7 @@ export default function BuyingHomePage() {
               </li>
             </ul>
             <p>
-              Whichever outcome you choose, get the agreement in writing as
-              part of the contract — who does what, by when, and what
-              document proves it is done. A handshake on mold is how
+              Whichever outcome you choose, get the agreement in writing as part of the contract: who does what, by when, and what document proves it is done. A handshake on mold is how
               closing-day surprises are born.
             </p>
           </div>
@@ -528,10 +482,7 @@ export default function BuyingHomePage() {
             </p>
             <p>
               The document that unblocks them is the same one that protects
-              you: the post-remediation clearance report. It is the written
-              proof the job was done — visual inspection, moisture readings
-              back in normal range, and spore counts compared against an
-              outdoor baseline. Lenders and insurers may ask for it before
+              you: the post-remediation clearance report. It is the written proof the job was done: visual inspection, moisture readings back in normal range, and spore counts compared against an outdoor baseline. Lenders and insurers may ask for it before
               they proceed, so getting the scope and clearance handled early
               in the transaction is not just good practice, it is what keeps
               the closing date intact.
@@ -564,8 +515,7 @@ export default function BuyingHomePage() {
               <li>
                 <strong>Confirm the moisture source is fixed.</strong> If
                 the cause was a leak, a drainage issue, or a bath fan
-                venting into the attic, verify the repair happened — with
-                the receipt — not just the mold cleanup. Mold without a
+                venting into the attic, verify the repair happened (with the receipt), not just the mold cleanup. Mold without a
                 fixed cause always returns.
               </li>
               <li>
@@ -576,8 +526,7 @@ export default function BuyingHomePage() {
               </li>
               <li>
                 <strong>Keep indoor humidity below 60%, ideally 30–50%</strong>{" "}
-                per EPA guidance. A humidity log helps you spot a damp
-                room before it becomes a mold room — our{" "}
+                per EPA guidance. A humidity log helps you spot a damp room before it becomes a mold room. Our{" "}
                 <Link href="/tools/humidity-log/">humidity log</Link>{" "}
                 is built for exactly that.
               </li>
@@ -599,7 +548,7 @@ export default function BuyingHomePage() {
 
       <CtaBand
         title="Buying a home with a mold flag?"
-        sub="Get a written scope and fixed quote before you negotiate — free inspection, documented findings, no obligation."
+        sub="Get a written scope and fixed quote before you negotiate, free inspection, documented findings, no obligation."
       />
     </>
   );

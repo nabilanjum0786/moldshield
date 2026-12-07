@@ -3,6 +3,7 @@ import Link from "next/link";
 import { siteConfig } from "@/lib/site-config";
 import { listStormCounties } from "@/data";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { FemaDeclarations } from "@/components/FemaDeclarations";
 import { Icon } from "@/components/icons";
 
 /**
@@ -31,8 +32,7 @@ export default function StormIndexPage() {
           <p className="speakable" style={{ color: "var(--muted)" }}>
             After a flood or severe storm, the EPA says mold can begin growing
             within 24–48 hours. Each page below is built from a{" "}
-            <strong>verified storm event</strong> — real NOAA data, real date —
-            with a 24–72 hour checklist, insurance guidance, and a free mold
+            <strong>verified storm event</strong> (real NOAA data, real date) with a 24–72 hour checklist, insurance guidance, and a free mold
             triage.
           </p>
           <ul
@@ -82,6 +82,7 @@ export default function StormIndexPage() {
           </ul>
         </div>
       </section>
+      <FemaDeclarations />
     </>
   );
 }

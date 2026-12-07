@@ -17,11 +17,11 @@ export const metadata: Metadata = {
 const STEPS = [
   {
     name: "Inspection and moisture mapping",
-    text: "A certified inspector examines the affected areas with moisture meters and thermal imaging, maps every colony, and identifies the moisture source feeding it. You receive a written findings report with photos before any work begins — and a fixed quote.",
+    text: "A certified inspector examines the affected areas with moisture meters and thermal imaging, maps every colony, and identifies the moisture source feeding it. You receive a written findings report with photos before any work begins, and a fixed quote.",
   },
   {
     name: "Containment",
-    text: "The work zone is sealed with polyethylene barriers and placed under negative air pressure. Spores cannot migrate into your living space during remediation — this is the step that separates professionals from handymen with bleach.",
+    text: "The work zone is sealed with polyethylene barriers and placed under negative air pressure. Spores cannot migrate into your living space during remediation. This is the step that separates professionals from handymen with bleach.",
   },
   {
     name: "Removal",
@@ -33,11 +33,11 @@ const STEPS = [
   },
   {
     name: "Moisture-source repair",
-    text: "The cause gets fixed — bath vents rerouted outside, roof leaks flagged for repair, drainage corrected, ventilation balanced, dehumidifiers installed. Mold without a fixed cause always returns; this step is why ours doesn't.",
+    text: "The cause gets fixed: bath vents rerouted outside, roof leaks flagged for repair, drainage corrected, ventilation balanced, dehumidifiers installed. Mold without a fixed cause always returns; this step is why ours doesn't.",
   },
   {
     name: "Verification",
-    text: "Post-remediation verification: visual inspection, moisture readings back in normal range, and photo documentation of every stage. You get the full report — proof of what was found and fixed.",
+    text: "Post-remediation verification: visual inspection, moisture readings back in normal range, and photo documentation of every stage. You get the full report, proof of what was found and fixed.",
   },
 ];
 
@@ -61,8 +61,38 @@ export default function ProcessPage() {
 
       <HubHero
         h1="Our 6-Step Mold Remediation Process"
-        answer={`Every ${siteConfig.brandName} job follows the same documented six-step protocol — inspection, containment, removal, HEPA treatment, moisture-source repair, and verification. You receive photo documentation at each stage, so you see exactly what was found and what was fixed, even if you never enter the work zone yourself.`}
+        answer={`Every ${siteConfig.brandName} job follows the same documented six-step protocol: inspection, containment, removal, HEPA treatment, moisture-source repair, and verification. You receive photo documentation at each stage, so you see exactly what was found and what was fixed, even if you never enter the work zone yourself.`}
       />
+
+      {/* Before/after image: AI illustration, honestly labeled */}
+      <section className="block" aria-label="Mold remediation process before and after">
+        <div className="wrap">
+          <figure style={{ margin: 0 }}>
+            <div
+              style={{
+                position: "relative",
+                borderRadius: "var(--radius)",
+                overflow: "hidden",
+              }}
+            >
+              <img
+                src="/images/hubs/process-before-after.webp"
+                alt="AI-generated illustration of mold remediation in progress, before and after: a mold-damaged living room on the left, the same room under containment with a crew in protective suits and a HEPA air scrubber on the right."
+                width={1920}
+                height={1280}
+                loading="lazy"
+                style={{ width: "100%", height: "auto", display: "block" }}
+              />
+              <span className="ba-tag before">BEFORE</span>
+              <span className="ba-tag after">AFTER</span>
+            </div>
+            <p className="src-note" style={{ marginTop: 10 }}>
+              AI-generated illustration of remediation in progress, before and
+              after. Illustrative image, not a photo of a real job.
+            </p>
+          </figure>
+        </div>
+      </section>
 
       <section className="block" aria-labelledby="steps-h">
         <div className="wrap">
@@ -114,7 +144,7 @@ export default function ProcessPage() {
 
       <div style={{ marginTop: 8 }}>
         <CtaCard
-          title="See the Process in Action — Free Inspection"
+          title="See the Process in Action: Free Inspection"
           body="A certified inspector walks your home, shows you exactly what's happening, and leaves a written plan. Free, no obligation."
         />
       </div>

@@ -15,8 +15,8 @@ export const CHECKLIST_ROOMS: ChecklistRoom[] = [
     room: "Attic",
     icon: "home",
     items: [
-      "Dark staining on roof sheathing or rafters — especially around nail tips (condensation rusts nails first)",
-      "Damp spots around vents, chimneys, or bath-fan terminations — fans must vent OUTSIDE, never into the attic",
+      "Dark staining on roof sheathing or rafters, especially around nail tips (condensation rusts nails first)",
+      "Damp spots around vents, chimneys, or bath-fan terminations: fans must vent OUTSIDE, never into the attic",
       "Musty odor on a warm day (heat amplifies it)",
       "Frost or condensation on the underside of the roof deck in cold weather",
       "Damp, compressed, or displaced insulation (wet insulation = ongoing moisture)",
@@ -26,7 +26,7 @@ export const CHECKLIST_ROOMS: ChecklistRoom[] = [
     room: "Basement",
     icon: "home",
     items: [
-      "White crusty mineral deposits where wall meets floor (efflorescence — not mold itself, but where water goes, mold follows)",
+      "White crusty mineral deposits where wall meets floor (efflorescence, not mold itself, but where water goes, mold follows)",
       'Musty / earthy "old basement" smell',
       "Peeling paint, water stains, or warped paneling",
       "Dampness behind stored items and under stairs (mold hides where air doesn't move)",
@@ -48,7 +48,7 @@ export const CHECKLIST_ROOMS: ChecklistRoom[] = [
     icon: "check",
     items: [
       "Black spotting along tub/shower caulk lines",
-      "Ceiling staining above the shower (fan undersized — or never switched on?)",
+      "Ceiling staining above the shower (fan undersized, or never switched on?)",
       "Exhaust fan vents fully outside and runs 20+ minutes after showers",
       "Damp cabinet floor or musty odor under sinks",
     ],
@@ -66,7 +66,7 @@ export const CHECKLIST_ROOMS: ChecklistRoom[] = [
     room: "Laundry room",
     icon: "clock",
     items: [
-      "Dryer venting fully outside — not into the attic or crawl space",
+      "Dryer venting fully outside, not into the attic or crawl space",
       "Washer hoses and drain free of slow leaks",
       "Lint + moisture buildup around the dryer (mold food + water)",
     ],
@@ -78,7 +78,7 @@ export const CHECKLIST_ROOMS: ChecklistRoom[] = [
       "Standing water or slime in the AC drain pan / drain line",
       "Musty odor from vents when the system kicks on",
       "Clogged filter (poor airflow + trapped moisture)",
-      "⚠️ If you suspect mold INSIDE ductwork: do NOT run the system to “test it” — call a professional. Disturbing HVAC mold spreads spores through the whole house.",
+      "⚠️ If you suspect mold INSIDE ductwork: do NOT run the system to “test it”. Call a professional. Disturbing HVAC mold spreads spores through the whole house.",
     ],
   },
   {
@@ -100,11 +100,11 @@ export const CHECKLIST_ITEM_COUNT = CHECKLIST_ROOMS.reduce(
 export const CHECKLIST_VERDICTS = [
   {
     title: "A few checks, surface mold only, under ~10 sq ft",
-    body: "EPA guidance says a homeowner can generally handle this — with protection: N95 mask, gloves, goggles. Scrub with detergent + water. Bleach whitens mold — it doesn't remove it. Dry the area completely, and fix the moisture source, or it comes back.",
+    body: "EPA guidance says a homeowner can generally handle this, with protection: N95 mask, gloves, goggles. Scrub with detergent + water. Bleach whitens mold. It doesn't remove it. Dry the area completely, and fix the moisture source, or it comes back.",
   },
   {
     title: "Checks across multiple rooms, hidden areas, or over ~10 sq ft",
-    body: "Call a professional. Don't scrub large patches yourself — you'll spread spores through the house.",
+    body: "Call a professional. Don't scrub large patches yourself. You'll spread spores through the house.",
   },
   {
     title: "HVAC contamination, sewage involvement, or breathing symptoms",

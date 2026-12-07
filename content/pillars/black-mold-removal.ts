@@ -239,6 +239,26 @@ export const blackMoldRemoval: PillarContent = {
       answer:
         "A professional service follows a documented protocol, not a spray-and-pray visit: inspection and moisture mapping, containment under negative-air pressure with HEPA filtration, controlled removal of mold-rooted materials in sealed bags, HEPA vacuuming and antimicrobial treatment of every remaining surface, elimination of the moisture source, and clearance verification with a complete photo log and written warranty. If a quote skips containment or clearance testing, it is not a professional service. It is a cleanup that will call you back.",
     },
+    {
+      question: "Why does mold in my shower keep coming back?",
+      answer:
+        "Because the moisture never leaves. A bathroom that steams up daily grows surface mildew on grout, caulk, and tile, and if the exhaust fan is weak, missing, or venting into the attic instead of outside, the room never fully dries between showers. Failed grout and missing caulk let water into the wall behind the tile, where it feeds growth you cannot see. The fix is moisture first: run the exhaust fan during every shower, keep indoor humidity between 30 and 50 percent (the EPA's recommended range), and repair failed grout and caulk so water stays out of the wall cavity. Scrubbing the surface without fixing the ventilation or the leak is why it returns within weeks. If the growth covers more than about 10 square feet, sits inside the wall, or keeps returning after the fan and caulk are fixed, get a professional inspection: the colony is likely behind the tile, not on it.",
+    },
+    {
+      question: "There's mold in my HVAC system or air ducts. Do I need duct cleaning?",
+      answer:
+        "Start with the air handler, not the ducts. A clogged condensate drain line turns the drain pan into standing water, and the air handler becomes a mold incubator that distributes spores through every vent in the house. That is the pattern behind the complaints we hear most: sinus congestion, headaches, and fatigue that get worse the longer you are indoors and ease when you leave. If you suspect the system is contaminated, do not run it until it is inspected, because running it spreads spores to every room it serves. A professional inspection checks the drain pan, the condensate line, the coil, and the ductwork, and tells you whether the fix is a cleaned drain line and treated coil or a contained duct remediation. Duct cleaning alone does not fix mold if the moisture source, usually the clogged drain or a leak, is still feeding it.",
+    },
+    {
+      question: "How do I get tested for mold in my body? What about mycotoxin or CIRS testing?",
+      answer:
+        "Talk to your doctor first, because we are remediation experts, not physicians, and there is no home test that diagnoses mold illness. The CDC states plainly that no test exists proving an association between Stachybotrys chartarum and particular health symptoms, which is why a urine mycotoxin result or a mold panel on its own cannot tell you that mold in your home caused a specific symptom. Some remediation firms advertise CIRS-level remediation and mycotoxin cleaning for people with chronic inflammatory response syndrome, a condition some patients and practitioners link to mold exposure, but that is a medical question for your doctor, not a remediation decision. What we can do is test your home: air and surface sampling by an accredited lab, a moisture map, and a written report showing what is growing and where the water is coming from. Bring those results to your doctor, and let the medical questions stay with medicine.",
+    },
+    {
+      question: "Bleach vs vinegar vs hydrogen peroxide: which actually kills mold?",
+      answer:
+        "It depends on the surface, and none of them fixes mold inside a wall. On hard, non-porous surfaces like tile, glass, or metal, bleach works, and a small patch there is a reasonable DIY job with an N95 mask and gloves. On porous drywall and wood, bleach fails: it whitens the surface stain while the roots survive inside the material, and the water in the bleach solution can actually feed regrowth. Vinegar and hydrogen peroxide are the two alternatives homeowners ask about most, but the same limit applies to every household cleaner: porous materials like drywall cannot be cleaned, only removed, which is why none of the three is a substitute for professional remediation once mold is inside a wall or covers more than about 10 square feet. The honest ranking is simple: any of the three can clean a small patch on tile, none of them cures mold in porous materials, and the fix that actually lasts is removing the mold and drying out the moisture that fed it.",
+    },
   ],
 
   processSteps: [

@@ -35,7 +35,7 @@ const PLAN: { title: string; actions: string[] }[] = [
   {
     title: "Safety first, document everything",
     actions: [
-      "Turn off electricity to wet areas — never step into standing water near outlets.",
+      "Turn off electricity to wet areas. Never step into standing water near outlets.",
       "Photo and video every affected room BEFORE touching anything (insurer needs the 'before').",
       "Stop the source if it's safe (main water valve, tarps). Then call your insurer to open a claim.",
       "Move dry valuables, rugs, and furniture out of the wet zone.",
@@ -44,7 +44,7 @@ const PLAN: { title: string; actions: string[] }[] = [
   {
     title: "Get the water out",
     actions: [
-      "Extract standing water with a wet vac or pump — every hour counts.",
+      "Extract standing water with a wet vac or pump. Every hour counts.",
       "Pull up wet carpet pad (it almost never dries clean) and remove baseboards.",
       "Set up fans and a dehumidifier; keep them running around the clock.",
     ],
@@ -52,9 +52,9 @@ const PLAN: { title: string; actions: string[] }[] = [
   {
     title: "Cut out what's ruined",
     actions: [
-      "Remove drywall at least 12 inches above the waterline — floodwater contaminates it.",
+      "Remove drywall at least 12 inches above the waterline. Floodwater contaminates it.",
       "Bag and haul out soaked insulation; it traps moisture and grows mold fast.",
-      "Keep dehumidifiers running — target indoor humidity below 60%.",
+      "Keep dehumidifiers running: target indoor humidity below 60%.",
     ],
   },
   {
@@ -68,23 +68,23 @@ const PLAN: { title: string; actions: string[] }[] = [
   {
     title: "The 48-hour checkpoint",
     actions: [
-      "EPA: mold can begin within 24–48 hours — inspect closely for spots, discoloration, musty odor.",
+      "EPA: mold can begin within 24–48 hours: inspect closely for spots, discoloration, musty odor.",
       "Photograph anything new with today's date for your claim file.",
-      "If you see growth, don't panic — note size and location; small surface spots are manageable.",
+      "If you see growth, don't panic. Note size and location; small surface spots are manageable.",
     ],
   },
   {
     title: "Clean hard surfaces right",
     actions: [
       "Scrub non-porous surfaces (tile, glass, metal) with detergent and water, then dry fully.",
-      "Don't rely on bleach alone — it whitens the stain but doesn't remove mold roots in porous materials.",
+      "Don't rely on bleach alone. It whitens the stain but doesn't remove mold roots in porous materials.",
       "Wear an N95 mask and gloves for any cleaning near suspected growth.",
     ],
   },
   {
     title: "One-week review",
     actions: [
-      "Still damp anywhere? Extend drying — closing up wet walls guarantees a mold problem.",
+      "Still damp anywhere? Extend drying: closing up wet walls guarantees a mold problem.",
       "Any growth or persistent musty smell? Take the mold triage quiz or book a free inspection.",
       "Log humidity readings morning and evening if you have a meter.",
     ],
@@ -93,7 +93,7 @@ const PLAN: { title: string; actions: string[] }[] = [
     title: "Build the insurance file",
     actions: [
       "Compile your photo log with dates into one folder; save every receipt.",
-      "Call your adjuster with an update — ask what documentation they still need.",
+      "Call your adjuster with an update. Ask what documentation they still need.",
       "Get one written professional assessment; it anchors the claim's scope.",
     ],
   },
@@ -102,13 +102,13 @@ const PLAN: { title: string; actions: string[] }[] = [
     actions: [
       "If any signs persist: book an inspection with moisture mapping.",
       "Rule of thumb: under ~10 sq ft of surface mold can be DIY with protection; more than that calls for a pro.",
-      "Ask the inspector for the moisture source, not just the mold — fixing the cause is the job.",
+      "Ask the inspector for the moisture source, not just the mold. Fixing the cause is the job.",
     ],
   },
   {
     title: "Contain, don't spread",
     actions: [
-      "If remediation is scheduled: keep the area isolated — close doors, don't run HVAC through it.",
+      "If remediation is scheduled: keep the area isolated. Close doors, don't run HVAC through it.",
       "Don't disturb large mold areas yourself; disturbance releases spores.",
       "Move vulnerable people (kids, elderly, asthmatics) away from the work zone.",
     ],
@@ -117,7 +117,7 @@ const PLAN: { title: string; actions: string[] }[] = [
     title: "Remediation window",
     actions: [
       "Professional remediation of a contained area typically takes 1–3 days.",
-      "Drying takes longer than cleaning — the job isn't done until moisture readings are normal.",
+      "Drying takes longer than cleaning. The job isn't done until moisture readings are normal.",
       "Ask for photo documentation of the work as it progresses.",
     ],
   },
@@ -126,7 +126,7 @@ const PLAN: { title: string; actions: string[] }[] = [
     actions: [
       "Hold indoor humidity at 30–50% for 48 hours before closing walls or laying floors.",
       "Sniff-test every room: no musty odor should remain.",
-      "Keep your photo log going — 'after' shots protect you if problems return.",
+      "Keep your photo log going. 'After' shots protect you if problems return.",
     ],
   },
   {
@@ -141,7 +141,7 @@ const PLAN: { title: string; actions: string[] }[] = [
     title: "Prevent the next one",
     actions: [
       "Clean gutters, check grading slopes away from the foundation, test the sump pump.",
-      "Put a $15 humidity monitor in the previously wet area — early warning is cheap.",
+      "Put a $15 humidity monitor in the previously wet area. Early warning is cheap.",
       "Save this plan: the next water event starts at Day 1 again.",
     ],
   },

@@ -71,7 +71,7 @@ export async function generateMetadata({
     const pillar = pillars[pSlug];
     return {
       title: `${pillar.name} in ${city.name}, ${state.name}`,
-      description: `${pillar.name} in ${city.name}, ${state.name} — certified specialists, free inspections, transparent 2026 pricing.`,
+      description: `${pillar.name} in ${city.name}, ${state.name}: certified specialists, free inspections, transparent 2026 pricing.`,
       alternates: { canonical: base },
     };
   }
@@ -136,7 +136,7 @@ function ServiceInCity({
           }),
           faqJsonLd(pillar.faqs.map((f) => ({ q: f.question, aHtml: f.answer }))),
           howToSchema({
-            name: `${pillar.name} in ${city.name} — Our Process`,
+            name: `${pillar.name} in ${city.name}: Our Process`,
             steps: pillar.processSteps,
             url,
           }),
@@ -181,7 +181,7 @@ function ServiceInCity({
                 <span className="ba-tag after">AFTER</span>
               </div>
               <p className="src-note" style={{ marginTop: 10 }}>
-                AI-generated illustration of {pillar.name.toLowerCase()} —
+                AI-generated illustration of {pillar.name.toLowerCase()},
                 before and after. Illustrative image, not a photo of a real
                 job.
               </p>
@@ -201,11 +201,11 @@ function ServiceInCity({
           </h2>
           <p className="lede reveal">{city.moldStory}</p>
           <QaCallout q={`Do you offer ${pillar.name.toLowerCase()} in ${city.name}?`}>
-            Yes — every {city.name} job follows the same certified protocol:
+            Yes, every {city.name} job follows the same certified protocol:
             containment, removal, treatment, moisture fix, verification. Free
             inspection, written quote, photo-documented work.{" "}
             <span className="heo">
-              Mold follows water — find the water, and you&apos;ve found the
+              Mold follows water. Find the water, and you&apos;ve found the
               mold&apos;s address.
             </span>
             <br />
@@ -261,7 +261,7 @@ function ServiceInCity({
         <div className="wrap">
           <span className="eyebrow reveal">Questions, Answered</span>
           <h2 id="faq-h" className="reveal">
-            {pillar.name} in {city.name} — FAQ
+            {pillar.name} in {city.name}: FAQ
           </h2>
           <div className="reveal" style={{ marginTop: 24, maxWidth: 860 }}>
             <FaqAccordion
@@ -294,7 +294,7 @@ function ServiceInCity({
 
       <CtaBand
         title={`Free ${pillar.name} Inspection in ${city.name}`}
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );
@@ -370,7 +370,7 @@ function TownPage({
             of US homes have some mold or dampness problem (KFF Health News /
             Harvard; NIH meta-analysis).{" "}
             <span className="heo">
-              Mold follows water — find the water, and you&apos;ve found the
+              Mold follows water. Find the water, and you&apos;ve found the
               mold&apos;s address.
             </span>
             <br />
@@ -470,7 +470,7 @@ function TownPage({
 
       <CtaBand
         title={`Free Mold Inspection in ${town.name}`}
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );

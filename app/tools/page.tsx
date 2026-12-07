@@ -26,7 +26,7 @@ const TOOLS: Tool[] = [
     href: "/tools/moisture-detective/",
     icon: "home",
     blurb:
-      "Tap the problem room, answer a few questions — get the likely moisture sources to investigate, in the order worth checking.",
+      "Tap the problem room, answer a few questions: get the likely moisture sources to investigate, in the order worth checking.",
     tag: "Find the source",
   },
   {
@@ -34,7 +34,7 @@ const TOOLS: Tool[] = [
     href: "/tools/landlord-letter/",
     icon: "shield",
     blurb:
-      "Answer a few questions, get a formal demand letter citing Ohio landlord law — ready to print or copy.",
+      "Answer a few questions, get a formal demand letter citing Ohio landlord law, ready to print or copy.",
     tag: "For renters",
   },
   {
@@ -42,7 +42,7 @@ const TOOLS: Tool[] = [
     href: "/tools/insurance-checker/",
     icon: "check",
     blurb:
-      "Three questions about what happened — an honest read on whether your mold claim is likely covered.",
+      "Three questions about what happened: an honest read on whether your mold claim is likely covered.",
     tag: "Claims",
   },
   {
@@ -50,7 +50,7 @@ const TOOLS: Tool[] = [
     href: "/tools/mold-identifier/",
     icon: "home",
     blurb:
-      "Describe what you're seeing — we'll tell you what it's most consistent with, and what to do next.",
+      "Describe what you're seeing. We'll tell you what it's most consistent with, and what to do next.",
     tag: "Identify",
   },
   {
@@ -66,7 +66,7 @@ const TOOLS: Tool[] = [
     href: "/tools/interview-kit/",
     icon: "pin",
     blurb:
-      "The 10 questions to ask before hiring any mold remediator — printable, so no smooth talker slips past.",
+      "The 10 questions to ask before hiring any mold remediator (printable, so no smooth talker slips past).",
     tag: "Printable",
   },
   {
@@ -74,7 +74,7 @@ const TOOLS: Tool[] = [
     href: "/tools/quote-checker/",
     icon: "check",
     blurb:
-      "Paste a remediation quote — get plain-English flags for missing containment, no clearance testing, flat pricing, and pressure tactics.",
+      "Paste a remediation quote: get plain-English flags for missing containment, no clearance testing, flat pricing, and pressure tactics.",
     tag: "Hiring help",
   },
   {
@@ -82,7 +82,7 @@ const TOOLS: Tool[] = [
     href: "/tools/humidity-log/",
     icon: "arrow",
     blurb:
-      "Track your home's humidity for a week with a $15 meter — the cheapest early-warning system there is.",
+      "Track your home's humidity for a week with a $15 meter, the cheapest early-warning system there is.",
     tag: "Printable",
   },
   {
@@ -90,8 +90,16 @@ const TOOLS: Tool[] = [
     href: "/tools/dew-point/",
     icon: "home",
     blurb:
-      "Enter a temperature and humidity reading — see exactly which surfaces will sweat, and your EPA humidity band.",
+      "Enter a temperature and humidity reading: see exactly which surfaces will sweat, and your EPA humidity band.",
     tag: "Condensation",
+  },
+  {
+    name: "Mold Removal Cost Calculator",
+    href: "/tools/mold-cost-calculator/",
+    icon: "check",
+    blurb:
+      "Pick the room and how bad it looks, and get a ballpark remediation cost from published 2026 national ranges.",
+    tag: "Pricing",
   },
 ];
 
@@ -111,9 +119,35 @@ export default function ToolsHubPage() {
             className="speakable"
             style={{ maxWidth: 660, color: "var(--muted)", fontSize: 17 }}
           >
-            Nine free tools built from EPA guidance and real Ohio law — no
-            signup, no catch. Use them, share them, print them.
+            Ten free tools built from EPA guidance and real Ohio law. No signup, no catch. Use them, share them, print them.
           </p>
+
+          {/* Before/after image: AI illustration, honestly labeled */}
+          <figure style={{ margin: "28px 0 0" }}>
+            <div
+              style={{
+                position: "relative",
+                borderRadius: "var(--radius)",
+                overflow: "hidden",
+              }}
+            >
+              <img
+                src="/images/hubs/tools-before-after.webp"
+                alt="AI-generated illustration of mold inspection tools, before and after: a moisture meter and unchecked checklist beside a moldy wall on the left, the same tools beside a clean dry wall with a checked checklist on the right."
+                width={1920}
+                height={1280}
+                loading="lazy"
+                style={{ width: "100%", height: "auto", display: "block" }}
+              />
+              <span className="ba-tag before">BEFORE</span>
+              <span className="ba-tag after">AFTER</span>
+            </div>
+            <p className="src-note" style={{ marginTop: 10 }}>
+              AI-generated illustration of mold inspection tools, before and
+              after. Illustrative image, not a photo of a real job.
+            </p>
+          </figure>
+
           <div
             style={{
               display: "grid",
@@ -181,7 +215,7 @@ export default function ToolsHubPage() {
       </section>
       <CtaBand
         title="Tools tell you what's wrong. We fix it."
-        sub="Free inspection, transparent pricing, photo-documented work — when you're ready for the human part."
+        sub="Free inspection, transparent pricing, photo-documented work, when you're ready for the human part."
       />
     </>
   );

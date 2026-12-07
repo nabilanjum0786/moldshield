@@ -12,7 +12,7 @@ const CARD_COPY: Record<string, { text: string; linkLabel: string; icon: "shield
     icon: "shield",
   },
   "crawl-space-mold-remediation": {
-    text: "Damp soil, standing water, no airflow — crawl spaces grow mold silently for years. Encapsulation options available.",
+    text: "Damp soil, standing water, no airflow: crawl spaces grow mold silently for years. Encapsulation options available.",
     linkLabel: "Crawl space remediation",
     icon: "shield",
   },
@@ -22,22 +22,22 @@ const CARD_COPY: Record<string, { text: string; linkLabel: string; icon: "shield
     icon: "shield",
   },
   "black-mold-removal": {
-    text: "Stachybotrys chartarum needs strict containment and careful handling. Health effects vary by person — we treat every case seriously.",
+    text: "Stachybotrys chartarum needs strict containment and careful handling. Health effects vary by person. We treat every case seriously.",
     linkLabel: "Black mold removal",
     icon: "shield",
   },
   "mold-inspection-testing": {
-    text: "Not sure it's mold? Air and surface testing with lab analysis gives you a definitive answer — and a remediation plan.",
+    text: "Not sure it's mold? Air and surface testing with lab analysis gives you a definitive answer, and a remediation plan.",
     linkLabel: "Inspection & testing",
     icon: "clock",
   },
   "emergency-mold-removal": {
-    text: "Burst pipe, flooding, or sewage backup — when mold is spreading fast, our phone is answered 24/7 and true emergencies get same-day priority.",
+    text: "Burst pipe, flooding, or sewage backup: when mold is spreading fast, our phone is answered 24/7 and true emergencies get same-day priority.",
     linkLabel: "Emergency mold removal",
     icon: "clock",
   },
   "mold-removal-cost": {
-    text: "What does remediation actually cost? Published 2026 national ranges by room and job size — plus a free inspection for your exact quote.",
+    text: "What does remediation actually cost? Published 2026 national ranges by room and job size, plus a free inspection for your exact quote.",
     linkLabel: "Mold removal cost",
     icon: "shield",
   },
@@ -88,8 +88,7 @@ export function ServicesGrid() {
           >
             <h3 style={{ color: "#fff" }}>Not sure where to start?</h3>
             <p style={{ color: "#cfe3db" }}>
-              Take the 60-second quiz below or book a free inspection —
-              we&apos;ll find it.
+              Take the 60-second quiz below or book a free inspection. We&apos;ll find it.
             </p>
             <a className="more" href="#quiz" style={{ color: "var(--amber-soft)" }}>
               Take the quiz

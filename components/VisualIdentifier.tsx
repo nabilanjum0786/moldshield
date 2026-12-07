@@ -60,7 +60,7 @@ const STEPS: {
     key: "smell",
     q: "Is there a smell?",
     opts: [
-      { value: "musty", label: "Yes — musty / earthy" },
+      { value: "musty", label: "Yes: musty / earthy" },
       { value: "none", label: "No smell" },
       { value: "sweet", label: "Slightly sweet" },
     ],
@@ -121,11 +121,10 @@ export function VisualIdentifier() {
     <div className="tool reveal" id="visual-id">
       <h3>
         <Icon name="home" />
-        What Am I Looking At? — Visual Mold Identifier
+        What Am I Looking At? Visual Mold Identifier
       </h3>
       <p className="micro">
-        Five questions. We&apos;ll tell you what it&apos;s most consistent
-        with — and what to do about it.
+        Five questions. We&apos;ll tell you what it&apos;s most consistent with, and what to do about it.
       </p>
 
       {!done ? (
@@ -227,7 +226,7 @@ export function VisualIdentifier() {
 
           {runnerUp && runnerUp.score > 0 && (
             <p style={{ fontSize: 13.5, color: "var(--muted)", marginTop: 12 }}>
-              Also possible: <strong>{runnerUp.candidate.name}</strong> —{" "}
+              Also possible: <strong>{runnerUp.candidate.name}</strong>,
               {runnerUp.candidate.isMold === top.candidate.isMold
                 ? "similar profile"
                 : top.candidate.isMold
@@ -263,9 +262,9 @@ export function VisualIdentifier() {
       )}
 
       <p className="disclaimer">
-        <strong>Visual ID is not a diagnosis</strong> — only lab testing
+        <strong>Visual ID is not a diagnosis</strong>. Only lab testing
         confirms what you&apos;re looking at. And per CDC (2006), health
-        effects depend on the person, not the mold type — so treat any
+        effects depend on the person, not the mold type, so treat any
         significant growth seriously regardless of the match above.
       </p>
     </div>

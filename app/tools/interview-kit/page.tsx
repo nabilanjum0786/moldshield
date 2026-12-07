@@ -7,7 +7,7 @@ import { PrintButton } from "@/components/PrintButton";
 export const metadata: Metadata = {
   title: `10 Questions to Ask Before Hiring a Mold Remediator`,
   description:
-    "Free printable checklist: the 10 questions that separate real mold professionals from handymen with a spray bottle — what a good answer sounds like.",
+    "Free printable checklist: the 10 questions that separate real mold professionals from handymen with a spray bottle: what a good answer sounds like.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/interview-kit/` },
 };
 
@@ -21,26 +21,26 @@ type QA = {
 const QUESTIONS: QA[] = [
   {
     q: "Are you licensed and insured specifically for mold work?",
-    why: "A few states (Florida, Texas, New York) require a specific mold license; most don't — so everywhere else, proof of insurance and real certification is what separates pros from pretenders.",
-    good: "Yes — here's our license number (where required), certificate of insurance, and IICRC AMRT certification.",
+    why: "A few states (Florida, Texas, New York) require a specific mold license; most don't, so everywhere else, proof of insurance and real certification is what separates pros from pretenders.",
+    good: "Yes, here's our license number (where required), certificate of insurance, and IICRC AMRT certification.",
     redFlag:
-      "\"We've been doing this 20 years, don't worry about paperwork\" — or can't produce a single document.",
+      "\"We've been doing this 20 years, don't worry about paperwork\", or can't produce a single document.",
   },
   {
     q: "What is your containment protocol?",
-    why: "Remediation without containment spreads spores through the whole house — the cure becomes worse than the disease.",
+    why: "Remediation without containment spreads spores through the whole house. The cure becomes worse than the disease.",
     good: "Poly-sheeting barriers, negative air pressure, and sealed HVAC vents in the work area, every job.",
     redFlag: "\"We just spray and wipe.\" No mention of containment at all.",
   },
   {
-    q: "Do you use HEPA filtration — air scrubbers and HEPA vacuums?",
+    q: "Do you use HEPA filtration: air scrubbers and HEPA vacuums?",
     why: "Mold spores are microscopic. Regular shop-vacs just redistribute them; only HEPA captures them.",
-    good: "Yes — HEPA air scrubbers under negative pressure, plus HEPA vacuuming of every surface.",
+    good: "Yes, HEPA air scrubbers under negative pressure, plus HEPA vacuuming of every surface.",
     redFlag:
       "\"Our fogger handles everything.\" Dry fogging alone doesn't remove dead spores or fix the moisture source.",
   },
   {
-    q: "Will you fix the moisture source — or only remove the mold?",
+    q: "Will you fix the moisture source, or only remove the mold?",
     why: "Mold always returns if the leak or humidity isn't fixed. Removal without moisture repair is half a job.",
     good: "We find and fix the moisture source first. Anyone selling just 'removal' is selling half the job.",
     redFlag: "\"That's a plumber's problem.\" Walks away from the cause.",
@@ -48,40 +48,40 @@ const QUESTIONS: QA[] = [
   {
     q: "Do you offer independent third-party clearance testing?",
     why: "The company grading its own work is a conflict of interest. Independent verification is the only proof that counts.",
-    good: "We recommend — and can arrange — independent post-remediation verification testing.",
+    good: "We recommend (and can arrange) independent post-remediation verification testing.",
     redFlag: "\"Our own test says it's clean. Trust us.\"",
   },
   {
     q: "Will I get a written scope of work and a fixed price?",
     why: "Verbal quotes grow. A written scope with line items is the only quote you can compare or hold anyone to.",
-    good: "Written scope, line items, fixed price before work starts — signed by both sides.",
+    good: "Written scope, line items, fixed price before work starts, signed by both sides.",
     redFlag:
-      "\"We'll see once we open the walls — probably around…\" with no cap and nothing in writing.",
+      "\"We'll see once we open the walls, probably around…\" with no cap and nothing in writing.",
   },
   {
     q: "Do you photo-document before, during, and after?",
     why: "You can't see inside your walls. Timestamped photos are your only proof of what was actually done.",
-    good: "Yes — you'll receive timestamped photos at every stage of the job.",
+    good: "Yes, you'll receive timestamped photos at every stage of the job.",
     redFlag: "\"We'll tell you what we did.\" No photos, no proof.",
   },
   {
     q: "Can you give me references from recent local jobs?",
-    why: "Local references prove they actually work in your area — not a call center routing jobs to whoever's free.",
+    why: "Local references prove they actually work in your area, not a call center routing jobs to whoever's free.",
     good: "Here are three recent customers nearby you can call today.",
     redFlag:
-      "\"Our reviews speak for themselves\" — but can't name a single customer or show one verifiable review.",
+      "\"Our reviews speak for themselves\", but can't name a single customer or show one verifiable review.",
   },
   {
-    q: "What's the realistic timeline — including drying?",
+    q: "What's the realistic timeline, including drying?",
     why: "Drying takes longer than cleaning. A typical job runs 1–3 days; whole-house cases run 3–10+ days.",
-    good: "X days for remediation plus Y days of drying — here's the day-by-day schedule.",
+    good: "X days for remediation plus Y days of drying: here's the day-by-day schedule.",
     redFlag: "\"One afternoon, guaranteed.\" For anything beyond a tiny surface job, that's fantasy.",
   },
   {
-    q: "Do you warranty your work — in writing?",
+    q: "Do you warranty your work, in writing?",
     why: "A warranty that excludes regrowth is worthless. Get the terms on paper before anyone lifts a tool.",
     good: "Written warranty covering regrowth for a stated period, provided the moisture source stays fixed.",
-    redFlag: "No warranty in writing — or \"mold always comes back, nothing anyone can do.\"",
+    redFlag: "No warranty in writing, or \"mold always comes back, nothing anyone can do.\"",
   },
 ];
 
@@ -109,8 +109,7 @@ export default function InterviewKitPage() {
             10 Questions to Ask Before Hiring a Mold Remediator
           </h1>
           <p className="lede">
-            A true professional <strong>welcomes</strong> these questions —
-            they prove you know what good work looks like. Print this page,
+            A true professional <strong>welcomes</strong> these questions. They prove you know what good work looks like. Print this page,
             check the boxes as you interview each company, and compare the
             answers side by side. The company that flinches at question 1 is
             telling you everything.
@@ -240,13 +239,13 @@ export default function InterviewKitPage() {
               <li>Print one copy per company you interview (aim for 3).</li>
               <li>Ask every question. Check the box. Write their answer.</li>
               <li>
-                Compare the sheets side by side — the pattern of red flags
+                Compare the sheets side by side, the pattern of red flags
                 will be obvious.
               </li>
             </ol>
             <p style={{ margin: "14px 0 0", color: "var(--muted)", fontSize: 15 }}>
               Built from EPA remediation guidance and IICRC S520 principles.
-              No company paid to appear here — and no company can pay to be
+              No company paid to appear here, and no company can pay to be
               removed.
             </p>
           </div>
@@ -256,7 +255,7 @@ export default function InterviewKitPage() {
       <div className="no-print">
         <CtaBand
           title="Already know you need a pro?"
-          sub="Skip the interviews — get a free inspection from certified specialists with transparent pricing and photo-documented work."
+          sub="Skip the interviews. Get a free inspection from certified specialists with transparent pricing and photo-documented work."
         />
       </div>
     </>

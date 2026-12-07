@@ -22,7 +22,7 @@ export function Hero() {
           <p className="hero-sub">
             Mold can make everything feel uncertain. {siteConfig.brandName}{" "}
             helps you understand what you&apos;re seeing, what it may cost,
-            and what to do next — without pressure or scare tactics.
+            and what to do next, without pressure or scare tactics.
           </p>
           <div className="cta-row">
             <a

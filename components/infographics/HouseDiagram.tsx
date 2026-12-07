@@ -3,7 +3,7 @@ import Link from "next/link";
 export function HouseDiagram() {
   return (
     <svg role="img" aria-labelledby="house-title-HouseDiagram house-desc-HouseDiagram" viewBox="0 0 720 460" style={{background:"#fff",border:"1px solid var(--line)",borderRadius:"14px",marginTop:"14px",boxShadow:"var(--shadow-sm)"}}>
-      <title id="house-title-HouseDiagram">Where mold hides in a house — diagram</title>
+      <title id="house-title-HouseDiagram">Where mold hides in a house: diagram</title>
       <desc id="house-desc-HouseDiagram">A house cross-section showing six mold hotspots: attic, behind drywall, under sinks, crawl space, HVAC system, under flooring.</desc>
       <rect x="0" y="0" width="720" height="460" fill="#f2f8f6"/>
 
@@ -12,7 +12,7 @@ export function HouseDiagram() {
       <line x1="120" y1="290" x2="600" y2="290" stroke="#0e7c66" strokeWidth="2" strokeDasharray="6 4"/>
       <line x1="360" y1="180" x2="360" y2="400" stroke="#0e7c66" strokeWidth="2" strokeDasharray="6 4"/>
 
-      <text x="360" y="24" textAnchor="middle" fontSize="12" fill="#5c6f68" fontFamily="system-ui,sans-serif">Red = most common · Amber = frequent — tap a number for the right service</text>
+      <text x="360" y="24" textAnchor="middle" fontSize="12" fill="#5c6f68" fontFamily="system-ui,sans-serif">Red = most common · Amber = frequent. Tap a number for the right service</text>
 
       <g fontFamily="system-ui,sans-serif" fontSize="14">
         <Link href="/services/attic-mold-removal/">

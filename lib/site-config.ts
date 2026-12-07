@@ -36,14 +36,14 @@ export const services = [
     name: "Attic Mold Removal",
     shortName: "Attic Mold",
     blurb:
-      "Mold in the attic from roof leaks, ice dams, and poor ventilation — removed with HEPA-filtered equipment and treated so it doesn't return.",
+      "Mold in the attic from roof leaks, ice dams, and poor ventilation: removed with HEPA-filtered equipment and treated so it doesn't return.",
   },
   {
     slug: "crawl-space-mold-remediation",
     name: "Crawl Space Mold Remediation",
     shortName: "Crawl Space Mold",
     blurb:
-      "Damp crawl spaces are mold factories. We remediate the mold, then fix the moisture — encapsulation, drainage, and dehumidification.",
+      "Damp crawl spaces are mold factories. We remediate the mold, then fix the moisture: encapsulation, drainage, and dehumidification.",
   },
   {
     slug: "basement-mold-removal",
@@ -57,7 +57,7 @@ export const services = [
     name: "Black Mold Removal",
     shortName: "Black Mold",
     blurb:
-      "Stachybotrys chartarum — the mold behind the health scares. Certified containment, negative-air pressure, and verified clearance.",
+      "Stachybotrys chartarum, the mold behind the health scares. Certified containment, negative-air pressure, and verified clearance.",
   },
   {
     slug: "mold-inspection-testing",
@@ -71,14 +71,14 @@ export const services = [
     name: "Emergency Mold Removal",
     shortName: "Emergency Mold",
     blurb:
-      "Burst pipe, flooding, or sewage backup with mold spreading fast — 24/7 phone response with same-day priority for true emergencies.",
+      "Burst pipe, flooding, or sewage backup with mold spreading fast: 24/7 phone response with same-day priority for true emergencies.",
   },
   {
     slug: "mold-removal-cost",
     name: "Mold Removal Cost",
     shortName: "Removal Cost",
     blurb:
-      "What mold remediation actually costs by room, size, and severity — published 2026 national ranges, plus a free inspection for your exact written quote.",
+      "What mold remediation actually costs by room, size, and severity: published 2026 national ranges, plus a free inspection for your exact written quote.",
   },
 ] as const;
 

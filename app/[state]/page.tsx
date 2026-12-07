@@ -56,27 +56,27 @@ export default async function StateHubPage({
   if (state.avgHumidity) {
     stats.push({
       value: state.avgHumidity,
-      label: "average relative humidity — above 60% is the mold danger zone (EPA)",
+      label: "average relative humidity: above 60% is the mold danger zone (EPA)",
       source: `Source: ${state.avgHumiditySource ?? "NOAA climate normals"}`,
     });
   }
   if (state.housingPre1980Pct != null) {
     stats.push({
       value: `${state.housingPre1980Pct}%`,
-      label: `of ${state.name} homes built before 1980 — older stock, more mold risk`,
+      label: `of ${state.name} homes built before 1980: older stock, more mold risk`,
       source: `Source: ${state.housingSource ?? "US Census, American Community Survey"}`,
     });
   }
   if (state.floodRisk) {
     stats.push({
       value: state.floodRisk,
-      label: "flood risk — and mold follows water within 24–48 hours (EPA)",
+      label: "flood risk, and mold follows water within 24–48 hours (EPA)",
       source: `Source: ${state.floodRiskSource ?? "FEMA flood data"}`,
     });
   }
   stats.push({
     value: "$2,368",
-    label: "average US mold remediation cost — most jobs $10–$25/sq ft",
+    label: "average US mold remediation cost: most jobs $10–$25/sq ft",
     source: "Source: HomeAdvisor, 2026",
   });
 
@@ -140,7 +140,7 @@ export default async function StateHubPage({
           <QaCallout q={`Why is mold such a problem in ${state.name}?`}>
             {state.heroAnswer}{" "}
             <span className="heo">
-              Mold follows water — find the water, and you&apos;ve found the
+              Mold follows water. Find the water, and you&apos;ve found the
               mold&apos;s address.
             </span>
             <br />
@@ -202,7 +202,7 @@ export default async function StateHubPage({
             Mold Questions {state.name} Homeowners Ask
           </h2>
           <p className="lede reveal">
-            Straight answers. Every answer links deeper — that&apos;s what
+            Straight answers. Every answer links deeper, that&apos;s what
             makes this a hub.
           </p>
           <div className="reveal" style={{ marginTop: 24, maxWidth: 860 }}>
@@ -213,7 +213,7 @@ export default async function StateHubPage({
 
       <CtaBand
         title={`Free Mold Inspection in ${state.name}`}
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );

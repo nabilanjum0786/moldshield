@@ -40,7 +40,7 @@ export function ChecklistGate() {
             Free download: The Homeowner&apos;s Mold Inspection Checklist
           </h3>
           <p className="micro">
-            {CHECKLIST_ITEM_COUNT} checks across 8 rooms — attic to gutters.
+            {CHECKLIST_ITEM_COUNT} checks across 8 rooms, attic to gutters.
             Built from EPA guidance, no fluff. Enter your email and it&apos;s
             yours to print.
           </p>
@@ -87,8 +87,7 @@ export function ChecklistGate() {
             <strong>
               The 24–48 hour rule (EPA):
             </strong>{" "}
-            mold can begin growing within 24–48 hours of a water event — dry
-            wet materials fast.
+            mold can begin growing within 24–48 hours of a water event. Dry wet materials fast.
           </p>
 
           {CHECKLIST_ROOMS.map((r) => (

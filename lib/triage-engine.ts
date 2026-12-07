@@ -31,9 +31,9 @@ export const QUESTIONS: Question[] = [
     q: "How big is the affected area?",
     why: "Size decides whether it's DIY-able at all (EPA: ~10 sq ft threshold).",
     options: [
-      { value: "lt10", label: "Less than 10 sq ft — a few tiles" },
-      { value: "10to100", label: "10–100 sq ft — a wall section" },
-      { value: "gt100", label: "More than 100 sq ft — multiple walls or rooms" },
+      { value: "lt10", label: "Less than 10 sq ft: a few tiles" },
+      { value: "10to100", label: "10–100 sq ft: a wall section" },
+      { value: "gt100", label: "More than 100 sq ft: multiple walls or rooms" },
     ],
   },
   {
@@ -41,7 +41,7 @@ export const QUESTIONS: Question[] = [
     q: "Where is it?",
     why: "Location decides whether spores can reach your whole house.",
     options: [
-      { value: "bathroom", label: "Bathroom surface — tile, grout" },
+      { value: "bathroom", label: "Bathroom surface: tile, grout" },
       { value: "walls", label: "Walls or ceiling" },
       { value: "basement", label: "Basement or crawl space" },
       { value: "attic", label: "Attic" },
@@ -51,7 +51,7 @@ export const QUESTIONS: Question[] = [
   {
     key: "growth",
     q: "What does the growth look like?",
-    why: "Thick, extensive growth means a deep colony — not a surface wipe.",
+    why: "Thick, extensive growth means a deep colony. Not a surface wipe.",
     options: [
       { value: "spotting", label: "Small spotting" },
       { value: "patches", label: "Spreading patches" },
@@ -69,7 +69,7 @@ export const QUESTIONS: Question[] = [
   },
   {
     key: "water",
-    q: "Was there a water event — leak, flood, burst pipe?",
+    q: "Was there a water event: leak, flood, burst pipe?",
     why: "Mold germinates within 24–48 hours of water exposure (EPA).",
     options: [
       { value: "48h", label: "Within the last 48 hours" },
@@ -84,8 +84,8 @@ export const QUESTIONS: Question[] = [
     why: "Reactions depend on the person, not the mold (CDC 2006).",
     options: [
       { value: "none", label: "No symptoms" },
-      { value: "allergies", label: "Allergy symptoms — sneezing, itchy eyes" },
-      { value: "asthma", label: "Breathing problems — wheezing, shortness of breath" },
+      { value: "allergies", label: "Allergy symptoms: sneezing, itchy eyes" },
+      { value: "asthma", label: "Breathing problems: wheezing, shortness of breath" },
     ],
   },
   {
@@ -100,7 +100,7 @@ export const QUESTIONS: Question[] = [
   {
     key: "sewage",
     q: "Is sewage or dirty floodwater involved?",
-    why: "Sewage is Category-3 black water — always a professional job.",
+    why: "Sewage is Category-3 black water. Always a professional job.",
     options: [
       { value: "no", label: "No" },
       { value: "yes", label: "Yes" },
@@ -128,78 +128,78 @@ export function computeVerdict(a: Answers): Verdict {
   if (a.sewage === "yes")
     return {
       level: "red",
-      title: "Level 3 — Emergency: call now",
+      title: "Level 3 (Emergency): call now",
       summary:
-        "Sewage water is Category-3 black water. This is always a professional job — don't touch it, don't wait.",
+        "Sewage water is Category-3 black water. This is always a professional job. Don't touch it, don't wait.",
       actions: [
         "Stay out of the affected area entirely.",
-        "Do NOT scrub, tear out, or disturb anything — you'll spread contamination.",
-        "Call now — this can't wait for business hours.",
+        "Do NOT scrub, tear out, or disturb anything. You'll spread contamination.",
+        "Call now. This can't wait for business hours.",
       ],
       cta: "callnow",
     };
   if (a.location === "hvac")
     return {
       level: "red",
-      title: "Level 3 — Emergency: call now",
+      title: "Level 3 (Emergency): call now",
       summary:
         "Mold inside HVAC ducts circulates spores through your whole house every time the system runs. This is always a professional job.",
       actions: [
         "Turn the HVAC system OFF until it's inspected.",
-        "Do NOT run fans or the system 'to air it out' — that spreads it.",
-        "Call now — duct contamination gets worse with every cycle.",
+        "Do NOT run fans or the system 'to air it out'. That spreads it.",
+        "Call now. Duct contamination gets worse with every cycle.",
       ],
       cta: "callnow",
     };
   if (a.size === "gt100")
     return {
       level: "red",
-      title: "Level 3 — Emergency: call now",
+      title: "Level 3 (Emergency): call now",
       summary:
         "More than 100 sq ft is far beyond any DIY guideline (EPA: ~10 sq ft). Large colonies need containment, HEPA filtration, and professional removal.",
       actions: [
-        "Do NOT disturb the area — tearing into large mold spreads spores everywhere.",
+        "Do NOT disturb the area. Tearing into large mold spreads spores everywhere.",
         "Close off the area if you can (shut doors).",
-        "Call now — get a free inspection and a written quote.",
+        "Call now. Get a free inspection and a written quote.",
       ],
       cta: "callnow",
     };
   if (a.growth === "extensive")
     return {
       level: "red",
-      title: "Level 3 — Emergency: call now",
+      title: "Level 3 (Emergency): call now",
       summary:
-        "Thick, extensive growth means a deep, established colony — not a surface wipe. Disturbing it without containment makes it worse.",
+        "Thick, extensive growth means a deep, established colony. Not a surface wipe. Disturbing it without containment makes it worse.",
       actions: [
-        "Do NOT scrub or scrape it — you'll aerosolize a massive spore load.",
+        "Do NOT scrub or scrape it. You'll aerosolize a massive spore load.",
         "Keep people and pets away from the area.",
-        "Call now — this needs professional containment.",
+        "Call now. This needs professional containment.",
       ],
       cta: "callnow",
     };
   if (a.symptoms === "asthma")
     return {
       level: "red",
-      title: "Level 3 — Emergency: call now",
+      title: "Level 3 (Emergency): call now",
       summary:
-        "Breathing problems around mold are never 'fine.' Get fresh air, and if symptoms are serious, see a doctor — then get the mold handled by a professional immediately.",
+        "Breathing problems around mold are never 'fine.' Get fresh air, and if symptoms are serious, see a doctor, then get the mold handled by a professional immediately.",
       actions: [
         "Prioritize health first: fresh air, and medical help if breathing is bad.",
         "Do NOT try to clean it yourself while symptomatic.",
-        "Call now — tell the inspector about the symptoms so they prioritize you.",
+        "Call now. Tell the inspector about the symptoms so they prioritize you.",
       ],
       cta: "callnow",
     };
   if (a.symptoms === "allergies" && a.vulnerable === "yes")
     return {
       level: "red",
-      title: "Level 3 — Emergency: call now",
+      title: "Level 3 (Emergency): call now",
       summary:
-        "Allergy symptoms plus kids, elderly, or asthma in the home is the CDC's susceptible-persons case — reactions happen at lower exposure. Don't gamble with it.",
+        "Allergy symptoms plus kids, elderly, or asthma in the home is the CDC's susceptible-persons case. Reactions happen at lower exposure. Don't gamble with it.",
       actions: [
         "Keep vulnerable people away from the affected area.",
-        "Don't attempt DIY removal — disturbing mold spikes spore counts.",
-        "Call now — mention the symptoms so you're prioritized.",
+        "Don't attempt DIY removal. Disturbing mold spikes spore counts.",
+        "Call now. Mention the symptoms so you're prioritized.",
       ],
       cta: "callnow",
     };
@@ -216,14 +216,14 @@ export function computeVerdict(a: Answers): Verdict {
   if (green)
     return {
       level: "green",
-      title: "Level 1 — DIY-able, with protection",
+      title: "Level 1: DIY-able, with protection",
       summary:
-        "Small surface mold under ~10 sq ft is the one case EPA guidance says a homeowner can generally handle — safely, with protection.",
+        "Small surface mold under ~10 sq ft is the one case EPA guidance says a homeowner can generally handle, safely, with protection.",
       actions: [
         "Gear up: N95 mask, gloves, goggles. Ventilate the room.",
-        "Scrub with detergent + water. Bleach whitens it — it doesn't remove it.",
+        "Scrub with detergent + water. Bleach whitens it. It doesn't remove it.",
         "Dry the area completely (EPA: within 24–48h of any water event).",
-        "Fix the moisture source — or the mold comes back.",
+        "Fix the moisture source, or the mold comes back.",
         "If it spreads past ~10 sq ft or returns: stop and call a pro.",
       ],
       cta: "diy",
@@ -232,17 +232,17 @@ export function computeVerdict(a: Answers): Verdict {
   // ── YELLOW: everything else ──
   return {
     level: "yellow",
-    title: "Level 2 — Call within 48 hours",
+    title: "Level 2: Call within 48 hours",
     summary:
-      "This is beyond DIY but not an emergency — a professional should see it within 48 hours. Mold spreads fast once established (EPA: 24–48h germination window).",
+      "This is beyond DIY but not an emergency. A professional should see it within 48 hours. Mold spreads fast once established (EPA: 24–48h germination window).",
     actions: [
-      "Close off the area — shut doors; don't run fans blowing across it.",
-      "Keep indoor humidity under 60% (EPA: ideal 30–50%) — run a dehumidifier.",
-      "Don't scrub large patches yourself — you'll spread spores.",
+      "Close off the area: shut doors; don't run fans blowing across it.",
+      "Keep indoor humidity under 60% (EPA: ideal 30–50%). Run a dehumidifier.",
+      "Don't scrub large patches yourself. You'll spread spores.",
       "Take dated photos for the inspector.",
       a.water === "48h"
-        ? "The 48-hour clock is ticking on that water event — dry it fast."
-        : "Book the free inspection — it's the fastest way to an exact quote.",
+        ? "The 48-hour clock is ticking on that water event. Dry it fast."
+        : "Book the free inspection. It's the fastest way to an exact quote.",
     ],
     cta: "call48",
   };
@@ -284,6 +284,6 @@ export const DAMAGE_LEVELS: DamageLevel[] = [
     name: "Systemic",
     desc: "HVAC contamination or sewage water.",
     places: "Ducts, vents, flooded areas",
-    action: "Emergency — don't disturb",
+    action: "Emergency: don't disturb",
   },
 ];

@@ -6,7 +6,7 @@ import { RiskScoreWidget } from "@/components/RiskScoreWidget";
 import { computeRiskScore, riskSummary } from "@/lib/risk-score";
 
 export const metadata: Metadata = {
-  title: `Mold Risk Score — Dayton, OH Demo`,
+  title: `Mold Risk Score: Dayton, OH Demo`,
   description:
     "See the mold risk score in action: a live demo for Dayton, Ohio, computed from verified Open-Meteo humidity and NOAA rainfall data fetched 2026-10-06.",
   alternates: { canonical: `${siteConfig.siteUrl}/risk-score/` },
@@ -54,14 +54,14 @@ export default function RiskScoreDemoPage() {
 
       <div className="tool reveal">
         <h1 style={{ fontSize: 32, marginBottom: 8 }}>
-          Mold Risk Score — live demo (Dayton, OH)
+          Mold Risk Score: live demo (Dayton, OH)
         </h1>
         <p className="micro">
           Real data, fetched 2026-10-06. Flood-risk and housing-age drivers are
           pending integration, so this score is labeled partial data.
         </p>
         <p style={{ fontSize: 15, lineHeight: 1.7 }}>
-          This is the score engine running on verified numbers — not a mockup.
+          This is the score engine running on verified numbers, not a mockup.
           Dayton happened to be dry at fetch time (26% RH) but faces a humid
           week ahead (6 of 7 days above 60%), which is why the score lands in{" "}
           {result.band.toLowerCase()} territory rather than low.
@@ -78,7 +78,7 @@ export default function RiskScoreDemoPage() {
         </h2>
         <ul style={{ fontSize: 14, lineHeight: 1.9, paddingLeft: 20 }}>
           <li>
-            <strong>Current humidity 26%</strong> — Open-Meteo hourly, Dayton
+            <strong>Current humidity 26%</strong>: Open-Meteo hourly, Dayton
             (39.76, −84.19), 2026-10-06T16:00 local.{" "}
             <a
               href="https://api.open-meteo.com/v1/forecast?latitude=39.76&longitude=-84.19&hourly=relative_humidity_2m&daily=relative_humidity_2m_max&forecast_days=7&timezone=auto"
@@ -90,15 +90,15 @@ export default function RiskScoreDemoPage() {
             </a>
           </li>
           <li>
-            <strong>6 of 7 days above 60% RH</strong> — same Open-Meteo call,
+            <strong>6 of 7 days above 60% RH</strong>: same Open-Meteo call,
             daily max RH 97 / 68 / 88 / 63 / 60 / 98 / 99 for 2026-10-06 →
             2026-10-12 (60% exactly does not count as &quot;above&quot;).
           </li>
           <li>
-            <strong>≈41 in/year rainfall</strong> — NOAA Global Summary of the
+            <strong>≈41 in/year rainfall</strong>: NOAA Global Summary of the
             Month, station USW00003812 (Dayton Intl): 38.43 in (2023), 43.91 in
             (2025). The 2024 figure (66.08 in) was excluded as a source-data
-            anomaly — disclosed here rather than hidden.{" "}
+            anomaly, disclosed here rather than hidden.{" "}
             <a
               href="https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-month&dataTypes=PRCP&stations=USW00003812&startDate=2023-01-01&endDate=2025-12-31&format=json&units=standard"
               target="_blank"
@@ -109,11 +109,11 @@ export default function RiskScoreDemoPage() {
             </a>
           </li>
           <li>
-            <strong>Flood risk: pending</strong> — FEMA National Risk Index was
+            <strong>Flood risk: pending</strong>, FEMA National Risk Index was
             unreachable from our environment when checked (2026-10-06).
           </li>
           <li>
-            <strong>Housing age: pending</strong> — the Census API now requires
+            <strong>Housing age: pending</strong>, the Census API now requires
             a free key we have not set up yet.
           </li>
         </ul>
@@ -149,7 +149,7 @@ export default function RiskScoreDemoPage() {
       <div style={{ marginTop: 24 }}>
         <CtaBand
           title="Curious about your own home? Get a real inspection."
-          sub="Free inspection, transparent pricing, photo-documented work — the score can't replace a professional's eyes."
+          sub="Free inspection, transparent pricing, photo-documented work, the score can't replace a professional's eyes."
         />
       </div>
     </div>

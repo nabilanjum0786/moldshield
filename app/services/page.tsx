@@ -18,11 +18,11 @@ export const metadata: Metadata = {
 const processSteps = [
   {
     name: "Free inspection and moisture mapping",
-    text: "A certified inspector maps the mold and the moisture with meters and thermal imaging, traces the water source, and delivers a written findings report with photos — free, with no obligation.",
+    text: "A certified inspector maps the mold and the moisture with meters and thermal imaging, traces the water source, and delivers a written findings report with photos, free, with no obligation.",
   },
   {
     name: "Fixed written quote",
-    text: "One itemized quote — inspection, containment, removal, treatment, moisture fix, clearance testing — fixed in writing before work starts and valid for 30 days.",
+    text: "One itemized quote (inspection, containment, removal, treatment, moisture fix, clearance testing) fixed in writing before work starts and valid for 30 days.",
   },
   {
     name: "Containment under negative air",
@@ -34,11 +34,11 @@ const processSteps = [
   },
   {
     name: "Moisture-source repair",
-    text: "The leak, drainage failure, or ventilation defect is fixed and quoted as its own line item — the step that makes the fix permanent instead of a pause button.",
+    text: "The leak, drainage failure, or ventilation defect is fixed and quoted as its own line item: the step that makes the fix permanent instead of a pause button.",
   },
   {
     name: "Verification and documentation",
-    text: "Post-remediation verification — visual inspection plus optional third-party sampling — confirms clearance. You receive the complete photo log and a written warranty.",
+    text: "Post-remediation verification (visual inspection plus optional third-party sampling) confirms clearance. You receive the complete photo log and a written warranty.",
   },
 ];
 
@@ -46,7 +46,7 @@ const faqs = [
   {
     question: "How much does mold removal cost?",
     answer:
-      "Most homeowners pay $1,500 to $3,500 for a typical remediation, with small contained jobs starting around $500 and large multi-room projects reaching $3,500 to $8,000 or more. Whole-house contamination after major water damage can run $10,000 to $30,000. Your free inspection produces an exact written quote — these ranges reflect what most customers actually pay.",
+      "Most homeowners pay $1,500 to $3,500 for a typical remediation, with small contained jobs starting around $500 and large multi-room projects reaching $3,500 to $8,000 or more. Whole-house contamination after major water damage can run $10,000 to $30,000. Your free inspection produces an exact written quote. These ranges reflect what most customers actually pay.",
   },
   {
     question: "How long does mold remediation take?",
@@ -56,22 +56,22 @@ const faqs = [
   {
     question: "Can we stay in the house during mold removal?",
     answer:
-      "Yes, in nearly all cases. The work zone is sealed under negative-air containment, so spores cannot reach your living space during the job. We only suggest temporary relocation for severe whole-house contamination or when the HVAC system itself is contaminated — and your inspector will tell you honestly if that applies to you.",
+      "Yes, in nearly all cases. The work zone is sealed under negative-air containment, so spores cannot reach your living space during the job. We only suggest temporary relocation for severe whole-house contamination or when the HVAC system itself is contaminated, and your inspector will tell you honestly if that applies to you.",
   },
   {
     question: "Does homeowners insurance cover mold removal?",
     answer:
-      "It depends on the cause, not the room. Insurance typically covers mold that resulted from a sudden covered peril — a burst pipe, storm damage, an appliance hose failure — but excludes mold from long-term moisture, seepage, or maintenance issues. Our inspection documents the moisture source in detail, which is exactly the evidence adjusters need to evaluate the claim.",
+      "It depends on the cause, not the room. Insurance typically covers mold that resulted from a sudden covered peril (a burst pipe, storm damage, an appliance hose failure) but excludes mold from long-term moisture, seepage, or maintenance issues. Our inspection documents the moisture source in detail, which is exactly the evidence adjusters need to evaluate the claim.",
   },
   {
     question: "Will the mold come back after remediation?",
     answer:
-      "Not if the moisture source is fixed — which is why source repair is step five of our protocol, not an optional add-on. Mold is a moisture problem wearing a mold costume. Jobs that return are almost always jobs where someone treated the mold but left the roof leak, the misrouted bath vent, or the blocked soffits in place.",
+      "Not if the moisture source is fixed, which is why source repair is step five of our protocol, not an optional add-on. Mold is a moisture problem wearing a mold costume. Jobs that return are almost always jobs where someone treated the mold but left the roof leak, the misrouted bath vent, or the blocked soffits in place.",
   },
   {
     question: "Is the inspection really free?",
     answer:
-      "Yes. Visual inspection and moisture mapping are completely free — no trip charge, no obligation. If lab testing is warranted, air or surface samples run $75 to $150 each and we confirm every sample and its exact cost in writing before collecting anything. A free inspection never turns into a surprise invoice.",
+      "Yes. Visual inspection and moisture mapping are completely free, no trip charge, no obligation. If lab testing is warranted, air or surface samples run $75 to $150 each and we confirm every sample and its exact cost in writing before collecting anything. A free inspection never turns into a surprise invoice.",
   },
 ];
 
@@ -85,7 +85,7 @@ export default function ServicesIndexPage() {
       />
       <HubHero
         h1="Mold Remediation Services"
-        answer="Seven specialties, one certified process: containment, removal, treatment, moisture fix, verification. Every service starts with a free inspection and ends with a written quote — pick your problem area below."
+        answer="Seven specialties, one certified process: containment, removal, treatment, moisture fix, verification. Every service starts with a free inspection and ends with a written quote, pick your problem area below."
       />
       <section className="block" aria-labelledby="services-h">
         <div className="wrap">
@@ -119,7 +119,7 @@ export default function ServicesIndexPage() {
           </h2>
           <p className="reveal">
             AI-generated illustrations of our three most common jobs. These
-            are illustrative images — not photos of our work — so you know
+            are illustrative images (not photos of our work) so you know
             what proper remediation looks like.
           </p>
           <div className="grid cols-3" style={{ marginTop: 26 }}>
@@ -182,9 +182,9 @@ export default function ServicesIndexPage() {
             How Every MoldMelt Job Works
           </h2>
           <p className="reveal">
-            Not every mold problem looks the same — attic mold from a roof
+            Not every mold problem looks the same (attic mold from a roof
             leak, basement mold from foundation seepage, black mold behind
-            drywall — but every MoldMelt job follows the same documented
+            drywall) but every MoldMelt job follows the same documented
             six-step protocol. The difference between our seven services is
             where the mold is and what feeds it; the process, the containment,
             and the verification are the same on all of them. You receive
@@ -230,7 +230,7 @@ export default function ServicesIndexPage() {
             notices a ceiling stain. We contain the attic access under
             negative air, remove contaminated insulation in sealed bags,
             HEPA-vacuum and treat every surface, then fix the moisture
-            source — rerouting bath vents through the roof, restoring
+            source: rerouting bath vents through the roof, restoring
             soffit-to-ridge airflow, and sealing attic bypasses. Most
             homeowners pay $1,500 to $3,500 for a moderate attic
             remediation, with small localized jobs from $800 and whole-attic
@@ -254,15 +254,15 @@ export default function ServicesIndexPage() {
           <p className="reveal">
             Damp crawl spaces are mold factories: bare earth constantly
             releases water vapor upward, and without a sealed vapor barrier
-            that moisture rises straight into your floor joists — and the
+            that moisture rises straight into your floor joists, and the
             air in your crawl space reaches your family through gaps around
             plumbing and ductwork. We seal the access under negative-air
             containment, remove debris and contaminated material, HEPA-vacuum
             and treat every joist, beam, and subfloor panel, then fix the
             moisture with a sealed vapor barrier, drainage, and a properly
             sized dehumidifier. A full crawl space remediation typically
-            runs $2,000 to $6,000, and full encapsulation — barrier on floor
-            and walls, sealed vents, and dehumidification — runs $5,000 to
+            runs $2,000 to $6,000, and full encapsulation (barrier on floor
+            and walls, sealed vents, and dehumidification) runs $5,000 to
             $15,000. Most crawl space jobs take two to four days, with
             encapsulation projects running three to five.
           </p>
@@ -283,7 +283,7 @@ export default function ServicesIndexPage() {
 
           <p className="reveal">
             Foundation seepage, flooding, and high humidity feed basement
-            mold — and a basement problem rarely stays in the basement.
+            mold, and a basement problem rarely stays in the basement.
             Chronic high humidity and condensation let bare concrete walls
             sweat in summer, and anything over 60% relative humidity is an
             open invitation. We contain the area, cut out contaminated
@@ -295,7 +295,7 @@ export default function ServicesIndexPage() {
             removal reaches $3,000 to $10,000 or more. Most basement jobs
             take two to four days, and finished basements needing
             reconstruction take longer. Act within 24 to 48 hours of a water
-            event — that is the window the EPA cites for mold beginning to
+            event, that is the window the EPA cites for mold beginning to
             grow after water exposure.
           </p>
           <p className="reveal">
@@ -311,7 +311,7 @@ export default function ServicesIndexPage() {
             <h3>Black Mold Removal</h3>
 
           <p className="reveal">
-            Black mold — Stachybotrys chartarum — is a dark greenish-black
+            Black mold (Stachybotrys chartarum) is a dark greenish-black
             mold that grows on consistently wet wood and drywall, and it
             gets the headlines. The honest answer is less dramatic than the
             headlines suggest: the CDC states that Stachybotrys should be
@@ -319,13 +319,13 @@ export default function ServicesIndexPage() {
             link between it and specific symptoms. All molds can trigger
             sneezing, coughing, eye irritation, and asthma flare-ups in
             sensitive people, so treat it seriously and get it removed
-            professionally — but do not panic about the color. We use
+            professionally, but do not panic about the color. We use
             certified containment, negative-air pressure, and verified
             clearance, and we never let a homeowner disturb a large patch
             themselves: disturbance releases concentrated spores. A moderate
             black mold remediation typically runs $1,500 to $3,500, most
             jobs take one to three days, and post-remediation clearance
-            testing — typically $150 to $500 — confirms the job is done.
+            testing (typically $150 to $500) confirms the job is done.
           </p>
           <p className="reveal">
             <Link className="more" href="/services/black-mold-removal/">
@@ -341,12 +341,12 @@ export default function ServicesIndexPage() {
 
           <p className="reveal">
             Not sure it is mold? A certified inspection is where every job
-            starts — and where a surprising number of jobs end, because if
+            starts, and where a surprising number of jobs end, because if
             your home is clean, we will tell you so plainly, in writing.
             The inspector examines the affected areas with moisture meters
             and thermal imaging, maps every affected area, checks indoor
             humidity and exhaust routing, and hands you a written findings
-            report with photos and a written remediation protocol — yours to
+            report with photos and a written remediation protocol, yours to
             keep, free, with no obligation. Testing earns its keep when mold
             is suspected but hidden, when you are buying or selling a home,
             when health symptoms need answers, or when you need documented
@@ -355,7 +355,7 @@ export default function ServicesIndexPage() {
             control, and a full inspection and sampling package typically
             runs $300 to $800. If you can already see significant mold, the
             CDC&apos;s guidance is straightforward: remove it and fix the
-            moisture — testing rarely changes the plan.
+            moisture, testing rarely changes the plan.
           </p>
           <p className="reveal">
             <Link className="more" href="/services/mold-inspection-testing/">
@@ -371,16 +371,16 @@ export default function ServicesIndexPage() {
 
           <p className="reveal">
             Burst pipe, flooding, or sewage backup with mold spreading fast
-            — that is when the phone matters most. Our phone is answered
+            , that is when the phone matters most. Our phone is answered
             24/7 by a real person who triages the situation on the call:
             what happened, how much water, what you can see and smell, and
             whether anyone in the home has breathing issues. True
-            emergencies — sewage backup, a burst pipe with visible growth,
-            active flooding — get same-day priority. Emergency work follows
+            emergencies (sewage backup, a burst pipe with visible growth,
+            active flooding) get same-day priority. Emergency work follows
             the same documented six-step protocol as every other job; the
             difference is speed at the front end, not shortcuts at any step.
-            Emergency work is priced the same way as routine work — by the
-            job, not by the clock — and the quote is still fixed in writing
+            Emergency work is priced the same way as routine work (by the
+            job, not by the clock) and the quote is still fixed in writing
             before work starts. Before we arrive, stop the water if you can
             do it safely, do not disturb the mold, do not run the HVAC if
             you suspect contamination, and take photos and video of
@@ -407,7 +407,7 @@ export default function ServicesIndexPage() {
             $30,000. The ranges on our cost page come from published 2026
             national data, and our free cost estimator gives a 30-second
             ballpark from the same ranges. But no honest company quotes an
-            exact price from a phone description — the free inspection
+            exact price from a phone description, the free inspection
             exists to measure the area, the materials, and the moisture
             source, and turn them into one fixed written quote, valid for 30
             days, with no obligation.
@@ -430,19 +430,19 @@ export default function ServicesIndexPage() {
           <p className="reveal">
             A professional service follows a documented protocol, not a
             spray-and-pray visit. If a quote skips containment or clearance
-            testing, it is not a professional service — it is a cleanup that
+            testing, it is not a professional service, it is a cleanup that
             will call you back. Here is what you get on every MoldMelt job,
             in every room, at every size:
           </p>
           <ul className="reveal">
             <li>
               Free inspection with moisture mapping, thermal imaging, and a
-              written findings report with photos — no trip charge, no
+              written findings report with photos, no trip charge, no
               obligation. If your home is clean, we will tell you so.
             </li>
             <li>
-              One fixed written quote, itemized line by line — containment,
-              removal, treatment, moisture fix, clearance testing — valid
+              One fixed written quote, itemized line by line (containment,
+              removal, treatment, moisture fix, clearance testing) valid
               for 30 days. No work begins until you have approved it.
             </li>
             <li>
@@ -453,7 +453,7 @@ export default function ServicesIndexPage() {
             </li>
             <li>
               The moisture fix included in the plan, quoted as its own line
-              item — because remediation without fixing the water source is
+              item, because remediation without fixing the water source is
               a temporary cleanup, and the second job costs more than the
               first.
             </li>
@@ -479,7 +479,7 @@ export default function ServicesIndexPage() {
           </h2>
           <p className="reveal">
             The fastest way to budget is by room. These are the 2026
-            national ranges published in our cost estimator — the same
+            national ranges published in our cost estimator, the same
             ranges our own quotes are built from. The wide ranges are
             honest: a small surface patch and a whole-house contamination
             are both &ldquo;mold removal&rdquo; but share almost nothing
@@ -539,8 +539,8 @@ export default function ServicesIndexPage() {
             </table>
           </figure>
           <p className="reveal">
-            Clearance testing — independent third-party verification after
-            the job, typically $150 to $500 — is the cheapest insurance that
+            Clearance testing (independent third-party verification after
+            the job, typically $150 to $500) is the cheapest insurance that
             the work actually held. Compare quotes line by line: containment,
             removal, treatment, moisture fix, and clearance testing should
             each appear as its own line, with one fixed total.
@@ -556,7 +556,7 @@ export default function ServicesIndexPage() {
           </h2>
           <p className="reveal">
             Mold rarely announces itself. Any one of these signs justifies a
-            free professional inspection — and mold can begin growing within
+            free professional inspection, and mold can begin growing within
             24 to 48 hours of water exposure, so the sooner you call after a
             water event, the smaller the job:
           </p>
@@ -570,7 +570,7 @@ export default function ServicesIndexPage() {
               or joists
             </li>
             <li>
-              Allergy symptoms — sneezing, itchy eyes, congestion — that ease
+              Allergy symptoms (sneezing, itchy eyes, congestion) that ease
               when you leave the house
             </li>
             <li>
@@ -589,7 +589,7 @@ export default function ServicesIndexPage() {
               between joists at the access hatch
             </li>
             <li>
-              Standing water, a failed sump pump, or a sewage backup — always
+              Standing water, a failed sump pump, or a sewage backup: always
               an emergency, never a wait-until-Monday job
             </li>
           </ul>
@@ -605,38 +605,38 @@ export default function ServicesIndexPage() {
           <p className="reveal">
             Once the mold is gone, the cheapest mold job is the one that
             never happens. Mold is a moisture problem wearing a mold
-            costume, so prevention is really moisture control — and most of
+            costume, so prevention is really moisture control, and most of
             it costs very little:
           </p>
           <ul className="reveal">
             <li>
-              Keep indoor humidity between 30 and 50 percent — the
+              Keep indoor humidity between 30 and 50 percent: the
               EPA&apos;s recommended range. A $15 hygrometer tells you
               exactly where you stand.
             </li>
             <li>
-              Fix leaks fast — mold can begin growing within 24 to 48 hours
+              Fix leaks fast: mold can begin growing within 24 to 48 hours
               of water exposure, so the drip you ignore this weekend is a
               colony next month.
             </li>
             <li>
               Run and maintain a dehumidifier in damp areas, keeping
-              humidity under 50% — but remember it prevents new mold, it
+              humidity under 50%, but remember it prevents new mold, it
               cannot remove mold that is already growing.
             </li>
             <li>
-              Vent every bath and kitchen exhaust to the exterior — never
-              into the attic — and seal attic air leaks around the hatch,
+              Vent every bath and kitchen exhaust to the exterior (never
+              into the attic) and seal attic air leaks around the hatch,
               can lights, and plumbing penetrations.
             </li>
             <li>
               Service the sump pump before storm season: test it, confirm
-              the discharge line flows, and consider a battery backup — a
+              the discharge line flows, and consider a battery backup: a
               failed pump during a storm is one of the most common ways a
               home develops serious hidden mold.
             </li>
             <li>
-              After any roof repair, have the attic inspected — leaks leave
+              After any roof repair, have the attic inspected: leaks leave
               mold behind even after the drip stops.
             </li>
           </ul>
@@ -645,17 +645,17 @@ export default function ServicesIndexPage() {
             to your home: your moisture readings, a humidity assessment,
             and the specific prevention steps for your house. Even a
             &ldquo;no mold found&rdquo; visit ends with a short prevention
-            checklist, not a quote — because a clean result is genuinely
+            checklist, not a quote, because a clean result is genuinely
             good news, not a failed sales call.
           </p>
         </div>
       </section>
 
-      <Faq items={faqs} heading="Mold Remediation Services — Frequently Asked Questions" />
+      <Faq items={faqs} heading="Mold Remediation Services: Frequently Asked Questions" />
 
       <CtaBand
         title="Get Your Free Inspection"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );

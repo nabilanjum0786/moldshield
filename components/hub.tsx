@@ -101,7 +101,7 @@ export function ServicesStrip({
             >
               <h3 style={{ color: "#fff" }}>Not sure where to start?</h3>
               <p style={{ color: "#cfe3db" }}>
-                Book a free inspection — we&apos;ll find it.
+                Book a free inspection. We&apos;ll find it.
               </p>
               <a href="#final-cta" style={{ color: "#ffd98a" }}>
                 <strong>

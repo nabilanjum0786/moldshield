@@ -32,8 +32,7 @@ export function QuoteChecker() {
         Paste the quote, get an honest read
       </h3>
       <p className="micro">
-        Copy the line items, scope of work, and any fine print from the quote —
-        then run the check. It looks for the structural pieces every proper
+        Copy the line items, scope of work, and any fine print from the quote, then run the check. It looks for the structural pieces every proper
         remediation quote should have.
       </p>
 
@@ -116,10 +115,10 @@ export function QuoteChecker() {
               {analysis.empty
                 ? "Ready when you are"
                 : analysis.redCount > 0
-                  ? `${analysis.redCount} red flag${analysis.redCount === 1 ? "" : "s"} — ask about these before signing`
+                  ? `${analysis.redCount} red flag${analysis.redCount === 1 ? "" : "s"}: ask about these before signing`
                   : analysis.yellowCount > 0
-                    ? `${analysis.yellowCount} yellow flag${analysis.yellowCount === 1 ? "" : "s"} — worth asking about`
-                    : "No structural flags — this one reads well"}
+                    ? `${analysis.yellowCount} yellow flag${analysis.yellowCount === 1 ? "" : "s"}: worth asking about`
+                    : "No structural flags. This one reads well"}
             </div>
             <p style={{ margin: "10px 0 0", fontSize: 15 }}>{analysis.summary}</p>
           </div>
@@ -221,7 +220,7 @@ export function QuoteChecker() {
 
       <p className="disclaimer">
         Keyword-based check, not a professional review. It matches words in the
-        quote against a structural checklist — it can&apos;t judge work quality,
+        quote against a structural checklist. It can&apos;t judge work quality,
         and a missing keyword isn&apos;t proof of a missing step. Cost context:
         US remediation jobs run roughly $1,223–$3,757 (HomeAdvisor 2026); we
         never flag a quote for being &ldquo;too expensive.&rdquo;

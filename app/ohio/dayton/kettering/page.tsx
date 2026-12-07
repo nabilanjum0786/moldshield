@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Kettering, OH | Kettering Mold Remediation — Costs & Booking",
+      "Mold Removal Company in Kettering, OH | Kettering Mold Remediation: Costs & Booking",
   },
   description:
     "Mold removal company in Kettering, OH: 85.5% of homes predate 1980. Attic, basement, crawl space & black mold removal. Free inspections.",
@@ -53,29 +53,29 @@ const FAQS: { q: string; aHtml: string }[] = [
       "Because the whole city is aging at once: 85.5% of Kettering homes were built before 1980 and the median home dates to 1961 (American Community Survey 2024, via Census Reporter). A trade source names Kettering specifically for older drainage systems overwhelmed by heavy rain, and the city itself documents creek water reaching basements. Old drains, old foundations, and wet ground are the combination that keeps Kettering basements damp.",
   },
   {
-    q: "Which parts of Kettering flood — and has it happened before?",
+    q: "Which parts of Kettering flood, and has it happened before?",
     aHtml:
-      "The city's own flood-protection page names the low-lying areas and the homes built along Little Beaver Creek, Little Sugar Creek, Houk Stream, Penn Creek, and the Moraine Drainage Stream. Storms damaged Kettering homes in 1959 and again in 1973, when damage passed $800,000 — $750,000 of it to private homes. A commercial flood model (First Street) counts 585 Kettering properties inside the FEMA Special Flood Hazard Area. If your street sits near one of those waterways, assume your basement is in the water's path.",
+      "The city's own flood-protection page names the low-lying areas and the homes built along Little Beaver Creek, Little Sugar Creek, Houk Stream, Penn Creek, and the Moraine Drainage Stream. Storms damaged Kettering homes in 1959 and again in 1973, when damage passed $800,000, $750,000 of it to private homes. A commercial flood model (First Street) counts 585 Kettering properties inside the FEMA Special Flood Hazard Area. If your street sits near one of those waterways, assume your basement is in the water's path.",
   },
   {
-    q: "My Kettering home was built in the 1950s or 60s — what mold risks come with that?",
+    q: "My Kettering home was built in the 1950s or 60s: what mold risks come with that?",
     aHtml:
-      "More than half the city's homes — 56% — went up between 1950 and 1969, so era problems are the norm, not the exception: clay drain tile that silts up with age, open sump pits without lids that humidify the basement all summer, and sump discharge mis-plumbed into floor drains in older homes. The oldest layers are wartime and Cold War fast-build stock: Greenmont Village (1941–42) and the Van Buren Apartments (1951–53), built for defense and Delco plant workers.",
+      "More than half the city's homes (56%) went up between 1950 and 1969, so era problems are the norm, not the exception: clay drain tile that silts up with age, open sump pits without lids that humidify the basement all summer, and sump discharge mis-plumbed into floor drains in older homes. The oldest layers are wartime and Cold War fast-build stock: Greenmont Village (1941–42) and the Van Buren Apartments (1951–53), built for defense and Delco plant workers.",
   },
   {
     q: "We finished our basement years after the house was built. Does that change the mold risk?",
     aHtml:
-      "Yes — and usually for the worse. A Kettering-focused contractor documents the pattern: the drywall, flooring, and furnace were added decades later to a space the original setup was never designed to protect, so the most expensive room in the house sits in the wettest one. Add a lidless sump pit or silted drain tile behind that finished wall, and mold can grow unseen for months. Finished basements deserve an inspection before you trust the walls.",
+      "Yes, and usually for the worse. A Kettering-focused contractor documents the pattern: the drywall, flooring, and furnace were added decades later to a space the original setup was never designed to protect, so the most expensive room in the house sits in the wettest one. Add a lidless sump pit or silted drain tile behind that finished wall, and mold can grow unseen for months. Finished basements deserve an inspection before you trust the walls.",
   },
   {
     q: "Can snowmelt and winter weather cause mold in a Kettering home?",
     aHtml:
-      "Yes — Kettering's mold calendar runs two seasons. Winters bring about 17 inches of snow a year, and freeze-thaw cycling on 1950s–60s roof decks drives ice-dam and attic-condensation leaks. Spring thaw is the basement season: Dayton Daily News reporting documents Miami Valley basements flooding within days of a thaw, with sump pumps working overtime through winter and spring. Attic in winter, basement in spring — that is the Kettering pattern.",
+      "Yes: Kettering's mold calendar runs two seasons. Winters bring about 17 inches of snow a year, and freeze-thaw cycling on 1950s–60s roof decks drives ice-dam and attic-condensation leaks. Spring thaw is the basement season: Dayton Daily News reporting documents Miami Valley basements flooding within days of a thaw, with sump pumps working overtime through winter and spring. Attic in winter, basement in spring: that is the Kettering pattern.",
   },
   {
     q: "How fast does mold grow after a basement takes water?",
     aHtml:
-      "Mold can begin growing within 24–48 hours of water exposure (EPA guidance), which is why the first day matters more than the first week. Kettering's creek-overflow pattern makes that window tight: city records show floodwater spreading across yards and into basements quickly during storms. If your basement took water, call within 24 hours — drying and inspection on day one is what keeps a wet basement from becoming a mold job.",
+      "Mold can begin growing within 24–48 hours of water exposure (EPA guidance), which is why the first day matters more than the first week. Kettering's creek-overflow pattern makes that window tight: city records show floodwater spreading across yards and into basements quickly during storms. If your basement took water, call within 24 hours: drying and inspection on day one is what keeps a wet basement from becoming a mold job.",
   },
 ];
 
@@ -87,7 +87,7 @@ export default function KetteringPage() {
           serviceSchema({
             serviceName: "Mold Removal in Kettering, OH",
             description:
-              "Mold remediation in Kettering, Ohio — attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "Mold remediation in Kettering, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
             url: URL,
             areaServed: ["Kettering", "Dayton", "Ohio"],
           }),
@@ -105,7 +105,7 @@ export default function KetteringPage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Kettering, OH — Local Crew, Up-Front Prices"
+        h1="Mold Remediation in Kettering, OH: Local Crew, Up-Front Prices"
         answer="Kettering is the Dayton metro's most populous suburb, and its homes are aging all at once: 85.5% were built before 1980, the median home dates to 1961, and the city itself documents creek water flooding into basements. We remediate attic, basement, crawl space, and black mold across Kettering with free inspections, transparent market pricing, and photo-documented work."
       />
 
@@ -116,7 +116,7 @@ export default function KetteringPage() {
             <div className="stat reveal">
               <div className="num">57,862</div>
               <div className="lbl">
-                residents — the Dayton metro&apos;s most populous suburb
+                residents, the Dayton metro&apos;s most populous suburb
               </div>
               <div className="src">Source: 2020 Census</div>
             </div>
@@ -130,7 +130,7 @@ export default function KetteringPage() {
             <div className="stat reveal" data-delay="2">
               <div className="num">40.5 in</div>
               <div className="lbl">
-                average annual precipitation — plus 16.9 in of snow
+                average annual precipitation, plus 16.9 in of snow
               </div>
               <div className="src">Source: NOAA 30-year climate normals</div>
             </div>
@@ -152,12 +152,12 @@ export default function KetteringPage() {
         <div className="wrap">
           <span className="eyebrow reveal">Kettering, Ohio</span>
           <h2 id="boom-h" className="reveal">
-            A City Built in One Boom — Now Aging All at Once
+            A City Built in One Boom: Now Aging All at Once
           </h2>
           <p className="lede reveal">
             Kettering was incorporated in 1955 out of Van Buren Township, and
             the numbers show a city that went up almost all at once. Of its
-            27,191 homes, 23,246 were built before 1980 — that is 85.5% of
+            27,191 homes, 23,246 were built before 1980: that is 85.5% of
             the entire housing stock. More than half the city, 15,237 homes
             or 56%, was built in a single twenty-year post-war stretch from
             1950 to 1969. The median Kettering home dates to 1961.
@@ -165,7 +165,7 @@ export default function KetteringPage() {
           <p className="reveal">
             That concentration is what makes Kettering different from every
             other Dayton suburb. This is not a town with a few old streets
-            mixed among new subdivisions — the whole city&apos;s foundations,
+            mixed among new subdivisions: the whole city&apos;s foundations,
             clay drain tile, and sump systems are reaching end of life in
             the same decade. The city&apos;s own 1995 Consolidated Plan
             already recorded the same picture thirty years ago: over 63% of
@@ -181,7 +181,7 @@ export default function KetteringPage() {
             flashing, gutters, basement waterproofing, and drain tile across
             Greenmont Village, Marinole Park, Oak Creek, Fairmont Acres,
             Wilmington Hills, and Miriam Acres alike. When a whole city
-            ages together, its mold calls arrive together too — and a trade
+            ages together, its mold calls arrive together too, and a trade
             source singles Kettering out by name, noting that its older
             drainage systems are often overwhelmed by heavy rains, leading
             to basement leaks that worsen over time.
@@ -194,7 +194,7 @@ export default function KetteringPage() {
             symptoms that ease when you leave the house all earn a free
             inspection.{" "}
             <span className="heo">
-              Mold follows water — find the water, and you&apos;ve found
+              Mold follows water: find the water, and you&apos;ve found
               the mold&apos;s address.
             </span>
             <br />
@@ -215,7 +215,7 @@ export default function KetteringPage() {
             The Creeks That Flood Kettering Basements
           </h2>
           <p className="lede reveal">
-            This is not inferred risk — it is the city&apos;s own record.
+            This is not inferred risk: it is the city&apos;s own record.
             Kettering&apos;s flood-protection page states that low-lying
             areas of the city flood from water settling on flat ground and
             from the overflow of Little Beaver Creek and Little Sugar
@@ -228,8 +228,8 @@ export default function KetteringPage() {
             caused flood damage to Kettering homes in 1959 and again in
             1973. The 1973 damage passed $800,000 in total, with $750,000
             of it to private homes. The same city page names three more
-            problem watercourses — Houk Stream, Penn Creek, and the Moraine
-            Drainage Stream — and the city&apos;s stormwater division
+            problem watercourses (Houk Stream, Penn Creek, and the Moraine
+            Drainage Stream), and the city&apos;s stormwater division
             describes its job as keeping flooding off roadways and out of
             residents&apos; basements. Kettering sits in the Little
             Beavercreek and Holes Creek watershed, and the U.S. Geological
@@ -240,7 +240,7 @@ export default function KetteringPage() {
           <p className="reveal">
             For a homeowner, that record is a map. If your street runs near
             Little Beaver Creek, Little Sugar Creek, or any of the named
-            tributaries, your basement is not unlucky when it takes water —
+            tributaries, your basement is not unlucky when it takes water,
             it is in the water&apos;s documented path. Creekside homes need
             working sump discharge, sealed entry points, and an inspection
             after every major storm, because mold follows the water within
@@ -259,7 +259,7 @@ export default function KetteringPage() {
             Defense-Housing DNA: Built Fast, for War Workers
           </h2>
           <p className="lede reveal">
-            Kettering&apos;s oldest housing layers were not built slowly —
+            Kettering&apos;s oldest housing layers were not built slowly,
             they were built at speed, for war workers. Greenmont Village,
             300 buildings and 500 units raised between September 1941 and
             June 1942 by the Federal Works Agency, housed defense workers
@@ -272,7 +272,7 @@ export default function KetteringPage() {
             Lesher Drive and Pennlyn Avenue from the same years, built for
             employees of the Delco plant and Gentile Air Force Station.
             Eighty-year-old wartime construction and seventy-year-old Cold
-            War apartments are a distinct, datable mold-risk layer — fast
+            War apartments are a distinct, datable mold-risk layer: fast
             construction, modest materials, and seven to eight decades of
             Ohio weather since. No generic suburb page can claim this
             history, and no Kettering inspection should ignore it: when we
@@ -292,7 +292,7 @@ export default function KetteringPage() {
           <p className="lede reveal">
             Kettering&apos;s 1950s–60s ranches and split-levels were built
             with unfinished utility basements. The living space came later
-            — and that gap is where mold hides. A Kettering-focused local
+           , and that gap is where mold hides. A Kettering-focused local
             contractor documents the recurring pattern: finished basements
             added long after the build, so the drywall, flooring, and
             furnace sit in a space the original setup was never designed
@@ -304,13 +304,13 @@ export default function KetteringPage() {
             standing humidity source all summer; drain tile silted shut,
             defeating brand-new pumps; and, in older homes, sump discharge
             wrongly plumbed into floor drains. Pumps themselves are often
-            still original to the finishing era, not the build era — nobody
+            still original to the finishing era, not the build era, nobody
             remembers the last time they were tested, and fall storms knock
             out power while dumping rain, which is exactly when a battery
             backup matters. Meanwhile, the regional trend runs the other
             way: homeowners keep converting basements into offices,
             entertainment rooms, and guest suites, putting the most
-            expensive room in the house in the wettest one — then losing
+            expensive room in the house in the wettest one, then losing
             it to leaks and mold.
           </p>
           <p className="reveal">
@@ -318,7 +318,7 @@ export default function KetteringPage() {
             went up, the walls deserve suspicion, not trust. Our inspection
             checks what the finish covers: moisture readings behind
             drywall, sump pit condition, discharge routing, and drain tile
-            function — before a musty smell becomes a remediation job.
+            function, before a musty smell becomes a remediation job.
           </p>
         </div>
       </section>
@@ -332,7 +332,7 @@ export default function KetteringPage() {
           </h2>
           <p className="lede reveal">
             Kettering gets about 40.5 inches of precipitation a year and
-            16.9 inches of snow, with no true dry season — and Dayton
+            16.9 inches of snow, with no true dry season, and Dayton
             station humidity averaging around 70% (a metro reference, not
             a Kettering-measured figure). That climate on a 1961-era
             housing stock produces two mold seasons, not one.
@@ -347,7 +347,7 @@ export default function KetteringPage() {
             thaw, with sump pumps working overtime in wet seasons like
             spring and winter. One local account notes a basement where
             clearing grit from a pump would have prevented $20,000 worth
-            of damage — the difference between maintenance and a mold job
+            of damage: the difference between maintenance and a mold job
             is often that small.
           </p>
           <p className="reveal">
@@ -381,8 +381,8 @@ export default function KetteringPage() {
             growth on sheathing and insulation that can sit unseen between
             inspections, and bathroom fans vented into attics add warm,
             moist air all winter. We remove the growth with HEPA-filtered
-            equipment, treat the surface, and fix the cause — ventilation,
-            air sealing, and roof-leak repair — so it does not return with
+            equipment, treat the surface, and fix the cause (ventilation,
+            air sealing, and roof-leak repair), so it does not return with
             the next freeze-thaw cycle.{" "}
             <Link className="more" href="/ohio/dayton/attic-mold-removal/">
               Attic mold removal in Dayton <Icon name="arrow" />
@@ -397,7 +397,7 @@ export default function KetteringPage() {
             damp soil keep them wet for months, and the same aging drainage
             that troubles basements troubles the ground below the house.
             We remediate the mold, then address the moisture with
-            encapsulation, drainage correction, and dehumidification —
+            encapsulation, drainage correction, and dehumidification,
             because a crawl space that stays damp will simply regrow what
             was removed.{" "}
             <Link
@@ -414,10 +414,10 @@ export default function KetteringPage() {
           <p className="reveal">
             This is Kettering&apos;s signature job: creek overflow,
             silted clay tile, lidless sump pits, and finished walls hiding
-            it all. Basement work here starts with the water — sump
+            it all. Basement work here starts with the water (sump
             condition, discharge routing, and entry points along
             foundations near Little Beaver Creek, Little Sugar Creek, and
-            the city&apos;s other named waterways — then containment,
+            the city&apos;s other named waterways), then containment,
             removal, treatment, and a moisture fix that matches the
             source. A basement that flooded in 1973&apos;s pattern can
             flood again; the remediation has to outlast the next storm.{" "}
@@ -430,7 +430,7 @@ export default function KetteringPage() {
             Black Mold Remediation in Kettering
           </h3>
           <p className="reveal">
-            Stachybotrys chartarum — the mold behind the health scares —
+            Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
             materials that Kettering&apos;s finished basements and
             long-undetected roof leaks provide. We work under certified
@@ -449,7 +449,7 @@ export default function KetteringPage() {
           </h3>
           <p className="reveal">
             Not sure it is mold? In a city where 85.5% of homes predate
-            1980, uncertainty is the normal starting point — and a finished
+            1980, uncertainty is the normal starting point, and a finished
             basement or a 1961-era attic can hide growth for months. A
             certified inspection maps moisture, samples air and surfaces
             where warranted, and ends with a written remediation protocol
@@ -472,7 +472,7 @@ export default function KetteringPage() {
             What Mold Remediation Costs in Kettering
           </h2>
           <p className="lede reveal">
-            These are published market ranges, not our prices — your free
+            These are published market ranges, not our prices, your free
             inspection produces the exact written quote for your home.
             The market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation, with the
@@ -514,8 +514,8 @@ export default function KetteringPage() {
           <p className="reveal" style={{ marginTop: 18 }}>
             What moves the price in a Kettering home: the affected area in
             square feet; the location (attic, crawl space, or finished
-            basement); whether the moisture source needs fixing — sump
-            discharge, drainage, or ventilation — and not just the mold
+            basement); whether the moisture source needs fixing (sump
+            discharge, drainage, or ventilation) and not just the mold
             itself; how much finished material must come out; and whether
             verification testing is included. A small attic patch and a
             finished basement with silted drain tile are different jobs
@@ -524,7 +524,7 @@ export default function KetteringPage() {
           </p>
           <p className="disclaimer reveal">
             Ranges: published national market data. Kettering pricing is
-            confirmed at your free inspection — no obligation, written
+            confirmed at your free inspection, no obligation, written
             quote.
           </p>
         </div>
@@ -538,7 +538,7 @@ export default function KetteringPage() {
             Areas We Serve in Kettering
           </h2>
           <p className="lede reveal">
-            We serve homes across Kettering — Greenmont Village, Marinole
+            We serve homes across Kettering: Greenmont Village, Marinole
             Park, Oak Creek, Fairmont Acres, Wilmington Hills, Miriam
             Acres, Winding Ridge, Berkeley Heights, and Glengarry, in
             North, West, East, and South Kettering alike. Local landmarks
@@ -579,7 +579,7 @@ export default function KetteringPage() {
 
       <CtaBand
         title="Free Mold Inspection in Kettering"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );

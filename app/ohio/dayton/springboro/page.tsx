@@ -48,28 +48,28 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Springboro, OH | Springboro Mold Remediation — Costs & Booking",
+      "Mold Removal Company in Springboro, OH | Springboro Mold Remediation: Costs & Booking",
   },
   description:
-    "Mold removal company in Springboro, OH: the newest town in our service area — median build 1996. Attic, basement, crawl space & black mold removal.",
+    "Mold removal company in Springboro, OH: the newest town in our service area, median build 1996. Attic, basement, crawl space & black mold removal.",
   alternates: { canonical: URL },
 };
 
 const FAQS: { q: string; aHtml: string }[] = [
   {
-    q: "Our house was built in the 1990s — can it really have mold?",
+    q: "Our house was built in the 1990s. Can it really have mold?",
     aHtml:
-      "Yes — and that is the Springboro-first question. The median Springboro home was built in 1996, and 56.0% of homes went up in 1990–2009, so those houses are now 17–36 years old: original roofs at end of life, original water heaters and supply lines past their service window, and finished basements whose first leak hides behind drywall. Age of the subdivision is not protection; a 1998 roof valley, a 2005 water-heater pan, or a sump that quit during a spring storm is where the first leak usually starts.",
+      "Yes, and that is the Springboro-first question. The median Springboro home was built in 1996, and 56.0% of homes went up in 1990–2009, so those houses are now 17–36 years old: original roofs at end of life, original water heaters and supply lines past their service window, and finished basements whose first leak hides behind drywall. Age of the subdivision is not protection; a 1998 roof valley, a 2005 water-heater pan, or a sump that quit during a spring storm is where the first leak usually starts.",
   },
   {
-    q: "We had storm damage years ago — could that be where this came from?",
+    q: "We had storm damage years ago. Could that be where this came from?",
     aHtml:
-      "It is worth checking, and Springboro has its own storm date for it — not a borrowed tornado. On June 23, 2016, a microburst with straight-line winds up to 80 mph hit the Settlers Walk neighborhood (Settlers Walk Blvd., Stolle Drive, Remick Blvd.), extending toward Five Points and Lytle. Wind-lifted shingles and roof valleys can leak slowly for seasons before anyone sees mold in the attic; an attic check traces the path from roof to growth before walls come down.",
+      "It is worth checking, and Springboro has its own storm date for it, not a borrowed tornado. On June 23, 2016, a microburst with straight-line winds up to 80 mph hit the Settlers Walk neighborhood (Settlers Walk Blvd., Stolle Drive, Remick Blvd.), extending toward Five Points and Lytle. Wind-lifted shingles and roof valleys can leak slowly for seasons before anyone sees mold in the attic; an attic check traces the path from roof to growth before walls come down.",
   },
   {
-    q: "Our basement is finished — how do you check behind the drywall?",
+    q: "Our basement is finished. How do you check behind the drywall?",
     aHtml:
-      "With moisture readings and a targeted inspection, not a guess and not tearing out a whole finished wall on day one. That matters here because 93.3% of Springboro residents lived in the same house a year earlier — people stay, renovate, and finish basements — so the first leak in a finished lower level can sit behind drywall for a long time. The inspection ends with a written scope, so you know what comes out and what stays.",
+      "With moisture readings and a targeted inspection, not a guess and not tearing out a whole finished wall on day one. That matters here because 93.3% of Springboro residents lived in the same house a year earlier (people stay, renovate, and finish basements), so the first leak in a finished lower level can sit behind drywall for a long time. The inspection ends with a written scope, so you know what comes out and what stays.",
   },
   {
     q: "How much does mold removal cost in Springboro?",
@@ -79,27 +79,27 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "Do I need mold testing before removal?",
     aHtml:
-      "Visible growth means remediate; smell with no visible source, a real-estate deal, or a doctor's order means test first. In Springboro that distinction matters because so much growth sits behind finished basement drywall or in an attic fed by a slow roof leak — testing and moisture mapping find the source, so remediation removes the mold and fixes the water that fed it, instead of just cleaning what is visible.",
+      "Visible growth means remediate; smell with no visible source, a real-estate deal, or a doctor's order means test first. In Springboro that distinction matters because so much growth sits behind finished basement drywall or in an attic fed by a slow roof leak. Testing and moisture mapping find the source, so remediation removes the mold and fixes the water that fed it, instead of just cleaning what is visible.",
   },
   {
     q: "Does Springboro flood?",
     aHtml:
-      "The honest answer: the town is named for its springs and sits on Clear Creek, but no city-level flood figure is claimed by us — check the specific address. The real water risk in most Springboro houses is not a river story; it is roof valleys, grading, sump failure, and plumbing — the same mechanisms the trade's own Springboro framing names (basements, attics, behind drywall).",
+      "The honest answer: the town is named for its springs and sits on Clear Creek, but no city-level flood figure is claimed by us. Check the specific address. The real water risk in most Springboro houses is not a river story; it is roof valleys, grading, sump failure, and plumbing, the same mechanisms the trade's own Springboro framing names (basements, attics, behind drywall).",
   },
   {
     q: "Is there a Springboro tornado I should worry about for mold?",
     aHtml:
-      "We claim no Springboro tornado, because none was confirmed. The May 25, 2011 tornadoes that night were near Centerville (EF0) and Liberty Township (EF1) — metro context, not a Springboro event — and the May 27, 2019 EF3 ran from Riverside to Xenia Township. Springboro's storm credential is the June 23, 2016 microburst: straight-line winds up to 80 mph through Settlers Walk. That distinction is what keeps our account honest.",
+      "We claim no Springboro tornado, because none was confirmed. The May 25, 2011 tornadoes that night were near Centerville (EF0) and Liberty Township (EF1) (metro context, not a Springboro event), and the May 27, 2019 EF3 ran from Riverside to Xenia Township. Springboro's storm credential is the June 23, 2016 microburst: straight-line winds up to 80 mph through Settlers Walk. That distinction is what keeps our account honest.",
   },
   {
-    q: "Our house sits near Clear Creek — does that mean flood risk?",
+    q: "Our house sits near Clear Creek. Does that mean flood risk?",
     aHtml:
-      "Springboro is named for its springs and sits on Clear Creek, but no city-level flood figure is claimed on this page — check the specific address. The real water risk in most Springboro houses is not a river story; it is roof valleys, grading, sump failure, and plumbing — the same mechanisms the trade's own Springboro framing names (basements, attics, behind drywall).",
+      "Springboro is named for its springs and sits on Clear Creek, but no city-level flood figure is claimed on this page. Check the specific address. The real water risk in most Springboro houses is not a river story; it is roof valleys, grading, sump failure, and plumbing, the same mechanisms the trade's own Springboro framing names (basements, attics, behind drywall).",
   },
   {
     q: "What does the free inspection include in Springboro?",
     aHtml:
-      "A certified inspection maps moisture, samples air and surfaces where warranted, and ends with a written remediation protocol and an exact quote — no obligation. In Springboro that usually means the finished basement first, then the attic: roof valleys and wind-lifted shingles from the 2016 microburst's Settlers Walk swath, and the water-heater pan and supply lines in a 1990s–2000s house. If there is no mold, we say so.",
+      "A certified inspection maps moisture, samples air and surfaces where warranted, and ends with a written remediation protocol and an exact quote, no obligation. In Springboro that usually means the finished basement first, then the attic: roof valleys and wind-lifted shingles from the 2016 microburst's Settlers Walk swath, and the water-heater pan and supply lines in a 1990s–2000s house. If there is no mold, we say so.",
   },
 ];
 
@@ -111,7 +111,7 @@ export default function SpringboroPage() {
           serviceSchema({
             serviceName: "Mold Removal in Springboro, OH",
             description:
-              "Mold remediation in Springboro, Ohio — attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "Mold remediation in Springboro, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
             url: URL,
             areaServed: ["Springboro", "Dayton", "Ohio"],
           }),
@@ -129,8 +129,8 @@ export default function SpringboroPage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Springboro, OH — Local Crew, Up-Front Prices"
-        answer="Springboro looks new. Its roofs, pipes, and basements are not new anymore. Founded in 1815 as a Quaker town on Clear Creek, Springboro was mostly built in one generation — 56.0% of its homes went up in 1990–2009 — and that generation of houses is now old enough for its first roof, its first plumbing failure, and its first finished-basement leak. We remediate attic, basement, crawl space, and black mold across Springboro with free inspections, transparent market pricing, and photo-documented work."
+        h1="Mold Remediation in Springboro, OH: Local Crew, Up-Front Prices"
+        answer="Springboro looks new. Its roofs, pipes, and basements are not new anymore. Founded in 1815 as a Quaker town on Clear Creek, Springboro was mostly built in one generation (56.0% of its homes went up in 1990–2009), and that generation of houses is now old enough for its first roof, its first plumbing failure, and its first finished-basement leak. We remediate attic, basement, crawl space, and black mold across Springboro with free inspections, transparent market pricing, and photo-documented work."
       />
 
       {/* Springboro by the numbers */}
@@ -159,7 +159,7 @@ export default function SpringboroPage() {
             <div className="stat reveal" data-delay="3">
               <div className="num">88.9%</div>
               <div className="lbl">
-                of Springboro homes owner-occupied — the most owner-occupied town in our service area
+                of Springboro homes owner-occupied, the most owner-occupied town in our service area
               </div>
               <div className="src">Source: Census QuickFacts</div>
             </div>
@@ -174,13 +174,13 @@ export default function SpringboroPage() {
         <div className="wrap">
           <span className="eyebrow reveal">Springboro, Ohio</span>
           <h2 id="two-h" className="reveal">
-            Two Springboros in One City — 1815 and the 1990s
+            Two Springboros in One City: 1815 and the 1990s
           </h2>
           <p className="lede reveal">
             Springboro did not start as a suburb. It started in 1815 as
             &ldquo;Springborough,&rdquo; platted by Jonathan Wright, a
             Quaker miller and surveyor from Pennsylvania, on the banks
-            of Clear Creek — a town named for its springs, with a
+            of Clear Creek, a town named for its springs, with a
             historical marker at 700 S Main Street recording it as a
             Quaker community and a safe haven on the Underground
             Railroad. The 1990s–2000s subdivisions are the same city,
@@ -188,7 +188,7 @@ export default function SpringboroPage() {
           </p>
           <p className="reveal">
             The page must not write Springboro as an &ldquo;old
-            homes&rdquo; town — that would be wrong for 56% of it — and
+            homes&rdquo; town (that would be wrong for 56% of it), and
             must not write it as a &ldquo;brand-new homes&rdquo; town
             either. The old-town core (pre-1939, 2.6% of homes) is a
             footnote, not the story, and the 1990s builds are now old
@@ -200,10 +200,10 @@ export default function SpringboroPage() {
           <QaCallout q="Why does a town that looks new still get mold?">
             Because new does not mean dry. A subdivision built in 1998
             has a roof valley, a water heater, and a sump pump that are
-            all 28 years old now — and a finished basement that hides
+            all 28 years old now, and a finished basement that hides
             the first leak behind drywall.{" "}
             <span className="heo">
-              Mold follows water — find the water, and you&apos;ve found
+              Mold follows water: find the water, and you&apos;ve found
               the mold&apos;s address.
             </span>
             <br />
@@ -221,7 +221,7 @@ export default function SpringboroPage() {
         <div className="wrap">
           <span className="eyebrow reveal">The Housing Stock</span>
           <h2 id="cohort-h" className="reveal">
-            New Does Not Mean Dry — the 1990s–2000s Cohort, Aging Now
+            New Does Not Mean Dry: the 1990s–2000s Cohort, Aging Now
           </h2>
           <p className="lede reveal">
             Springboro is the newest town in our service area, by a wide
@@ -229,7 +229,7 @@ export default function SpringboroPage() {
             1990s cohort alone (29.1%) bigger than any single decade in
             Kettering, Beavercreek, Huber Heights, Centerville, or
             Fairborn. The median home was built in 1996, and 85.6% of
-            homes are 1-unit detached — the most single-family town in our service area. Growth is the backstory: 17,409 people
+            homes are 1-unit detached, the most single-family town in our service area. Growth is the backstory: 17,409 people
             in 2010, up 41% since the 2000 census.
           </p>
           <p className="reveal">
@@ -237,7 +237,7 @@ export default function SpringboroPage() {
             of life, original water heaters and supply lines past their
             service window, and finished basements whose first leak
             hides behind drywall. The discovery moment in Springboro is
-            not a 1950s pipe — it is a 1998 roof valley, a 2005
+            not a 1950s pipe. It is a 1998 roof valley, a 2005
             water-heater pan, or a sump that quit during a spring
             storm. That mechanism is labeled as mechanism, not a
             measured rate: no Springboro mold rate was verified.
@@ -250,13 +250,13 @@ export default function SpringboroPage() {
         <div className="wrap">
           <span className="eyebrow reveal">When It Happens</span>
           <h2 id="owner-h" className="reveal">
-            The Owner Who Stays Put — Protecting a High-Value Home
+            The Owner Who Stays Put: Protecting a High-Value Home
           </h2>
           <p className="lede reveal">
             Springboro is the mirror image of Fairborn: 88.9%
             owner-occupied, only about 1 in 9 homes rented, 28.7% of
             residents under 18, a median owner-occupied value of
-            $357,800 — roughly double Fairborn&apos;s $175,000 — and
+            $357,800 (roughly double Fairborn&apos;s $175,000), and
             93.3% of residents lived in the same house a year earlier,
             the most stay-put town in our service area so far. The buyer here is not
             a landlord deciding on a rental; it is a family protecting
@@ -266,7 +266,7 @@ export default function SpringboroPage() {
             Price objection is not this town&apos;s story; protecting a
             high-value home is. And the inspection trigger is a sale, a
             renovation, or a child&apos;s room that smells musty. We make no health claims; the family angle is
-            about the decision — protect the home you are staying in —
+            about the decision (protect the home you are staying in),
             not about symptoms.
           </p>
         </div>
@@ -282,8 +282,8 @@ export default function SpringboroPage() {
           <p className="lede reveal">
             On June 23, 2016, a microburst with straight-line winds up
             to 80 mph hit Springboro, with a damage swath through the
-            Settlers Walk neighborhood — Settlers Walk Blvd., Stolle
-            Drive, Remick Blvd. — extending southeast toward Five
+            Settlers Walk neighborhood (Settlers Walk Blvd., Stolle
+            Drive, Remick Blvd.), extending southeast toward Five
             Points and Lytle, knocking hardwood trees down in one
             direction. Wind damage that never became a
             &ldquo;tornado story&rdquo; still lifts shingles, opens
@@ -291,7 +291,7 @@ export default function SpringboroPage() {
             sees mold in the attic.
           </p>
           <p className="reveal">
-            Do not call it a tornado — the National Weather Service
+            Do not call it a tornado: the National Weather Service
             statement says microburst and straight-line winds, and the
             distinction is what keeps our account honest.
             No Springboro tornado is claimed anywhere here: the May 25,
@@ -325,7 +325,7 @@ export default function SpringboroPage() {
             microburst&apos;s Settlers Walk swath, and roof valleys that
             leak slowly for seasons. We remove the growth with
             HEPA-filtered equipment, treat the surface, and fix the
-            cause — roof-leak repair, ventilation, and air sealing — so
+            cause (roof-leak repair, ventilation, and air sealing), so
             it does not return with the next storm.{" "}
             <Link className="more" href="/ohio/dayton/attic-mold-removal/">
               Attic mold removal in Dayton <Icon name="arrow" />
@@ -340,7 +340,7 @@ export default function SpringboroPage() {
             subdivision grading that pushes stormwater toward
             foundations keeps them damp for months. We remediate the
             mold, then address the moisture with encapsulation, drainage
-            correction, and dehumidification — because a crawl space
+            correction, and dehumidification, because a crawl space
             that stays damp will simply regrow what was removed.{" "}
             <Link
               className="more"
@@ -355,11 +355,11 @@ export default function SpringboroPage() {
           </h3>
           <p className="reveal">
             This is Springboro&apos;s signature job: finished basements
-            in 1990s–2000s houses, where the first leak — a roof valley,
-            a water-heater pan, a sump that quit — hides behind drywall
+            in 1990s–2000s houses, where the first leak (a roof valley,
+            a water-heater pan, a sump that quit) hides behind drywall
             in a house the family plans to stay in. Basement work here
-            starts with the water — plumbing condition, seepage entry
-            points, and sump and drainage condition — then containment,
+            starts with the water: plumbing condition, seepage entry
+            points, and sump and drainage condition, then containment,
             removal, treatment, and a moisture fix that matches the
             source.{" "}
             <Link className="more" href="/ohio/dayton/basement-mold-removal/">
@@ -371,7 +371,7 @@ export default function SpringboroPage() {
             Black Mold Remediation in Springboro
           </h3>
           <p className="reveal">
-            Stachybotrys chartarum — the mold behind the health scares —
+            Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
             materials that Springboro&apos;s finished basements provide.
             We work under certified containment with negative-air
@@ -413,7 +413,7 @@ export default function SpringboroPage() {
             What Mold Remediation Costs in Springboro
           </h2>
           <p className="lede reveal">
-            These are published market ranges — not our prices. Your
+            These are published market ranges, not our prices. Your
             free inspection produces the exact written quote for your
             home. The market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation, with
@@ -446,9 +446,9 @@ export default function SpringboroPage() {
           <p className="reveal" style={{ marginTop: 18 }}>
             What moves the price in a Springboro home: the affected area
             in square feet; the location (attic, crawl space, or
-            basement); whether the moisture source needs fixing — a
+            basement); whether the moisture source needs fixing: a
             roof valley, a water-heater pan, a sump, or grading and
-            drainage correction — and not just the mold itself; how
+            drainage correction, and not just the mold itself; how
             much finished material must come out; and whether
             verification testing is included. A small attic patch and a
             finished basement found during a renovation are different
@@ -458,7 +458,7 @@ export default function SpringboroPage() {
           <p className="disclaimer reveal">
             Ranges: published national market data plus metro-source
             ranges. Springboro pricing is confirmed at your free
-            inspection — no obligation, written quote.
+            inspection, no obligation, written quote.
           </p>
         </div>
       </section>
@@ -471,7 +471,7 @@ export default function SpringboroPage() {
             Areas We Serve in Springboro
           </h2>
           <p className="lede reveal">
-            We serve homes across Springboro — Downtown Springboro and
+            We serve homes across Springboro: Downtown Springboro and
             Main Street, the 1815 Clear Creek settlement core with its
             historical marker at 700 S Main Street, the Settlers Walk
             neighborhood, and the Five Points and Lytle areas, along
@@ -493,7 +493,7 @@ export default function SpringboroPage() {
             Before the subdivisions, there was the creek. Springboro
             was platted in 1815 as &ldquo;Springborough&rdquo; by
             Jonathan Wright, a Quaker miller and surveyor from
-            Pennsylvania, on the banks of Clear Creek — settled by
+            Pennsylvania, on the banks of Clear Creek, settled by
             Quaker families who came by way of the Little Miami River,
             in a town named for its springs. Clearcreek Township was
             formed in October 1815 from parts of Wayne and Franklin
@@ -502,7 +502,7 @@ export default function SpringboroPage() {
             haven on the Underground Railroad.
           </p>
           <p className="reveal">
-            The springs were not scenery — they were the economy. The
+            The springs were not scenery. They were the economy. The
             springs and Clear Creek powered the saw, grist, and
             woolen mills that gave the settlement its reason to
             exist, and by 1840 the town counted 417 residents. One
@@ -515,8 +515,8 @@ export default function SpringboroPage() {
           <p className="reveal">
             That is the other Springboro, and it is worth keeping
             straight: the 1815 core along Main Street and State
-            Route 73 — the historic east-west corridor through the
-            old town — is a footnote in the housing numbers at 2.6%
+            Route 73 (the historic east-west corridor through the
+            old town) is a footnote in the housing numbers at 2.6%
             pre-1939, but it is the whole of the town&apos;s identity.
             The mold story lives in the subdivisions; the name on the
             sign lives on Clear Creek.
@@ -536,8 +536,8 @@ export default function SpringboroPage() {
             decade table fills out the town: 1.4% of homes were built
             in the 1950s, 5.6% in the 1960s, 15.2% in the 1970s, 7.2%
             in the 1980s, 10.2% in the 2010s, and 2.0% in 2020 or
-            later. The old-town core, pre-1939, is 2.6% — a footnote,
-            not the story — and the 1970s cohort at 15.2% is the only
+            later. The old-town core, pre-1939, is 2.6% (a footnote,
+            not the story), and the 1970s cohort at 15.2% is the only
             older block of any size.
           </p>
           <p className="reveal">
@@ -546,13 +546,13 @@ export default function SpringboroPage() {
             19,062 at the 2020 census, across 7,020 households at
             2.83 persons per household. The median age is 36.8 on the
             DataUSA 2024 profile, and 28.7% of residents are under
-            18 — the family town, in numbers as well as in feel.
+            18, the family town, in numbers as well as in feel.
           </p>
           <p className="reveal">
             And the money: median household income $119,659 (DataUSA,
             2024), median owner-occupied value $357,800, median gross
-            rent $1,203. Growth is the backstory — 17,409 people in
-            2010, up 41% since the 2000 census — a town that was
+            rent $1,203. Growth is the backstory (17,409 people in
+            2010, up 41% since the 2000 census), a town that was
             mostly built in one generation, and that generation of
             houses is now 17–36 years old.
           </p>
@@ -571,23 +571,23 @@ export default function SpringboroPage() {
             name already carries the town in its franchise title:
             SERVPRO of Middletown / Springboro. Its mold page
             explicitly addresses newer Springboro builds, and
-            Springboro basements, attics, and behind-drywall growth —
+            Springboro basements, attics, and behind-drywall growth,
             the same mechanisms this page names. That is a stronger
             trade voice than the first five pilot towns faced.
           </p>
           <p className="reveal">
             But look closer and the gap is still there. The franchise
-            office is in Middletown, at 4645 Emerald Way — not
-            Springboro — and the page pairs Springboro with
+            office is in Middletown, at 4645 Emerald Way (not
+            Springboro), and the page pairs Springboro with
             Middletown, framing it as the newer half of a two-town
             franchise. No Springboro-only mold page was found in this
             research pass: every Springboro mention sits inside a
             Middletown-paired franchise page or a metro service list.
           </p>
           <p className="reveal">
-            A page written only for Springboro — the 1815 Quaker town,
+            A page written only for Springboro (the 1815 Quaker town,
             the 1990s subdivisions aging into first failures, the
-            Settlers Walk microburst, the owner-family buyer — is
+            Settlers Walk microburst, the owner-family buyer) is
             still unclaimed, and it is the only page that can say
             &ldquo;new does not mean dry&rdquo; with this town&apos;s
             own numbers.
@@ -606,7 +606,7 @@ export default function SpringboroPage() {
             A Springboro house does not fail like a 1950s house. It
             fails at the parts that were new when the subdivision was
             built and are now at end of life. Walk this list before
-            you call anyone — it is the fastest way to find the water
+            you call anyone. It is the fastest way to find the water
             that is feeding the mold.
           </p>
           <p className="reveal">
@@ -622,7 +622,7 @@ export default function SpringboroPage() {
             original water heater and its pan, and the original supply
             lines, are past their service window in a 1990s–2000s
             house. A pan that overflowed once, a supply line that
-            wept for a month, a shutoff that no longer shuts off —
+            wept for a month, a shutoff that no longer shuts off:
             each one is a finished-basement leak waiting behind
             drywall.
           </p>
@@ -648,21 +648,21 @@ export default function SpringboroPage() {
           <p className="lede reveal">
             A certified inspection maps moisture, samples air and
             surfaces where warranted, and ends with a written
-            remediation protocol and an exact quote — no obligation.
+            remediation protocol and an exact quote, no obligation.
             If there is no mold, we say so.
           </p>
           <p className="reveal">
             In Springboro the inspection usually starts in the
-            finished basement — moisture readings behind the drywall,
+            finished basement: moisture readings behind the drywall,
             plumbing condition, seepage entry points, and sump and
-            drainage condition — then the attic, where first-generation
+            drainage condition, then the attic, where first-generation
             roofs at end of life and wind-lifted shingles from the
             2016 microburst let water in slowly for seasons.
           </p>
           <p className="reveal">
             After the inspection, the job follows the same certified
             protocol on every house: containment, removal, treatment,
-            moisture fix, verification — photo-documented at every
+            moisture fix, verification, photo-documented at every
             step, so you see exactly what was found and what was
             fixed, even if you never enter the work zone yourself.
           </p>
@@ -689,7 +689,7 @@ export default function SpringboroPage() {
 
       <CtaBand
         title="Free Mold Inspection in Springboro"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );

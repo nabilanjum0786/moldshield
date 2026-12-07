@@ -51,6 +51,11 @@ export const basementMoldRemoval: PillarContent = {
       type: "p",
       text: "One more thing worth knowing: heavy efflorescence is itself a warning sign, even when it isn't mold. Those mineral deposits only form where water is actively moving through your foundation, which means the moisture conditions for mold already exist nearby, possibly behind the wall or under the slab where you can't see. Think of efflorescence as your foundation's way of telling you where the water travels. A wall showing thick white deposits after every rain deserves the same professional moisture assessment as a wall showing mold.",
     },
+    { type: "h3", text: "Is white mold dangerous?" },
+    {
+      type: "p",
+      text: "White mold is real mold, not just a stain, and it is different from the white powdery efflorescence described above. White mold looks fuzzy or slimy, smears when you touch it, and will not dissolve in water, while efflorescence crushes into dry powder and dissolves. Like any indoor mold, white mold can affect sensitive people: the CDC notes that all molds can cause sneezing, coughing, eye irritation, or skin rash in sensitive individuals, and people with asthma or mold allergy face higher risk. Treat fuzzy white growth on basement walls, joists, or stored items as mold until a professional says otherwise, and fix the dampness feeding it, because white mold in a basement almost always means the same moisture problem that grows black mold nearby.",
+    },
     { type: "h2", text: "Warning Signs of Basement Mold" },
     {
       type: "p",
@@ -240,6 +245,11 @@ export const basementMoldRemoval: PillarContent = {
       question: "Is the white powdery stuff on my basement walls mold?",
       answer:
         "Probably not. White, powdery deposits that crush to dust between your fingers are usually efflorescence, harmless mineral salts left by water moving through concrete. Real mold looks fuzzy or slimy and smears rather than powders. Try the finger test, but if the growth is dark, green, or black and fuzzy, treat it as mold and get a professional inspection.",
+    },
+    {
+      question: "Is white mold dangerous?",
+      answer:
+        "White mold is real mold, and it deserves the same response as any mold in your basement. It looks fuzzy or slimy and smears when touched, which is how you tell it apart from efflorescence, the harmless white mineral powder that crushes to dust between your fingers and dissolves in water. The CDC notes that all molds can affect sensitive individuals, with sneezing, coughing, eye irritation, or skin rash, and people with asthma or mold allergy face higher risk. Treat fuzzy white growth as mold until a professional inspection says otherwise, and fix the dampness feeding it.",
     },
     {
       question: "Why does my basement smell musty when I can't see any mold?",

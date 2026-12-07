@@ -7,7 +7,7 @@ import { QuoteChecker } from "@/components/QuoteChecker";
 import { Icon } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: `Free Remediation Quote Checker — Spot Red Flags`,
+  title: `Free Remediation Quote Checker: Spot Red Flags`,
   description:
     "Paste a mold remediation quote and check it for red flags: missing containment, no moisture-source fix, no clearance testing, flat pricing, pressure tactics.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/quote-checker/` },
@@ -27,7 +27,7 @@ const GUIDE: { title: string; why: string }[] = [
   },
   {
     title: "Moisture-source repair",
-    why: "The leak, pipe, or drainage problem is fixed first — without this the mold returns. EPA: dry wet materials within 24–48 hours.",
+    why: "The leak, pipe, or drainage problem is fixed first, without this the mold returns. EPA: dry wet materials within 24–48 hours.",
   },
   {
     title: "HEPA vacuuming and wiping",
@@ -35,7 +35,7 @@ const GUIDE: { title: string; why: string }[] = [
   },
   {
     title: "Third-party clearance testing",
-    why: "An independent post-remediation test verifies the work — not self-certified by the crew that did it.",
+    why: "An independent post-remediation test verifies the work, not self-certified by the crew that did it.",
   },
   {
     title: "Itemized scope",
@@ -43,7 +43,7 @@ const GUIDE: { title: string; why: string }[] = [
   },
   {
     title: "Written timeline",
-    why: "Start date, drying time, and completion date in writing — so there's a schedule to hold them to.",
+    why: "Start date, drying time, and completion date in writing, so there's a schedule to hold them to.",
   },
   {
     title: "Warranty",
@@ -71,7 +71,7 @@ export default function QuoteCheckerPage() {
             className="speakable"
             style={{ maxWidth: 660, color: "var(--muted)", fontSize: 17 }}
           >
-            A mold quote is a promise in writing — this tool checks whether the
+            A mold quote is a promise in writing. This tool checks whether the
             promise covers the structural pieces every proper remediation needs.
             Paste the line items below and it flags what&apos;s missing, in
             plain English.
@@ -97,7 +97,7 @@ export default function QuoteCheckerPage() {
           <p
             style={{ maxWidth: 660, color: "var(--muted)", fontSize: 15.5 }}
           >
-            Eight structural pieces, in plain language — informed by EPA mold
+            Eight structural pieces, in plain language, informed by EPA mold
             remediation guidance and the general concepts of the IICRC S520
             standard (paraphrased, not quoted). If any are missing from your
             quote, ask the contractor about them in writing.
@@ -180,7 +180,7 @@ export default function QuoteCheckerPage() {
             </h2>
             <p style={{ fontSize: 15, color: "var(--muted)", lineHeight: 1.6, margin: 0 }}>
               This tool can&apos;t see what isn&apos;t written. A missing
-              keyword isn&apos;t proof of a missing step — contractors describe
+              keyword isn&apos;t proof of a missing step. Contractors describe
               the same work in different words, and mentioning a keyword
               doesn&apos;t prove the work will be done well. Use the flags as
               questions, then{" "}
@@ -212,7 +212,7 @@ export default function QuoteCheckerPage() {
 
       <CtaBand
         title="Two quotes are better than one."
-        sub="Free inspection, itemized written quote, third-party clearance available — compare us against anyone."
+        sub="Free inspection, itemized written quote, third-party clearance available. Compare us against anyone."
       />
     </>
   );

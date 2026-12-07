@@ -18,32 +18,32 @@ const FAQS = [
   {
     question: "Do I have to disclose mold when selling my home in Ohio?",
     answer:
-      "Yes. Ohio's Residential Property Disclosure Law (ORC 5302.30) requires sellers to disclose known defects in writing, and the state's disclosure form asks directly whether the property has ever been inspected for mold by a qualified inspector — with a follow-up requiring details of any inspection report and remediation. This is educational information about the law, not legal advice; consult a real-estate attorney for your situation.",
+      "Yes. Ohio's Residential Property Disclosure Law (ORC 5302.30) requires sellers to disclose known defects in writing, and the state's disclosure form asks directly whether the property has ever been inspected for mold by a qualified inspector. With a follow-up requiring details of any inspection report and remediation. This is educational information about the law, not legal advice; consult a real-estate attorney for your situation.",
   },
   {
     question: "Should I remediate mold before listing or credit the buyer?",
     answer:
-      "General guidance: remediating before listing usually produces the better outcome — the problem is solved, documented, and can't be used against you at inspection. A credit can work, but buyers typically overestimate the cost and discount the offer accordingly. Get a written scope and fixed quote either way so you're negotiating with a real number.",
+      "General guidance: remediating before listing usually produces the better outcome: the problem is solved, documented, and can't be used against you at inspection. A credit can work, but buyers typically overestimate the cost and discount the offer accordingly. Get a written scope and fixed quote either way so you're negotiating with a real number.",
   },
   {
     question: "Will mold kill my home sale?",
     answer:
-      "Undocumented mold kills deals; documented, remediated mold usually doesn't. Buyers walk from mold they find at inspection — especially when the scope and cost are unknown. A completed remediation with a written scope, invoices, and post-remediation clearance testing turns 'there was mold' into a selling point about a well-maintained home.",
+      "Undocumented mold kills deals; documented, remediated mold usually doesn't. Buyers walk from mold they find at inspection, especially when the scope and cost are unknown. A completed remediation with a written scope, invoices, and post-remediation clearance testing turns 'there was mold' into a selling point about a well-maintained home.",
   },
   {
     question: "What is post-remediation clearance testing and why does it matter for a sale?",
     answer:
-      "After remediation, an independent party verifies the work: visual inspection, moisture readings back in normal range, and indoor spore counts compared against an outdoor baseline. The written clearance report is the document that proves the job was done — buyers, agents, and sometimes lenders or insurers rely on it. See our buying-home guide for how buyers use these documents.",
+      "After remediation, an independent party verifies the work: visual inspection, moisture readings back in normal range, and indoor spore counts compared against an outdoor baseline. The written clearance report is the document that proves the job was done. Buyers, agents, and sometimes lenders or insurers rely on it. See our buying-home guide for how buyers use these documents.",
   },
   {
     question: "Can a buyer back out if mold is found at inspection?",
     answer:
-      "That depends on the contract and the inspection contingency, not on the mold itself — ask your agent or a real-estate attorney about your specific contract. What you can control is whether the finding becomes a surprise: a seller who inspects before listing, remediates with a written scope, and discloses with a clearance report attached has removed the unknowns that make buyers walk away.",
+      "That depends on the contract and the inspection contingency, not on the mold itself. Ask your agent or a real-estate attorney about your specific contract. What you can control is whether the finding becomes a surprise: a seller who inspects before listing, remediates with a written scope, and discloses with a clearance report attached has removed the unknowns that make buyers walk away.",
   },
   {
     question: "What documents should I hand the buyer about a past mold problem?",
     answer:
-      "The full file: the original inspection report, the written remediation scope with a fixed price, the invoices, evidence the moisture source was repaired (plumber or roofer invoice), and the independent clearance report — visual inspection, moisture readings back in normal range, and spore counts compared against an outdoor baseline. That file turns 'there was mold' into 'there was mold, professionally remediated, here is the proof.'",
+      "The full file: the original inspection report, the written remediation scope with a fixed price, the invoices, evidence the moisture source was repaired (plumber or roofer invoice), and the independent clearance report: visual inspection, moisture readings back in normal range, and spore counts compared against an outdoor baseline. That file turns 'there was mold' into 'there was mold, professionally remediated, here is the proof.'",
   },
 ];
 
@@ -66,7 +66,7 @@ export default function SellingHomePage() {
       />
       <HubHero
         h1="Selling a Home With Mold (Ohio)"
-        answer="Mold doesn't have to cost you the sale — but undocumented mold almost always costs you something at the negotiating table. This guide covers Ohio's disclosure rule (verified below), why deals die at inspection, and the remediate-vs-credit decision. Educational guidance, not legal advice."
+        answer="Mold doesn't have to cost you the sale, but undocumented mold almost always costs you something at the negotiating table. This guide covers Ohio's disclosure rule (verified below), why deals die at inspection, and the remediate-vs-credit decision. Educational guidance, not legal advice."
       />
 
       {/* Ohio disclosure — VERIFIED (same claim as buying-home guide) */}
@@ -88,15 +88,13 @@ export default function SellingHomePage() {
             </p>
             <blockquote className="speakable">
               "Have you ever had the property inspected for mold by a qualified
-              inspector?" — with a follow-up requiring details of the
-              inspection report and any remediation undertaken.
+              inspector?" With a follow-up requiring details of the inspection report and any remediation undertaken.
             </blockquote>
             <p>
               Answering yes means describing what was found and what was done
               about it. Answering no when you knew of a problem is where legal
               liability lives. The practical takeaway for sellers:{" "}
-              <strong>disclosure is mandatory either way — what you control is
-              what the disclosure says.</strong> "Mold found, professionally
+              <strong>disclosure is mandatory either way: what you control is what the disclosure says.</strong> "Mold found, professionally
               remediated, clearance report attached" is a disclosed,
               neutralized fact. "Mold found at the buyer's inspection, no
               records of repair" is a negotiating weapon handed to the other
@@ -141,9 +139,7 @@ export default function SellingHomePage() {
                 <div>
                   <strong>Inspect before you list.</strong>
                   <p style={{ margin: "4px 0 0" }}>
-                    Get a qualified mold inspection of the usual hiding spots —
-                    attic, basement, crawl space, bathrooms, HVAC — before the
-                    home hits the market. Finding the problem on your schedule
+                    Get a qualified mold inspection of the usual hiding spots (attic, basement, crawl space, bathrooms, HVAC) before the home hits the market. Finding the problem on your schedule
                     is always cheaper than finding it on the buyer's.
                   </p>
                 </div>
@@ -172,9 +168,7 @@ export default function SellingHomePage() {
                 <div>
                   <strong>Remediate, then get clearance testing.</strong>
                   <p style={{ margin: "4px 0 0" }}>
-                    Complete the work and have an independent party verify it —
-                    visual inspection, moisture readings normal, spore counts
-                    against an outdoor baseline. Keep the clearance report with
+                    Complete the work and have an independent party verify it: visual inspection, moisture readings normal, spore counts against an outdoor baseline. Keep the clearance report with
                     your closing documents.
                   </p>
                 </div>
@@ -186,9 +180,7 @@ export default function SellingHomePage() {
                 <div>
                   <strong>Disclose with the documentation.</strong>
                   <p style={{ margin: "4px 0 0" }}>
-                    On Ohio's disclosure form, you answer the mold-inspection
-                    question honestly — and attach the inspection report,
-                    remediation invoice, and clearance report. The disclosure
+                    On Ohio's disclosure form, you answer the mold-inspection question honestly, and attach the inspection report, remediation invoice, and clearance report. The disclosure
                     that kills deals is the surprise one; the disclosure with
                     proof of resolution is a non-event.
                   </p>
@@ -204,15 +196,13 @@ export default function SellingHomePage() {
         <div className="wrap">
           <span className="eyebrow reveal">The failure pattern · general guidance</span>
           <h2 id="deals-die" className="reveal">
-            Why Deals Die at Inspection — and How to Prevent It
+            Why Deals Die at Inspection, and How to Prevent It
           </h2>
           <div className="richtext">
             <p>
               Deals rarely die because mold exists. They die because of what
               <em> unknown</em> mold creates: <strong>fear, delay, and an
-              information gap the buyer fills with the worst case.</strong> The
-              sequence is predictable — the inspector notes "visible mold,
-              recommend specialist evaluation," the buyer panics, the agent asks
+              information gap the buyer fills with the worst case.</strong> The sequence is predictable: the inspector notes "visible mold, recommend specialist evaluation," the buyer panics, the agent asks
               for a credit, nobody has a real number, and the negotiation
               stalls or collapses.
             </p>
@@ -228,8 +218,7 @@ export default function SellingHomePage() {
               <li>
                 <strong>Fix the moisture source visibly.</strong> Buyers' fear
                 spikes when they suspect the mold will return. Documenting that
-                the roof, gutter, or plumbing issue feeding it was repaired —
-                with the receipt — closes the loop.
+                the roof, gutter, or plumbing issue feeding it was repaired (with the receipt) closes the loop.
               </li>
               <li>
                 <strong>Never hide it.</strong> In Ohio, concealment is both a
@@ -252,8 +241,7 @@ export default function SellingHomePage() {
           </h2>
           <div className="richtext">
             <p>
-              There are two honest ways to handle mold in a sale. Neither is
-              automatically wrong — but one usually wins on price:
+              There are two honest ways to handle mold in a sale. Neither is automatically wrong, but one usually wins on price:
             </p>
             <ul>
               <li>
@@ -267,17 +255,13 @@ export default function SellingHomePage() {
                 <strong>Credit to the buyer (workable, but discounted).</strong>{" "}
                 The buyer gets a closing credit to handle the job after
                 possession. The catch: buyers consistently overestimate
-                remediation costs and discount the offer by more than the job
-                would actually cost — plus they may pick a cheap, incomplete
-                fix. If you offer a credit, base it on a real written quote, not
+                remediation costs and discount the offer by more than the job would actually cost, plus they may pick a cheap, incomplete fix. If you offer a credit, base it on a real written quote, not
                 a guess, so the negotiation stays anchored.
               </li>
             </ul>
             <p>
               <strong>The rule that covers both:</strong> never negotiate mold
-              without a real number. Get the written scope and fixed quote
-              first — it's the cheapest document you'll produce in the whole
-              sale, and it's the one that keeps the negotiation about the fix
+              without a real number. Get the written scope and fixed quote first, it's the cheapest document you'll produce in the whole sale, and it's the one that keeps the negotiation about the fix
               instead of about the fear.
             </p>
           </div>
@@ -294,23 +278,15 @@ export default function SellingHomePage() {
           <div className="richtext">
             <p>
               To sell well, it helps to know what the other side is looking
-              for. A buyer's inspector walks the same hiding spots you
-              should have checked before listing — attic, basement, crawl
-              space, bathrooms, HVAC — and the note that kills deals is
-              almost always the same sentence: "visible mold, recommend
+              for. A buyer's inspector walks the same hiding spots you should have checked before listing (attic, basement, crawl space, bathrooms, HVAC) and the note that kills deals is almost always the same sentence: "visible mold, recommend
               specialist evaluation." That sentence does not say the house is
-              uninhabitable. It says the inspector found something outside
-              their scope and nobody has priced it yet — and that gap is
-              where fear moves in.
+              uninhabitable. It says the inspector found something outside their scope and nobody has priced it yet, and that gap is where fear moves in.
             </p>
             <p>
               The inspector's report, when it is a good one, answers five
               questions: where exactly, how extensive, what is the moisture
               source, what are the moisture readings, and what was tested.
-              Size decides whether the job is a small cleanup or a
-              professional remediation — the widely cited EPA guideline draws
-              the homeowner line around 10 square feet — and the moisture
-              source decides whether the job will hold. If your pre-listing
+              Size decides whether the job is a small cleanup or a professional remediation (the widely cited EPA guideline draws the homeowner line around 10 square feet) and the moisture source decides whether the job will hold. If your pre-listing
               inspection already answered those five questions, the buyer's
               inspector has nothing new to add, and the negotiation stays
               about the fix instead of about the fear.
@@ -319,9 +295,7 @@ export default function SellingHomePage() {
               One practical point: do not be present and defensive during the
               buyer's inspection, and do not try to steer the inspector away
               from a spot you know about. The inspector will find it anyway,
-              and the discovery will read as concealment. The rooms you
-              already inspected, documented, and fixed are not a liability —
-              they are the proof that the house was maintained.
+              and the discovery will read as concealment. The rooms you already inspected, documented, and fixed are not a liability. They are the proof that the house was maintained.
             </p>
           </div>
         </div>
@@ -336,8 +310,7 @@ export default function SellingHomePage() {
           </h2>
           <div className="richtext">
             <p>
-              Buyers overestimate remediation costs. That is not an insult —
-              it is the predictable result of pricing an unknown problem. A
+              Buyers overestimate remediation costs. That is not an insult. It is the predictable result of pricing an unknown problem. A
               buyer who has never hired a remediator hears "mold" and
               imagines the worst case, then discounts the offer by that
               imagined number. The seller's job is to replace the imagined
@@ -346,9 +319,7 @@ export default function SellingHomePage() {
             <p>
               As a rough anchor, typical residential remediation commonly
               falls in the $1,500–$3,500 range, while basement jobs often
-              run $3,000–$10,000+ because of the area and the drying
-              involved — and HomeAdvisor's 2026 data puts the national
-              typical range at $1,223–$3,757. Your job will be priced on its
+              run $3,000–$10,000+ because of the area and the drying involved. And HomeAdvisor's 2026 data puts the national typical range at $1,223–$3,757. Your job will be priced on its
               own scope, not on any national average, which is exactly why
               the written quote matters: it is the number that stops the
               buyer from discounting the offer by three times the real cost.
@@ -378,9 +349,7 @@ export default function SellingHomePage() {
               Your listing agent is not a mold expert, and should not pretend
               to be one. Their job is narrower and more valuable: making sure
               the disclosure is complete, the documentation is attached, and
-              the story the listing tells is the true one — "mold found,
-              professionally remediated, clearance report attached" rather
-              than a silence the buyer's inspector fills in.
+              the story the listing tells is the true one: "mold found, professionally remediated, clearance report attached" rather than a silence the buyer's inspector fills in.
             </p>
             <ul>
               <li>
@@ -393,9 +362,7 @@ export default function SellingHomePage() {
               </li>
               <li>
                 <strong>Let the agent set the framing, not the facts.</strong>{" "}
-                The facts are the documents. The framing is how they are
-                presented — disclosed upfront with proof, not discovered at
-                inspection without any.
+                The facts are the documents. The framing is how they are presented: disclosed upfront with proof, not discovered at inspection without any.
               </li>
               <li>
                 <strong>Ask the agent what the local market expects.</strong>{" "}
@@ -426,20 +393,16 @@ export default function SellingHomePage() {
           </h2>
           <div className="richtext">
             <p>
-              When the buyer asks about the mold history — and they will —
-              the answer should be a file, not a story. One file, five
+              When the buyer asks about the mold history (and they will) the answer should be a file, not a story. One file, five
               pieces, each answering a different question:
             </p>
             <ul>
               <li>
-                <strong>The original inspection report</strong> — what was
-                found, where, and how extensive. This tells the buyer the
+                <strong>The original inspection report</strong>: what was found, where, and how extensive. This tells the buyer the
                 problem was real and measured.
               </li>
               <li>
-                <strong>The written remediation scope</strong> — areas worked
-                on, materials removed or cleaned, method per area, and a fixed
-                price. This tells the buyer the job was a real remediation,
+                <strong>The written remediation scope</strong>: areas worked on, materials removed or cleaned, method per area, and a fixed price. This tells the buyer the job was a real remediation,
                 not a spray-and-paint cover-up. Our{" "}
                 <Link href="/guides/proper-scope/">
                   proper scope-of-work guide
@@ -447,23 +410,18 @@ export default function SellingHomePage() {
                 lists the ten items that scope should contain.
               </li>
               <li>
-                <strong>The invoices</strong> — who did the work, when, and
-                for how much. Invoices tie the scope to a real company on a
+                <strong>The invoices</strong>: who did the work, when, and for how much. Invoices tie the scope to a real company on a
                 real date.
               </li>
               <li>
-                <strong>Evidence the moisture source was repaired</strong> —
-                the plumber or roofer invoice, not just the mold cleanup.
+                <strong>Evidence the moisture source was repaired</strong>: the plumber or roofer invoice, not just the mold cleanup.
                 This is the piece buyers care about most, because it answers
                 "will it come back?"
               </li>
               <li>
-                <strong>The clearance report</strong> — independent
-                verification after the work: visual inspection, moisture
+                <strong>The clearance report</strong>: independent verification after the work: visual inspection, moisture
                 readings back in normal range, and spore counts compared
-                against an outdoor baseline. This is the document that proves
-                the job worked — and the one lenders and insurers may ask
-                for.
+                against an outdoor baseline. This is the document that proves the job worked, and the one lenders and insurers may ask for.
               </li>
             </ul>
             <p>
@@ -485,8 +443,7 @@ export default function SellingHomePage() {
           </h2>
           <div className="richtext">
             <p>
-              Sometimes a deal dies even when you did everything right — a
-              buyer gets cold feet, a lender balks, a contingency fails. A
+              Sometimes a deal dies even when you did everything right: a buyer gets cold feet, a lender balks, a contingency fails. A
               dead deal is not a wasted remediation. Everything you built
               for the first buyer transfers to the next one: the inspection
               report, the written scope, the invoices, the moisture-source
@@ -494,10 +451,7 @@ export default function SellingHomePage() {
               dated, and still in the file.
             </p>
             <p>
-              What changes is the disclosure. The next buyer gets the same
-              honest answer on Ohio's disclosure form — the mold-inspection
-              question answered yes, with details of the inspection report
-              and remediation attached — and the same packet. In fact the
+              What changes is the disclosure. The next buyer gets the same honest answer on Ohio's disclosure form (the mold-inspection question answered yes, with details of the inspection report and remediation attached) and the same packet. In fact the
               second listing is stronger than the first, because the house
               now has a documented, verified history instead of a fresh
               problem. The work you did does not expire with the contract.
@@ -521,17 +475,11 @@ export default function SellingHomePage() {
           </h2>
           <div className="richtext">
             <p>
-              Closing does not erase the disclosure. Keep your own copies of
-              everything — the disclosure form as filed, the inspection
-              report, the scope, the invoices, the moisture-source repair
-              evidence, and the clearance report — for as long as you keep
-              any sale records. If a question ever comes up about what you
+              Closing does not erase the disclosure. Keep your own copies of everything (the disclosure form as filed, the inspection report, the scope, the invoices, the moisture-source repair evidence, and the clearance report) for as long as you keep any sale records. If a question ever comes up about what you
               knew and what you disclosed, that file is your answer.
             </p>
             <p>
-              The practical takeaway is the one this whole guide keeps
-              returning to: disclosure is mandatory either way — what you
-              control is what the disclosure says. "Mold found,
+              The practical takeaway is the one this whole guide keeps returning to: disclosure is mandatory either way: what you control is what the disclosure says. "Mold found,
               professionally remediated, clearance report attached" is a
               disclosed, neutralized fact. It protected your sale price, it
               protected the buyer, and it will protect you long after the
@@ -550,9 +498,7 @@ export default function SellingHomePage() {
           </h2>
           <div className="richtext">
             <p>
-              The pre-listing sequence — inspect, scope, remediate, verify,
-              disclose — takes weeks, not days, and the slow part is not the
-              cleaning. Typical contained jobs run 1–3 days and whole-house
+              The pre-listing sequence (inspect, scope, remediate, verify, disclose) takes weeks, not days, and the slow part is not the cleaning. Typical contained jobs run 1–3 days and whole-house
               jobs 3–10+ days, but the drying phase takes longer than the
               cleaning, and clearance testing happens only after the work is
               done and the materials are verified dry. A scope that promises
@@ -567,8 +513,7 @@ export default function SellingHomePage() {
               the moisture-source repair to be scheduled with a different
               trade, and for clearance testing to come back clean before the
               listing photos are taken. The seller who starts early lists
-              with proof in hand; the seller who starts late lists with a
-              problem still in progress — and buyers can tell the difference.
+              with proof in hand; the seller who starts late lists with a problem still in progress, and buyers can tell the difference.
             </p>
           </div>
         </div>
@@ -578,7 +523,7 @@ export default function SellingHomePage() {
 
       <CtaBand
         title="Selling a home with a mold flag?"
-        sub="Get a written scope and fixed quote before you list — free inspection, documented findings, clearance testing available."
+        sub="Get a written scope and fixed quote before you list, free inspection, documented findings, clearance testing available."
       />
     </>
   );

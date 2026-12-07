@@ -33,7 +33,7 @@ export default function TermsPage() {
             <h3>Health information</h3>
             <p>
               Content on this site is educational and cites its sources (EPA,
-              CDC, and others). It is not medical advice — consult a qualified
+              CDC, and others). It is not medical advice. Consult a qualified
               professional for diagnosis or treatment.
             </p>
             <h3>Contact</h3>

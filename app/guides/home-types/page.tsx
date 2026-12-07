@@ -10,7 +10,7 @@ import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: `Mold Risk by Home Type: Slab Ranches, Brick Homes, Manufactured Homes`,
   description:
-    "Why 1960s slab ranches, 1920s brick homes, and manufactured homes each grow mold differently — what to check in each home type, in plain terms.",
+    "Why 1960s slab ranches, 1920s brick homes, and manufactured homes each grow mold differently: what to check in each home type, in plain terms.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/home-types/` },
 };
 
@@ -18,7 +18,7 @@ const FAQS = [
   {
     question: "Do older homes really have more mold risk?",
     answer:
-      "In general, yes. The Census Bureau tracks housing age (year-built buckets) in its American Community Survey because older homes tend to have more moisture entry points: older plumbing, older roofs, settled foundations, and materials installed before modern moisture standards. The link is housing age and maintenance history, not age alone — a well-maintained 1920s home can outperform a neglected 2000s one.",
+      "In general, yes. The Census Bureau tracks housing age (year-built buckets) in its American Community Survey because older homes tend to have more moisture entry points: older plumbing, older roofs, settled foundations, and materials installed before modern moisture standards. The link is housing age and maintenance history, not age alone. A well-maintained 1920s home can outperform a neglected 2000s one.",
   },
   {
     question: "Why is a slab foundation a mold risk?",
@@ -28,27 +28,27 @@ const FAQS = [
   {
     question: "Is brick a problem for mold?",
     answer:
-      "Older solid-brick walls (no air cavity) absorb rainwater, and deteriorated mortar joints let water wick inward. Inside, that moisture feeds mold in plaster and framing. Look for white powdery efflorescence on masonry — it's a sign water is migrating through — and check mortar joints regularly.",
+      "Older solid-brick walls (no air cavity) absorb rainwater, and deteriorated mortar joints let water wick inward. Inside, that moisture feeds mold in plaster and framing. Look for white powdery efflorescence on masonry (it's a sign water is migrating through) and check mortar joints regularly.",
   },
   {
     question: "Why do manufactured homes get mold in the floor?",
     answer:
-      "Manufactured homes have plumbing and ductwork tucked into a shallow under-floor space sealed by a belly board (underbelly membrane). Tears in the belly board, condensation on ducts, or a slow plumbing drip trap moisture against wood and particleboard flooring — which softens and molds from the inside out.",
+      "Manufactured homes have plumbing and ductwork tucked into a shallow under-floor space sealed by a belly board (underbelly membrane). Tears in the belly board, condensation on ducts, or a slow plumbing drip trap moisture against wood and particleboard flooring, which softens and molds from the inside out.",
   },
   {
     question: "Do finished basements have more mold risk than unfinished ones?",
     answer:
-      "A finished basement hides moisture better, which makes it riskier in practice. In an unfinished basement you can see a water line on the foundation wall or efflorescence on the masonry; in a finished one, the same water is soaking the back of the drywall and the carpet pad where nobody looks. If your finished basement smells musty after heavy rain, get a moisture-meter survey — the problem is usually behind the finished wall, not on it.",
+      "A finished basement hides moisture better, which makes it riskier in practice. In an unfinished basement you can see a water line on the foundation wall or efflorescence on the masonry; in a finished one, the same water is soaking the back of the drywall and the carpet pad where nobody looks. If your finished basement smells musty after heavy rain, get a moisture-meter survey: the problem is usually behind the finished wall, not on it.",
   },
   {
     question: "Do new homes get mold?",
     answer:
-      "Yes. Newer homes are built tighter, which is good for energy and bad for moisture when ventilation is wrong: a bath fan that vents into the attic, an air conditioner that short-cycles and never dehumidifies, or a window or flashing defect in the first year can all feed mold. New does not mean dry — it means the moisture hides in newer places.",
+      "Yes. Newer homes are built tighter, which is good for energy and bad for moisture when ventilation is wrong: a bath fan that vents into the attic, an air conditioner that short-cycles and never dehumidifies, or a window or flashing defect in the first year can all feed mold. New does not mean dry. It means the moisture hides in newer places.",
   },
   {
     question: "What is the single best check for any home type?",
     answer:
-      "Watch indoor humidity and watch for water. Keep indoor relative humidity below 60% (ideally 30–50%, per EPA guidance), dry wet materials within 24–48 hours, and check the usual hiding spots — under sinks, around windows, in closets on exterior walls, and wherever plumbing meets a wall — after heavy rain or a leak. The home type changes where the water hides; the rules for stopping it do not change.",
+      "Watch indoor humidity and watch for water. Keep indoor relative humidity below 60% (ideally 30–50%, per EPA guidance), dry wet materials within 24–48 hours, and check the usual hiding spots (under sinks, around windows, in closets on exterior walls, and wherever plumbing meets a wall) after heavy rain or a leak. The home type changes where the water hides; the rules for stopping it do not change.",
   },
 ];
 
@@ -71,7 +71,7 @@ export default function HomeTypesPage() {
       />
       <HubHero
         h1="Mold Risk by Home Type"
-        answer="Mold doesn't care about your home's style — it cares about how your home was built. Three common American home types each hide moisture in different places. The playbooks below are general building-science guidance: they tell you why your home type is vulnerable and exactly what to check."
+        answer="Mold doesn't care about your home's style. It cares about how your home was built. Three common American home types each hide moisture in different places. The playbooks below are general building-science guidance: they tell you why your home type is vulnerable and exactly what to check."
       />
 
       <section className="block" aria-labelledby="slab">
@@ -83,7 +83,7 @@ export default function HomeTypesPage() {
           <div className="richtext">
             <p>
               <strong>Why it's vulnerable:</strong> a slab-on-grade ranch has
-              no basement and no crawl space — the concrete slab is the ground
+              no basement and no crawl space: the concrete slab is the ground
               floor. Water supply and drain lines run <em>through or under</em>{" "}
               the slab, and post-tension or rebar-era plumbing from the
               1960s–70s is now reaching the age where pinhole leaks and joint
@@ -99,7 +99,7 @@ export default function HomeTypesPage() {
                 change is the classic first sign of a slab leak.
               </li>
               <li>
-                <strong>Warm or damp spots on the floor</strong> — feel barefoot
+                <strong>Warm or damp spots on the floor</strong>: feel barefoot
                 for unusual warmth (hot-water line) or cool dampness.
               </li>
               <li>
@@ -108,7 +108,7 @@ export default function HomeTypesPage() {
                 and kitchens.
               </li>
               <li>
-                <strong>Slab-edge drainage outside</strong> — soil should slope
+                <strong>Slab-edge drainage outside</strong>: soil should slope
                 away from the slab; standing water against the edge feeds
                 wicking.
               </li>
@@ -134,7 +134,7 @@ export default function HomeTypesPage() {
           <div className="richtext">
             <p>
               <strong>Why it's vulnerable:</strong> pre-war brick homes were
-              built with solid multi-wythe masonry — several brick layers thick
+              built with solid multi-wythe masonry, several brick layers thick
               with no air cavity and no wall ventilation. Brick and old lime
               mortar are porous; they absorb wind-driven rain and wick it
               inward. After a century, mortar joints crack and erode, and the
@@ -146,29 +146,29 @@ export default function HomeTypesPage() {
             <h3>What to check</h3>
             <ul>
               <li>
-                <strong>Efflorescence</strong> — white powdery residue on brick
+                <strong>Efflorescence</strong>: white powdery residue on brick
                 or basement walls. It means water is migrating through the
                 masonry.
               </li>
               <li>
-                <strong>Mortar joints</strong> — crumbling or missing mortar is
+                <strong>Mortar joints</strong>: crumbling or missing mortar is
                 an open invitation for rain intrusion.
               </li>
               <li>
-                <strong>Exterior walls inside</strong> — closets and furniture
+                <strong>Exterior walls inside</strong>: closets and furniture
                 placed against solid-brick exterior walls trap condensation;
                 check behind them for musty smell or staining. (See our{" "}
                 <Link href="/guides/room-by-room/">room-by-room guide</Link>.)
               </li>
               <li>
                 <strong>Foundation walls and floor-wall joint</strong> after
-                heavy rain — the first place groundwater shows up.
+                heavy rain, the first place groundwater shows up.
               </li>
             </ul>
             <p>
               <strong>The honest ceiling:</strong> you can't retrofit a wall
               cavity into a solid-brick wall cheaply. The win is managing water
-              at the source — repoint failing mortar, keep gutters and grading
+              at the source: repoint failing mortar, keep gutters and grading
               right, and ventilate the interior side so walls can dry.
             </p>
           </div>
@@ -197,28 +197,28 @@ export default function HomeTypesPage() {
             <h3>What to check</h3>
             <ul>
               <li>
-                <strong>Soft spots in the floor</strong> — especially around
+                <strong>Soft spots in the floor</strong>: especially around
                 toilets, tubs, washing machines, and the water heater. Soft
                 means the subfloor is already compromised.
               </li>
               <li>
-                <strong>The belly board</strong> — look for tears, sagging, or
+                <strong>The belly board</strong>: look for tears, sagging, or
                 sections hanging open underneath the home.
               </li>
               <li>
-                <strong>Under-floor insulation</strong> — soaked, compressed
+                <strong>Under-floor insulation</strong>: soaked, compressed
                 insulation holds moisture against the subfloor; it's usually
                 removed during remediation.
               </li>
               <li>
-                <strong>Duct sweating</strong> — condensation on under-floor
+                <strong>Duct sweating</strong>: condensation on under-floor
                 ductwork in summer means humidity is winning; insulating and
                 sealing the belly board helps.
               </li>
             </ul>
             <p>
               Under-floor work in manufactured homes is physically tight and
-              dusty — this is one home type where a professional inspection is
+              dusty. This is one home type where a professional inspection is
               worth it before the floor goes soft.{" "}
               <Link href="/tools/mold-identifier/">
                 Our visual mold identifier
@@ -242,7 +242,7 @@ export default function HomeTypesPage() {
               town we serve, because it correlates with mold calls: older
               housing stock means older roofs, older plumbing, settled
               foundations, and more moisture entry points. The honest link is{" "}
-              <strong>housing age and maintenance history</strong> — never "old
+              <strong>housing age and maintenance history</strong>, never "old
               homes cause mold." A maintained 1920s brick house with repointed
               mortar and working drainage will outperform a neglected 2000s
               build with a failed bath fan every time.
@@ -272,7 +272,7 @@ export default function HomeTypesPage() {
               you have the worst combination in residential mold: a moisture
               source you cannot see, feeding porous materials you cannot
               inspect. A finished basement hides water better than an
-              unfinished one — in an unfinished basement you can see a water
+              unfinished one. In an unfinished basement you can see a water
               line on the foundation wall or white powdery efflorescence on
               the masonry; in a finished one, the same water is soaking the
               back of the drywall and the carpet pad where nobody looks.
@@ -287,7 +287,7 @@ export default function HomeTypesPage() {
               </li>
               <li>
                 <strong>Baseboards on the below-grade walls</strong> for
-                swelling, discoloration, or a musty smell — the first place
+                swelling, discoloration, or a musty smell, the first place
                 a finished wall shows its hidden moisture.
               </li>
               <li>
@@ -302,8 +302,7 @@ export default function HomeTypesPage() {
               </li>
             </ul>
             <p>
-              Basement jobs are also the expensive end of remediation —
-              commonly $3,000–$10,000+ — because of the area involved and the
+              Basement jobs are also the expensive end of remediation, commonly $3,000–$10,000+, because of the area involved and the
               drying required. That is the reason to catch a finished-basement
               problem with a moisture meter while it is still small, instead
               of discovering it when the carpet comes up.
@@ -321,7 +320,7 @@ export default function HomeTypesPage() {
           <div className="richtext">
             <p>
               <strong>Why it is vulnerable:</strong> the suburban two-story
-              is not a dramatic risk, which is exactly its risk — nobody
+              is not a dramatic risk, which is exactly its risk. Nobody
               suspects it. Its moisture problems are quiet and systemic: bath
               fans that vent into the attic instead of outside, dumping warm
               wet air onto cold roof sheathing winter after winter; air
@@ -346,7 +345,7 @@ export default function HomeTypesPage() {
               <li>
                 <strong>Ceilings under upstairs plumbing.</strong> Staining,
                 bubbling paint, or sagging under a bathroom or laundry room
-                means a leak above — even a small one.
+                means a leak above, even a small one.
               </li>
               <li>
                 <strong>Closets on exterior walls upstairs.</strong> The
@@ -375,7 +374,7 @@ export default function HomeTypesPage() {
           <div className="richtext">
             <p>
               <strong>Why it is vulnerable:</strong> a crawl space is a
-              shallow, dark, poorly ventilated void under the house — and it
+              shallow, dark, poorly ventilated void under the house. And it
               sits directly under the floor you walk on. Ground moisture
               evaporates up into it, plumbing and ductwork run through it, and
               any leak lands on wood framing and subflooring with almost no
@@ -394,7 +393,7 @@ export default function HomeTypesPage() {
                 head height points downward, at the crawl space.
               </li>
               <li>
-                <strong>Soft spots in the floor</strong> — especially around
+                <strong>Soft spots in the floor</strong>: especially around
                 toilets, tubs, washing machines, and the water heater. Soft
                 means the subfloor is already compromised.
               </li>
@@ -410,7 +409,7 @@ export default function HomeTypesPage() {
               </li>
             </ul>
             <p>
-              Crawl-space work is physically tight and dusty — like
+              Crawl-space work is physically tight and dusty. Like
               under-floor work in a manufactured home, this is one place
               where a professional inspection is worth it before the floor
               goes soft. A moisture-meter survey finds the wet framing
@@ -434,7 +433,7 @@ export default function HomeTypesPage() {
               house with a bath fan venting into the attic, an air
               conditioner that short-cycles and never dehumidifies, or a
               window or flashing defect in the first year can grow mold just
-              as fast as a 1920s brick home — the moisture simply hides in
+              as fast as a 1920s brick home, the moisture simply hides in
               newer places.
             </p>
             <p>
@@ -442,8 +441,7 @@ export default function HomeTypesPage() {
               house framed in wet weather, or a slab that never fully dried
               before flooring went down, can carry trapped moisture into its
               first year of occupation. If a new home smells musty in its
-              first humid summer, do not assume it is "new house smell" —
-              check the bath fans, check the HVAC drain, and check the rooms
+              first humid summer, do not assume it is "new house smell." Check the bath fans, check the HVAC drain, and check the rooms
               where plumbing meets walls. New does not mean dry.
             </p>
             <p>
@@ -451,7 +449,7 @@ export default function HomeTypesPage() {
               maintained 1920s brick house with repointed mortar and working
               drainage will outperform a neglected 2000s build with a failed
               bath fan every time. What matters is the moisture history of
-              the specific house — and that is something an inspection can
+              the specific house, and that is something an inspection can
               measure, whatever the year on the deed.
             </p>
           </div>
@@ -474,7 +472,7 @@ export default function HomeTypesPage() {
               <li>
                 <strong>After the first heavy rain of spring:</strong> walk
                 the basement or lowest level of any home type. Look for water
-                lines, efflorescence, and musty smell — especially in slab
+                lines, efflorescence, and musty smell, especially in slab
                 ranches, split-levels, and finished basements, where the
                 below-grade walls take the water first.
               </li>
@@ -488,7 +486,7 @@ export default function HomeTypesPage() {
               <li>
                 <strong>At the start of winter:</strong> check window sills
                 and frames for condensation, and check closets on exterior
-                walls — solid-brick homes and two-stories both condense on
+                walls: solid-brick homes and two-stories both condense on
                 cold walls in winter, and packed closets hide it until
                 spring.
               </li>
@@ -532,9 +530,9 @@ export default function HomeTypesPage() {
               questions for any home type: where exactly, how extensive,
               what is the moisture source, what are the moisture readings,
               and what was tested, if anything. Size decides whether the job
-              is a small cleanup or a professional remediation — the widely
+              is a small cleanup or a professional remediation (the widely
               cited EPA guideline draws the homeowner line around 10 square
-              feet — and the moisture source decides whether the job will
+              feet) and the moisture source decides whether the job will
               hold. Keep the report with your maintenance file: when you
               sell someday, it is the first page of the proof that the
               problem was handled properly.
@@ -547,7 +545,7 @@ export default function HomeTypesPage() {
 
       <CtaBand
         title="Know your home type, not sure about the moisture?"
-        sub="Free inspection. We'll map the moisture, identify your home's weak points, and leave you a written plan — no obligation."
+        sub="Free inspection. We'll map the moisture, identify your home's weak points, and leave you a written plan. No obligation."
       />
     </>
   );

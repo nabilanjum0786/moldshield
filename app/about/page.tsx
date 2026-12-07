@@ -20,15 +20,15 @@ const PRINCIPLES: [string, string][] = [
   ],
   [
     "Real prices, published upfront",
-    "Every service page carries genuine price ranges so you can budget before anyone visits. Your free inspection ends with a fixed written quote — the number doesn't move once work starts.",
+    "Every service page carries genuine price ranges so you can budget before anyone visits. Your free inspection ends with a fixed written quote, the number doesn't move once work starts.",
   ],
   [
     "We fix the cause, not just the colony",
-    "A remediation without moisture-source repair is a recurring subscription. We reroute vents, correct drainage, balance ventilation, and install dehumidification — then verify with moisture readings.",
+    "A remediation without moisture-source repair is a recurring subscription. We reroute vents, correct drainage, balance ventilation, and install dehumidification, then verify with moisture readings.",
   ],
   [
     "Photo proof of everything",
-    "Before, during, and after — severity-rated photo reports. You see exactly what was found and what was fixed, even if you never enter the attic, crawl space, or basement yourself.",
+    "Before, during, and after: severity-rated photo reports. You see exactly what was found and what was fixed, even if you never enter the attic, crawl space, or basement yourself.",
   ],
 ];
 
@@ -45,8 +45,38 @@ export default function AboutPage() {
 
       <HubHero
         h1={`About ${siteConfig.brandName}`}
-        answer={`${siteConfig.brandName} is a mold inspection and remediation company built on a simple frustration: homeowners facing mold get vague quotes, scare tactics, and jobs that treat the symptom while the moisture source keeps feeding the problem. We do the opposite — published price ranges, photo-documented work, and every remediation paired with a fix for the cause.`}
+        answer={`${siteConfig.brandName} is a mold inspection and remediation company built on a simple frustration: homeowners facing mold get vague quotes, scare tactics, and jobs that treat the symptom while the moisture source keeps feeding the problem. We do the opposite: published price ranges, photo-documented work, and every remediation paired with a fix for the cause.`}
       />
+
+      {/* Before/after image: AI illustration, honestly labeled */}
+      <section className="block" aria-label="Home restoration before and after">
+        <div className="wrap">
+          <figure style={{ margin: 0 }}>
+            <div
+              style={{
+                position: "relative",
+                borderRadius: "var(--radius)",
+                overflow: "hidden",
+              }}
+            >
+              <img
+                src="/images/hubs/about-before-after.webp"
+                alt="AI-generated illustration of a living room restored after mold damage, before and after: mold-covered walls and peeling paint on the left, a clean bright living room on the right."
+                width={1920}
+                height={1280}
+                loading="lazy"
+                style={{ width: "100%", height: "auto", display: "block" }}
+              />
+              <span className="ba-tag before">BEFORE</span>
+              <span className="ba-tag after">AFTER</span>
+            </div>
+            <p className="src-note" style={{ marginTop: 10 }}>
+              AI-generated illustration of a restored living room, before and
+              after. Illustrative image, not a photo of a real job.
+            </p>
+          </figure>
+        </div>
+      </section>
 
       <section className="block" aria-labelledby="how-h">
         <div className="wrap">
@@ -76,8 +106,7 @@ export default function AboutPage() {
             What We Won&apos;t Do
           </h2>
           <p className="lede reveal">
-            We won&apos;t invent health claims to scare you into a bigger job —
-            we cite what the EPA and CDC actually say. We won&apos;t recommend
+            We won&apos;t invent health claims to scare you into a bigger job. We cite what the EPA and CDC actually say. We won&apos;t recommend
             remediation when cleaning or a simple repair will do. And if your
             free inspection finds a clean home, we&apos;ll tell you so and
             leave. That honesty is the whole business model: most of our work
@@ -92,7 +121,7 @@ export default function AboutPage() {
       <div style={{ marginTop: 8 }}>
         <CtaCard
           title="Meet Us the Easy Way: Free Inspection"
-          body="A certified inspector, moisture mapping, written findings with photos. Free, no obligation — and we'll tell you honestly if your home is clean."
+          body="A certified inspector, moisture mapping, written findings with photos. Free, no obligation, and we'll tell you honestly if your home is clean."
         />
       </div>
     </>

@@ -31,7 +31,7 @@ export default function FloodPlannerPage() {
             className="speakable"
             style={{ maxWidth: 660, color: "var(--muted)", fontSize: 17 }}
           >
-            Water damage is a race against the 48-hour clock — EPA says mold
+            Water damage is a race against the 48-hour clock. EPA says mold
             can begin growing within 24–48 hours. Pick your event date and get
             a concrete action plan for every day.
           </p>

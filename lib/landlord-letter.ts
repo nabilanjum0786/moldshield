@@ -71,7 +71,7 @@ export function buildLetter(f: LetterForm, todayIso: string): string[] {
     "",
     `${f.tenantName.trim()}\n${f.rentalAddress.trim()}`,
     "",
-    `Re: Formal request for mold remediation — ${f.rentalAddress.trim()}`,
+    `Re: Formal request for mold remediation: ${f.rentalAddress.trim()}`,
     "",
     `Dear ${f.landlordName.trim()},`,
     "",

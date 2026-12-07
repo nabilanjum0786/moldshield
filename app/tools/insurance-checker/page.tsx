@@ -7,7 +7,7 @@ import { InsuranceChecker } from "@/components/InsuranceChecker";
 export const metadata: Metadata = {
   title: `Will Insurance Cover Mold Remediation? Free Checker`,
   description:
-    "Free 3-question checker: find out if your homeowners insurance likely covers mold remediation — burst pipes, storms, floods, and slow leaks explained honestly.",
+    "Free 3-question checker: find out if your homeowners insurance likely covers mold remediation: burst pipes, storms, floods, and slow leaks explained honestly.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/insurance-checker/` },
 };
 

@@ -34,7 +34,7 @@ export function DisclosureNotice({
             </p>
             <p>
               <strong>Not yet active:</strong> call-partner integration is
-              still pending — the phone number currently shown is a
+              still pending, the phone number currently shown is a
               placeholder until our pay-per-call partner signup is complete.
               Affiliate links for products such as hygrometers are planned,
               but not active yet.
@@ -54,7 +54,7 @@ export function DisclosureNotice({
 
   return (
     <p className="disclaimer">
-      How we make money: this is a lead-generation site — if you call the
+      How we make money: this is a lead-generation site, if you call the
       number on this page, we may earn a fee from our call partner (call
       integration not yet active; affiliate links planned, not active). Our
       advice stays independent: every claim is checked against EPA/CDC

@@ -16,8 +16,7 @@ export function HomeFaq() {
           Mold Questions We Hear Every Day
         </h2>
         <p className="lede reveal">
-          Straight answers, 50–70 words each. Every answer links deeper —
-          that&apos;s what makes this a hub.
+          Straight answers, 50–70 words each. Every answer links deeper. That&apos;s what makes this a hub.
         </p>
         <div className="reveal" style={{ marginTop: 26, maxWidth: 860 }}>
           <FaqAccordion items={homeFaqs} />

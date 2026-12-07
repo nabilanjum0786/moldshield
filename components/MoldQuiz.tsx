@@ -8,7 +8,7 @@ const QUESTIONS = [
   "Do you smell a musty or earthy odor indoors?",
   "Have you seen spots or discoloration on walls, ceilings, or floors?",
   "Any water damage, leaks, or flooding in the past 2 years?",
-  "Is indoor humidity often high — foggy windows, condensation?",
+  "Is indoor humidity often high (foggy windows, condensation)?",
   "Does anyone's allergies or asthma get worse indoors?",
   "Is the home 20+ years old, or had roof/plumbing issues?",
   "Peeling paint, warped flooring, or water stains anywhere?",
@@ -37,22 +37,22 @@ export function MoldQuiz() {
 
   const verdict =
     score <= 2
-      ? "Low risk — stay vigilant."
+      ? "Low risk. Stay vigilant."
       : score <= 4
-        ? "Moderate risk — get a free inspection."
-        : "High risk — book a free inspection now.";
+        ? "Moderate risk. Get a free inspection."
+        : "High risk. Book a free inspection now.";
   const note =
     score <= 2
       ? `You answered yes ${score} of 7 times. Keep humidity under 60% and fix leaks within 48 hours.`
       : score <= 4
-        ? `You answered yes ${score} of 7 times. That's enough signal for a professional look — it's free.`
+        ? `You answered yes ${score} of 7 times. That's enough signal for a professional look. It's free.`
         : `You answered yes ${score} of 7 times. Multiple warning signs together strongly suggest active or hidden mold.`;
 
   return (
     <div className="tool reveal" data-delay="1" id="quiz">
       <h3>
         <Icon name="clock" />
-        Do I Have Mold? — 60-Second Risk Quiz
+        Do I Have Mold? 60-Second Risk Quiz
       </h3>
       <p className="micro">Seven yes-or-no questions. Zero judgment. One honest verdict.</p>
       {!done ? (
@@ -93,7 +93,7 @@ export function MoldQuiz() {
         </p>
       </div>
       <p className="disclaimer">
-        A quiz can&apos;t diagnose mold — only an inspection can. This just
+        A quiz can&apos;t diagnose mold. Only an inspection can. This just
         tells you how urgently to get one.
       </p>
     </div>

@@ -27,7 +27,7 @@ export function EmailCapture({
   function validate(): string | null {
     if (name.trim().length < 2) return "Please enter your first name.";
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim()))
-      return "That email doesn't look right — mind checking it?";
+      return "That email doesn't look right. Mind checking it?";
     return null;
   }
 
@@ -53,7 +53,7 @@ export function EmailCapture({
     } catch {
       setStatus("error");
       setError(
-        "Something went wrong sending that. Please try again — or call us and we'll send the checklist directly."
+        "Something went wrong sending that. Please try again, or call us and we'll send the checklist directly."
       );
     }
   }
@@ -78,8 +78,7 @@ export function EmailCapture({
           You&apos;re in, {name.trim().split(" ")[0]}!
         </div>
         <p style={{ margin: "8px 0 0", fontSize: 14.5 }}>
-          Your free Mold Inspection Checklist is unlocked below — print it or
-          save it before your walkthrough.
+          Your free Mold Inspection Checklist is unlocked below. Print it or save it before your walkthrough.
         </p>
       </div>
     );

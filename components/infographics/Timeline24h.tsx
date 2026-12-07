@@ -11,7 +11,7 @@ export function Timeline24h() {
         <circle cx="450" cy="110" r="16" fill="#b45309"/><text x="450" y="145" textAnchor="middle" fontWeight="700" fill="#12261f">48–72 hrs</text><text x="450" y="162" textAnchor="middle" fill="#5c6f68">Visible colony forms</text><text x="450" y="80" textAnchor="middle" fill="#9a3412" fontWeight="700">CALL A PRO</text>
         <circle cx="630" cy="110" r="16" fill="#b91c1c"/><text x="630" y="145" textAnchor="middle" fontWeight="700" fill="#12261f">1 week+</text><text x="630" y="162" textAnchor="middle" fill="#5c6f68">Established infestation</text><text x="630" y="80" textAnchor="middle" fill="#b91c1c" fontWeight="700">REMEDIATION</text>
       </g>
-      <text x="360" y="200" textAnchor="middle" fontSize="12" fill="#5c6f68" fontFamily="system-ui,sans-serif">Data: EPA 24–48 hour rule — dry wet materials within this window to prevent growth.</text>
+      <text x="360" y="200" textAnchor="middle" fontSize="12" fill="#5c6f68" fontFamily="system-ui,sans-serif">Data: EPA 24–48 hour rule. Dry wet materials within this window to prevent growth.</text>
     </svg>
   );
 }

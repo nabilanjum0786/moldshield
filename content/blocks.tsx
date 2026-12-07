@@ -16,6 +16,27 @@ export type Block =
   | { type: "process"; steps: { name: string; text: string }[]; heading?: string }
   | { type: "stat"; text: string }; // quotable statistic callout (GEO bait)
 
+// Turn bare URLs and /downloads/... paths in paragraph text into links,
+// so a pasted URL renders clickable instead of plain text. Trailing
+// sentence punctuation (.,;:!?) stays outside the link.
+function linkify(text: string) {
+  const parts = text.split(/(https?:\/\/[^\s]+|\/downloads\/[^\s]+)/g);
+  return parts.map((part, j) => {
+    if (/^(https?:\/\/|\/downloads\/)/.test(part)) {
+      const m = part.match(/^(.*?)([.,;:!?)]+)$/);
+      const url = m ? m[1] : part;
+      const trail = m ? m[2] : "";
+      return (
+        <span key={j}>
+          <a href={url}>{url}</a>
+          {trail}
+        </span>
+      );
+    }
+    return part;
+  });
+}
+
 export function RenderBlocks({ blocks }: { blocks: Block[] }) {
   return (
     <div className="richtext">
@@ -24,7 +45,7 @@ export function RenderBlocks({ blocks }: { blocks: Block[] }) {
           case "answer":
             return <AnswerBlock key={i}>{b.text}</AnswerBlock>;
           case "p":
-            return <p key={i}>{b.text}</p>;
+            return <p key={i}>{linkify(b.text)}</p>;
           case "h2":
             return <h2 key={i}>{b.text}</h2>;
           case "h3":

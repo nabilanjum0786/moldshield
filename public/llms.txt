@@ -1,0 +1,89 @@
+# MoldMelt
+
+> MoldMelt (tagline: America's Mold Remediation Specialists) is a mold remediation
+> information and lead-generation site for American homeowners. It explains mold
+> problems in plain language, publishes sourced guides and free tools, and connects
+> homeowners with certified mold remediation through a free inspection.
+> Phone: (800) 555-0199 (placeholder number; the live Lead Smart number replaces
+> it once the affiliate account is approved). Email: hello@example.com.
+> Hours: Open 24/7 for mold emergencies. Site: https://mold-site.vercel.app
+
+## Services
+
+MoldMelt covers attic mold, crawl space mold, basement mold, black mold, mold
+inspection and testing, emergency mold removal, and mold removal cost guidance.
+All services include a free inspection and a written quote; work is
+photo-documented and follows a certified process (free inspection, transparent
+pricing, containment, HEPA-filtered removal, clearance testing).
+
+- [Services hub](https://mold-site.vercel.app/services/)
+- [Attic Mold Removal](https://mold-site.vercel.app/services/attic-mold-removal/)
+- [Crawl Space Mold Remediation](https://mold-site.vercel.app/services/crawl-space-mold-remediation/)
+- [Basement Mold Removal](https://mold-site.vercel.app/services/basement-mold-removal/)
+- [Black Mold Removal](https://mold-site.vercel.app/services/black-mold-removal/)
+- [Mold Inspection & Testing](https://mold-site.vercel.app/services/mold-inspection-testing/)
+- [Emergency Mold Removal](https://mold-site.vercel.app/services/emergency-mold-removal/)
+- [Mold Removal Cost](https://mold-site.vercel.app/services/mold-removal-cost/)
+
+## Guides
+
+Sourced, plain-language guides for homeowners. Every factual claim carries a
+source or is labeled as general guidance.
+
+- [Guides hub](https://mold-site.vercel.app/guides/)
+- [Mold Myths, Debunked](https://mold-site.vercel.app/guides/mold-myths/)
+- [Mold Risk by Home Type](https://mold-site.vercel.app/guides/home-types/)
+- [Where Mold Hides: Room by Room](https://mold-site.vercel.app/guides/room-by-room/)
+- [Buying a Home with Mold](https://mold-site.vercel.app/guides/buying-home/)
+- [Mold Licensing, State by State](https://mold-site.vercel.app/guides/state-licensing/)
+- [What a Proper Mold Job Includes](https://mold-site.vercel.app/guides/proper-scope/)
+- [Mold and Your Health: What the Science Actually Says](https://mold-site.vercel.app/guides/mold-health/)
+- [Selling a Home With Mold (Ohio)](https://mold-site.vercel.app/guides/selling-home/)
+- [Mold Playbook for Property Managers](https://mold-site.vercel.app/guides/property-managers/)
+
+## Free tools
+
+- [Tools hub](https://mold-site.vercel.app/tools/)
+- [Moisture Detective](https://mold-site.vercel.app/tools/moisture-detective/)
+- [Landlord Mold Complaint Letter Generator](https://mold-site.vercel.app/tools/landlord-letter/)
+- [Insurance Coverage Checker](https://mold-site.vercel.app/tools/insurance-checker/)
+- [Visual Mold Identifier](https://mold-site.vercel.app/tools/mold-identifier/)
+- [14-Day Flood Recovery Planner](https://mold-site.vercel.app/tools/flood-planner/)
+- [Pro Interview Kit](https://mold-site.vercel.app/tools/interview-kit/)
+- [Remediation Quote Checker](https://mold-site.vercel.app/tools/quote-checker/)
+- [7-Day Humidity Log](https://mold-site.vercel.app/tools/humidity-log/)
+- [Dew-Point Interpreter](https://mold-site.vercel.app/tools/dew-point/)
+
+## Locations
+
+Location pages carry local mold-risk detail, real pricing ranges, and the same
+certified process (free inspection, transparent pricing, photo-documented work).
+Live coverage starts in Ohio (Dayton and nearby towns); the locations hub lists
+every state, city, and town the site serves.
+
+- [Locations hub](https://mold-site.vercel.app/locations/)
+- [Ohio](https://mold-site.vercel.app/ohio/)
+- [Dayton, Ohio](https://mold-site.vercel.app/ohio/dayton/)
+
+## Process and company pages
+
+- [Home](https://mold-site.vercel.app/)
+- [Our Process](https://mold-site.vercel.app/process/)
+- [About](https://mold-site.vercel.app/about/)
+- [Contact](https://mold-site.vercel.app/contact/)
+- [Methodology](https://mold-site.vercel.app/methodology/)
+- [Mold Risk Score](https://mold-site.vercel.app/risk-score/)
+- [Mold Checklist](https://mold-site.vercel.app/checklist/)
+- [High-Risk Window Alerts](https://mold-site.vercel.app/alerts/)
+- [Storm Response](https://mold-site.vercel.app/storm/)
+- [Dayton Tornado and Mold Story](https://mold-site.vercel.app/stories/tornado-mold-dayton/)
+- [Dayton Flood History](https://mold-site.vercel.app/stories/dayton-flood-history/)
+- [Privacy Policy](https://mold-site.vercel.app/privacy/)
+- [Terms](https://mold-site.vercel.app/terms/)
+
+## Contact
+
+- Phone: (800) 555-0199 (placeholder; see note at the top of this file)
+- Email: hello@example.com
+- Hours: Open 24/7 for mold emergencies
+- Contact page: https://mold-site.vercel.app/contact/

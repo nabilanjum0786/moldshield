@@ -37,7 +37,7 @@ const URL = `${siteConfig.siteUrl}/ohio/`;
 export const metadata: Metadata = {
   title: "Mold Remediation in Ohio | Certified Specialists, Free Inspections",
   description:
-    "Certified mold remediation across Ohio — attic, crawl space, basement and black mold removal. Free inspections, transparent pricing, 24/7 response.",
+    "Certified mold remediation across Ohio: attic, crawl space, basement and black mold removal. Free inspections, transparent pricing, 24/7 response.",
   alternates: { canonical: URL },
 };
 
@@ -53,7 +53,7 @@ const TOWNS: { name: string; slug: string; blurb: string }[] = [
     name: "Beavercreek",
     slug: "beavercreek",
     blurb:
-      "Greene County's largest city (46,549) and Dayton's second-largest suburb. Its mold story is not old houses — it is one violent night and one failing drainage system: the May 27, 2019 EF3 tornado tore roofs off hundreds of Beavercreek homes, and the city's first stormwater study in 40 years found $15+ million in failing culverts and streams with no dedicated money to fix them.",
+      "Greene County's largest city (46,549) and Dayton's second-largest suburb. Its mold story is not old houses, it is one violent night and one failing drainage system: the May 27, 2019 EF3 tornado tore roofs off hundreds of Beavercreek homes, and the city's first stormwater study in 40 years found $15+ million in failing culverts and streams with no dedicated money to fix them.",
   },
   {
     name: "Huber Heights",
@@ -65,13 +65,13 @@ const TOWNS: { name: string; slug: string; blurb: string }[] = [
     name: "Centerville",
     slug: "centerville",
     blurb:
-      "The 1970s suburb (24,240): 48.2% of homes built in 1960–1979, median construction year 1977, and basements finished into family rooms that hide mold behind drywall until an inspection finds it. The oldest population in the service area — median age 48.8.",
+      "The 1970s suburb (24,240): 48.2% of homes built in 1960–1979, median construction year 1977, and basements finished into family rooms that hide mold behind drywall until an inspection finds it. The oldest population in the service area, median age 48.8.",
   },
   {
     name: "Fairborn",
     slug: "fairborn",
     blurb:
-      "The town that moved (34,510): old Osborn was relocated out of the Huffman Dam basin after the 1913 flood, then merged with Fairfield in 1950. Today 61.4% of homes predate 1980 and 48.8% are rented — the most renter-heavy town we serve — so the discovery is often a move-in inspection or a landlord's leak.",
+      "The town that moved (34,510): old Osborn was relocated out of the Huffman Dam basin after the 1913 flood, then merged with Fairfield in 1950. Today 61.4% of homes predate 1980 and 48.8% are rented (the most renter-heavy town we serve) so the discovery is often a move-in inspection or a landlord's leak.",
   },
   {
     name: "Springboro",
@@ -95,7 +95,7 @@ const TOWNS: { name: string; slug: string; blurb: string }[] = [
     name: "Xenia",
     slug: "xenia",
     blurb:
-      "The Greene County seat (25,441), founded in 1803 at the forks of the Shawnee creeks: the only town in our service area hit by two violent tornadoes — the F5 of 1974 and the F4 of 2000 on nearly the same track — then rebuilt both times. 71.4% of homes predate 1980.",
+      "The Greene County seat (25,441), founded in 1803 at the forks of the Shawnee creeks: the only town in our service area hit by two violent tornadoes (the F5 of 1974 and the F4 of 2000 on nearly the same track) then rebuilt both times. 71.4% of homes predate 1980.",
   },
   {
     name: "Sidney",
@@ -120,27 +120,27 @@ export default function OhioHubPage() {
   if (state.avgHumidity) {
     stats.push({
       value: state.avgHumidity,
-      label: "average relative humidity — above 60% is the mold danger zone (EPA)",
+      label: "average relative humidity: above 60% is the mold danger zone (EPA)",
       source: `Source: ${state.avgHumiditySource ?? "NOAA climate normals"}`,
     });
   }
   if (state.housingPre1980Pct != null) {
     stats.push({
       value: `${state.housingPre1980Pct}%`,
-      label: `of ${state.name} homes built before 1980 — older stock, more mold risk`,
+      label: `of ${state.name} homes built before 1980: older stock, more mold risk`,
       source: `Source: ${state.housingSource ?? "US Census, American Community Survey"}`,
     });
   }
   if (state.floodRisk) {
     stats.push({
       value: state.floodRisk,
-      label: "flood risk — and mold follows water within 24–48 hours (EPA)",
+      label: "flood risk, and mold follows water within 24–48 hours (EPA)",
       source: `Source: ${state.floodRiskSource ?? "FEMA flood data"}`,
     });
   }
   stats.push({
     value: "$2,368",
-    label: "average US mold remediation cost — most jobs $10–$25/sq ft",
+    label: "average US mold remediation cost: most jobs $10–$25/sq ft",
     source: "Source: HomeAdvisor, 2026",
   });
 
@@ -204,7 +204,7 @@ export default function OhioHubPage() {
           <QaCallout q={`Why is mold such a problem in ${state.name}?`}>
             {state.heroAnswer}{" "}
             <span className="heo">
-              Mold follows water — find the water, and you&apos;ve found the
+              Mold follows water: find the water, and you&apos;ve found the
               mold&apos;s address.
             </span>
             <br />
@@ -257,7 +257,7 @@ export default function OhioHubPage() {
             The Dayton Metro, Town by Town
           </h2>
           <p className="lede reveal">
-            Ohio is a big state, but our Ohio work is the Dayton metro —
+            Ohio is a big state, but our Ohio work is the Dayton metro:
             ten towns across Montgomery, Greene, Miami, Warren, and
             Shelby counties, each with its own housing stock, its own
             water story, and its own way of discovering mold. No two
@@ -291,8 +291,8 @@ export default function OhioHubPage() {
             and Piqua age into it; Beavercreek and Huber Heights were
             stormed into it; Centerville finished its basements into
             it; Fairborn rents into it; Springboro is aging into it
-            for the first time. The job is the same in every town —
-            find the water, fix the water, then remove the mold — but
+            for the first time. The job is the same in every town:
+            find the water, fix the water, then remove the mold, but
             the water arrives differently in each one, and the page
             for each town starts from that difference.
           </p>
@@ -313,19 +313,19 @@ export default function OhioHubPage() {
         <div className="wrap">
           <span className="eyebrow reveal">The Calendar</span>
           <h2 id="seasons-h" className="reveal">
-            Ohio&apos;s Mold Seasons — There Is No Off-Season
+            Ohio&apos;s Mold Seasons: There Is No Off-Season
           </h2>
           <p className="lede reveal">
-            Ohio&apos;s humid continental climate — roughly 40 inches
+            Ohio&apos;s humid continental climate, roughly 40 inches
             of annual rainfall statewide (38.3 inches on 1961–1990
             normals, and the Dayton area runs wetter at about 42
             inches a year on NWS 1991–2020 normals), muggy summers,
-            and freeze-thaw winters — makes mold a statewide,
+            and freeze-thaw winters, makes mold a statewide,
             year-round issue, not a summer problem.
           </p>
           <p className="reveal">
-            Dayton averages about 70% relative humidity — mornings
-            around 80%, afternoons around 57% — and the NCEI
+            Dayton averages about 70% relative humidity (mornings
+            around 80%, afternoons around 57%) and the NCEI
             1991–2020 normals show every month averaging 2–4 inches
             of precipitation, with no true dry season. Every month is
             mold-viable, and the indoor side of that is what matters:
@@ -335,7 +335,7 @@ export default function OhioHubPage() {
           </p>
           <p className="reveal">
             The calendar still has a shape. Peak mold pressure runs
-            May through September — humidity plus thunderstorms —
+            May through September (humidity plus thunderstorms)
             with spring flooding along the Great Miami River
             watershed, and winter brings ice-dam attic mold and
             pipe-burst water damage. Seasonal freeze-thaw cycles open
@@ -355,8 +355,8 @@ export default function OhioHubPage() {
           </h2>
           <p className="lede reveal">
             Every job in Ohio follows the same documented six-step
-            protocol — inspection, containment, removal, HEPA
-            treatment, moisture-source repair, and verification — with
+            protocol (inspection, containment, removal, HEPA
+            treatment, moisture-source repair, and verification) with
             photo documentation at each stage, so you see exactly what
             was found and what was fixed, even if you never enter the
             work zone yourself.
@@ -372,7 +372,7 @@ export default function OhioHubPage() {
                     with moisture meters and thermal imaging, maps
                     every colony, and identifies the moisture source
                     feeding it. You receive a written findings report
-                    with photos before any work begins — and a fixed
+                    with photos before any work begins, and a fixed
                     quote.
                   </p>
                 </div>
@@ -385,7 +385,7 @@ export default function OhioHubPage() {
                     The work zone is sealed with polyethylene barriers
                     and placed under negative air pressure. Spores
                     cannot migrate into your living space during
-                    remediation — this is the step that separates
+                    remediation: this is the step that separates
                     professionals from handymen with bleach.
                   </p>
                 </div>
@@ -420,7 +420,7 @@ export default function OhioHubPage() {
                 <div>
                   <strong>Moisture-source repair</strong>
                   <p style={{ margin: "4px 0 0" }}>
-                    The cause gets fixed — bath vents rerouted
+                    The cause gets fixed: bath vents rerouted
                     outside, roof leaks flagged for repair, drainage
                     corrected, ventilation balanced, dehumidifiers
                     installed. Mold without a fixed cause always
@@ -436,7 +436,7 @@ export default function OhioHubPage() {
                     Post-remediation verification: visual inspection,
                     moisture readings back in normal range, and photo
                     documentation of every stage. You get the full
-                    report — proof of what was found and fixed.{" "}
+                    report: proof of what was found and fixed.{" "}
                     <Link className="more" href="/process/">
                       Our certified process <Icon name="arrow" />
                     </Link>
@@ -456,7 +456,7 @@ export default function OhioHubPage() {
             What Mold Remediation Costs in Ohio
           </h2>
           <p className="lede reveal">
-            These are published ranges — not our prices, and not a
+            These are published ranges, not our prices, and not a
             quote for your home. Your free inspection produces the
             exact written quote. Nationally, professional remediation
             averages $1,223–$3,757, with most homeowners spending
@@ -467,7 +467,7 @@ export default function OhioHubPage() {
           <p className="reveal">
             <strong>Attic mold:</strong> a small area under 100
             square feet runs $800–$1,500; a moderate attic of
-            100–500 square feet — the most common job size — runs
+            100–500 square feet (the most common job size) runs
             $1,500–$3,500; a whole-attic remediation runs
             $3,500–$7,000 or more. Insulation replacement adds $1.50
             to $3.50 per square foot.
@@ -476,9 +476,9 @@ export default function OhioHubPage() {
             <strong>Basement mold:</strong> a small unfinished area
             under 25 square feet runs $500–$1,500; a moderate area of
             25–100 square feet runs $1,500–$3,500; a large area over
-            100 square feet runs $3,500–$6,000. A finished basement —
+            100 square feet runs $3,500–$6,000. A finished basement (
             drywall, insulation, and carpet that must be cut out and
-            replaced rather than cleaned — runs $3,000–$10,000 or
+            replaced rather than cleaned) runs $3,000–$10,000 or
             more, and flooding-related jobs in finished basements run
             higher still, often $6,000–$15,000. Sump pump installation
             adds $1,000 to $2,500 if the moisture source needs fixing.
@@ -486,7 +486,7 @@ export default function OhioHubPage() {
           <p className="reveal">
             <strong>Black mold:</strong> a small remediation under 10
             square feet runs $500–$1,500; a moderate remediation of
-            10–100 square feet — the most common job size — runs
+            10–100 square feet (the most common job size) runs
             $1,500–$3,500; a large or multi-room remediation runs
             $3,500–$8,000 or more. Whole-house contamination after
             major water damage can run $10,000 to $30,000. Inspection
@@ -507,7 +507,7 @@ export default function OhioHubPage() {
           <p className="disclaimer reveal">
             Ranges: published national market data plus the pillar
             pages on this site. Ohio pricing is confirmed at your free
-            inspection — no obligation, written quote.
+            inspection: no obligation, written quote.
           </p>
         </div>
       </section>
@@ -521,7 +521,7 @@ export default function OhioHubPage() {
           </h2>
           <p className="lede reveal">
             Ohio does not require a dedicated state mold-remediation
-            license or certification — unlike Florida, Texas, and New
+            license or certification, unlike Florida, Texas, and New
             York, which do license mold professionals. Ohio licenses
             lead abatement, not mold. Contractors should follow EPA
             and IICRC S520 remediation guidelines, and homeowners
@@ -533,8 +533,8 @@ export default function OhioHubPage() {
           <p className="reveal">
             Disclosure is where Ohio law does touch mold directly.
             There is no mold-specific statute, but Ohio Revised Code
-            5302.30&apos;s Residential Property Disclosure Form —
-            required for one-to-four-unit sales — specifically asks
+            5302.30&apos;s Residential Property Disclosure Form (
+            required for one-to-four-unit sales) specifically asks
             whether the property has been inspected for mold, and its
             water-intrusion section covers mold inspections or
             remediation performed, plus past and present water
@@ -556,16 +556,16 @@ export default function OhioHubPage() {
           </h2>
           <p className="lede reveal">
             Ohio&apos;s mold story starts with its flood story. The
-            Great Dayton Flood of March 21–26, 1913 — Ohio&apos;s
-            greatest natural disaster — put downtown Dayton under up
+            Great Dayton Flood of March 21–26, 1913 (Ohio&apos;s
+            greatest natural disaster) put downtown Dayton under up
             to 20 feet of water after 8–11 inches of rain fell in
             three days: an estimated 360 people died, and damage
             topped $100 million in 1913 dollars.
           </p>
           <p className="reveal">
             Dayton&apos;s answer became the national model. The Ohio
-            General Assembly passed the Conservancy Act — signed
-            March 17, 1914 — and the Miami Conservancy District was
+            General Assembly passed the Conservancy Act (signed
+            March 17, 1914) and the Miami Conservancy District was
             officially created in June 1915. Under chief engineer
             Arthur Ernest Morgan it built five dry dams, 43 miles of
             levees, and river-channel improvements between 1918 and
@@ -578,15 +578,15 @@ export default function OhioHubPage() {
             The statewide picture is worth one honest paragraph too.
             Ohio counts 1,160 repetitive-loss structures plus 42
             severe-repetitive-loss structures (Ohio EMA State Hazard
-            Mitigation Plan, May 2014 revision — the latest public
+            Mitigation Plan, May 2014 revision, the latest public
             statewide count found), and the top repetitive-loss
             counties are Washington, Hancock, Ottawa, Hamilton, Erie,
-            and Cuyahoga — no Dayton-metro county in the top 12. The
+            and Cuyahoga, no Dayton-metro county in the top 12. The
             river risk is controlled here, which is why the metro
             does not appear in the state&apos;s worst list. And the
             housing behind it all is old: the median year built for
             Ohio residential properties is 1965 on county assessor
-            records — roughly half of Ohio homes are 60 or more years
+            records, roughly half of Ohio homes are 60 or more years
             old.{" "}
             <Link className="more" href="/stories/dayton-flood-history/">
               Why Dayton basements still flood <Icon name="arrow" />
@@ -603,7 +603,7 @@ export default function OhioHubPage() {
             Mold Questions {state.name} Homeowners Ask
           </h2>
           <p className="lede reveal">
-            Straight answers. Every answer links deeper — that&apos;s what
+            Straight answers. Every answer links deeper, that&apos;s what
             makes this a hub.
           </p>
           <div className="reveal" style={{ marginTop: 24, maxWidth: 860 }}>
@@ -614,7 +614,7 @@ export default function OhioHubPage() {
 
       <CtaBand
         title={`Free Mold Inspection in ${state.name}`}
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );

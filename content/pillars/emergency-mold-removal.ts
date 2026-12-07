@@ -209,6 +209,11 @@ export const emergencyMoldRemoval: PillarContent = {
       answer:
         "We document everything adjusters ask for: the moisture source, the extent of the growth, dated photos at every stage, and a written findings report. That documentation is exactly what an adjuster needs to evaluate whether the mold resulted from a sudden covered peril, like a burst pipe or storm damage. We will share the report and photo log with your adjuster at your request. But the claim itself, and any decision on coverage, stays between you and your insurer.",
     },
+    {
+      question: "What should I throw away after mold or flooding, and what can I save?",
+      answer:
+        "The rule is the material, not the item: porous things that stayed wet cannot be cleaned, only removed, while hard, non-porous surfaces can be cleaned and kept. That is why remediation crews cut out moldy drywall and insulation, bag contaminated carpet and pad for disposal, and replace baseboards and trim, while scrubbing and treating concrete, wood framing, and masonry. After a flood, the same rule decides your belongings: a mattress, upholstered furniture, or carpet pad that soaked up floodwater is generally not salvageable, while hard furniture, glass, metal, and dishes can usually be cleaned. Washable fabrics follow the same rule: if they can be fully washed and thoroughly dried, they can often be saved, but anything that stayed wet for days and still smells musty after washing should go. Before you throw anything away, photograph it and keep an inventory with receipts, because your insurer needs that documentation for the claim, and the first 24 to 48 hours after flooding are the critical window for preventing mold.",
+    },
   ],
 
   processSteps: [

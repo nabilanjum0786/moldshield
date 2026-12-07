@@ -37,7 +37,7 @@ export function TownImageStrip() {
         </h2>
         <p className="reveal">
           AI-generated illustrations of the three most common jobs. These
-          are illustrative images — not photos of our work — so you know
+          are illustrative images (not photos of our work), so you know
           what proper remediation looks like.
         </p>
         <div className="grid cols-3" style={{ marginTop: 26 }}>

@@ -15,9 +15,9 @@ const AREAS: { label: string; lo: number; hi: number }[] = [
 ];
 
 const SEVERITIES = [
-  { value: "light", label: "Light — small patches, surface only" },
-  { value: "moderate", label: "Moderate — spreading, musty smell" },
-  { value: "severe", label: "Severe — large areas, structural damage" },
+  { value: "light", label: "Light: small patches, surface only" },
+  { value: "moderate", label: "Moderate: spreading, musty smell" },
+  { value: "severe", label: "Severe: large areas, structural damage" },
 ] as const;
 
 function fmt(n: number) {
@@ -99,7 +99,7 @@ export function CostEstimator() {
         </p>
         <p style={{ margin: "10px 0 0" }}>
           <Link className="more" href="#final-cta">
-            Get an exact quote — free inspection
+            Get an exact quote: free inspection
             <Icon name="arrow" />
           </Link>
         </p>

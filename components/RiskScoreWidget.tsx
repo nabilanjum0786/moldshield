@@ -129,7 +129,7 @@ export function RiskScoreWidget({
     <div className="tool reveal" id="risk-score">
       <h3>
         <Icon name="shield" />
-        Mold Risk Score — {locationName}
+        Mold Risk Score: {locationName}
       </h3>
       <p className="micro">
         A 0–100 snapshot of mold-favorable conditions, built from real public
@@ -172,7 +172,7 @@ export function RiskScoreWidget({
           drivers below that have real data.{" "}
           {pendingDrivers.map((d) => d.name).join(" and ")}{" "}
           {pendingDrivers.length === 1 ? "is" : "are"} still pending
-          integration — no numbers were invented to fill the gap. The score
+          integration. No numbers were invented to fill the gap. The score
           will sharpen once those drivers come online.
         </div>
       )}

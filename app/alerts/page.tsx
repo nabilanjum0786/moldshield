@@ -19,7 +19,7 @@ const ALERT_TYPES = [
     icon: "clock",
     title: "High-risk window alerts",
     blurb:
-      "An email when a sustained humid spell or post-storm conditions hit your ZIP — plus a short checklist of what to check that week.",
+      "An email when a sustained humid spell or post-storm conditions hit your ZIP, plus a short checklist of what to check that week.",
   },
   {
     icon: "shield",
@@ -39,17 +39,17 @@ const FAQS = [
   {
     q: "How do you decide a 'high-risk window'?",
     aHtml:
-      "<p>We look at real weather data for your ZIP — sustained high dew point and humidity over several days, and post-storm conditions — from weather services like Open-Meteo. When the pattern matches conditions where mold commonly starts growing, you get an alert.</p><p>Be straight with you: these are advisories, not predictions. Weather data can tell us the conditions are right for mold, but it can't tell us whether <em>your</em> home has a leak or damp spot. Treat an alert as a reminder to check, not a diagnosis.</p>",
+      "<p>We look at real weather data for your ZIP: sustained high dew point and humidity over several days, and post-storm conditions, from weather services like Open-Meteo. When the pattern matches conditions where mold commonly starts growing, you get an alert.</p><p>Be straight with you: these are advisories, not predictions. Weather data can tell us the conditions are right for mold, but it can't tell us whether <em>your</em> home has a leak or damp spot. Treat an alert as a reminder to check, not a diagnosis.</p>",
   },
   {
     q: "How often will I get emails?",
     aHtml:
-      "<p>Only when there's something to act on. High-risk alerts go out when conditions actually spike — many months you'll hear nothing. Seasonal reminders come twice a year. No newsletters, no promotions, no spam.</p>",
+      "<p>Only when there's something to act on. High-risk alerts go out when conditions actually spike. Many months you'll hear nothing. Seasonal reminders come twice a year. No newsletters, no promotions, no spam.</p>",
   },
   {
     q: "Do I have to live in Ohio?",
     aHtml:
-      "<p>No. Alerts are driven by weather data, which works for any US ZIP code. (We're building out full town coverage in Ohio first — the alerts work everywhere.)</p>",
+      "<p>No. Alerts are driven by weather data, which works for any US ZIP code. (We're building out full town coverage in Ohio first, and the alerts work everywhere.)</p>",
   },
   {
     q: "How do I stop the alerts?",
@@ -72,7 +72,7 @@ export default function AlertsPage() {
             Free Mold Weather Alerts
           </h1>
           <p style={{ maxWidth: 640, color: "var(--muted)", fontSize: 17 }}>
-            Mold doesn&apos;t appear out of nowhere — it follows weather. Give
+            Mold doesn&apos;t appear out of nowhere. It follows weather. Give
             us your email and ZIP and we&apos;ll tell you when conditions near
             you turn in mold&apos;s favor, so you can act while the drying
             window is still open.
@@ -124,14 +124,14 @@ export default function AlertsPage() {
       <section className="block" aria-labelledby="signup-h">
         <div className="wrap" style={{ maxWidth: 640 }}>
           <h2 id="signup-h" style={{ fontSize: 24, marginBottom: 6 }}>
-            Sign up — free, takes 20 seconds
+            Sign up: free, takes 20 seconds
           </h2>
           <p style={{ color: "var(--muted)", marginTop: 0 }}>
             One email, one ZIP, and pick which alerts you want. That&apos;s it.
           </p>
           <AlertSignup />
           <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 14 }}>
-            Email only — no texts, no calls. We store your email and ZIP to
+            Email only: no texts, no calls. We store your email and ZIP to
             send alerts and nothing else. Full details:{" "}
             <Link href="/privacy/">privacy policy</Link>.
           </p>
@@ -149,7 +149,7 @@ export default function AlertsPage() {
 
       <CtaBand
         title="Mold risk doesn't wait. Neither should you."
-        sub="Sign up for free weather alerts — or get a professional inspection today."
+        sub="Sign up for free weather alerts, or get a professional inspection today."
       />
     </>
   );

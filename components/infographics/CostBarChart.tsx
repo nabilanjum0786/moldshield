@@ -2,7 +2,7 @@
 export function CostBarChart() {
   return (
     <svg role="img" aria-labelledby="cost-title-CostBarChart cost-desc-CostBarChart" viewBox="0 0 720 400" style={{background:"#fff",border:"1px solid var(--line)",borderRadius:"14px",marginTop:"10px",boxShadow:"var(--shadow-sm)"}}>
-      <title id="cost-title-CostBarChart">Mold remediation cost by location — bar chart</title>
+      <title id="cost-title-CostBarChart">Mold remediation cost by location: bar chart</title>
       <desc id="cost-desc-CostBarChart">Bar chart of 2026 HomeAdvisor cost ranges: bathroom $500–$1,000, crawl space $500–$2,000, basement $500–$3,000, attic $1,000–$4,000, drywall $1,000–$20,000, HVAC $3,000–$10,000, whole house $10,000–$30,000.</desc>
       <text x="360" y="30" textAnchor="middle" fontSize="17" fontWeight="700" fill="#12261f" fontFamily="system-ui,sans-serif">Mold remediation cost by location (2026)</text>
       <text x="360" y="50" textAnchor="middle" fontSize="12" fill="#5c6f68" fontFamily="system-ui,sans-serif">Source: HomeAdvisor 2026 · bars show typical range</text>

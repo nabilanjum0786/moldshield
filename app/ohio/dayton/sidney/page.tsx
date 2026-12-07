@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Sidney, OH | Sidney Mold Remediation — Costs & Booking",
+      "Mold Removal Company in Sidney, OH | Sidney Mold Remediation: Costs & Booking",
   },
   description:
     "Mold removal company in Sidney, OH: the Shelby County seat, laid out in 1819 on the Great Miami. Attic, basement, crawl space & black mold removal.",
@@ -72,39 +72,39 @@ export const metadata: Metadata = {
 
 const FAQS: { q: string; aHtml: string }[] = [
   {
-    q: "Our house was built in the 1970s — or before the war — is that why this keeps coming back?",
+    q: "Our house was built in the 1970s (or before the war). Is that why this keeps coming back?",
     aHtml:
-      "That is the Sidney-first question, and the numbers back it: the median Sidney home was built in 1971, 62.4% of homes were built before 1980, and 22.1% predate 1939. Age is the mechanism, not a diagnosis: original pipes, roofs, and basement walls at end of life. Sidney has no single-decade failure story — its story is a long, even spread from pre-war through the 1990s — so the fix has to read your house's decade and find the water, not just clean the spot.",
+      "That is the Sidney-first question, and the numbers back it: the median Sidney home was built in 1971, 62.4% of homes were built before 1980, and 22.1% predate 1939. Age is the mechanism, not a diagnosis: original pipes, roofs, and basement walls at end of life. Sidney has no single-decade failure story (its story is a long, even spread from pre-war through the 1990s), so the fix has to read your house's decade and find the water, not just clean the spot.",
   },
   {
     q: "Does Sidney flood? Should I worry about the Great Miami?",
     aHtml:
-      "Plainly: the Great Miami drowned the valley in 1913 — 360 people died valley-wide — and the dam-and-levee system built afterward protects the Piqua-to-Hamilton corridor. No Sidney-specific 1913 toll and no Sidney levee shield were verified, so we make no Sidney flood claim either way. The real risk in most Sidney houses is roof, grading, sump, and plumbing water, plus the river's high water table. Check the specific address — that line matters more in Sidney than anywhere else in our service area, because no verified levee shield stands behind the claim.",
+      "Plainly: the Great Miami drowned the valley in 1913 (360 people died valley-wide), and the dam-and-levee system built afterward protects the Piqua-to-Hamilton corridor. No Sidney-specific 1913 toll and no Sidney levee shield were verified, so we make no Sidney flood claim either way. The real risk in most Sidney houses is roof, grading, sump, and plumbing water, plus the river's high water table. Check the specific address. That line matters more in Sidney than anywhere else in our service area, because no verified levee shield stands behind the claim.",
   },
   {
-    q: "We had tornado damage — was it the 1965 storm?",
+    q: "We had tornado damage. Was it the 1965 storm?",
     aHtml:
-      "Plainly: the April 11, 1965 F4 ran from Fort Loramie to northwest of Maplewood — 18.4 miles, 3 deaths, 50 injuries, 53 of 68 railcars lifted near Swanders — and it passed north of Sidney, narrowly missing Anna and Fort Loramie. The July 19, 2025 EF0 was near Anna and Montra, not in Sidney. We claim no Sidney tornado. If your roof was touched by a county storm, wind-lifted shingles and roof valleys can leak slowly for seasons — an attic check traces the path from roof to growth before walls come down.",
+      "Plainly: the April 11, 1965 F4 ran from Fort Loramie to northwest of Maplewood (18.4 miles, 3 deaths, 50 injuries, 53 of 68 railcars lifted near Swanders), and it passed north of Sidney, narrowly missing Anna and Fort Loramie. The July 19, 2025 EF0 was near Anna and Montra, not in Sidney. We claim no Sidney tornado. If your roof was touched by a county storm, wind-lifted shingles and roof valleys can leak slowly for seasons. An attic check traces the path from roof to growth before walls come down.",
   },
   {
-    q: "We live near the river / on the west bank — does that matter for my basement?",
+    q: "We live near the river / on the west bank. Does that matter for my basement?",
     aHtml:
-      "It matters as mechanism, not as a verdict on your house. Sidney was laid out on the west bank of the Great Miami in 1819, and west-bank ground and the river's water table are why the moisture reading matters here — stated as mechanism, with a moisture reading deciding the individual house, not the neighborhood's history. Newer construction is concentrated in the southwest and the center holds the oldest housing, so the reading also depends on which Sidney your house belongs to.",
+      "It matters as mechanism, not as a verdict on your house. Sidney was laid out on the west bank of the Great Miami in 1819, and west-bank ground and the river's water table are why the moisture reading matters here, stated as mechanism, with a moisture reading deciding the individual house, not the neighborhood's history. Newer construction is concentrated in the southwest and the center holds the oldest housing, so the reading also depends on which Sidney your house belongs to.",
   },
   {
     q: "How much does mold removal cost in Sidney?",
     aHtml:
-      "The published market framing is $10–$25 per square foot for professional remediation, with metro sources also quoting $500 to $10,000+ by job type and location. Those are market ranges, not a quote for your home — and in Sidney the cost door matters more than in most towns in our service area, because the median owner-occupied value here is $169,900, among the lowest in our service area Xenia. Your free inspection produces the exact written price for your house, once the affected area, the location, and the moisture source are known.",
+      "The published market framing is $10–$25 per square foot for professional remediation, with metro sources also quoting $500 to $10,000+ by job type and location. Those are market ranges, not a quote for your home, and in Sidney the cost door matters more than in most towns in our service area, because the median owner-occupied value here is $169,900, among the lowest in our service area Xenia. Your free inspection produces the exact written price for your house, once the affected area, the location, and the moisture source are known.",
   },
   {
     q: "Do I need mold testing before removal?",
     aHtml:
-      "Visible growth means remediate; smell with no visible source, a real-estate deal, or a doctor's order means test first. In Sidney that distinction matters because so much growth sits in pre-war and 1960s–70s houses whose original systems are aging out together, behind walls, or in an attic fed by a slow roof leak — testing and moisture mapping find the source, so remediation removes the mold and fixes the water that fed it, instead of just cleaning what is visible.",
+      "Visible growth means remediate; smell with no visible source, a real-estate deal, or a doctor's order means test first. In Sidney that distinction matters because so much growth sits in pre-war and 1960s–70s houses whose original systems are aging out together, behind walls, or in an attic fed by a slow roof leak. Testing and moisture mapping find the source, so remediation removes the mold and fixes the water that fed it, instead of just cleaning what is visible.",
   },
   {
-    q: "I rent — the leak is the landlord's, but the mold is in my home. What do I do?",
+    q: "I rent. The leak is the landlord's, but the mold is in my home. What do I do?",
     aHtml:
-      "Document the leak and the growth, tell the landlord in writing, and get an inspection scope you can hand over. Sidney's renter share is about 38% — among the highest in our service area — so this is a full-sentence Sidney question, not a footnote. We give no legal advice; the inspection gives you a written, professional scope to put in front of the landlord.",
+      "Document the leak and the growth, tell the landlord in writing, and get an inspection scope you can hand over. Sidney's renter share is about 38% (among the highest in our service area), so this is a full-sentence Sidney question, not a footnote. We give no legal advice; the inspection gives you a written, professional scope to put in front of the landlord.",
   },
 ];
 
@@ -116,7 +116,7 @@ export default function SidneyPage() {
           serviceSchema({
             serviceName: "Mold Removal in Sidney, OH",
             description:
-              "Mold remediation in Sidney, Ohio — attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "Mold remediation in Sidney, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
             url: URL,
             areaServed: ["Sidney", "Dayton", "Ohio"],
           }),
@@ -134,8 +134,8 @@ export default function SidneyPage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Sidney, OH — Local Crew, Up-Front Prices"
-        answer="Sidney was picked for the courthouse, built on the canal, and kept by the factories — and its houses are old enough to remember all three. Laid out in 1819 on the west bank of the Great Miami, about 40 miles north of Dayton, this is the Shelby County seat and the northernmost town in our service area. We remediate attic, basement, crawl space, and black mold across Sidney with free inspections, transparent market pricing, and photo-documented work."
+        h1="Mold Remediation in Sidney, OH: Local Crew, Up-Front Prices"
+        answer="Sidney was picked for the courthouse, built on the canal, and kept by the factories, and its houses are old enough to remember all three. Laid out in 1819 on the west bank of the Great Miami, about 40 miles north of Dayton, this is the Shelby County seat and the northernmost town in our service area. We remediate attic, basement, crawl space, and black mold across Sidney with free inspections, transparent market pricing, and photo-documented work."
       />
 
       {/* Sidney by the numbers */}
@@ -179,10 +179,10 @@ export default function SidneyPage() {
         <div className="wrap">
           <span className="eyebrow reveal">Sidney, Ohio</span>
           <h2 id="seat-h" className="reveal">
-            Picked for the Courthouse — Laid Out in 1819
+            Picked for the Courthouse: Laid Out in 1819
           </h2>
           <p className="lede reveal">
-            Sidney is the Shelby County seat — and its
+            Sidney is the Shelby County seat, and its
             northernmost town. In September 1819, Commissioners Van
             Horne and Steele selected a 70-acre parcel in fraction 36,
             township 8, range 6, on the west bank of the Great Miami
@@ -203,7 +203,7 @@ export default function SidneyPage() {
             and south and brought the first significant outside trade;
             east-west rail was laid in 1851 and north-south rail in
             1856, and Sidney is still served by those lines today; and
-            in the 1950s the Interstate arrived — today I-75 connects
+            in the 1950s the Interstate arrived. Today I-75 connects
             Sidney to Canada and Florida, with four interchanges in
             town. The canal&apos;s ghost is still walkable: the Canal
             Feeder bike path runs from southern Sidney to just south
@@ -213,9 +213,9 @@ export default function SidneyPage() {
             Because the town&apos;s age is written into its houses. A
             town laid out in 1819 has a pre-war core of 22.1%, a
             1960s–70s generation aging out together, and a river at
-            its edge — three water stories in one town.{" "}
+            its edge, three water stories in one town.{" "}
             <span className="heo">
-              Mold follows water — find the water, and you&apos;ve found
+              Mold follows water: find the water, and you&apos;ve found
               the mold&apos;s address.
             </span>
             <br />
@@ -233,15 +233,15 @@ export default function SidneyPage() {
         <div className="wrap">
           <span className="eyebrow reveal">The Housing Stock</span>
           <h2 id="stock-h" className="reveal">
-            The Even-Spread Old Town — No Single Bulge, Just Age
+            The Even-Spread Old Town: No Single Bulge, Just Age
           </h2>
           <p className="lede reveal">
-            Sidney has no Xenia-style 1970s bulge — and that is the
+            Sidney has no Xenia-style 1970s bulge, and that is the
             story. The 1970s are the largest single decade at 13.8%,
             but the spread is long and even: 22.1% predate 1939, 28.4%
             predate 1950, 62.4% predate 1980 (5,890 of 9,433 homes), and
             only 13.1% were built after 1999. The median construction
-            year is 1971 — the same generation as Xenia — and the
+            year is 1971 (the same generation as Xenia), and the
             page must not force a single-decade story Sidney does not
             have. The inspection has to read the individual
             house&apos;s decade.
@@ -249,7 +249,7 @@ export default function SidneyPage() {
           <p className="reveal">
             Sidney is also the least detached-heavy town in our service area
             in the Point2Homes cuts: 64.9% 1-unit detached, with 8.8%
-            2-unit and 7.2% 3–4-unit homes — a duplex and
+            2-unit and 7.2% 3–4-unit homes, a duplex and
             small-multifamily presence other towns in our service area do not
             show at this level. And the geography of age is honest and
             usable: newer construction is concentrated in the
@@ -268,7 +268,7 @@ export default function SidneyPage() {
             The River Town Above the Shield
           </h2>
           <p className="lede reveal">
-            Sidney sits on the west bank of the Great Miami River —
+            Sidney sits on the west bank of the Great Miami River,
             the same river that drowned Piqua&apos;s Shawnee
             neighborhood and Dayton in March 1913, killing 360 people
             valley-wide and causing more than $100 million in damages.
@@ -281,16 +281,16 @@ export default function SidneyPage() {
             &ldquo;the Great Miami from Piqua to Hamilton,&rdquo; and
             the April 2025 full-activation notice lists floodgates
             closed in Piqua, Troy, West Carrollton, Miamisburg,
-            Middletown, and Hamilton — not Sidney.
+            Middletown, and Hamilton, not Sidney.
           </p>
           <p className="reveal">
             So we claim neither a Sidney 1913 toll nor a Sidney
-            levee shield — neither was verified — and the
+            levee shield (neither was verified), and the
             check-the-specific-address line carries the weight. Sidney
             is the river town at the top of the valley, upstream of
             the shield that protects its southern neighbors. Basement
-            water in Sidney today is the ordinary kind — grading, sump,
-            plumbing, and the river&apos;s high water table — stated as
+            water in Sidney today is the ordinary kind, grading, sump,
+            plumbing, and the river&apos;s high water table, stated as
             mechanism, not a measured rate. The river is history and a
             water-table neighbor, not a current flood claim.
           </p>
@@ -302,21 +302,21 @@ export default function SidneyPage() {
         <div className="wrap">
           <span className="eyebrow reveal">The Storm Story</span>
           <h2 id="storm-h" className="reveal">
-            No Sidney Tornado — and This Page Does Not Borrow One
+            No Sidney Tornado, and This Page Does Not Borrow One
           </h2>
           <p className="lede reveal">
             No Sidney-city tornado touchdown was confirmed in the
             research pass, and we do not invent one. The
             county&apos;s violent tornado is the April 11, 1965 F4
-            from Fort Loramie to northwest of Maplewood — 18.4 miles,
+            from Fort Loramie to northwest of Maplewood (18.4 miles,
             300 yards, 3 deaths, 50 injuries, destroying almost 25
             homes and severely damaging 20 others, lifting 53 of 68
-            railcars near Swanders and lofting a car 200 yards — a
+            railcars near Swanders and lofting a car 200 yards), a
             storm that passed north of Sidney and narrowly missed
             Anna and Fort Loramie. The most recent nearby tornado is
-            the July 19, 2025 EF0 near Anna and Montra — 1.08 miles,
+            the July 19, 2025 EF0 near Anna and Montra (1.08 miles,
             $5,000 in damage, corn-field and minor tree damage east of
-            Sidney-Freyburg Road — an Anna-area event, not a Sidney
+            Sidney-Freyburg Road), an Anna-area event, not a Sidney
             touchdown. The nearest ordinary wind in the pass is a May
             25, 2006 thunderstorm wind 5 miles south of Sidney that
             damaged a pole barn.
@@ -326,7 +326,7 @@ export default function SidneyPage() {
             Sidney&apos;s storm story is ordinary wind and slow roof
             leaks, stated generally and without a borrowed tornado
             date. Wind-lifted shingles and roof valleys can leak slowly
-            for seasons before anyone sees mold in the attic — an
+            for seasons before anyone sees mold in the attic. An
             attic check traces the path from roof to growth before
             walls come down. The page&apos;s honesty is that it says
             so, plainly.
@@ -339,11 +339,11 @@ export default function SidneyPage() {
         <div className="wrap">
           <span className="eyebrow reveal">Downtown Sidney</span>
           <h2 id="square-h" className="reveal">
-            Court Square — and the Factories That Kept the Town
+            Court Square, and the Factories That Kept the Town
           </h2>
           <p className="lede reveal">
             Sidney&apos;s downtown is the fingerprint. The Shelby
-            County Courthouse — Second Empire — occupies one full city
+            County Courthouse (Second Empire) occupies one full city
             block known as Court Square, recently named one of the
             Great American Public Places. On the same downtown stage:
             the Monumental Building, erected as a monument to Shelby
@@ -362,12 +362,12 @@ export default function SidneyPage() {
             announced story is labeled as announced only: SEMCORP
             announced in May 2022 an 850,000 sq ft battery-separator
             plant, $916 million in capital investment, and about 1,200
-            jobs planned — planned figures, with operating status not
+            jobs planned, planned figures, with operating status not
             verified, so we do not present those jobs as
             current Sidney employment. The Honda engine and
             transmission plant sometimes listed with Sidney is in
-            Anna, Shelby County — a county neighbor, not a Sidney
-            employer — and it is not claimed here.
+            Anna, Shelby County (a county neighbor, not a Sidney
+            employer), and it is not claimed here.
           </p>
         </div>
       </section>
@@ -391,11 +391,11 @@ export default function SidneyPage() {
           <p className="reveal">
             Sidney attics carry the even-spread story: pre-war
             rooflines in the center, 1960s–70s roofs aging out
-            together, and 1990s roofs hitting their first cycle — with
+            together, and 1990s roofs hitting their first cycle, with
             wind-lifted shingles from county storms leaking slowly for
             seasons. We remove the growth with HEPA-filtered equipment,
-            treat the surface, and fix the cause — roof-leak repair,
-            ventilation, and air sealing — so it does not return with
+            treat the surface, and fix the cause (roof-leak repair,
+            ventilation, and air sealing), so it does not return with
             the next storm.{" "}
             <Link className="more" href="/ohio/dayton/attic-mold-removal/">
               Attic mold removal in Dayton <Icon name="arrow" />
@@ -410,7 +410,7 @@ export default function SidneyPage() {
             high water table, and humid summers keep them damp for
             months. We remediate the mold, then address the moisture
             with encapsulation, drainage correction, and
-            dehumidification — because a crawl space that stays damp
+            dehumidification, because a crawl space that stays damp
             will simply regrow what was removed.{" "}
             <Link
               className="more"
@@ -425,12 +425,12 @@ export default function SidneyPage() {
           </h3>
           <p className="reveal">
             This is Sidney&apos;s signature job: pre-war and 1960s–70s
-            basements in the center of town, where the first leak — a
+            basements in the center of town, where the first leak (a
             roof valley, a plumbing failure, a sump that quit, or
-            river-valley groundwater — has had decades to work.
-            Basement work here starts with the water — plumbing
+            river-valley groundwater) has had decades to work.
+            Basement work here starts with the water: plumbing
             condition, seepage entry points, and sump and drainage
-            condition — then containment, removal, treatment, and a
+            condition, then containment, removal, treatment, and a
             moisture fix that matches the source.{" "}
             <Link className="more" href="/ohio/dayton/basement-mold-removal/">
               Basement mold removal in Dayton <Icon name="arrow" />
@@ -441,7 +441,7 @@ export default function SidneyPage() {
             Black Mold Remediation in Sidney
           </h3>
           <p className="reveal">
-            Stachybotrys chartarum — the mold behind the health scares —
+            Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
             materials that Sidney&apos;s old basements provide. We work
             under certified containment with negative-air pressure,
@@ -484,14 +484,14 @@ export default function SidneyPage() {
             What Mold Remediation Costs in Sidney
           </h2>
           <p className="lede reveal">
-            These are published market ranges — not our prices. Your
+            These are published market ranges, not our prices. Your
             free inspection produces the exact written quote for your
             home. The market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation, with
             metro sources also quoting $500 to $10,000+ by job type and
             location. In Sidney the cost door matters more than in most towns in our service area: the median owner-occupied value here is
             $169,900, among the lowest in our service area
-            Xenia — so the range leads, the written scope follows, and
+            Xenia, so the range leads, the written scope follows, and
             the promise is &ldquo;find the water first.&rdquo;
           </p>
           <div className="table-scroll reveal" style={{ marginTop: 24 }}>
@@ -520,9 +520,9 @@ export default function SidneyPage() {
           <p className="reveal" style={{ marginTop: 18 }}>
             What moves the price in a Sidney home: the affected area
             in square feet; the location (attic, crawl space, or
-            basement); whether the moisture source needs fixing — a
+            basement); whether the moisture source needs fixing: a
             roof valley, a plumbing failure, a sump, or grading and
-            drainage correction — and not just the mold itself; how
+            drainage correction, and not just the mold itself; how
             much old material must come out; and whether
             verification testing is included. A small attic patch and
             a pre-war basement found during a renovation are different
@@ -532,7 +532,7 @@ export default function SidneyPage() {
           <p className="disclaimer reveal">
             Ranges: published national market data plus metro-source
             ranges. Sidney pricing is confirmed at your free
-            inspection — no obligation, written quote.
+            inspection, no obligation, written quote.
           </p>
         </div>
       </section>
@@ -545,7 +545,7 @@ export default function SidneyPage() {
             Areas We Serve in Sidney
           </h2>
           <p className="lede reveal">
-            We serve homes across Sidney — Downtown Sidney and Court
+            We serve homes across Sidney: Downtown Sidney and Court
             Square, the center&apos;s oldest housing, the southwest&apos;s
             newer construction, the west bank of the Great Miami, the
             Canal Feeder path to Graceland Cemetery, and Tawawa Park,
@@ -576,7 +576,7 @@ export default function SidneyPage() {
 
       <CtaBand
         title="Free Mold Inspection in Sidney"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote — free."
+        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
       />
     </>
   );

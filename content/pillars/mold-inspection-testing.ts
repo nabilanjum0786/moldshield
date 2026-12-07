@@ -173,6 +173,10 @@ export const moldInspectionTesting: PillarContent = {
       type: "p",
       text: "Three possible outcomes, all handled honestly. One: we find mold. You get the written protocol and fixed quote, and you decide. Take it to other contractors; the report is yours. Two: we find moisture but no mold yet. You get a prevention plan (ventilation, drainage, humidity targets) that costs far less than remediation later. Three: we find nothing. We tell you so, plainly, and the inspection cost you nothing. A clean bill of health is a good outcome, not a failed sales call.",
     },
+    {
+      type: "p",
+      text: "Prefer to check your own home first? Download our free printable mold-removal checklist (31 checks across 8 rooms, built from EPA guidance) at /downloads/mold-removal-checklist.pdf.",
+    },
     { type: "h2", text: "Mold Inspection Near Me" },
     {
       type: "p",
@@ -245,6 +249,11 @@ export const moldInspectionTesting: PillarContent = {
       question: "What is professional mold testing?",
       answer:
         "Professional mold testing means air or surface samples collected by a trained inspector and analyzed by an accredited independent lab, with an outdoor control sample taken the same day for comparison. It is different from a DIY test kit, which can tell you mold exists (you probably already know that) but cannot diagnose the moisture source or produce documentation an insurer or buyer will accept. We recommend testing only when it adds value: hidden mold, real-estate transactions, health questions, or post-remediation clearance.",
+    },
+    {
+      question: "Are DIY mold test kits accurate? Should I get an ERMI test?",
+      answer:
+        "A DIY kit can tell you mold exists, which you probably already know, but it cannot tell you where the moisture is coming from, how far the growth extends, or whether your indoor air is abnormal compared with outdoors. Professional testing means samples collected by a trained inspector and analyzed by an accredited independent lab, always with an outdoor control sample taken the same day for comparison, and the CDC does not recommend routine air sampling at all: its guidance is to remove visible mold and fix the moisture. The same rule applies to any lab test you are offered, including an ERMI test: it only earns its cost if the result would change what you do next. If you can already see the mold, skip the kit and spend the money on remediation. Testing earns its keep when mold is hidden, when you need documentation for a sale, a claim, or clearance, or when a doctor needs lab data to connect symptoms to the home.",
     },
     {
       question: "How do I choose the best mold inspection company?",

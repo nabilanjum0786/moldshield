@@ -24,18 +24,31 @@ export default function ChecklistPage() {
             The Homeowner&apos;s Mold Inspection Checklist
           </h1>
           <p style={{ maxWidth: 640, color: "var(--muted)" }}>
-            {CHECKLIST_ITEM_COUNT} checks across 8 rooms — from the attic to
-            the gutters. Built from EPA guidance, honest and actionable, zero
+            {CHECKLIST_ITEM_COUNT} checks across 8 rooms, from the attic to the gutters. Built from EPA guidance, honest and actionable, zero
             fluff. Give us your email and it&apos;s yours.
           </p>
           <div style={{ marginTop: 20 }}>
             <ChecklistGate />
           </div>
+          <p style={{ marginTop: 18, maxWidth: 640 }}>
+            <a
+              className="btn btn-ghost"
+              href="/downloads/mold-removal-checklist.pdf"
+              download
+            >
+              Download the printable PDF checklist
+            </a>
+          </p>
+          <p style={{ maxWidth: 640, color: "var(--muted)" }}>
+            Prefer paper? The PDF has all {CHECKLIST_ITEM_COUNT} checks in a
+            print-ready format, so you can work through your home room by
+            room with a pen.
+          </p>
         </div>
       </section>
       <CtaBand
         title="Found something worrying?"
-        sub="The checklist tells you what to look for. A free inspection tells you exactly what it means — no obligation."
+        sub="The checklist tells you what to look for. A free inspection tells you exactly what it means, no obligation."
       />
     </>
   );

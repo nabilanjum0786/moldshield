@@ -7,7 +7,7 @@ import { Icon } from "@/components/icons";
 import { DewPointInterpreter } from "@/components/DewPointInterpreter";
 
 export const metadata: Metadata = {
-  title: `Dew-Point Interpreter — When Will Condensation Start?`,
+  title: `Dew-Point Interpreter: When Will Condensation Start?`,
   description:
     "Enter a temperature and humidity reading and see the dew point instantly: which surfaces will sweat, your EPA humidity band, and what to do about it.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/dew-point/` },
@@ -33,7 +33,7 @@ export default function DewPointPage() {
           <p className="lede">
             Your hygrometer says 65%. So what? The dew point turns that
             number into something you can act on: the exact temperature at
-            which your walls, windows, and pipes start sweating — and sweating
+            which your walls, windows, and pipes start sweating, and sweating
             surfaces are where mold moves in.
           </p>
 
@@ -45,7 +45,7 @@ export default function DewPointPage() {
             <h2 style={{ fontSize: 24 }}>What is dew point?</h2>
             <p>
               Dew point is the temperature at which air can&apos;t hold its
-              moisture anymore — the excess falls out as liquid water on any
+              moisture anymore. The excess falls out as liquid water on any
               surface colder than that number. That&apos;s why a cold drink
               sweats on a warm day, and why your single-pane windows drip in
               January: the glass is below the dew point of your indoor air.
@@ -54,8 +54,7 @@ export default function DewPointPage() {
               For mold, this is the number that matters. Mold germinates on
               damp surfaces within 24–48 hours (EPA), and condensation is the
               damp surface you can&apos;t always see. The EPA&apos;s humidity
-              guidance — keep indoor relative humidity{" "}
-              <strong>below 60%, ideally 30–50%</strong> — is really a way of
+              guidance (keep indoor relative humidity{" "} <strong>below 60%, ideally 30–50%</strong>) is really a way of
               keeping the dew point low enough that your surfaces stay dry.
             </p>
           </section>
@@ -70,7 +69,7 @@ export default function DewPointPage() {
               }}
             >
               <h2 style={{ fontSize: 22, marginTop: 0 }}>
-                One reading is a snapshot — seven days is a story
+                One reading is a snapshot, seven days is a story
               </h2>
               <p style={{ marginBottom: 14 }}>
                 Dew point moves with the weather, your heating, and your
@@ -94,7 +93,7 @@ export default function DewPointPage() {
 
       <CtaBand
         title="Condensation you can see is condensation you can fix"
-        sub="A free inspection maps exactly where the moisture is coming from — and what it will take to fix it for good."
+        sub="A free inspection maps exactly where the moisture is coming from, and what it will take to fix it for good."
       />
     </>
   );

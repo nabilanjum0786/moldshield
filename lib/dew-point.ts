@@ -52,10 +52,10 @@ export function fToC(f: number): number {
 export type RhBand = "dry" | "ideal" | "watch" | "risk";
 
 export const RH_BAND_LABELS: Record<RhBand, string> = {
-  dry: "Dry — below 30%",
-  ideal: "Ideal — 30–50%",
-  watch: "Watch — 50–60%",
-  risk: "Risk — above 60%",
+  dry: "Dry: below 30%",
+  ideal: "Ideal: 30–50%",
+  watch: "Watch: 50–60%",
+  risk: "Risk: above 60%",
 };
 
 /**
@@ -110,23 +110,23 @@ export type DewPointReport = {
 /** Actions mirror the humidity log's advice: ventilate, dehumidify, hunt the source, trust your nose. */
 const ACTIONS: Record<RhBand, string[]> = {
   ideal: [
-    "Keep doing what you're doing — 30–50% is exactly where the EPA wants your home.",
+    "Keep doing what you're doing: 30–50% is exactly where the EPA wants your home.",
     "Run bathroom and kitchen exhaust fans whenever you cook or shower; that's the cheapest humidity control you own.",
   ],
   watch: [
     "Ventilate more: run bathroom and kitchen exhaust fans every time you cook or shower.",
-    "Watch windows and exterior walls for condensation — the first surfaces to sweat when humidity climbs.",
+    "Watch windows and exterior walls for condensation, the first surfaces to sweat when humidity climbs.",
     "Log your readings for 7 days (see the Humidity Log) to see if this is a pattern or a blip.",
   ],
   risk: [
-    "Ventilate: run exhaust fans in bathrooms and the kitchen — the cheapest dehumidifier you own.",
+    "Ventilate: run exhaust fans in bathrooms and the kitchen. The cheapest dehumidifier you own.",
     "Dehumidify: put a portable dehumidifier in the problem room or basement and empty it regularly.",
     "Hunt the moisture source: check under sinks, around toilets, behind the washing machine, and along foundation walls for leaks or damp spots.",
-    "Trust your nose: if you can smell mustiness but can't see mold, it's behind something — that warrants a professional inspection, not guesswork.",
-    "Dry any wet materials within 24–48 hours (EPA) — that's the mold germination window.",
+    "Trust your nose: if you can smell mustiness but can't see mold, it's behind something. That warrants a professional inspection, not guesswork.",
+    "Dry any wet materials within 24–48 hours (EPA): that's the mold germination window.",
   ],
   dry: [
-    "Below 30% is uncomfortable and hard on woodwork and sinuses — a small humidifier fixes it.",
+    "Below 30% is uncomfortable and hard on woodwork and sinuses. A small humidifier fixes it.",
     "Don't overshoot: keep an eye on the dial so you don't push into the 50%+ watch zone.",
   ],
 };
