@@ -38,7 +38,7 @@ export default function CorrectionsPage() {
       <section className="block" aria-labelledby="cl-h">
         <div className="wrap">
           <div className="richtext speakable" style={{ maxWidth: 780 }}>
-            <h2 id="cl-h">Correction Log</h2>
+            <h1 id="cl-h">Correction Log</h1>
             <p>
               We&apos;d rather admit a mistake than let it stand. Every page
               on {siteConfig.brandName} is reviewed by a human editor, and

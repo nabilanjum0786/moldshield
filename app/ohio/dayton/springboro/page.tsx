@@ -11,6 +11,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { HubHero, QaCallout } from "@/components/hub";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { CtaBand } from "@/components/CtaBand";
+import { TownImageStrip } from "@/components/TownImageStrip";
 import { Icon } from "@/components/icons";
 
 /**
@@ -165,6 +166,8 @@ export default function SpringboroPage() {
           </div>
         </div>
       </section>
+
+      <TownImageStrip />
 
       {/* 1 — The two Springboros */}
       <section className="block" aria-labelledby="two-h">

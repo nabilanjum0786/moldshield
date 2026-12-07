@@ -11,6 +11,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { HubHero, QaCallout } from "@/components/hub";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { CtaBand } from "@/components/CtaBand";
+import { TownImageStrip } from "@/components/TownImageStrip";
 import { Icon } from "@/components/icons";
 
 /**
@@ -158,6 +159,8 @@ export default function TroyPage() {
           </div>
         </div>
       </section>
+
+      <TownImageStrip />
 
       {/* 1 — The county seat the river built */}
       <section className="block" aria-labelledby="seat-h">

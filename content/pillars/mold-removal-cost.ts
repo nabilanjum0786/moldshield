@@ -15,14 +15,14 @@ export const moldRemovalCost: PillarContent = {
   metaDescription:
     "What mold removal costs in 2026: published national ranges by room and job size, what drives the price, and how to read a quote. Free inspection.",
   heroAnswer:
-    "Mold removal cost depends on three things: where the mold is, how big the affected area is, and whether the moisture source needs fixing too. Most U.S. homeowners pay $1,500 to $3,500 for a typical remediation, with small contained jobs from $500 and whole-house projects reaching $10,000 to $30,000. The ranges on this page come from published 2026 national data — your free inspection turns them into one fixed written quote for your home.",
+    "Mold removal cost depends on three things: where the mold is, how big the affected area is, and whether the moisture source needs fixing too. Most U.S. homeowners pay $1,500 to $3,500 for a typical remediation, with small contained jobs from $500 and whole-house projects reaching $10,000 to $30,000. The ranges on this page come from published 2026 national data. Your free inspection turns them into one fixed written quote for your home.",
   areaServed: ["Ohio", "Dayton"],
 
   blocks: [
     { type: "h2", text: "Mold Removal Cost by Area" },
     {
       type: "p",
-      text: "The fastest way to budget is by room. These are the 2026 HomeAdvisor national ranges published in our cost estimator — the same ranges our own quotes are built from:",
+      text: "The fastest way to budget is by room. These are the 2026 HomeAdvisor national ranges published in our cost estimator, the same ranges our own quotes are built from:",
     },
     {
       type: "table",
@@ -46,18 +46,18 @@ export const moldRemovalCost: PillarContent = {
     {
       type: "list",
       items: [
-        "Size of the affected area — the single biggest driver. Under 10 square feet is a small contained job; over 100 square feet means full containment and multi-day work.",
-        "Finished vs unfinished — drywall, insulation, and carpet are porous and must be cut out and replaced; bare concrete and wood are cleaned in place. A finished basement costs multiples of an unfinished one for the same mold.",
-        "Accessibility — the same square footage costs far more inside a 2-foot crawl space than on an open basement wall, because labor time multiplies.",
-        "The moisture fix — remediation without fixing the water source is a temporary cleanup. Sump pumps, drainage, encapsulation, and vent rerouting are quoted as separate line items so you see exactly what they cost.",
-        "Structural damage — soft joists, rotted subfloor, or sheathing replacement turns a remediation job into a remediation-plus-repair job.",
-        "Clearance testing — independent third-party verification after the job, typically $150 to $500, is the cheapest insurance that the work actually held.",
+        "Size of the affected area: the single biggest driver. Under 10 square feet is a small contained job; over 100 square feet means full containment and multi-day work.",
+        "Finished vs unfinished: drywall, insulation, and carpet are porous and must be cut out and replaced; bare concrete and wood are cleaned in place. A finished basement costs multiples of an unfinished one for the same mold.",
+        "Accessibility: the same square footage costs far more inside a 2-foot crawl space than on an open basement wall, because labor time multiplies.",
+        "The moisture fix: remediation without fixing the water source is a temporary cleanup. Sump pumps, drainage, encapsulation, and vent rerouting are quoted as separate line items so you see exactly what they cost.",
+        "Structural damage: soft joists, rotted subfloor, or sheathing replacement turns a remediation job into a remediation-plus-repair job.",
+        "Clearance testing: independent third-party verification after the job, typically $150 to $500, is the cheapest insurance that the work actually held.",
       ],
     },
-    { type: "h2", text: "Mold Remediation Cost by Room — Detailed Ranges" },
+    { type: "h2", text: "Mold Remediation Cost by Room: Detailed Ranges" },
     {
       type: "p",
-      text: "The detailed tables from our service pages, collected in one place. Every figure below already appears on its room's page — nothing here is new pricing.",
+      text: "The detailed tables from our service pages, collected in one place. Every figure below already appears on its room's page. Nothing here is new pricing.",
     },
     { type: "h3", text: "Attic mold removal cost" },
     {
@@ -122,7 +122,7 @@ export const moldRemovalCost: PillarContent = {
     { type: "h3", text: "Mold inspection and testing cost" },
     {
       type: "table",
-      caption: "Typical U.S. mold inspection & testing pricing (industry ranges — your written quote is fixed before any work)",
+      caption: "Typical U.S. mold inspection & testing pricing (industry ranges; your written quote is fixed before any work)",
       head: ["Service", "Typical Range", "Notes"],
       rows: [
         ["Visual inspection + moisture mapping", "$0 (free with us)", "Typical industry: $150–$300; ours is free, no obligation"],
@@ -137,26 +137,26 @@ export const moldRemovalCost: PillarContent = {
     { type: "h2", text: "How to Read a Remediation Quote" },
     {
       type: "p",
-      text: "A real quote is itemized: inspection, containment, removal, treatment, moisture fix, and clearance testing as separate lines, with one fixed total valid for 30 days. Before you approve any quote — ours or anyone else's — check for these:",
+      text: "A real quote is itemized: inspection, containment, removal, treatment, moisture fix, and clearance testing as separate lines, with one fixed total valid for 30 days. Before you approve any quote (ours or anyone else's), check for these:",
     },
     {
       type: "list",
       items: [
-        "Containment listed as its own line — a quote with no containment line is a quote that skips containment.",
-        "Clearance testing included or offered — independent verification after the job, not the remediator grading their own work.",
-        "The moisture fix quoted separately — if the leak, drainage, or ventilation repair isn't in the quote, the mold will return and you'll pay twice.",
-        "A fixed total, not an open-ended estimate — our quotes are fixed in writing before work starts and valid for 30 days.",
-        "No pressure to sign on the spot — a company confident in its quote will let you compare it against two others.",
+        "Containment listed as its own line: a quote with no containment line is a quote that skips containment.",
+        "Clearance testing included or offered: independent verification after the job, not the remediator grading their own work.",
+        "The moisture fix quoted separately: if the leak, drainage, or ventilation repair isn't in the quote, the mold will return and you'll pay twice.",
+        "A fixed total, not an open-ended estimate: our quotes are fixed in writing before work starts and valid for 30 days.",
+        "No pressure to sign on the spot: a company confident in its quote will let you compare it against two others.",
       ],
     },
     { type: "h2", text: "Try the Cost Estimator" },
     {
       type: "p",
-      text: "Our free cost estimator gives a 30-second ballpark from the same 2026 national ranges on this page: pick the area and the severity and it returns a range. It is an estimate only — your free inspection gives the exact written quote. You will find the estimator in the free tools section below.",
+      text: "Our free cost estimator gives a 30-second ballpark from the same 2026 national ranges on this page: pick the area and the severity and it returns a range. It is an estimate only. Your free inspection gives the exact written quote. You will find the estimator in the free tools section below.",
     },
     {
       type: "stat",
-      text: "Most U.S. homeowners pay $1,500 to $3,500 for a typical mold remediation — the middle of the national range, and the most common job size we see. Small contained jobs start around $500; whole-house contamination after major water damage can reach $10,000 to $30,000.",
+      text: "Most U.S. homeowners pay $1,500 to $3,500 for a typical mold remediation, the middle of the national range and the most common job size we see. Small contained jobs start around $500; whole-house contamination after major water damage can reach $10,000 to $30,000.",
     },
     { type: "h2", text: "Mold Removal Cost by Job Size" },
     {
@@ -176,40 +176,40 @@ export const moldRemovalCost: PillarContent = {
     },
     {
       type: "p",
-      text: "Size is the single biggest driver of price, ahead of room and severity. Under 10 square feet is a small contained job; over 100 square feet means full containment and multi-day work. But size alone never sets the price: a small patch inside a finished wall costs more than the same patch on bare concrete, because drywall, insulation, and carpet are porous and must be cut out and replaced, while bare concrete and wood are cleaned in place. That is why no honest company quotes an exact price from a phone description — the free inspection exists to measure the area, the materials, and the moisture source, and turn them into one fixed written quote.",
+      text: "Size is the single biggest driver of price, ahead of room and severity. Under 10 square feet is a small contained job; over 100 square feet means full containment and multi-day work. But size alone never sets the price: a small patch inside a finished wall costs more than the same patch on bare concrete, because drywall, insulation, and carpet are porous and must be cut out and replaced, while bare concrete and wood are cleaned in place. That is why no honest company quotes an exact price from a phone description. The free inspection exists to measure the area, the materials, and the moisture source, and turn them into one fixed written quote.",
     },
     { type: "h2", text: "Costs People Forget to Budget For" },
     {
       type: "p",
-      text: "The remediation quote is rarely the whole bill. These are the line items homeowners most often discover after the fact — every one of them already appears on this site, and every one of them should be in the quote before you sign:",
+      text: "The remediation quote is rarely the whole bill. These are the line items homeowners most often discover after the fact. Every one of them already appears on this site, and every one of them should be in the quote before you sign:",
     },
     {
       type: "list",
       items: [
-        "Clearance testing — independent third-party verification after the job, typically $150 to $500. It is the cheapest insurance that the work actually held, and a quote with no clearance line is a quote that skips verification.",
-        "The moisture fix — sump pump installation $1,000 to $2,500, interior French drains $3,000 to $7,000, a bath vent reroute $300 to $600 per vent. If the leak, drainage, or ventilation repair is not in the quote, the mold will return and you will pay twice.",
-        "Insulation replacement — blown-in insulation adds $1.50 to $3.50 per square foot after remediation, and it is quoted as a separate line item.",
-        "Drywall removal and replacement — $1,000 to $2,900 per affected area, plus the rebuild of any finished space that was opened up.",
-        "Structural repair — soft joists, rotted subfloor, or sheathing replacement turns a remediation job into a remediation-plus-repair job, and your inspector will say so plainly during the free visit.",
-        "Lab sampling, when warranted — air or surface samples run $75 to $150 each, and we confirm every sample and its exact cost in writing before collecting anything.",
+        "Clearance testing: independent third-party verification after the job, typically $150 to $500. It is the cheapest insurance that the work actually held, and a quote with no clearance line is a quote that skips verification.",
+        "The moisture fix: sump pump installation $1,000 to $2,500, interior French drains $3,000 to $7,000, a bath vent reroute $300 to $600 per vent. If the leak, drainage, or ventilation repair is not in the quote, the mold will return and you will pay twice.",
+        "Insulation replacement: blown-in insulation adds $1.50 to $3.50 per square foot after remediation, and it is quoted as a separate line item.",
+        "Drywall removal and replacement: $1,000 to $2,900 per affected area, plus the rebuild of any finished space that was opened up.",
+        "Structural repair: soft joists, rotted subfloor, or sheathing replacement turns a remediation job into a remediation-plus-repair job, and your inspector will say so plainly during the free visit.",
+        "Lab sampling, when warranted: air or surface samples run $75 to $150 each, and we confirm every sample and its exact cost in writing before collecting anything.",
       ],
     },
     { type: "h2", text: "How to Keep Your Mold Removal Cost Down" },
     {
       type: "list",
       items: [
-        "Act within 24 to 48 hours of a water event — that is the window the EPA cites for mold beginning to grow after water exposure. Get standing water extracted, run fans and a dehumidifier immediately, and call for an inspection even if everything looks dry on the surface.",
-        "Fix the water source first — a $300 vent reroute or a repaired leak today is a $3,500 remediation you never need.",
-        "Get itemized quotes and compare them line by line: containment, removal, treatment, moisture fix, and clearance testing should each appear as its own line, with one fixed total. A low quote that skips containment or clearance testing is not cheaper — it is incomplete.",
-        "Do not skip the moisture fix to save money — remediation without fixing the water source is a temporary cleanup, and the second job costs more than the first.",
-        "For a tiny patch on a hard surface — under about 10 square feet on tile, glass, or metal — DIY with an N95 mask and gloves is reasonable, per the EPA's own guidance. Anything bigger, anything inside walls, or any home with asthma sufferers needs professional containment-based remediation.",
-        "Use the free inspection — it costs nothing, carries no obligation, and turns published national ranges into one fixed written quote for your home, valid for 30 days.",
+        "Act within 24 to 48 hours of a water event. That is the window the EPA cites for mold beginning to grow after water exposure. Get standing water extracted, run fans and a dehumidifier immediately, and call for an inspection even if everything looks dry on the surface.",
+        "Fix the water source first: a $300 vent reroute or a repaired leak today is a $3,500 remediation you never need.",
+        "Get itemized quotes and compare them line by line: containment, removal, treatment, moisture fix, and clearance testing should each appear as its own line, with one fixed total. A low quote that skips containment or clearance testing is not cheaper. It is incomplete.",
+        "Do not skip the moisture fix to save money. Remediation without fixing the water source is a temporary cleanup, and the second job costs more than the first.",
+        "For a tiny patch on a hard surface (under about 10 square feet on tile, glass, or metal), DIY with an N95 mask and gloves is reasonable, per the EPA's own guidance. Anything bigger, anything inside walls, or any home with asthma sufferers needs professional containment-based remediation.",
+        "Use the free inspection: it costs nothing, carries no obligation, and turns published national ranges into one fixed written quote for your home, valid for 30 days.",
       ],
     },
     {
       type: "cta",
-      title: "Get Your Exact Price — Free Inspection.",
-      body: "No ballpark, no guessing: a certified inspector maps the mold and the moisture, then hands you one fixed written quote. Free, no obligation — and the quote is valid for 30 days.",
+      title: "Get Your Exact Price: Free Inspection.",
+      body: "No ballpark, no guessing: a certified inspector maps the mold and the moisture, then hands you one fixed written quote. Free, no obligation, and the quote is valid for 30 days.",
     },
   ],
 
@@ -217,12 +217,12 @@ export const moldRemovalCost: PillarContent = {
     {
       question: "How much does mold removal cost?",
       answer:
-        "Most homeowners pay $1,500 to $3,500 for a typical remediation, with small contained jobs starting around $500 and large multi-room projects reaching $3,500 to $8,000 or more. Whole-house contamination after major water damage can run $10,000 to $30,000. Your free inspection produces an exact written quote — these ranges reflect what most customers actually pay.",
+        "Most homeowners pay $1,500 to $3,500 for a typical remediation, with small contained jobs starting around $500 and large multi-room projects reaching $3,500 to $8,000 or more. Whole-house contamination after major water damage can run $10,000 to $30,000. Your free inspection produces an exact written quote. These ranges reflect what most customers actually pay.",
     },
     {
       question: "How much does crawl space mold removal cost?",
       answer:
-        "The 2026 national range for the crawl space area is $500 to $2,000. A full crawl space remediation typically runs $2,000 to $6,000, and full encapsulation — the permanent moisture fix — adds $5,000 to $15,000 depending on size and whether drainage or a sump pump is needed. Your free inspection produces an exact written quote for your crawl space.",
+        "The 2026 national range for the crawl space area is $500 to $2,000. A full crawl space remediation typically runs $2,000 to $6,000, and full encapsulation (the permanent moisture fix) adds $5,000 to $15,000 depending on size and whether drainage or a sump pump is needed. Your free inspection produces an exact written quote for your crawl space.",
     },
     {
       question: "How much does attic mold removal cost?",
@@ -237,42 +237,42 @@ export const moldRemovalCost: PillarContent = {
     {
       question: "How much does mold remediation cost per square foot?",
       answer:
-        "Remediation is quoted per job, not per square foot — no published per-square-foot remediation rate exists, and anyone quoting a flat per-square-foot price is oversimplifying. The per-square-foot figures on this site are for adjacent work, not remediation itself: blown-in insulation replacement at $1.50 to $3.50 per square foot, and interior French drains at roughly $50 to $90 per linear foot. Your exact price comes from the free inspection, as one fixed written quote.",
+        "Remediation is quoted per job, not per square foot. No published per-square-foot remediation rate exists, and anyone quoting a flat per-square-foot price is oversimplifying. The per-square-foot figures on this site are for adjacent work, not remediation itself: blown-in insulation replacement at $1.50 to $3.50 per square foot, and interior French drains at roughly $50 to $90 per linear foot. Your exact price comes from the free inspection, as one fixed written quote.",
     },
     {
       question: "Does homeowners insurance cover mold removal?",
       answer:
-        "It depends on the cause, not the room. Insurance typically covers mold that resulted from a sudden covered peril — a burst pipe, storm damage, an appliance hose failure — but excludes mold from long-term moisture, seepage, or maintenance issues. Our inspection documents the moisture source in detail, which is exactly the evidence adjusters need to evaluate the claim.",
+        "It depends on the cause, not the room. Insurance typically covers mold that resulted from a sudden covered peril (a burst pipe, storm damage, an appliance hose failure) but excludes mold from long-term moisture, seepage, or maintenance issues. Our inspection documents the moisture source in detail, which is exactly the evidence adjusters need to evaluate the claim.",
     },
     {
       question: "Why do quotes for the same job vary so much?",
       answer:
-        "Because quotes are not all quoting the same job. A low quote often skips containment, skips clearance testing, or leaves the moisture fix out entirely — and each of those shows up later as a second bill or a returning colony. Compare line by line: containment, removal, treatment, moisture fix, and clearance testing should each appear as its own line, with one fixed total. Our quotes are fixed in writing before work starts and valid for 30 days.",
+        "Because quotes are not all quoting the same job. A low quote often skips containment, skips clearance testing, or leaves the moisture fix out entirely, and each of those shows up later as a second bill or a returning colony. Compare line by line: containment, removal, treatment, moisture fix, and clearance testing should each appear as its own line, with one fixed total. Our quotes are fixed in writing before work starts and valid for 30 days.",
     },
     {
       question: "Is the inspection really free?",
       answer:
-        "Yes. Visual inspection and moisture mapping are completely free — no trip charge, no obligation. If lab testing is warranted, air or surface samples run $75 to $150 each and we confirm every sample and its exact cost in writing before collecting anything. A free inspection never turns into a surprise invoice.",
+        "Yes. Visual inspection and moisture mapping are completely free: no trip charge, no obligation. If lab testing is warranted, air or surface samples run $75 to $150 each and we confirm every sample and its exact cost in writing before collecting anything. A free inspection never turns into a surprise invoice.",
     },
     {
       question: "What does the cost estimator on this site use?",
       answer:
-        "The estimator uses published 2026 HomeAdvisor national ranges by area and severity — attic $1,000 to $4,000, basement $500 to $3,000, bathroom $500 to $1,000, crawl space $500 to $2,000, behind drywall $1,000 to $20,000, HVAC $3,000 to $10,000, whole house $10,000 to $30,000. Pick your area and severity and it returns a ballpark range. It is an estimate only — your free inspection gives the exact written quote.",
+        "The estimator uses published 2026 HomeAdvisor national ranges by area and severity: attic $1,000 to $4,000, basement $500 to $3,000, bathroom $500 to $1,000, crawl space $500 to $2,000, behind drywall $1,000 to $20,000, HVAC $3,000 to $10,000, whole house $10,000 to $30,000. Pick your area and severity and it returns a ballpark range. It is an estimate only. Your free inspection gives the exact written quote.",
     },
     {
       question: "Can I get an exact price without an inspection?",
       answer:
-        "No — and be wary of anyone who offers one. An exact price requires knowing the area, the extent, the materials involved, and the moisture source, and none of that can be determined from a phone description. The free inspection exists precisely for this: a certified inspector maps everything and hands you one fixed written quote. Until then, the ranges on this page are the honest answer.",
+        "No, and be wary of anyone who offers one. An exact price requires knowing the area, the extent, the materials involved, and the moisture source, and none of that can be determined from a phone description. The free inspection exists precisely for this: a certified inspector maps everything and hands you one fixed written quote. Until then, the ranges on this page are the honest answer.",
     },
     {
       question: "Why is mold removal so expensive?",
       answer:
-        "Because a real remediation is six jobs in one: inspection and moisture mapping, containment under negative-air pressure with HEPA filtration, controlled removal of mold-rooted materials in sealed bags, HEPA vacuuming and antimicrobial treatment of every remaining surface, elimination of the moisture source, and clearance verification with a complete photo log and written warranty. Containment equipment, HEPA filtration, protective gear, disposal, and the moisture fix all cost real money — and a quote that skips any of them is not cheaper, it is incomplete. The price also reflects what is being protected: your home's structure and the air your family breathes.",
+        "Because a real remediation is six jobs in one: inspection and moisture mapping, containment under negative-air pressure with HEPA filtration, controlled removal of mold-rooted materials in sealed bags, HEPA vacuuming and antimicrobial treatment of every remaining surface, elimination of the moisture source, and clearance verification with a complete photo log and written warranty. Containment equipment, HEPA filtration, protective gear, disposal, and the moisture fix all cost real money, and a quote that skips any of them is not cheaper. It is incomplete. The price also reflects what is being protected: your home's structure and the air your family breathes.",
     },
     {
       question: "What is the cheapest way to remove mold?",
       answer:
-        "For a tiny patch on a hard surface — under about 10 square feet on tile, glass, or metal — DIY with an N95 mask, gloves, and eye protection is reasonable, per the EPA's own guidance. For anything bigger, anything inside walls, or any home with asthma sufferers, the cheapest option is a professional job done once: containment-based remediation with the moisture source fixed. The most expensive mold removal is always the second one — the job that follows a cheap cleanup that skipped containment, skipped the moisture fix, or skipped verification, and let the colony come back.",
+        "For a tiny patch on a hard surface (under about 10 square feet on tile, glass, or metal), DIY with an N95 mask, gloves, and eye protection is reasonable, per the EPA's own guidance. For anything bigger, anything inside walls, or any home with asthma sufferers, the cheapest option is a professional job done once: containment-based remediation with the moisture source fixed. The most expensive mold removal is always the second one: the job that follows a cheap cleanup that skipped containment, skipped the moisture fix, or skipped verification, and let the colony come back.",
     },
   ],
 
@@ -283,7 +283,7 @@ export const moldRemovalCost: PillarContent = {
     },
     {
       name: "Fixed written quote",
-      text: "One itemized quote — inspection, containment, removal, treatment, moisture fix, clearance testing — fixed in writing and valid for 30 days.",
+      text: "One itemized quote (inspection, containment, removal, treatment, moisture fix, clearance testing), fixed in writing and valid for 30 days.",
     },
     {
       name: "Containment",
@@ -295,7 +295,7 @@ export const moldRemovalCost: PillarContent = {
     },
     {
       name: "Moisture fix",
-      text: "The leak, drainage, or ventilation defect is repaired and quoted as its own line item — the step that makes the fix permanent.",
+      text: "The leak, drainage, or ventilation defect is repaired and quoted as its own line item: the step that makes the fix permanent.",
     },
     {
       name: "Verification and documentation",

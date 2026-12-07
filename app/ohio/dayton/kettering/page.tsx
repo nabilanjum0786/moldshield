@@ -11,6 +11,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { HubHero, QaCallout } from "@/components/hub";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { CtaBand } from "@/components/CtaBand";
+import { TownImageStrip } from "@/components/TownImageStrip";
 import { Icon } from "@/components/icons";
 
 /**
@@ -143,6 +144,8 @@ export default function KetteringPage() {
           </div>
         </div>
       </section>
+
+      <TownImageStrip />
 
       {/* 1 — One-boom city */}
       <section className="block" aria-labelledby="boom-h">

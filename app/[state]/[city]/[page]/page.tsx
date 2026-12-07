@@ -18,6 +18,7 @@ import {
   speakableSchema,
 } from "@/lib/schema";
 import { pillars } from "@/content/pillars";
+import { PILLAR_IMAGES } from "@/lib/before-after-images";
 import { RenderBlocks } from "@/content/blocks";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import {
@@ -155,6 +156,39 @@ function ServiceInCity({
         h1={`${pillar.name} in ${city.name}, ${state.name}`}
         answer={`${pillar.heroAnswer} In ${city.name}, ${city.moldStory.split(".")[0].toLowerCase()}.`}
       />
+
+      {/* Before/after photo — AI illustration, honestly labeled */}
+      {PILLAR_IMAGES[pillar.slug] && (
+        <section className="block" aria-label={`${pillar.name} before and after`}>
+          <div className="wrap">
+            <figure style={{ margin: 0 }}>
+              <div
+                style={{
+                  position: "relative",
+                  borderRadius: "var(--radius)",
+                  overflow: "hidden",
+                }}
+              >
+                <img
+                  src={PILLAR_IMAGES[pillar.slug].src}
+                  alt={PILLAR_IMAGES[pillar.slug].alt}
+                  width={1920}
+                  height={1280}
+                  loading="lazy"
+                  style={{ width: "100%", height: "auto", display: "block" }}
+                />
+                <span className="ba-tag before">BEFORE</span>
+                <span className="ba-tag after">AFTER</span>
+              </div>
+              <p className="src-note" style={{ marginTop: 10 }}>
+                AI-generated illustration of {pillar.name.toLowerCase()} —
+                before and after. Illustrative image, not a photo of a real
+                job.
+              </p>
+            </figure>
+          </div>
+        </section>
+      )}
 
       {/* City context */}
       <section className="block" aria-labelledby="local-h">

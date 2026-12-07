@@ -19,6 +19,9 @@ import {
 import { pillars } from "@/content/pillars";
 import { listStates } from "@/data";
 import { DisclosureNotice } from "@/components/DisclosureNotice";
+import { PILLAR_IMAGES } from "@/lib/before-after-images";
+
+
 
 export const revalidate = 3600;
 
@@ -232,6 +235,39 @@ export default async function ServicePillarPage({
           <TrustBadges />
         </div>
       </section>
+
+      {/* Before/after photo — AI illustration, honestly labeled */}
+      {PILLAR_IMAGES[pillar.slug] && (
+        <section className="block" aria-label={`${pillar.name} before and after`}>
+          <div className="wrap">
+            <figure style={{ margin: 0 }}>
+              <div
+                style={{
+                  position: "relative",
+                  borderRadius: "var(--radius)",
+                  overflow: "hidden",
+                }}
+              >
+                <img
+                  src={PILLAR_IMAGES[pillar.slug].src}
+                  alt={PILLAR_IMAGES[pillar.slug].alt}
+                  width={1920}
+                  height={1280}
+                  loading="lazy"
+                  style={{ width: "100%", height: "auto", display: "block" }}
+                />
+                <span className="ba-tag before">BEFORE</span>
+                <span className="ba-tag after">AFTER</span>
+              </div>
+              <p className="src-note" style={{ marginTop: 10 }}>
+                AI-generated illustration of {pillar.name.toLowerCase()} —
+                before and after. Illustrative image, not a photo of a real
+                job.
+              </p>
+            </figure>
+          </div>
+        </section>
+      )}
 
       {/* How urgent is your situation? — severity tiers mirror triage-engine.ts */}
       <section className="block" aria-labelledby="urgency-h">

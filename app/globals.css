@@ -624,7 +624,8 @@ section[id]{scroll-margin-top:90px}
 .richtext{color:var(--ink);font-size:17px;line-height:1.75}
 .richtext>h2{font-size:30px;font-weight:800;letter-spacing:-.5px;margin:44px 0 10px;color:var(--ink)}
 .richtext>h3{font-size:22px;font-weight:800;margin:32px 0 8px;color:var(--ink)}
-.richtext>p{margin:14px 0;color:#2b3d37;max-width:78ch}
+.richtext>p{margin:14px 0;color:#2b3d37;max-width:78ch;text-align:justify;hyphens:auto}
+.richtext>ul>li{text-align:justify;hyphens:auto}
 .richtext>ul{margin:14px 0;padding:0;list-style:none;display:grid;gap:10px;max-width:78ch}
 .richtext>ul>li{position:relative;padding-left:30px;color:#2b3d37}
 .richtext>ul>li::before{content:"";position:absolute;left:2px;top:9px;width:14px;height:8px;border-left:3px solid #397b70;border-bottom:3px solid #397b70;transform:rotate(-45deg);border-radius:2px}

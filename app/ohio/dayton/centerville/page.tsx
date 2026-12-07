@@ -11,6 +11,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { HubHero, QaCallout } from "@/components/hub";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { CtaBand } from "@/components/CtaBand";
+import { TownImageStrip } from "@/components/TownImageStrip";
 import { Icon } from "@/components/icons";
 
 /**
@@ -154,6 +155,8 @@ export default function CentervillePage() {
           </div>
         </div>
       </section>
+
+      <TownImageStrip />
 
       {/* 1 — The 1970s boom, finished */}
       <section className="block" aria-labelledby="boom-h">
