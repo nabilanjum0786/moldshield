@@ -1,4 +1,4 @@
-// Ported from the homepage template — hand-drawn SVG, real figures only.
+// Ported from the homepage template, hand-drawn SVG, real figures only.
 export function SeasonCalendar() {
   return (
     <svg role="img" aria-labelledby="seas-title-SeasonCalendar seas-desc-SeasonCalendar" viewBox="0 0 720 300" style={{background:"#fff",border:"1px solid var(--line)",borderRadius:"14px",boxShadow:"var(--shadow-sm)"}}>

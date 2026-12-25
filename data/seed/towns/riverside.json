@@ -1,0 +1,47 @@
+{
+  "slug": "riverside",
+  "citySlug": "dayton",
+  "stateSlug": "ohio",
+  "name": "Riverside",
+  "population": 24472,
+  "housingPre1980Pct": 77.4,
+  "moldStory": "Riverside homes were built for base families in the postwar decades, and that stock is now at the age when flashing, gutters, and basement drainage need attention. Cape Cod knee walls, split-level lower levels that sit half below grade, and rentals that sit vacant between tenants are the patterns a local specialist checks first.",
+  "neighborhoods": [
+    "Forest Ridge",
+    "Quail Hollow",
+    "Page Manor",
+    "The Prairies",
+    "Airway Road corridor",
+    "Woodman Drive corridor"
+  ],
+  "zips": [],
+  "landmarks": [
+    "Wright-Patterson Air Force Base",
+    "National Museum of the U.S. Air Force",
+    "Eastwood MetroPark",
+    "Stebbins High School"
+  ],
+  "intro": "Riverside was formed in 1995 by merging a village with Mad River Township, and the Mad River runs through the city with the Great Miami River at its northwest boundary and Lilly Creek in between. Its housing is mostly 1940s to 1970s postwar stock: ranches, Cape Cods, brick ranches, and split-levels, much of it built to serve Wright-Patterson Air Force Base families. At 77.4% pre-1980 with a median build year of 1963, aging roofs and half-below-grade lower levels are the usual starting points.",
+  "moldNote": "Riverside mold risk is mid-century housing near water: 77.4% pre-1980 homes, split-level lower levels, Cape Cod knee walls, and the Mad River corridor through the city.",
+  "costNote": "Published market ranges: $10 to $25 per square foot; metro sources $500 to $10,000+ by job type and location. Exact quote after inspection.",
+  "problemCards": [
+    {
+      "title": "Split-level lower levels",
+      "body": "Lower levels that sit half below grade collect condensation and seepage. A musty smell there is a moisture reading waiting to be taken.",
+      "serviceSlug": "basement-mold-removal"
+    },
+    {
+      "title": "Cape Cod knee walls",
+      "body": "Knee-wall spaces and thin 1940s to 1960s insulation make attic ventilation and ice-dam leaks a Riverside pattern.",
+      "serviceSlug": "attic-mold-removal"
+    },
+    {
+      "title": "Vacant rentals between tenants",
+      "body": "Homes that sit empty between base-family moves can grow mold from small leaks nobody sees. Testing before move-in documents the condition.",
+      "serviceSlug": "mold-inspection-testing"
+    }
+  ],
+  "heroAnswer": "Riverside is an east Dayton suburb split by the Mad River, where 77.4% of homes were built before 1980 and the median home dates to 1963. Postwar ranches, Cape Cods, and split-levels built for Wright-Patterson families drive most mold checks. MoldMelt connects Riverside homeowners with certified local mold specialists for inspection, transparent pricing, and photo-documented work.",
+  "metaTitle": "Mold Remediation in Riverside, OH",
+  "metaDescription": "Mold remediation in Riverside, OH by certified local specialists MoldMelt connects you with. 77.4% of homes predate 1980. Published price ranges."
+}

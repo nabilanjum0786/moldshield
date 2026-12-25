@@ -3,10 +3,10 @@ import { siteConfig, services } from "@/lib/site-config";
 import { listStates, listCities, listTowns, listStormCounties } from "@/data";
 
 /**
- * Sitemap — enumerated from the data layer (data-driven, no hardcoded pages).
+ * Sitemap, enumerated from the data layer (data-driven, no hardcoded pages).
  *
  * AT 100k SCALE: split into per-state sitemap indexes. The plug-in point is
- * marked below — generate one sitemap per state (app/sitemap-ohio.xml style
+ * marked below, generate one sitemap per state (app/sitemap-ohio.xml style
  * via a [...sitemap] route or generateSitemaps) and list them in a sitemap
  * index at /sitemap.xml. Google caps a single sitemap at 50,000 URLs.
  */
@@ -23,6 +23,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/privacy/`, lastModified: now, changeFrequency: "yearly", priority: 0.2 },
     { url: `${base}/terms/`, lastModified: now, changeFrequency: "yearly", priority: 0.2 },
     { url: `${base}/guides/`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${base}/corrections/`, lastModified: now, changeFrequency: "monthly", priority: 0.4 },
+    { url: `${base}/stories/`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
   ];
 
   for (const g of [
@@ -56,7 +58,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
-  // Tool pages — one per free tool (see app/tools/page.tsx TOOLS list).
+  // Tool pages, one per free tool (see app/tools/page.tsx TOOLS list).
   urls.push({
     url: `${base}/tools/`,
     lastModified: now,
@@ -139,7 +141,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
-  // Storm-response pages (Workstream F) — one per verified event record.
+  // Storm-response pages (Workstream F), one per verified event record.
   urls.push({
     url: `${base}/storm/`,
     lastModified: now,

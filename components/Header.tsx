@@ -5,7 +5,7 @@ import Link from "next/link";
 import { siteConfig, services } from "@/lib/site-config";
 import { Icon } from "./icons";
 
-/** Site header — v3: condenses with blur once scrolled. */
+/** Site header, v3: condenses with blur once scrolled. */
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
 

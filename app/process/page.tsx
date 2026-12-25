@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import Link from "next/link";
 import { siteConfig, services } from "@/lib/site-config";
 import { CtaCard } from "@/components/content";
@@ -142,10 +143,11 @@ export default function ProcessPage() {
         </div>
       </section>
 
+      <FaqSection heading="Our Process: FAQ" items={[{ q: "What happens first on a mold job?", aHtml: "Inspection and moisture mapping: find the mold, find the water feeding it, then agree a written scope and quote before work begins." },{ q: "Do you fix the moisture source?", aHtml: "Yes. Remediation without fixing the moisture source is a recurring subscription, so the cause is repaired as part of the job." },{ q: "What does the Mold Self-Inspection Checklist cover?", aHtml: "It is a room-by-room guide you work through yourself to map visible growth and moisture signs before deciding on next steps. A professional inspection by a certified local specialist is a separate, paid service." }]} />
       <div style={{ marginTop: 8 }}>
         <CtaCard
-          title="See the Process in Action: Free Inspection"
-          body="A certified inspector walks your home, shows you exactly what's happening, and leaves a written plan. Free, no obligation."
+          title="See the Process in Action: Book an Inspection"
+          body="A certified inspector walks your home, shows you exactly what's happening, and leaves a written plan. Written plan included."
         />
       </div>
     </>

@@ -27,14 +27,14 @@ import { CtaBand } from "@/components/CtaBand";
 import { DisclosureNotice } from "@/components/DisclosureNotice";
 
 export const metadata: Metadata = {
-  title: `Mold Remediation Across America | ${siteConfig.brandName}`,
+  title: { absolute: `Mold Remediation in Dayton, OH | ${siteConfig.brandName}` },
   description:
-    "Honest mold remediation guidance for American homeowners: attic, crawl space, basement and black mold removal. Free inspections, 2026 pricing, 24/7 response.",
+    "Mold remediation in Dayton, OH: attic, crawl space, basement and black mold removal by certified local specialists. Published 2026 price ranges.",
   alternates: { canonical: `${siteConfig.siteUrl}/` },
 };
 
 /**
- * Homepage — v3 "Clear air" flow:
+ * Homepage, v3 "Clear air" flow:
  * hero → town ticker → orient (tools) → stats → services
  * → checklist → process → before/after → problems/mold-types/compare
  * → impact stats → season calendar → location carousels → why/not-sure
@@ -50,7 +50,7 @@ export default function HomePage() {
           speakableSchema({ url, cssSelectors: [".speakable"] }),
         ]}
       />
-      {/* Hero — v3 */}
+      {/* Hero, v3 */}
       <Hero />
       {/* Town ticker marquee */}
       <TownTicker />
@@ -86,7 +86,7 @@ export default function HomePage() {
       <NotSure />
       {/* FAQ hub */}
       <HomeFaq />
-      {/* Final CTA — v3 deep teal band */}
+      {/* Final CTA, v3 deep teal band */}
       <CtaBand
         title={
           <>
@@ -95,9 +95,9 @@ export default function HomePage() {
             <em>unknown smaller.</em>
           </>
         }
-        sub="Call for a calm, no-pressure conversation about what you're seeing at home. Free inspection, written quote, zero obligation."
+        sub="Call for a calm, no-pressure conversation about what you're seeing at home. Inspection, written quote, zero obligation."
       />
-      {/* Disclosure — end of page, above the footer (trust first, disclosure last) */}
+      {/* Disclosure, end of page, above the footer (trust first, disclosure last) */}
       <div className="wrap" style={{ marginTop: 24, marginBottom: 24 }}>
         <DisclosureNotice variant="short" />
       </div>

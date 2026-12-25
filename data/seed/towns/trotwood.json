@@ -1,0 +1,47 @@
+{
+  "slug": "trotwood",
+  "citySlug": "dayton",
+  "stateSlug": "ohio",
+  "name": "Trotwood",
+  "population": 23073,
+  "housingPre1980Pct": 85.1,
+  "moldStory": "Trotwood houses are old enough that basement seepage and attic leaks are routine checks, and the 2019 EF4 tornado added a second layer: patched roofs, wet insulation, and water that entered wall cavities during the storm. Wolf Creek runs through the city, and vacant foreclosure-era homes are another place mold grows unseen.",
+  "neighborhoods": [
+    "Olde Town",
+    "Townview",
+    "Wolf Creek Run",
+    "Moss Creek",
+    "Maison Hills",
+    "Main Street corridor"
+  ],
+  "zips": [],
+  "landmarks": [
+    "Sycamore State Park",
+    "Madison Lakes Park",
+    "Wolf Creek Trail",
+    "Hara Arena"
+  ],
+  "intro": "Trotwood began as Higgins Station in 1854 at a mill site on the north fork of Wolf Creek, took its name in 1866, and merged village and township in 1996, which is why farms and rural estates sit inside the same city as mid-century subdivisions. Most homes are mid-20th-century bi-levels, ranches, American Foursquares, and split-levels. On May 27, 2019, an EF4 tornado struck late at night and damaged homes across the northwest portion of the city, leaving roof-repair quality as a live mold question in rebuilt houses.",
+  "moldNote": "Trotwood mold risk combines the oldest housing share in this group, 85.1% pre-1980, with Wolf Creek moisture and 2019 tornado roof damage that can hide water in walls and attics.",
+  "costNote": "Published market ranges: $10 to $25 per square foot; metro sources $500 to $10,000+ by job type and location. Exact quote after inspection.",
+  "problemCards": [
+    {
+      "title": "2019 tornado roof repairs",
+      "body": "The May 27, 2019 EF4 tornado damaged homes across northwest Trotwood. Patched roof decks and wet insulation can feed attic mold years later.",
+      "serviceSlug": "attic-mold-removal"
+    },
+    {
+      "title": "Wolf Creek corridor basements",
+      "body": "Wolf Creek runs through the city past older block basements. Seepage after heavy rain is the first thing to map.",
+      "serviceSlug": "basement-mold-removal"
+    },
+    {
+      "title": "Vacant and rebuilt homes",
+      "body": "Long-vacant foreclosure-era homes and post-tornado rebuilds both deserve testing before purchase, so hidden moisture is priced in, not discovered later.",
+      "serviceSlug": "mold-inspection-testing"
+    }
+  ],
+  "heroAnswer": "Trotwood is a west Dayton suburb on Wolf Creek where 85.1% of homes were built before 1980 and the median home dates to 1963. The May 27, 2019 EF4 tornado damaged homes across the northwest side, so roof repairs and hidden wall moisture still matter here. MoldMelt connects Trotwood homeowners with certified local mold specialists for inspection, transparent pricing, and photo-documented work.",
+  "metaTitle": "Mold Remediation in Trotwood, OH",
+  "metaDescription": "Mold remediation in Trotwood, OH by certified local specialists MoldMelt connects you with. 85.1% of homes predate 1980. Published price ranges."
+}

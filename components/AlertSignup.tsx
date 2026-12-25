@@ -4,9 +4,9 @@ import { useState } from "react";
 import { Icon } from "./icons";
 
 /**
- * AlertSignup — email + ZIP + 3 preference checkboxes.
+ * AlertSignup, email + ZIP + 3 preference checkboxes.
  * Posts to /api/alerts (stubbed: logs server-side; provider wiring is a TODO).
- * Honest microcopy only — email alerts, no spam, unsubscribe anytime.
+ * Honest microcopy only, email alerts, no spam, unsubscribe anytime.
  */
 
 type Prefs = { highRisk: boolean; postFlood: boolean; seasonal: boolean };
@@ -100,7 +100,7 @@ export function AlertSignup({ compact = false }: { compact?: boolean }) {
     <form
       onSubmit={submit}
       noValidate
-      aria-label="Sign up for free mold weather alerts"
+      aria-label="Sign up for mold weather alerts"
       style={{ display: "grid", gap: 10, marginTop: compact ? 10 : 14 }}
     >
       <label style={{ display: "grid", gap: 6, fontSize: 14, fontWeight: 600 }}>
@@ -184,7 +184,7 @@ export function AlertSignup({ compact = false }: { compact?: boolean }) {
         style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8 }}
       >
         <Icon name="check" />
-        {status === "sending" ? "Signing you up…" : "Get free mold weather alerts"}
+        {status === "sending" ? "Signing you up…" : "Get mold weather alerts"}
         <Icon name="arrow" />
       </button>
       <p style={{ fontSize: 12.5, color: "var(--muted)", margin: 0 }}>

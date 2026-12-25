@@ -6,7 +6,7 @@ import { RiskScoreWidget } from "@/components/RiskScoreWidget";
 import { computeRiskScore, riskSummary } from "@/lib/risk-score";
 
 export const metadata: Metadata = {
-  title: `Mold Risk Score: Dayton, OH Demo`,
+  title: `Mold Risk Score: Dayton, OH`,
   description:
     "See the mold risk score in action: a live demo for Dayton, Ohio, computed from verified Open-Meteo humidity and NOAA rainfall data fetched 2026-10-06.",
   alternates: { canonical: `${siteConfig.siteUrl}/risk-score/` },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 /**
  * Demo page. All values below were fetched live during the build
- * (2026-10-06) — they are hardcoded here with fetch date + source links,
+ * (2026-10-06), they are hardcoded here with fetch date + source links,
  * never invented:
  *
  * Open-Meteo (https://api.open-meteo.com/v1/forecast?latitude=39.76&longitude=-84.19&hourly=relative_humidity_2m&daily=relative_humidity_2m_max&forecast_days=7&timezone=auto):
@@ -114,7 +114,7 @@ export default function RiskScoreDemoPage() {
           </li>
           <li>
             <strong>Housing age: pending</strong>, the Census API now requires
-            a free key we have not set up yet.
+            an API key we have not set up yet.
           </li>
         </ul>
         <p style={{ fontSize: 13, color: "#666", marginTop: 8 }}>
@@ -128,7 +128,7 @@ export default function RiskScoreDemoPage() {
         </h2>
         <p style={{ fontSize: 14, lineHeight: 1.7 }}>
           Realtors and home inspectors: drop this widget on any page with one
-          line. Free, with attribution.
+          line, with attribution.
         </p>
         <pre
           style={{
@@ -149,7 +149,7 @@ export default function RiskScoreDemoPage() {
       <div style={{ marginTop: 24 }}>
         <CtaBand
           title="Curious about your own home? Get a real inspection."
-          sub="Free inspection, transparent pricing, photo-documented work, the score can't replace a professional's eyes."
+          sub="Inspection, transparent pricing, photo-documented work, the score can't replace a professional's eyes."
         />
       </div>
     </div>

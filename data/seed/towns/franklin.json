@@ -1,0 +1,47 @@
+{
+  "slug": "franklin",
+  "citySlug": "dayton",
+  "stateSlug": "ohio",
+  "name": "Franklin",
+  "population": 11758,
+  "housingPre1980Pct": 68.8,
+  "moldStory": "Franklin is the town whose flood protection is designed to spill. Mackinaw Victorians carry steep roofs, plaster ceilings, and old foundations in the historically flooded footprint, east-side homes sit by the river and levees, and newer subdivisions such as Franklin Landing face finished-basement moisture instead.",
+  "neighborhoods": [
+    "Mackinaw",
+    "Downtown Franklin",
+    "Clear Creek area",
+    "Franklin Landing",
+    "Sycamore Glen",
+    "Trails of Greycliff"
+  ],
+  "zips": [],
+  "landmarks": [
+    "1805 log post office",
+    "Lion Bridge",
+    "Harding Museum",
+    "Great Miami River Recreational Trail"
+  ],
+  "intro": "Franklin was founded in 1796, incorporated in 1814, and grew with the Miami and Erie Canal and five paper mills by 1890. Most of the city, including downtown, lies east of the Great Miami River, while the Mackinaw Historic District of Queen Anne and Italianate houses sits on the west bank. In March 1913 the west side suffered most, with practically all houses under water and eleven houses swept away. Because the river channel through Franklin is narrow, the Franklin-Carlisle Overflow is designed to carry part of a major flood around the western edge, and properties at its mouth flooded in January 2005.",
+  "moldNote": "Franklin mold risk is two banks and a designed overflow: 68.8% pre-1980 housing with a 1967 median build, Mackinaw Victorians in the 1913 footprint, and Clear Creek at the south edge.",
+  "costNote": "Published market ranges: $10 to $25 per square foot; metro sources $500 to $10,000+ by job type and location. Exact quote after inspection.",
+  "problemCards": [
+    {
+      "title": "Mackinaw Victorians",
+      "body": "West-bank Queen Anne homes went under in 1913, when eleven houses were swept away. Old foundations there deserve a moisture map.",
+      "serviceSlug": "basement-mold-removal"
+    },
+    {
+      "title": "The designed overflow",
+      "body": "The Franklin-Carlisle Overflow carries major floodwater around the western edge, and properties at its mouth flooded in January 2005.",
+      "serviceSlug": "mold-inspection-testing"
+    },
+    {
+      "title": "Steep Victorian attics",
+      "body": "Turrets, dormers, and old lath-and-plaster ceilings make attic moisture in a 1900 Queen Anne its own inspection.",
+      "serviceSlug": "attic-mold-removal"
+    }
+  ],
+  "heroAnswer": "Franklin is a 1796 Great Miami River town in Warren County, split between an east-bank downtown and the Mackinaw Victorian district on the west bank. About 68.8% of homes predate 1980, the oldest city stock in the county set. MoldMelt connects Franklin homeowners with certified local mold specialists for inspection, transparent pricing, and photo-documented work.",
+  "metaTitle": "Mold Remediation in Franklin, OH",
+  "metaDescription": "Mold remediation in Franklin, OH by certified local specialists MoldMelt connects you with. 68.8% of homes predate 1980. Published price ranges."
+}

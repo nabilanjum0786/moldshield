@@ -11,7 +11,7 @@ import {
   RiskScoreAttribution,
 } from "@/components/RiskScoreWidget";
 
-// Verified Dayton, OH sample — Open-Meteo + NOAA, fetched 2026-10-06.
+// Verified Dayton, OH sample, Open-Meteo + NOAA, fetched 2026-10-06.
 // Rendered only when the embedder passes no numeric params; labeled as
 // a sample on the page.
 const DAYTON_SAMPLE: RiskInputs = {

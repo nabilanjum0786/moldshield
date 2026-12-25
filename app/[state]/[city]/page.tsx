@@ -143,7 +143,7 @@ export default async function CityHubPage({
         </div>
       </section>
 
-      {/* Before/after photos — AI illustrations, honestly labeled */}
+      {/* Before/after photos, AI illustrations, honestly labeled */}
       <section className="block" aria-labelledby="see-work-h">
         <div className="wrap">
           <span className="eyebrow reveal">What The Work Looks Like</span>
@@ -227,7 +227,7 @@ export default async function CityHubPage({
           <QaCallout q={`How do I know if my ${city.name} home has a mold problem?`}>
             Musty odors that survive cleaning, visible spots on ceilings or
             walls, allergy symptoms that ease when you leave the house. Any of
-            these earns a free inspection.{" "}
+            these earns an inspection.{" "}
             <span className="heo">
               Your house is the experiment: track where symptoms ease.
             </span>
@@ -254,7 +254,7 @@ export default async function CityHubPage({
 
       {/* Dayton-only: viral-angle stories + storm response.
           Wires FIX 3 angles into the city page. Story pages are built by
-          FIX 2 (app/stories/…) — paths named here must match exactly. */}
+          FIX 2 (app/stories/…), paths named here must match exactly. */}
       {sSlug === "ohio" && cSlug === "dayton" && (
         <section className="block" aria-labelledby="dayton-stories-h">
           <div className="wrap">
@@ -296,7 +296,7 @@ export default async function CityHubPage({
                 <p>
                   Built from a verified June 7, 2026 NOAA flash-flood event in
                   Montgomery County: your 24–72 hour mold checklist,
-                  insurance guidance, and a free mold triage.
+                  insurance guidance, and a mold triage.
                 </p>
                 <Link className="more" href="/storm/montgomery-county/">
                   See the action plan <Icon name="arrow" />
@@ -327,7 +327,7 @@ export default async function CityHubPage({
         </div>
       </section>
 
-      {/* Services strip — city-scoped: links to service-in-city pages */}
+      {/* Services strip, city-scoped: links to service-in-city pages */}
       <ServicesStrip
         eyebrow="Our Services"
         title={`Mold Services in ${city.name}`}
@@ -345,14 +345,14 @@ export default async function CityHubPage({
           </h2>
           <p className="lede reveal">
             Real 2026 national ranges (HomeAdvisor), scoped to your area and
-            severity. A free inspection gives the exact written quote.
+            severity. An inspection gives the exact written quote.
           </p>
           <div style={{ marginTop: 24, maxWidth: 720 }} id="city-estimator">
             <CostEstimator />
           </div>
           <p className="disclaimer reveal" style={{ maxWidth: 720 }}>
             Ranges: HomeAdvisor 2026 national data. {city.name} pricing
-            confirmed at your free inspection.
+            confirmed at your inspection.
           </p>
         </div>
       </section>
@@ -371,8 +371,8 @@ export default async function CityHubPage({
       </section>
 
       <CtaBand
-        title={`Free Mold Inspection in ${city.name}`}
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
+        title={`Mold Inspection in ${city.name}`}
+        sub="We'll help you find the mold, scope the job, and give you a written quote."
       />
     </>
   );

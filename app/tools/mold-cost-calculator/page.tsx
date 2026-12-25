@@ -9,9 +9,9 @@ import { Faq } from "@/components/content";
 import { JsonLd, faqPageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold Removal Cost Calculator | MoldMelt`,
+  title: `Mold Removal Cost Calculator`,
   description:
-    "Pick the room and severity for a ballpark mold removal cost from published 2026 national ranges. Free, no signup. Your exact price comes from a free inspection.",
+    "Pick the room and severity for a ballpark mold removal cost from published 2026 ranges. No signup. Your exact price comes from a professional inspection.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/mold-cost-calculator/` },
 };
 
@@ -19,17 +19,17 @@ const FAQS = [
   {
     question: "How much does mold removal cost?",
     answer:
-      "Most homeowners pay $1,500 to $3,500 for a typical remediation, with small contained jobs starting around $500 and large multi-room projects reaching $3,500 to $8,000 or more. Whole-house contamination after major water damage can run $10,000 to $30,000. Your free inspection produces an exact written quote. These ranges reflect what most customers actually pay.",
+      "Most homeowners pay $1,500 to $3,500 for a typical remediation, with small contained jobs starting around $500 and large multi-room projects reaching $3,500 to $8,000 or more. Whole-house contamination after major water damage can run $10,000 to $30,000. Your inspection produces an exact written quote. These ranges reflect what most customers actually pay.",
   },
   {
     question: "What does the cost estimator on this site use?",
     answer:
-      "The estimator uses published 2026 HomeAdvisor national ranges by area and severity: attic $1,000 to $4,000, basement $500 to $3,000, bathroom $500 to $1,000, crawl space $500 to $2,000, behind drywall $1,000 to $20,000, HVAC $3,000 to $10,000, whole house $10,000 to $30,000. Pick your area and severity and it returns a ballpark range. It is an estimate only. Your free inspection gives the exact written quote.",
+      "The estimator uses published 2026 HomeAdvisor national ranges by area and severity: attic $1,000 to $4,000, basement $500 to $3,000, bathroom $500 to $1,000, crawl space $500 to $2,000, behind drywall $1,000 to $20,000, HVAC $3,000 to $10,000, whole house $10,000 to $30,000. Pick your area and severity and it returns a ballpark range. It is an estimate only. Your inspection gives the exact written quote.",
   },
   {
     question: "Can I get an exact price without an inspection?",
     answer:
-      "No, and be wary of anyone who offers one. An exact price requires knowing the area, the extent, the materials involved, and the moisture source, and none of that can be determined from a phone description. The free inspection exists precisely for this: a certified inspector maps everything and hands you one fixed written quote. Until then, the ranges on this page are the honest answer.",
+      "No, and be wary of anyone who offers one. An exact price requires knowing the area, the extent, the materials involved, and the moisture source, and none of that can be determined from a phone description. The inspection exists precisely for this: a certified inspector maps everything and hands you one fixed written quote. Until then, the ranges on this page are the honest answer.",
   },
 ];
 
@@ -40,14 +40,14 @@ export default function MoldCostCalculatorPage() {
       <Breadcrumbs
         items={[
           { name: "Home", href: "/" },
-          { name: "Free Tools", href: "/tools/" },
+          { name: "Tools", href: "/tools/" },
           { name: "Mold Removal Cost Calculator" },
         ]}
       />
 
       <section className="block" aria-labelledby="cost-calc-h">
         <div className="wrap" style={{ maxWidth: 900 }}>
-          <p className="eyebrow">Free tool</p>
+          <p className="eyebrow">Tool · Pricing</p>
           <h1 id="cost-calc-h" style={{ marginBottom: 8 }}>
             Mold Removal Cost Calculator
           </h1>
@@ -55,8 +55,8 @@ export default function MoldCostCalculatorPage() {
             A real quote takes an inspection, but a ballpark takes 30
             seconds. Pick the room, pick how bad it looks, and the estimator
             returns a range from published 2026 national data. Use it to
-            budget, not to buy: your exact price comes from the free
-            inspection, as one fixed written quote.
+            budget, not to buy: your exact price comes from a
+            professional inspection, as one fixed written quote.
           </p>
 
           <div style={{ marginTop: 24 }}>
@@ -97,8 +97,8 @@ export default function MoldCostCalculatorPage() {
       <Faq items={FAQS} heading="Mold Removal Cost Calculator: Quick Answers" />
 
       <CtaBand
-        title="Ballpark in hand? Get the exact number free"
-        sub="A certified inspector maps the mold and the moisture, then hands you one fixed written quote. Free, no obligation, valid for 30 days."
+        title="Ballpark in hand? Get the exact number"
+        sub="A certified inspector maps the mold and the moisture, then hands you one fixed written quote. Quote valid for 30 days."
       />
     </>
   );

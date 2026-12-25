@@ -3,12 +3,12 @@
 import { useEffect } from "react";
 
 /**
- * ScrollEffects — mounts the template's progressive-enhancement behaviors:
+ * ScrollEffects, mounts the template's progressive-enhancement behaviors:
  *  - `.reveal` elements gain `.in` when they scroll into view
  *    (IntersectionObserver; no-JS fallback leaves content visible since
- *    the animation classes only hide when JS runs — see globals.css note).
+ *    the animation classes only hide when JS runs, see globals.css note).
  *  - `.stat .num[data-final]` animated counters.
- * All content stays in the DOM (SEO guard) — these only enhance.
+ * All content stays in the DOM (SEO guard), these only enhance.
  */
 export function ScrollEffects() {
   useEffect(() => {

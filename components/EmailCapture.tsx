@@ -4,9 +4,9 @@ import { useState } from "react";
 import { Icon } from "./icons";
 
 /**
- * EmailCapture — name + email capture form for the lead magnet.
+ * EmailCapture, name + email capture form for the lead magnet.
  * Posts to /api/subscribe (stubbed; wire Mailchimp/ConvertKit there).
- * Honest microcopy only — see app/privacy for the email-data line.
+ * Honest microcopy only, see app/privacy for the email-data line.
  */
 export function EmailCapture({
   source = "checklist-page",
@@ -78,7 +78,7 @@ export function EmailCapture({
           You&apos;re in, {name.trim().split(" ")[0]}!
         </div>
         <p style={{ margin: "8px 0 0", fontSize: 14.5 }}>
-          Your free Mold Inspection Checklist is unlocked below. Print it or save it before your walkthrough.
+          Your Mold Self-Inspection Checklist is unlocked below. Print it or save it before your walkthrough.
         </p>
       </div>
     );
@@ -88,7 +88,7 @@ export function EmailCapture({
     <form
       onSubmit={submit}
       noValidate
-      aria-label="Get the free mold inspection checklist"
+      aria-label="Get the Mold Self-Inspection Checklist"
       style={{ display: "grid", gap: 10, marginTop: compact ? 10 : 14 }}
     >
       <label style={{ display: "grid", gap: 6, fontSize: 14, fontWeight: 600 }}>
@@ -146,11 +146,11 @@ export function EmailCapture({
         }}
       >
         <Icon name="check" />
-        {status === "sending" ? "Sending…" : "Send me the free checklist"}
+        {status === "sending" ? "Sending…" : "Send me the checklist"}
         <Icon name="arrow" />
       </button>
       <p style={{ fontSize: 12.5, color: "var(--muted)", margin: 0 }}>
-        Free checklist. No spam, ever. Unsubscribe anytime.
+        Checklist by email. No spam, ever. Unsubscribe anytime.
       </p>
     </form>
   );

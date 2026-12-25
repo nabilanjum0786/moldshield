@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold Remediation Licensing by State: Who Requires a License`,
+  title: `Mold Remediation Licensing by State`,
   description:
     "Which states require a mold remediation license (Texas, Florida, Louisiana, New York verified, plus Ohio and Maryland) and how to verify any contractor.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/state-licensing/` },
@@ -345,7 +345,7 @@ export default function StateLicensingPage() {
                 <div>
                   <strong>Watch for the red flags.</strong>
                   <p style={{ margin: "4px 0 0" }}>
-                    "Free inspection" that ends in a same-day remediation quote
+                    "Inspection" that ends in a prompt remediation quote
                     (illegal in Texas), quotes with no written scope, pressure
                     to sign today, and prices far below everyone else's. Home
                     Advisor's 2026 data puts typical remediation at{" "}
@@ -657,7 +657,7 @@ export default function StateLicensingPage() {
 
       <CtaBand
         title="Licensed, insured, and documented, or it doesn't happen"
-        sub="That's how we operate in every state we serve. Free inspection, written scope, independent clearance. Check our work against this page."
+        sub="That's how we operate in every state we serve. Inspection, written scope, independent clearance. Check our work against this page."
       />
     </>
   );

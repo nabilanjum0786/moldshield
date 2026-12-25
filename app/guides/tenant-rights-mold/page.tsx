@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Tenant Rights and Mold: Breaking a Lease, Withholding Rent, and Getting It Fixed`,
+  title: `Tenant Rights and Mold: Lease, Rent & Repairs`,
   description:
     "Mold in a rental? Written notice first, what the warranty of habitability means, when rent and lease options exist, and how to document it all.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/tenant-rights-mold/` },
@@ -441,7 +441,7 @@ export default function TenantRightsMoldPage() {
 
       <CtaBand
         title="Mold in your rental? Get it inspected and documented."
-        sub="Free inspection with written findings and photos: the record your landlord, code enforcement, and your lawyer will all want to see."
+        sub="Inspection with written findings and photos: the record your landlord, code enforcement, and your lawyer will all want to see."
       />
     </>
   );

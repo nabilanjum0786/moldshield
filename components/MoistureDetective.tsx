@@ -458,7 +458,7 @@ export function MoistureDetective() {
               Found the source? Call {siteConfig.phoneDisplay}
             </a>
             <Link className="more" href="#final-cta">
-              Or book a free inspection online
+              Or book an inspection online
               <Icon name="arrow" />
             </Link>
           </div>

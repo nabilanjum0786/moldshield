@@ -4,10 +4,11 @@ import { useState } from "react";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site-config";
 import { Icon } from "./icons";
+import { JsonLd, faqJsonLd } from "@/lib/schema";
 
 export type FaqItem = { question: string; answer: string };
 
-/** Accessible FAQ accordion — ported design system (faq-item/faq-q/faq-a). */
+/** Accessible FAQ accordion, ported design system (faq-item/faq-q/faq-a). */
 export function Faq({
   items,
   heading = "Frequently Asked Questions",
@@ -18,6 +19,7 @@ export function Faq({
   const [open, setOpen] = useState<number | null>(null);
   return (
     <section className="block" aria-label={heading} style={{ padding: "32px 0" }}>
+      <JsonLd data={faqJsonLd(items.map((i) => ({ q: i.question, aHtml: i.answer })))} />
       <div className="wrap" style={{ maxWidth: 860 }}>
         <h2 className="reveal in">{heading}</h2>
         <div style={{ marginTop: 20 }}>

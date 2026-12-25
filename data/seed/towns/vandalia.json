@@ -1,0 +1,53 @@
+{
+  "slug": "vandalia",
+  "citySlug": "dayton",
+  "stateSlug": "ohio",
+  "name": "Vandalia",
+  "population": 15013,
+  "housingPre1980Pct": 70.2,
+  "moldStory": "Vandalia housing is mostly inland mid-century subdivisions, so mold here is less about riverfront living and more about aging roofs and basements. Homes patched after the 2019 tornado can hold wet insulation, split-level lower levels collect damp, and Cape Cod roofs form ice dams in freeze-thaw winters.",
+  "neighborhoods": [
+    "Timberwind",
+    "Falls",
+    "Northwoods",
+    "Fox Run",
+    "Olde Farm",
+    "Copperfield",
+    "Ashbury Farms",
+    "Foxfire",
+    "Cassel Grove"
+  ],
+  "zips": [
+    "45377"
+  ],
+  "landmarks": [
+    "Dayton International Airport",
+    "Taylorsville MetroPark",
+    "Taylorsville Dam",
+    "Crossroads of America marker",
+    "Cassel Hills Golf Course"
+  ],
+  "intro": "Vandalia grew at the crossing of the National Road and Dixie Drive, the Crossroads of America, and its older grid off those roads filled in through the 1950s and 1960s with ranches, split-levels, Cape Cods, and modest two-stories. Named subdivisions include Timberwind, Falls, Northwoods, Fox Run, and newer Foxfire and Cassel Grove. The Taylorsville dry dam, built 1918 to 1921 across the Great Miami at the city's east edge, stores floodwater upstream, and on May 27, 2019, tornadoes damaged schools and destroyed buildings in the community.",
+  "moldNote": "Vandalia mold risk is mid-century subdivisions plus storm history: 70.2% pre-1980 housing, 2019 tornado roof damage, and spring basement seepage in ranch and split-level stock.",
+  "costNote": "Published market ranges: $10 to $25 per square foot; metro sources $500 to $10,000+ by job type and location. Exact quote after inspection.",
+  "problemCards": [
+    {
+      "title": "2019 tornado roof patches",
+      "body": "Tornadoes damaged Vandalia schools and buildings on May 27, 2019. A patched roof deck can hide attic mold in insulation.",
+      "serviceSlug": "attic-mold-removal"
+    },
+    {
+      "title": "Mid-century basement seepage",
+      "body": "1950s to 1970s ranch and split-level basements take spring water-table seepage. Mapping the entry point comes before any removal.",
+      "serviceSlug": "basement-mold-removal"
+    },
+    {
+      "title": "Buying after storm damage",
+      "body": "Ask whether a Vandalia house was in the 2019 damage area and how the roof was repaired, then test before closing.",
+      "serviceSlug": "mold-inspection-testing"
+    }
+  ],
+  "heroAnswer": "Vandalia sits north of Dayton between the Great Miami and Stillwater Rivers, by Dayton International Airport and Taylorsville Dam. About 70.2% of homes predate 1980, and documented 2019 tornado damage makes roof-repair history a local mold question. MoldMelt connects Vandalia homeowners with certified local mold specialists for inspection, transparent pricing, and photo-documented work.",
+  "metaTitle": "Mold Remediation in Vandalia, OH",
+  "metaDescription": "Mold remediation in Vandalia, OH by certified local specialists MoldMelt connects you with. 70.2% of homes predate 1980. Published price ranges."
+}

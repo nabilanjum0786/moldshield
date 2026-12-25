@@ -1,0 +1,51 @@
+{
+  "slug": "lebanon",
+  "citySlug": "dayton",
+  "stateSlug": "ohio",
+  "name": "Lebanon",
+  "population": 21995,
+  "housingPre1980Pct": 45.7,
+  "moldStory": "Lebanon was spared the river floods that hit its neighbours, but its oldest houses have stood in the Turtle Creek valley for two centuries. Steep historic roofs collect ice dams in freeze-thaw winters, old foundations predate modern waterproofing, and the Architectural Review Overlay can require approval for exterior changes in historic areas, which affects venting and siding work after remediation.",
+  "neighborhoods": [
+    "Downtown Lebanon",
+    "East End",
+    "Floraville",
+    "North Broadway",
+    "Pleasant Square",
+    "Avalon Heights",
+    "Parkside at Lebanon",
+    "Shaker Run"
+  ],
+  "zips": [
+    "45036"
+  ],
+  "landmarks": [
+    "Golden Lamb Inn",
+    "Warren County Courthouse",
+    "Harmon Museum",
+    "Lebanon Mason Monroe Railroad"
+  ],
+  "intro": "Lebanon was platted in September 1802 and became the Warren County seat in 1805, growing around Main and Broadway on the north branch of Turtle Creek. Four National Register historic districts, Lebanon Commercial, East End, Floraville, and North Broadway, hold Federal, Greek Revival, Italianate, and Queen Anne houses, while postwar ranch rings and newer developments such as Parkside and Shaker Run sit further out. Lebanon was practically unaffected by the January 1937 Little Miami flood that forced families out in South Lebanon and Morrow, so its mold story is age and creek lowlands, not a levee.",
+  "moldNote": "Lebanon mold risk is an age-and-creek story: a 1802 county-seat core with historic districts, Turtle Creek through the south side, and preservation rules that shape how exterior repairs are done.",
+  "costNote": "Published market ranges: $10 to $25 per square foot; metro sources $500 to $10,000+ by job type and location. Exact quote after inspection.",
+  "problemCards": [
+    {
+      "title": "Historic-district attics",
+      "body": "Steep Federal and Victorian roofs in East End, Floraville, and North Broadway, with old roof decks and ice dams, are Lebanon's attic pattern.",
+      "serviceSlug": "attic-mold-removal"
+    },
+    {
+      "title": "Turtle Creek lowlands",
+      "body": "Floraville sits across Turtle Creek from the rest of town, and south-side lowlands are where basement moisture checks start.",
+      "serviceSlug": "basement-mold-removal"
+    },
+    {
+      "title": "Historic versus new-build checks",
+      "body": "Buying a 1800s house near Broadway and buying in a newer subdivision need different inspections, from plaster cavities to finished-basement humidity.",
+      "serviceSlug": "mold-inspection-testing"
+    }
+  ],
+  "heroAnswer": "Lebanon is the Warren County seat, platted in 1802 on Turtle Creek, with four National Register historic districts and newer subdivisions at its edges. About 45.7% of homes predate 1980, so the mold check differs sharply between an East End historic house and a newer build. MoldMelt connects Lebanon homeowners with certified local mold specialists for inspection, transparent pricing, and photo-documented work.",
+  "metaTitle": "Mold Remediation in Lebanon, OH",
+  "metaDescription": "Mold remediation in Lebanon, OH by certified local specialists MoldMelt connects you with. Historic core on Turtle Creek. Published price ranges."
+}

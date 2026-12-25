@@ -11,7 +11,7 @@ import {
 } from "./checklist-data";
 
 /**
- * ChecklistGate — email gate → on success reveals the full printable checklist.
+ * ChecklistGate, email gate → on success reveals the full printable checklist.
  * Print: window.print() + print stylesheet in globals.css (.print-checklist).
  */
 export function ChecklistGate() {
@@ -37,7 +37,7 @@ export function ChecklistGate() {
         <div className="tool reveal" id="checklist-gate">
           <h3>
             <Icon name="check" />
-            Free download: The Homeowner&apos;s Mold Inspection Checklist
+            Download: The Homeowner&apos;s Mold Self-Inspection Checklist
           </h3>
           <p className="micro">
             {CHECKLIST_ITEM_COUNT} checks across 8 rooms, attic to gutters.
@@ -202,7 +202,7 @@ export function ChecklistGate() {
             below 60% / ideal 30–50%, homeowner cleanup for small surface
             areas); CDC 2006 (effects depend on individual susceptibility).{" "}
             <Link className="more" href="/contact/">
-              Book a free inspection <Icon name="arrow" />
+              Book an inspection <Icon name="arrow" />
             </Link>
           </p>
         </div>

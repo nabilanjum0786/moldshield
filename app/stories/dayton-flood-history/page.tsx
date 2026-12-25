@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Why Dayton Basements Flood: From the 1913 Flood to Today`,
+  title: `Why Dayton Basements Flood`,
   description:
     "The 1913 Great Dayton Flood, the Miami Conservancy District it created, and why Dayton basements still flood (and grow mold) despite the flood-control system.",
   alternates: { canonical: `${siteConfig.siteUrl}/stories/dayton-flood-history/` },
@@ -33,7 +33,7 @@ const FAQS = [
   {
     question: "My basement flooded. How fast does mold become a risk?",
     answer:
-      "EPA guidance says mold can germinate within 24–48 hours on wet materials. For a flooded basement: remove standing water, run dehumidifiers and fans, and get porous materials that stayed wet drying or removed within that window. Our free flood planner tool walks through the first 48 hours, and our basement mold removal page covers the remediation side.",
+      "EPA guidance says mold can germinate within 24–48 hours on wet materials. For a flooded basement: remove standing water, run dehumidifiers and fans, and get porous materials that stayed wet drying or removed within that window. The flood planner tool walks through the first 48 hours, and the basement mold removal page covers the remediation side.",
   },
   {
     question: "How many times has the Miami Conservancy District system been tested?",
@@ -70,11 +70,11 @@ export default function DaytonFloodHistoryPage() {
         ]}
       />
       <HubHero
-        h1="Why Dayton Basements Flood: From the 1913 Flood to Today"
+        h1="Why Dayton Basements Flood"
         answer="Dayton built the finest flood-control system in America after 1913, and its basements still flood. The history explains the paradox: the system tamed the river, but modern flooding comes from the sky, the sewers, and the soil around your foundation. Sources verified below."
       />
 
-      {/* 1913 — VERIFIED */}
+      {/* 1913, VERIFIED */}
       <section className="block" aria-labelledby="flood-1913">
         <div className="wrap">
           <span className="eyebrow reveal">Verified · March 1913</span>
@@ -106,7 +106,7 @@ export default function DaytonFloodHistoryPage() {
         </div>
       </section>
 
-      {/* MCD — VERIFIED */}
+      {/* MCD, VERIFIED */}
       <section className="block alt" aria-labelledby="mcd">
         <div className="wrap">
           <span className="eyebrow reveal">Verified · 1914–1922</span>
@@ -148,7 +148,7 @@ export default function DaytonFloodHistoryPage() {
         </div>
       </section>
 
-      {/* Why it still floods — sourced + general building science */}
+      {/* Why it still floods, sourced + general building science */}
       <section className="block" aria-labelledby="still-floods">
         <div className="wrap">
           <span className="eyebrow reveal">
@@ -218,11 +218,11 @@ export default function DaytonFloodHistoryPage() {
               MCD's dams hold back the river; nothing holds back groundwater
               pressure or a backed-up floor drain except preparation: sump
               pumps with battery backup, sealed foundation cracks, and
-              humidity control. If your basement has flooded, run the free{" "}
+              humidity control. If your basement has flooded, run the{" "}
               <Link href="/tools/flood-planner/">
                 14-day flood action planner
               </Link>{" "}
-              to work the critical first 48 hours, then see our{" "}
+              to work the critical first 48 hours, then see the{" "}
               <Link href="/services/basement-mold-removal/">
                 basement mold removal page
               </Link>{" "}
@@ -241,7 +241,7 @@ export default function DaytonFloodHistoryPage() {
         </div>
       </section>
 
-      {/* A city built where four rivers meet — sourced */}
+      {/* A city built where four rivers meet, sourced */}
       <section className="block" aria-labelledby="four-rivers">
         <div className="wrap">
           <span className="eyebrow reveal">The geography · sourced</span>
@@ -269,7 +269,7 @@ export default function DaytonFloodHistoryPage() {
         </div>
       </section>
 
-      {/* The three days — VERIFIED */}
+      {/* The three days, VERIFIED */}
       <section className="block alt" aria-labelledby="three-days">
         <div className="wrap">
           <span className="eyebrow reveal">Verified · March 1913</span>
@@ -308,7 +308,7 @@ export default function DaytonFloodHistoryPage() {
         </div>
       </section>
 
-      {/* Morgan and the five dry dams — VERIFIED */}
+      {/* Morgan and the five dry dams, VERIFIED */}
       <section className="block" aria-labelledby="morgan">
         <div className="wrap">
           <span className="eyebrow reveal">Verified · 1914–1922</span>
@@ -352,7 +352,7 @@ export default function DaytonFloodHistoryPage() {
         </div>
       </section>
 
-      {/* The flood hit the whole valley — sourced */}
+      {/* The flood hit the whole valley, sourced */}
       <section className="block alt" aria-labelledby="whole-valley">
         <div className="wrap">
           <span className="eyebrow reveal">The valley · sourced</span>
@@ -386,7 +386,7 @@ export default function DaytonFloodHistoryPage() {
         </div>
       </section>
 
-      {/* The two floods of 2026 — sourced */}
+      {/* The two floods of 2026, sourced */}
       <section className="block" aria-labelledby="floods-2026">
         <div className="wrap">
           <span className="eyebrow reveal">Recent · 2026 · sourced</span>
@@ -424,7 +424,7 @@ export default function DaytonFloodHistoryPage() {
         </div>
       </section>
 
-      {/* What the dams don't do — and what does it instead */}
+      {/* What the dams don't do, and what does it instead */}
       <section className="block alt" aria-labelledby="what-does">
         <div className="wrap">
           <span className="eyebrow reveal">
@@ -462,7 +462,7 @@ export default function DaytonFloodHistoryPage() {
         </div>
       </section>
 
-      {/* Reading your flood risk — sourced */}
+      {/* Reading your flood risk, sourced */}
       <section className="block" aria-labelledby="read-risk">
         <div className="wrap">
           <span className="eyebrow reveal">Check your address · sourced</span>
@@ -503,7 +503,7 @@ export default function DaytonFloodHistoryPage() {
         </div>
       </section>
 
-      {/* The 48-hour clock — EPA guidance */}
+      {/* The 48-hour clock, EPA guidance */}
       <section className="block alt" aria-labelledby="clock-48">
         <div className="wrap">
           <span className="eyebrow reveal">The deadline · EPA guidance</span>
@@ -525,11 +525,11 @@ export default function DaytonFloodHistoryPage() {
               window must be cut out and discarded.
             </p>
             <p>
-              Run the free{" "}
+              Run the{" "}
               <Link href="/tools/flood-planner/">
                 14-day flood action planner
               </Link>{" "}
-              to work the critical first 48 hours, then see our{" "}
+              to work the critical first 48 hours, then see the{" "}
               <Link href="/services/basement-mold-removal/">
                 basement mold removal page
               </Link>{" "}
@@ -542,7 +542,7 @@ export default function DaytonFloodHistoryPage() {
         </div>
       </section>
 
-      {/* The disclosure form — sourced */}
+      {/* The disclosure form, sourced */}
       <section className="block" aria-labelledby="disclosure">
         <div className="wrap">
           <span className="eyebrow reveal">Selling a Dayton home · sourced</span>
@@ -585,7 +585,7 @@ export default function DaytonFloodHistoryPage() {
 
       <CtaBand
         title="Dayton basement flooded recently?"
-        sub="Free inspection with documented findings: we'll check where the water came in and what's growing because of it."
+        sub="Inspection with documented findings: we'll check where the water came in and what's growing because of it."
       />
     </>
   );

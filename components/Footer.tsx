@@ -3,7 +3,7 @@ import { siteConfig, services } from "@/lib/site-config";
 import { Icon } from "./icons";
 import { listStates } from "@/data";
 
-/** Sticky mobile call bar — v3 amber bar with availability dot. */
+/** Sticky mobile call bar, v3 amber bar with availability dot. */
 export function MobileCallBar() {
   return (
     <div className="mobile-callbar" role="navigation" aria-label="Mobile quick actions">
@@ -50,7 +50,7 @@ export function Footer() {
           <p style={{ fontSize: 12.5, color: "#8ca8a1", lineHeight: 1.55, margin: 0 }}>
             Clear answers for healthier-feeling homes
             <br />
-            across America.
+            in the Dayton area.
           </p>
           <a
             href={siteConfig.phoneHref}
@@ -108,15 +108,24 @@ export function Footer() {
             </Link>
           </div>
           <div>
-            <h4>Free tools</h4>
+            <h4>Tools</h4>
             <Link href="/tools/" style={{ display: "block", marginBottom: 6 }}>
-              All free tools
+              All tools
             </Link>
             <Link href="/checklist/" style={{ display: "block", marginBottom: 6 }}>
-              Inspection checklist
+              Mold Self-Inspection Checklist
+            </Link>
+            <Link href="/tools/mold-cost-calculator/" style={{ display: "block", marginBottom: 6 }}>
+              Mold Cost Calculator
+            </Link>
+            <Link href="/tools/moisture-detective/" style={{ display: "block", marginBottom: 6 }}>
+              Moisture Detective
             </Link>
             <Link href="/tools/quote-checker/" style={{ display: "block", marginBottom: 6 }}>
               Quote checker
+            </Link>
+            <Link href="/alerts/" style={{ display: "block", marginBottom: 6 }}>
+              Mold Weather Alerts
             </Link>
             <Link href="/risk-score/" style={{ display: "block", marginBottom: 6 }}>
               Mold risk score
@@ -129,6 +138,10 @@ export function Footer() {
             © 2026 {siteConfig.brandName}. Educational information, not medical
             advice. | <Link href="/privacy/">Privacy Policy</Link> ·{" "}
             <Link href="/terms/">Terms of Service</Link>
+          </p>
+          <p style={{ marginTop: 8 }}>
+            MoldMelt connects homeowners with certified local mold
+            specialists serving the Dayton, Ohio area.
           </p>
           <p style={{ marginTop: 8 }}>
             Statistics on this page are cited to their sources (EPA, CDC,

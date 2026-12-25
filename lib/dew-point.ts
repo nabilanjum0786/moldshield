@@ -1,11 +1,11 @@
 // ─────────────────────────────────────────────────────────────
-// DEW-POINT ENGINE — pure logic, no JSX.
+// DEW-POINT ENGINE, pure logic, no JSX.
 // Real psychrometric math (Magnus formula, standard constants a=17.27,
 // b=237.7 °C). RH-band advice mirrors the 7-Day Humidity Log (EPA: keep
 // indoor RH below 60%, ideally 30–50%).
 // ─────────────────────────────────────────────────────────────
 //
-// MAGNUS VERIFICATION (checked against published dew-point tables —
+// MAGNUS VERIFICATION (checked against published dew-point tables, 
 // must stay within 0.5 °F of these reference values):
 //   1. 20 °C @ 50% RH → ref 9.1–9.15 °C | Magnus 9.25 °C ✓
 //      (psychrometric process problem set: "The dew point T of moist air
@@ -17,8 +17,8 @@
 //
 // REFUSED TO INVENT: condensation-risk tiers for specific materials
 // (there is no published "concrete condenses at X" table we can cite).
-// We state only the physical principle — any surface colder than the
-// dew point condenses moisture — and list cold surfaces qualitatively.
+// We state only the physical principle, any surface colder than the
+// dew point condenses moisture, and list cold surfaces qualitatively.
 
 // Magnus constants (standard, °C scale)
 const MAGNUS_A = 17.27;
@@ -78,7 +78,7 @@ export const CONDENSATION_LABELS: Record<CondensationRisk, string> = {
 };
 
 /**
- * Condensation risk — a qualitative tier, not a material-specific
+ * Condensation risk, a qualitative tier, not a material-specific
  * threshold (we refuse to invent per-material values). Rationale:
  * at high RH the dew point sits close to room temperature, so even
  * mildly cool surfaces fall below it and sweat.
@@ -89,7 +89,7 @@ export function condensationRisk(rh: number): CondensationRisk {
   return "low";
 }
 
-/** Cold surfaces where condensation shows up first — qualitative list only. */
+/** Cold surfaces where condensation shows up first, qualitative list only. */
 export const TYPICAL_COLD_SURFACES: string[] = [
   "single-pane windows",
   "uninsulated exterior walls",
@@ -133,7 +133,7 @@ const ACTIONS: Record<RhBand, string[]> = {
 
 /**
  * Full interpretation of one temperature + RH reading.
- * tempC — dry-bulb temperature in °C; rh — relative humidity in %.
+ * tempC, dry-bulb temperature in °C; rh, relative humidity in %.
  */
 export function interpret(tempC: number, rh: number): DewPointReport {
   const band = rhBand(rh);

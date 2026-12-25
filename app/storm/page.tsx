@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site-config";
 import { listStormCounties } from "@/data";
@@ -7,7 +8,7 @@ import { FemaDeclarations } from "@/components/FemaDeclarations";
 import { Icon } from "@/components/icons";
 
 /**
- * Storm Response index — every county with a verified-event response page.
+ * Storm Response index, every county with a verified-event response page.
  * Grows automatically as scripts/generate-storm-page.mjs adds records.
  */
 
@@ -32,7 +33,7 @@ export default function StormIndexPage() {
           <p className="speakable" style={{ color: "var(--muted)" }}>
             After a flood or severe storm, the EPA says mold can begin growing
             within 24–48 hours. Each page below is built from a{" "}
-            <strong>verified storm event</strong> (real NOAA data, real date) with a 24–72 hour checklist, insurance guidance, and a free mold
+            <strong>verified storm event</strong> (real NOAA data, real date) with a 24–72 hour checklist, insurance guidance, and a mold
             triage.
           </p>
           <ul
@@ -82,6 +83,7 @@ export default function StormIndexPage() {
           </ul>
         </div>
       </section>
+      <FaqSection heading="Storm Response: FAQ" items={[{ q: "How fast does mold grow after flooding?", aHtml: "Mold can begin growing within 24 to 48 hours of water exposure (EPA guidance), so drying in the first day matters most." },{ q: "What should I do in the first 48 hours?", aHtml: "Stop the water if safe, remove standing water, dry the area, and photograph damage. Then book a professional inspection if growth appears." },{ q: "What does the Mold Self-Inspection Checklist cover?", aHtml: "It is a room-by-room guide you work through yourself to map visible growth and moisture signs before deciding on next steps. A professional inspection by a certified local specialist is a separate, paid service." }]} />
       <FemaDeclarations />
     </>
   );

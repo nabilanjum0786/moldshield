@@ -1,16 +1,16 @@
 import type { PillarContent } from "../blocks";
 
 /**
- * PILLAR 2/5 — Crawl Space Mold Remediation.
+ * PILLAR 2/5, Crawl Space Mold Remediation.
  * Follows the attic pillar's structure and depth.
  * 100% original content. No copied data.
  */
 export const crawlSpaceMoldRemediation: PillarContent = {
   slug: "crawl-space-mold-remediation",
   name: "Crawl Space Mold Remediation",
-  metaTitle: "Crawl Space Mold Remediation | Encapsulation & Moisture Control",
+  metaTitle: "Crawl Space Mold Remediation: Cost & Process",
   metaDescription:
-    "Local crawl space mold removal and remediation: HEPA removal, antimicrobial treatment, and encapsulation with vapor barrier + dehumidifier. Free inspections.",
+    "Local crawl space mold removal and remediation: HEPA removal, antimicrobial treatment, and encapsulation with vapor barrier + dehumidifier. Inspections.",
   heroAnswer:
     "Crawl space mold remediation is the professional removal of mold growing on floor joists, subflooring, and foundation walls in the crawl space beneath your home, caused by ground moisture, poor drainage, missing vapor barriers, and trapped humidity. Technicians contain the area, HEPA-vacuum and treat every surface, then fix the moisture with encapsulation, drainage, or a dehumidifier so the mold cannot return.",
   areaServed: ["Ohio", "Dayton"],
@@ -65,10 +65,10 @@ export const crawlSpaceMoldRemediation: PillarContent = {
       type: "p",
       text: "It also explains a frustrating pattern: homeowners who scrub visible mold in the bathroom or run air purifiers for months, yet the mustiness and symptoms persist. The source was never the bathroom. It was the two feet of damp earth and joists under their feet the whole time.",
     },
-    { type: "h2", text: "Our Crawl Space Mold Remediation Process" },
+    { type: "h2", text: "The Crawl Space Mold Remediation Process" },
     {
       type: "p",
-      text: "Every crawl space job follows the same documented six-step protocol, aligned with the IICRC S520 Standard for Professional Mold Remediation. You receive photo documentation from inside the crawl space at each stage. Most homeowners see their crawl space for the first time through our camera.",
+      text: "Every crawl space job follows the same documented six-step protocol, aligned with the IICRC S520 Standard for Professional Mold Remediation. You receive photo documentation from inside the crawl space at each stage. Most homeowners see their crawl space for the first time through the inspector's camera.",
     },
     {
       type: "process",
@@ -103,14 +103,14 @@ export const crawlSpaceMoldRemediation: PillarContent = {
     { type: "h2", text: "Crawl Space Mold Remediation Cost" },
     {
       type: "p",
-      text: "Crawl space work has two budgets: the remediation (removing the mold) and the moisture correction (making sure it never returns). We quote them as separate line items so you see exactly where every dollar goes. The ranges below reflect what U.S. homeowners typically pay:",
+      text: "Crawl space work has two budgets: the remediation (removing the mold) and the moisture correction (making sure it never returns). Partner specialists quote them as separate line items so you see exactly where every dollar goes. The ranges below reflect what U.S. homeowners typically pay:",
     },
     {
       type: "table",
       caption: "Typical crawl space mold remediation pricing",
       head: ["Service", "Typical Range", "Notes"],
       rows: [
-        ["Inspection & moisture mapping", "$0 (free)", "Written findings + photos; credited toward any work"],
+        ["Inspection & moisture mapping", "Fee confirmed when you book", "Written findings + photos; credited toward any work"],
         ["Localized remediation (under 100 sq ft)", "$500 – $1,500", "Surface treatment on joists and subfloor"],
         ["Full crawl space remediation", "$2,000 – $6,000", "HEPA + antimicrobial; most common job size"],
         ["Vapor barrier (20-mil, sealed)", "$1,500 – $4,000", "Size-dependent; 12–20 mil recommended"],
@@ -121,7 +121,7 @@ export const crawlSpaceMoldRemediation: PillarContent = {
     },
     {
       type: "p",
-      text: "The wide ranges reflect real variables: crawl space height (a 2-foot clearance costs more in labor than a 4-foot one), how much standing water we find, and whether structural wood needs repair. Your free inspection turns these ranges into one fixed written quote. No surprises after work starts.",
+      text: "The wide ranges reflect real variables: crawl space height (a 2-foot clearance costs more in labor than a 4-foot one), how much standing water is found, and whether structural wood needs repair. Your inspection turns these ranges into one fixed written quote. No surprises after work starts.",
     },
     { type: "h2", text: "Encapsulation: The Permanent Fix for Crawl Space Mold" },
     {
@@ -130,7 +130,7 @@ export const crawlSpaceMoldRemediation: PillarContent = {
     },
     {
       type: "p",
-      text: "Think of it this way: remediation removes the mold that is there today; encapsulation removes the conditions that grew it. An encapsulated crawl space holds humidity well below the levels where mold and wood rot thrive, year-round. Homeowners notice side benefits they did not expect: floors feel warmer and less bouncy in winter, musty smells disappear from the living space, and HVAC ducts running through a dry crawl space waste less energy. It is the single highest-value upgrade for a vented crawl space home, which is why we recommend it on nearly every remediation job where the budget allows.",
+      text: "Think of it this way: remediation removes the mold that is there today; encapsulation removes the conditions that grew it. An encapsulated crawl space holds humidity well below the levels where mold and wood rot thrive, year-round. Homeowners notice side benefits they did not expect: floors feel warmer and less bouncy in winter, musty smells disappear from the living space, and HVAC ducts running through a dry crawl space waste less energy. It is the single highest-value upgrade for a vented crawl space home, which is why it is recommended on nearly every remediation job where the budget allows.",
     },
     {
       type: "h3",
@@ -171,12 +171,12 @@ export const crawlSpaceMoldRemediation: PillarContent = {
     { type: "h2", text: "Crawl Space Mold Treatment and Removal Inside the Space" },
     {
       type: "p",
-      text: "Crawl space mold treatment means more than spraying a surface you can barely reach. Our crews work inside the crawl space itself (HEPA-vacuuming joists and subfloor, treating every surface with an EPA-registered antimicrobial, and sealing residual staining with a mold-inhibiting encapsulant), then fixing the moisture that grew the mold in the first place. That inside-the-space work is what local crawl space mold removal actually is: not a fogger pushed through the access hatch, but mold in crawl space removal done by hand inside the space itself, followed by the vapor barrier, drainage, or dehumidifier that keeps it from returning. And because crawl space mold removal cost varies so widely with access height and standing water, every job starts with a free inspection and one fixed written quote. The ranges on this page are the honest starting point, not the final price.",
+      text: "Crawl space mold treatment means more than spraying a surface you can barely reach. Partner specialist crews work inside the crawl space itself (HEPA-vacuuming joists and subfloor, treating every surface with an EPA-registered antimicrobial, and sealing residual staining with a mold-inhibiting encapsulant), then fixing the moisture that grew the mold in the first place. That inside-the-space work is what local crawl space mold removal actually is: not a fogger pushed through the access hatch, but mold in crawl space removal done by hand inside the space itself, followed by the vapor barrier, drainage, or dehumidifier that keeps it from returning. And because crawl space mold removal cost varies so widely with access height and standing water, every job starts with an inspection and one fixed written quote. The ranges on this page are the honest starting point, not the final price.",
     },
     {
       type: "cta",
-      title: "Suspect Crawl Space Mold? Get a Free Inspection.",
-      body: "Trained inspector, moisture mapping, written findings with photos from inside your crawl space. Free, no obligation. If it is clean down there, we will tell you so.",
+      title: "Suspect Crawl Space Mold? Book an inspection.",
+      body: "Trained inspector, moisture mapping, written findings with photos from inside your crawl space. Written plan included. If it is clean down there, the inspector will tell you so.",
     },
   ],
 
@@ -184,7 +184,7 @@ export const crawlSpaceMoldRemediation: PillarContent = {
     {
       question: "How much does crawl space mold remediation cost?",
       answer:
-        "Most homeowners pay $2,000 to $6,000 for a full crawl space remediation, with small localized jobs from $500. Full encapsulation (the permanent moisture fix) typically adds $5,000 to $15,000 depending on size and whether drainage or a sump pump is needed. Your free inspection produces one fixed written quote covering both the cleanup and the moisture correction.",
+        "Most homeowners pay $2,000 to $6,000 for a full crawl space remediation, with small localized jobs from $500. Full encapsulation (the permanent moisture fix) typically adds $5,000 to $15,000 depending on size and whether drainage or a sump pump is needed. Your inspection produces one fixed written quote covering both the cleanup and the moisture correction.",
     },
     {
       question: "What is crawl space encapsulation, and is it worth it?",
@@ -194,27 +194,27 @@ export const crawlSpaceMoldRemediation: PillarContent = {
     {
       question: "How long does crawl space mold remediation take?",
       answer:
-        "A typical crawl space takes two to four days: day one for containment and debris removal, day two for HEPA treatment and antimicrobial application, with moisture-correction work (vapor barrier, dehumidifier) scheduled alongside or right after. Full encapsulation projects run three to five days. You will have the full schedule in writing before we start.",
+        "A typical crawl space takes two to four days: day one for containment and debris removal, day two for HEPA treatment and antimicrobial application, with moisture-correction work (vapor barrier, dehumidifier) scheduled alongside or right after. Full encapsulation projects run three to five days. You will have the full schedule in writing before work starts.",
     },
     {
       question: "Can we stay in the house during crawl space mold remediation?",
       answer:
-        "Yes. The crawl space is sealed off under negative-air containment, so spores cannot rise into your living space while we work. In fact, containment usually makes your indoor air cleaner during the job than before it. You will hear equipment during the day. Only severe whole-house contamination would require temporary relocation, and your inspector will tell you honestly if that is your situation.",
+        "Yes. The crawl space is sealed off under negative-air containment, so spores cannot rise into your living space while work is under way. In fact, containment usually makes your indoor air cleaner during the job than before it. You will hear equipment during the day. Only severe whole-house contamination would require temporary relocation, and your inspector will tell you honestly if that is your situation.",
     },
     {
       question: "Will the mold come back after remediation?",
       answer:
-        "Not if the moisture is fixed. And that is exactly why our process ends with moisture correction, not just cleanup. Crawl space mold is a water problem wearing a mold costume. Jobs that return are jobs where someone killed the mold but left the bare dirt, the open vents, or the failed drainage in place. Encapsulation plus a working dehumidifier is what makes gone permanent.",
+        "Not if the moisture is fixed. And that is exactly why the process ends with moisture correction, not just cleanup. Crawl space mold is a water problem wearing a mold costume. Jobs that return are jobs where someone killed the mold but left the bare dirt, the open vents, or the failed drainage in place. Encapsulation plus a working dehumidifier is what makes gone permanent.",
     },
     {
       question: "How do I know if there is mold in my crawl space if I never go down there?",
       answer:
-        "Your house drops hints: a musty smell that worsens on humid days, indoor humidity stuck above 60%, bouncy or sagging floors, allergy symptoms that fade when you leave, or insulation visibly hanging between joists at the access hatch. Any one of these justifies a free professional inspection. Our camera goes where you do not have to.",
+        "Your house drops hints: a musty smell that worsens on humid days, indoor humidity stuck above 60%, bouncy or sagging floors, allergy symptoms that fade when you leave, or insulation visibly hanging between joists at the access hatch. Any one of these justifies a professional inspection. The inspector's camera goes where you do not have to.",
     },
     {
       question: "Does homeowners insurance cover crawl space mold remediation?",
       answer:
-        "It depends on the cause, not the location. Insurance generally covers mold caused by a sudden covered peril (a burst supply line flooding the crawl space, storm damage) but excludes mold from long-term seepage, neglected drainage, or maintenance issues. Our inspection documents the cause in detail, which is precisely what your adjuster needs to evaluate the claim.",
+        "It depends on the cause, not the location. Insurance generally covers mold caused by a sudden covered peril (a burst supply line flooding the crawl space, storm damage) but excludes mold from long-term seepage, neglected drainage, or maintenance issues. The partner specialist's inspection documents the cause in detail, which is precisely what your adjuster needs to evaluate the claim.",
     },
     {
       question: "What is the difference between a vapor barrier and full encapsulation?",
@@ -224,12 +224,12 @@ export const crawlSpaceMoldRemediation: PillarContent = {
     {
       question: "Do I really need a dehumidifier in my crawl space?",
       answer:
-        "If your crawl space is encapsulated, yes, the dehumidifier is what keeps humidity below mold-growing levels after the vents are sealed. A sealed space without active drying can still trap moisture from the ground and plumbing. We size the unit to your square footage with a continuous drain to a sump or exterior, so there is no bucket to empty. It just runs quietly in the background.",
+        "If your crawl space is encapsulated, yes, the dehumidifier is what keeps humidity below mold-growing levels after the vents are sealed. A sealed space without active drying can still trap moisture from the ground and plumbing. The unit is sized to your square footage with a continuous drain to a sump or exterior, so there is no bucket to empty. It just runs quietly in the background.",
     },
     {
-      question: "How fast can you get someone to my house?",
+      question: "How fast can a specialist get to my house?",
       answer:
-        "Inspections are typically scheduled within 24 to 48 hours. True emergencies (standing water in the crawl space, a burst pipe, or a real-estate closing deadline) get same-day priority. Call in the morning and we can usually have an inspector with a camera in your crawl space by the next day, with a written quote in your hands before we leave.",
+        "MoldMelt connects you with a certified local specialist, and inspection timing is confirmed by that specialist at booking. No response-time promise is made. The inspector brings a camera into your crawl space and leaves you with a written quote.",
     },
     {
       question: "What do crawl space mold encapsulation services include?",
@@ -237,9 +237,9 @@ export const crawlSpaceMoldRemediation: PillarContent = {
         "A full encapsulation service seals your crawl space against moisture: a 20-mil reinforced vapor barrier across the floor and up the walls, sealed foundation vents, sealed penetrations around pipes and ducts, and a properly sized dehumidifier with continuous drain. It typically costs $5,000 to $15,000 depending on size and whether drainage or a sump pump is needed. Encapsulation is the permanent fix: remediation removes the mold that is there today; encapsulation removes the conditions that grew it.",
     },
     {
-      question: "Do you offer local crawl space mold removal near me?",
+      question: "Is local crawl space mold removal near me available?",
       answer:
-        "Yes. We serve Dayton and surrounding communities in Ohio, and every crawl space job starts with a free local inspection: a trained inspector enters your crawl space with moisture meters and a camera, maps the affected areas, and hands you a written findings report with photos and a fixed quote. If the crawl space is clean, we will tell you so. The inspection costs you nothing either way.",
+        "Yes. Partner specialists cover Dayton and surrounding communities in Ohio, and every crawl space job starts with a local inspection: a trained inspector enters your crawl space with moisture meters and a camera, maps the affected areas, and hands you a written findings report with photos and a fixed quote. If the crawl space is clean, the inspector will tell you so. The inspection fee is confirmed when you book.",
     },
   ],
 

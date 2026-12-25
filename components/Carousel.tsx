@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Icon } from "./icons";
 
 /**
- * Carousel — scroll-snap track with arrows + dots, ported from the template.
+ * Carousel, scroll-snap track with arrows + dots, ported from the template.
  * All slides stay in the DOM (SEO guard); arrows/dots only enhance.
  */
 export function Carousel({

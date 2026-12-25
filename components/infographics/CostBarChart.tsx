@@ -1,4 +1,4 @@
-// Ported from the homepage template — hand-drawn SVG, real figures only.
+// Ported from the homepage template, hand-drawn SVG, real figures only.
 export function CostBarChart() {
   return (
     <svg role="img" aria-labelledby="cost-title-CostBarChart cost-desc-CostBarChart" viewBox="0 0 720 400" style={{background:"#fff",border:"1px solid var(--line)",borderRadius:"14px",marginTop:"10px",boxShadow:"var(--shadow-sm)"}}>

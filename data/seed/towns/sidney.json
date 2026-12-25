@@ -1,1 +1,53 @@
-{"citySlug":"dayton","costNote":"Published market ranges: $10–$25 per square foot; metro sources $500 to $10,000+ by job type and location. Sidney median owner value $169,900 is our service area's third-lowest after Piqua and Xenia, so the cost door leads.","heroAnswer":"Sidney was picked for the courthouse, built on the canal, and kept by the factories — and its houses are old enough to remember all three. We serve Sidney with free inspections, transparent pricing, and photo-documented work.","housingPre1980Pct":62.4,"intro":"Sidney is our service area's third county seat and northernmost town — laid out in 1819 on the west bank of the Great Miami, about 40 miles north of Dayton. Its story runs canal (1825–1837) to rail (1851/1856) to I-75 (four interchanges). Housing is an even-spread old stock: median build 1971, 62.4% pre-1980, 22.1% pre-1939. No Sidney tornado and no Sidney levee shield are claimed — the river town above the shield, where the check-the-address line carries the weight.","landmarks":["Shelby County Courthouse, Court Square","Monumental Building","People's Federal Savings and Loan (Louis Sullivan)","Big Four Bridge","Graceland Cemetery","Tawawa Park","Great Miami River"],"metaDescription":"Mold removal company in Sidney, OH: our service area's third county seat and northernmost town — laid out in 1819 on the west bank of the Great Miami, built on the canal, kept by the factories — with 62.4% of homes built before 1980 and a 22.1% pre-war core. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.","metaTitle":"Mold Removal Company in Sidney, OH | Sidney Mold Remediation — Costs & Booking","moldNote":"Sidney's mold risk is even-spread age (median 1971, 62.4% pre-1980, 22.1% pre-1939), river-valley water table on the west bank of the Great Miami, and slow roof leaks from county storms. No Sidney tornado and no Sidney levee shield are claimed; no current flood claim is made.","moldStory":"Sidney was picked for the courthouse, built on the canal, and kept by the factories — and its houses are old enough to remember all three. The last town in our service area: an even-spread old stock on the west bank of the Great Miami, above the levee shield that protects its southern neighbors.","name":"Sidney","neighborhoods":["Downtown Sidney","Court Square","Center (oldest housing)","Southwest (newer construction)","West bank of the Great Miami","Canal Feeder path","Tawawa Park"],"population":20541,"problemCards":[{"body":"22.1% of Sidney homes predate 1939 and 62.4% predate 1980; no single-decade story — the inspection must read the individual house's decade.","serviceSlug":"mold-inspection-testing","title":"Even-spread old-stock mold"},{"body":"Wind-lifted shingles from county storms leak slowly for seasons before attic mold is seen — no Sidney tornado is claimed.","serviceSlug":"attic-mold-removal","title":"Slow roof-leak attic mold"},{"body":"Basements on the west bank of the Great Miami live with a high water table; grading, sump, and plumbing water keep them damp.","serviceSlug":"basement-mold-removal","title":"River water-table basement mold"}],"slug":"sidney","stateSlug":"ohio","zips":["45365"]}
+{
+  "citySlug": "dayton",
+  "costNote": "Published market ranges: $10–$25 per square foot; metro sources $500 to $10,000+ by job type and location. Sidney median owner value $169,900 is our service area's third-lowest after Piqua and Xenia, so the cost door leads.",
+  "heroAnswer": "Sidney was picked for the courthouse, built on the canal, and kept by the factories, and its houses are old enough to remember all three. We serve Sidney with inspections, transparent pricing, and photo-documented work.",
+  "housingPre1980Pct": 62.4,
+  "intro": "Sidney is our service area's third county seat and northernmost town, laid out in 1819 on the west bank of the Great Miami, about 40 miles north of Dayton. Its story runs canal (1825–1837) to rail (1851/1856) to I-75 (four interchanges). Housing is an even-spread old stock: median build 1971, 62.4% pre-1980, 22.1% pre-1939. No Sidney tornado and no Sidney levee shield are claimed, the river town above the shield, where the check-the-address line carries the weight.",
+  "landmarks": [
+    "Shelby County Courthouse, Court Square",
+    "Monumental Building",
+    "People's Federal Savings and Loan (Louis Sullivan)",
+    "Big Four Bridge",
+    "Graceland Cemetery",
+    "Tawawa Park",
+    "Great Miami River"
+  ],
+  "metaDescription": "Mold remediation in Sidney, OH by certified local specialists MoldMelt connects you with. 62.4% of homes predate 1980. Published price ranges.",
+  "metaTitle": "Mold Remediation in Sidney, OH",
+  "moldNote": "Sidney's mold risk is even-spread age (median 1971, 62.4% pre-1980, 22.1% pre-1939), river-valley water table on the west bank of the Great Miami, and slow roof leaks from county storms. No Sidney tornado and no Sidney levee shield are claimed; no current flood claim is made.",
+  "moldStory": "Sidney was picked for the courthouse, built on the canal, and kept by the factories, and its houses are old enough to remember all three. The last town in our service area: an even-spread old stock on the west bank of the Great Miami, above the levee shield that protects its southern neighbors.",
+  "name": "Sidney",
+  "neighborhoods": [
+    "Downtown Sidney",
+    "Court Square",
+    "Center (oldest housing)",
+    "Southwest (newer construction)",
+    "West bank of the Great Miami",
+    "Canal Feeder path",
+    "Tawawa Park"
+  ],
+  "population": 20541,
+  "problemCards": [
+    {
+      "body": "22.1% of Sidney homes predate 1939 and 62.4% predate 1980; no single-decade story, the inspection must read the individual house's decade.",
+      "serviceSlug": "mold-inspection-testing",
+      "title": "Even-spread old-stock mold"
+    },
+    {
+      "body": "Wind-lifted shingles from county storms leak slowly for seasons before attic mold is seen, no Sidney tornado is claimed.",
+      "serviceSlug": "attic-mold-removal",
+      "title": "Slow roof-leak attic mold"
+    },
+    {
+      "body": "Basements on the west bank of the Great Miami live with a high water table; grading, sump, and plumbing water keep them damp.",
+      "serviceSlug": "basement-mold-removal",
+      "title": "River water-table basement mold"
+    }
+  ],
+  "slug": "sidney",
+  "stateSlug": "ohio",
+  "zips": [
+    "45365"
+  ]
+}

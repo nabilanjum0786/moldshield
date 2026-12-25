@@ -8,14 +8,14 @@ import {
   speakableSchema,
 } from "@/lib/schema";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { HubHero, QaCallout } from "@/components/hub";
+import { HubHero } from "@/components/hub";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { CtaBand } from "@/components/CtaBand";
 import { TownImageStrip } from "@/components/TownImageStrip";
 import { Icon } from "@/components/icons";
 
 /**
- * PIQUA TOWN PAGE — /ohio/dayton/piqua/
+ * PIQUA TOWN PAGE, /ohio/dayton/piqua/
  * Eighth bespoke town page of the Dayton pilot (2026-10-28). A static route
  * here takes precedence over the generic app/[state]/[city]/[page] town
  * template, because this page carries Piqua-only research, the locked
@@ -32,7 +32,7 @@ import { Icon } from "@/components/icons";
  * city-level First Street/FEMA flood property count (the First Street
  * Piqua page is gated and returned no data); no single merged
  * median-build figure (1953 point2homes headline; 1954 Neilsberg
- * occupied-units cut; 1960 BestNeighborhood block-group cut — never
+ * occupied-units cut; 1960 BestNeighborhood block-group cut, never
  * averaged), vacancy rate, median age, or income/value figure; no
  * HomeFacts older-vintage decade shares as current figures; no
  * "risen from the ashes" etymology as settled fact (local lore only);
@@ -55,10 +55,10 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Piqua, OH | Piqua Mold Remediation: Costs & Booking",
+      "Mold Remediation in Piqua, OH | MoldMelt",
   },
   description:
-    "Mold removal company in Piqua, OH: median build 1953, 77.0% of homes built before 1980. Attic, basement, crawl space & black mold removal. Free inspections.",
+    "Mold remediation in Piqua, OH via independent local partners: median build 1953, 77.0% of homes built before 1980. Attic, basement and crawl space mold.",
   alternates: { canonical: URL },
 };
 
@@ -66,7 +66,7 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "Our house was built before 1940: is that why this keeps coming back?",
     aHtml:
-      "That is the Piqua-first question, and the numbers back it: 36.4% of Piqua homes were built in 1939 or earlier (the largest pre-war core in our service area), and the median Piqua home was built in 1953, the oldest median build year in our service area. Age is the mechanism, not a diagnosis: original pipes, roofs, and basement walls at end of life. A pre-war basement that has been damp for decades, or a 1950s plumbing stack at end of life, will keep regrowing mold until the water source is found, so the fix has to find the water, not just clean the spot.",
+      "That is the Piqua-first question, and the numbers back it: 36.4% of Piqua homes were built in 1939 or earlier, and the median Piqua home was built in 1953. Age is the mechanism, not a diagnosis: original pipes, roofs, and basement walls at end of life. A pre-war basement that has been damp for decades, or a 1950s plumbing stack at end of life, will keep regrowing mold until the water source is found, so the fix has to find the water, not just clean the spot.",
   },
   {
     q: "Does Piqua flood? Should I worry about the river?",
@@ -86,7 +86,7 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "How much does mold removal cost in Piqua?",
     aHtml:
-      "The published market framing is $10–$25 per square foot for professional remediation, with metro sources also quoting $500 to $10,000+ by job type and location. Those are market ranges, not a quote for your home, and in Piqua the cost door matters more than anywhere else in our service area, because the median owner-occupied value here is $138,600, the lowest in our service area. Your free inspection produces the exact written price for your house, once the affected area, the location, and the moisture source are known.",
+      "The published market framing is $10–$25 per square foot for professional remediation, with metro sources also quoting $500 to $10,000+ by job type and location. Those are market ranges, not a quote for your home. The median owner-occupied value in Piqua is $138,600, so the written scope matters: it should state the affected area, the location, and the moisture source before any price is agreed. An inspection by the matched local partner produces the exact written price for your house.",
   },
   {
     q: "Do I need mold testing before removal?",
@@ -96,7 +96,12 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "I rent: the leak is the landlord's, but the mold is in my home. What do I do?",
     aHtml:
-      "Document the leak and the growth, tell the landlord in writing, and get an inspection scope you can hand over. Piqua's renter share is 34.6% (among the highest in our service area), so this is a full-sentence Piqua question, not a footnote. We give no legal advice; the inspection gives you a written, professional scope to put in front of the landlord.",
+      "Document the leak and the growth, tell the landlord in writing, and get an inspection scope you can hand over. Piqua's renter share is 34.6%, so this situation is common here. This page gives no legal advice; the inspection gives you a written, professional scope to put in front of the landlord.",
+  },
+  {
+    q: "Why does a town's memory matter for mold?",
+    aHtml:
+      "Because the town's age is written into its houses. A town surveyed in 1807 has a historic district with a median build year of 1942, a pre-war core of 36.4% of homes, and a river bend that flooded nine times before 1913. Mold follows water: find the water, and you have found the mold's address.",
   },
 ];
 
@@ -108,7 +113,7 @@ export default function PiquaPage() {
           serviceSchema({
             serviceName: "Mold Removal in Piqua, OH",
             description:
-              "Mold remediation in Piqua, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "MoldMelt connects Piqua, Ohio homeowners with independent local remediation partners for attic, basement, crawl space and black mold work, with inspections and published market pricing ranges.",
             url: URL,
             areaServed: ["Piqua", "Dayton", "Ohio"],
           }),
@@ -126,8 +131,8 @@ export default function PiquaPage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Piqua, OH: Local Crew, Up-Front Prices"
-        answer="Piqua was built on the river, drowned by the river, and rebuilt against it, and its houses are old enough to remember all three. Surveyed in 1807 as Washington, renamed Piqua in 1816, incorporated in 1823, this is the oldest town in our service area: median build 1953, 77.0% of homes built before 1980, and the 1913 flood's deadliest day, when 44 people died in Shawnee. We remediate attic, basement, crawl space, and black mold across Piqua with free inspections, transparent market pricing, and photo-documented work."
+        h1="Mold Remediation in Piqua, OH: Older Homes, River History"
+        answer="Piqua was built on the river, drowned by the river, and rebuilt against it, and its houses are old enough to remember all three. Surveyed in 1807 as Washington, renamed Piqua in 1816, and incorporated in 1823, Piqua has a median build year of 1953 and 77.0% of homes built before 1980, and in March 1913 the river flood killed 44 people in Shawnee. MoldMelt connects Piqua homeowners with independent local remediation partners for attic, basement, crawl space, and black mold work. MoldMelt is not the remediation contractor: the matched partner inspects, confirms scope and price in writing, and does the work."
       />
 
       {/* Piqua by the numbers */}
@@ -149,16 +154,14 @@ export default function PiquaPage() {
             <div className="stat reveal" data-delay="2">
               <div className="num">1953</div>
               <div className="lbl">
-                median construction year of a Piqua home, the
-                oldest in our service area
+                median construction year of a Piqua home
               </div>
               <div className="src">Source: point2homes</div>
             </div>
             <div className="stat reveal" data-delay="3">
               <div className="num">36.4%</div>
               <div className="lbl">
-                of Piqua homes built in 1939 or earlier, the
-                largest pre-war core in our service area
+                of Piqua homes built in 1939 or earlier
               </div>
               <div className="src">Source: point2homes</div>
             </div>
@@ -168,7 +171,7 @@ export default function PiquaPage() {
 
       <TownImageStrip />
 
-      {/* 1 — The river town that remembers */}
+      {/* 1, The river town that remembers */}
       <section className="block" aria-labelledby="river-h">
         <div className="wrap">
           <span className="eyebrow reveal">Piqua, Ohio</span>
@@ -202,38 +205,30 @@ export default function PiquaPage() {
             I-75, about 27 miles up the river from the city it once
             rivaled.
           </p>
-          <QaCallout q="Why does a town's memory matter for mold?">
-            Because the town&apos;s age is written into its houses. A
-            town surveyed in 1807 has a historic district with a
-            median build year of 1942, a pre-war core of 36.4%, and a
-            river bend that has flooded it nine times before 1913.{" "}
-            <span className="heo">
-              Mold follows water: find the water, and you&apos;ve found
-              the mold&apos;s address.
-            </span>
-            <br />
+<p className="reveal">
+            Not sure whether what you are seeing is mold?{" "}
             <Link href="/services/mold-inspection-testing/">
               <strong>
-                Not sure? Get it tested <Icon name="arrow" />
+                Read how mold inspection and testing works{" "}
+                <Icon name="arrow" />
               </strong>
             </Link>
-          </QaCallout>
+          </p>
         </div>
       </section>
 
-      {/* 2 — The pilot's oldest housing */}
+      {/* 2, Housing stock */}
       <section className="block alt" aria-labelledby="stock-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Housing Stock</span>
           <h2 id="stock-h" className="reveal">
-            The Pilot&apos;s Oldest Town: Not Aging Into Failure,
-            Old for a Generation
+            Piqua Housing: Old for a Generation, Not Aging Into Failure
           </h2>
           <p className="lede reveal">
-            Piqua has the oldest median build year in our service area (1953)
-            (older than Kettering (1961), Fairborn (1970), and Troy
-            (1972)), and its pre-war core is the largest in our service area:
-            36.4% of homes predate 1939, against Troy&apos;s 15.7% and
+            Piqua&apos;s median build year is 1953, older than
+            Kettering (1961), Fairborn (1970), and{}
+            <Link href="/ohio/dayton/troy/">Troy</Link> (1972), and
+            36.4% of its homes predate 1939, against Troy&apos;s 15.7% and
             Springboro&apos;s 2.6%. In total, 77.0% of homes were built
             before 1980 (7,174 of 9,311), second only to Kettering&apos;s
             85.5%, but with a much older center of gravity: 46.4%
@@ -256,20 +251,19 @@ export default function PiquaPage() {
         </div>
       </section>
 
-      {/* 3 — The 1913 flood, the pilot's deadliest */}
+      {/* 3, The 1913 flood */}
       <section className="block" aria-labelledby="flood-h">
         <div className="wrap">
           <span className="eyebrow reveal">The River Story</span>
           <h2 id="flood-h" className="reveal">
-            The Pilot&apos;s Deadliest Flood, and the Levee Sequel
+            The 1913 Flood in Piqua, and the Levee Sequel
           </h2>
           <p className="lede reveal">
             March 22–25, 1913: rain fell steadily all weekend, then in
             torrents on Monday. A levee in the northeast part of town
             broke despite repeated mending, and water surged through
-            downtown and the eastern sections. On Tuesday March 25 the
-            river reached 108 inches and destroyed hundreds of homes
-            and businesses. In Shawnee, on the east bank, as much as 24
+            downtown and the eastern sections. By Tuesday March 25 the
+            water had destroyed hundreds of homes and businesses. In Shawnee, on the east bank, as much as 24
             feet of water ran through the neighborhood, leaving entire
             blocks as foundations only; houses were dislodged and
             carried into the river with their occupants riding along,
@@ -278,8 +272,7 @@ export default function PiquaPage() {
           </p>
           <p className="reveal">
             Forty-four people died in Piqua, the highest single-town
-            death toll in the flood&apos;s Miami Valley story, and the
-            deadliest flood fact in our service area. Most of the town was on
+            death toll in the flood&apos;s Miami Valley story. Most of the town was on
             the west side; Shawnee, completely submerged, is where most
             of the deaths occurred. The river&apos;s discharge hit
             70,000 cubic feet per second against a channel capacity of
@@ -303,10 +296,19 @@ export default function PiquaPage() {
             river&apos;s high water table near the bend, stated as
             mechanism, not a measured rate.
           </p>
+          <p className="reveal">
+            <Link className="more" href="/stories/dayton-flood-history/">
+              The Dayton-area flood story, town by town{" "}
+              <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/tools/flood-planner/">
+              Flood planner for your address <Icon name="arrow" />
+            </Link>
+          </p>
         </div>
       </section>
 
-      {/* 4 — No Piqua tornado, and the page says so */}
+      {/* 4, No Piqua tornado, and the page says so */}
       <section className="block alt" aria-labelledby="storm-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Storm Story</span>
@@ -314,8 +316,8 @@ export default function PiquaPage() {
             No Piqua Tornado, and This Page Does Not Borrow One
           </h2>
           <p className="lede reveal">
-            No Piqua-city tornado touchdown was confirmed in the
-            research pass, and we do not invent one. The
+            No Piqua-city tornado touchdown is confirmed in the
+            record for this page, and none is claimed here. The
             nearest confirmed tornado is the May 24, 2017 EF1, five
             miles southeast of Piqua along Deweese Road (90 mph, a
             0.35-mile path, maple trees snapped and a barn moved off
@@ -328,68 +330,74 @@ export default function PiquaPage() {
             and the May 27, 2019 EF3 from Riverside to Xenia Township.
           </p>
           <p className="reveal">
-            Piqua&apos;s storm credential is the river, not the sky.
-            A deliberate honesty differentiator against Troy, which
-            has two city tornadoes to tell. Wind-lifted shingles and
-            slow roof leaks are still a real mechanism in Piqua, stated
-            generally and without a borrowed tornado date. Piqua&apos;s
-            own recorded storm wind in the pass is ordinary: an
-            October 31, 2013 thunderstorm wind, 50 knots estimated,
-            $1,000 in damage. The page&apos;s honesty is that it says
-            so, plainly.
+            Piqua&apos;s storm story is the river, not the sky:
+            nearby <Link href="/ohio/dayton/troy/">Troy</Link> has
+            city tornadoes in its record, and{" "}
+            <Link href="/ohio/dayton/tipp-city/">Tipp City</Link>{" "}
+            sits on the 2022 EF2 path, but Piqua does not borrow
+            either. Wind-lifted shingles and slow roof leaks are
+            still a real mechanism in Piqua, stated generally and
+            without a borrowed tornado date. Piqua&apos;s own
+            recorded storm wind here is ordinary: an October 31,
+            2013 thunderstorm wind, 50 knots estimated, $1,000 in
+            damage.
           </p>
         </div>
       </section>
 
-      {/* 5 — Service sections, localized */}
+      {/* 5, Service sections, localized */}
       <section className="block alt" aria-labelledby="services-h">
         <div className="wrap">
           <span className="eyebrow reveal">Services in Piqua</span>
           <h2 id="services-h" className="reveal">
-            Every Mold Service, Localized to Piqua
+            Mold Problems in Piqua Homes, by Location
           </h2>
           <p className="lede reveal">
-            Same certified protocol on every job: containment, removal,
-            treatment, moisture fix, verification. Each service below is
-            shaped by what Piqua homes actually present.
+            MoldMelt matches Piqua homeowners with independent local
+            remediation partners; the partner confirms scope and price
+            in writing before work starts. A sound scope covers
+            containment, removal, treatment, the moisture fix, and
+            verification. Each location below is shaped by what Piqua
+            homes actually present.
           </p>
 
           <h3 className="reveal" style={{ marginTop: 32 }}>
-            Attic Mold Remediation in Piqua
+            Attics Under Pre-War and 1950s Rooflines
           </h3>
           <p className="reveal">
             Piqua attics carry the old-roof story: pre-war and 1950s
             rooflines in the historic district and the old center,
             with flashing and valleys at end of life, feeding
-            sheathing mold for years unseen. We remove the growth with
-            HEPA-filtered equipment, treat the surface, and fix the
-            cause (roof-leak repair, ventilation, and air sealing), so
-            it does not return with the next storm.{" "}
+            sheathing mold for years unseen. The matched partner removes
+            the growth with HEPA-filtered equipment, treats the
+            surface, and addresses the cause (roof-leak repair,
+            ventilation, and air sealing), so it does not return with
+            the next storm.{" "}
             <Link className="more" href="/ohio/dayton/attic-mold-removal/">
               Attic mold removal in Dayton <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Crawl Space Mold Remediation in Piqua
+            Crawl Spaces Near the River Bend
           </h3>
           <p className="reveal">
             River-bend crawl spaces near the Great Miami live with a
             high water table, and humid summers keep them damp for
-            months. We remediate the mold, then address the moisture
+            months. The partner remediates the mold, then addresses the moisture
             with encapsulation, drainage correction, and
             dehumidification, because a crawl space that stays damp
             will simply regrow what was removed.{" "}
             <Link
               className="more"
-              href="/ohio/dayton/crawl-space-mold-removal/"
+              href="/ohio/dayton/crawl-space-mold-remediation/"
             >
               Crawl space mold remediation in Dayton <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Basement Mold Remediation in Piqua
+            Pre-War and 1950s Basements in the Old Center
           </h3>
           <p className="reveal">
             This is Piqua&apos;s signature job: pre-war and 1950s
@@ -406,14 +414,15 @@ export default function PiquaPage() {
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Black Mold Remediation in Piqua
+            Black Growth on Chronically Wet Basement Materials
           </h3>
           <p className="reveal">
             Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
-            materials that Piqua&apos;s old basements provide. We work
-            under certified containment with negative-air pressure,
-            remove the affected material, and verify clearance before
+            materials that Piqua&apos;s old basements provide. The matched
+            partner works under containment with negative-air
+            pressure, removes the affected material, and verifies
+            clearance before
             the space goes back into use. If a Piqua home has visible
             black growth, keep children and anyone with breathing
             trouble out of the room until it is assessed.{" "}
@@ -423,7 +432,7 @@ export default function PiquaPage() {
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Mold Inspection &amp; Testing in Piqua
+            Inspection and Testing in Older Piqua Homes
           </h3>
           <p className="reveal">
             Not sure it is mold? In a town where growth sits in
@@ -432,18 +441,45 @@ export default function PiquaPage() {
             A certified inspection maps moisture, samples air and
             surfaces where warranted, and ends with a written
             remediation protocol and an exact quote. If there is no
-            mold, we say so.{" "}
+            mold, the written scope should say so.{" "}
             <Link
               className="more"
               href="/ohio/dayton/mold-inspection-testing/"
             >
               Mold inspection &amp; testing in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/mold-inspection-testing/">
+              Inspection and testing guide <Icon name="arrow" />
+            </Link>
+          </p>
+
+          <h3 className="reveal" style={{ marginTop: 28 }}>
+            River and Basement Water: When It Cannot Wait
+          </h3>
+          <p className="reveal">
+            Piqua sits on the Great Miami bend behind levees finished
+            in 1922, with Lockington Dam upstream on Loramie Creek.
+            The urgent water in most Piqua homes is not the river
+            itself: it is a sump that quit during heavy rain, seepage
+            through pre-war basement walls, a burst pipe, or grading
+            that sends storm water at the foundation. Wet basement
+            materials in an old center home can grow mold quickly, so
+            standing water and soaked drywall or stored belongings
+            should be dealt with before growth spreads. Call{" "}
+            <a href={siteConfig.phoneHref}>{siteConfig.phoneDisplay}</a>{" "}
+            to be matched with an independent local partner for
+            emergency mold work in Piqua.{" "}
+            <Link className="more" href="/ohio/dayton/emergency-mold-removal/">
+              Emergency mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/emergency-mold-removal/">
+              Emergency mold removal guide <Icon name="arrow" />
             </Link>
           </p>
         </div>
       </section>
 
-      {/* 6 — Cost, as market ranges */}
+      {/* 6, Cost, as market ranges */}
       <section className="block" aria-labelledby="cost-h">
         <div className="wrap">
           <span className="eyebrow reveal">Transparent Pricing</span>
@@ -451,16 +487,28 @@ export default function PiquaPage() {
             What Mold Remediation Costs in Piqua
           </h2>
           <p className="lede reveal">
-            These are published market ranges, not our prices. Your
-            free inspection produces the exact written quote for your
-            home. The market consensus across national pricing sources is
+            These are published market ranges, not MoldMelt prices and
+            not a quote for your home; the matched local partner
+            confirms scope and price in writing after inspection. The
+            market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation, with
-            metro sources also quoting $500 to $10,000+ by job type and
-            location. In Piqua the cost door matters more than anywhere
-            else in our service area: the median owner-occupied value here is
-            $138,600, the lowest in our service area, so the range leads, the
-            written scope follows, and the promise is &ldquo;find the
-            water first.&rdquo;
+            metro sources also quoting $500 to $10,000+ by job type
+            and location. The median owner-occupied value in Piqua is
+            $138,600, so a written, itemized scope matters here: the
+            range leads, the scope follows, and the water source is
+            found first. See{" "}
+            <Link href="/ohio/dayton/mold-removal-cost/">
+              mold removal cost in Dayton
+            </Link>
+            , the{" "}
+            <Link href="/services/mold-removal-cost/">
+              national cost guide
+            </Link>
+            , and the{" "}
+            <Link href="/tools/mold-cost-calculator/">
+              mold cost calculator
+            </Link>
+            .
           </p>
           <div className="table-scroll reveal" style={{ marginTop: 24 }}>
             <table className="cmp">
@@ -476,6 +524,31 @@ export default function PiquaPage() {
                   <td>Per square foot (all jobs)</td>
                   <td>$10–$25 / sq ft</td>
                   <td>Market consensus range; the unit most quotes are built on</td>
+                </tr>
+                <tr>
+                  <td>Basement, small unfinished area (under 25 sq ft)</td>
+                  <td>$500–$1,500</td>
+                  <td>Published market range; common starting point for a contained pre-war basement patch</td>
+                </tr>
+                <tr>
+                  <td>Basement, moderate area (25–100 sq ft)</td>
+                  <td>$1,500–$3,500</td>
+                  <td>Published market range; larger area over 100 sq ft runs $3,500–$6,000</td>
+                </tr>
+                <tr>
+                  <td>Finished basement</td>
+                  <td>$3,000–$10,000+</td>
+                  <td>Published market range; flooding-related finished-basement jobs often run $6,000–$15,000</td>
+                </tr>
+                <tr>
+                  <td>Black mold, moderate area (10–100 sq ft)</td>
+                  <td>$1,500–$3,500</td>
+                  <td>Published market range; small areas under 10 sq ft run $500–$1,500, large or multi-room jobs $3,500–$8,000+</td>
+                </tr>
+                <tr>
+                  <td>Mold inspection</td>
+                  <td>$303–$1,075</td>
+                  <td>Published market range (Angi, 2026, via the Dayton hub); scope and testing needs move the figure</td>
                 </tr>
                 <tr>
                   <td>Metro range by job type</td>
@@ -499,32 +572,102 @@ export default function PiquaPage() {
           </p>
           <p className="disclaimer reveal">
             Ranges: published national market data plus metro-source
-            ranges. Piqua pricing is confirmed at your free
-            inspection, no obligation, written quote.
+            ranges, labeled as market ranges throughout. Piqua pricing
+            is confirmed by the matched local partner in a written
+            quote after inspection, before work starts.
           </p>
         </div>
       </section>
 
-      {/* 7 — Where we work in Piqua */}
+      {/* 7, Neighborhoods and fold-ins */}
       <section className="block alt" aria-labelledby="areas-h">
         <div className="wrap">
           <span className="eyebrow reveal">Piqua Neighborhoods</span>
           <h2 id="areas-h" className="reveal">
-            Areas We Serve in Piqua
+            Piqua Neighborhoods and Nearby Communities
           </h2>
           <p className="lede reveal">
-            We serve homes across Piqua: Downtown Piqua and Main
-            Street, the Piqua-Caldwell Historic District, Shawnee on
-            the east bank, Rossville on the northeast side of the
-            river, Water and Main Streets, and the northeast newer
-            edge, along the I-75 corridor alike. Serving the wider
-            Dayton area from our{" "}
-            <Link href="/ohio/dayton/">Dayton hub →</Link>
+            Partner matching covers homes across Piqua: Downtown
+            Piqua and Main Street, the Piqua-Caldwell Historic
+            District, Shawnee on the east bank, Rossville on the
+            northeast side of the river, Water and Main Streets, and
+            the northeast newer edge, along the I-75 corridor alike.
+            Nearby town pages:{" "}
+            <Link href="/ohio/dayton/troy/">Troy</Link>,{" "}
+            <Link href="/ohio/dayton/tipp-city/">Tipp City</Link>, and{" "}
+            <Link href="/ohio/dayton/sidney/">Sidney</Link>. The wider
+            area is covered from the{" "}
+            <Link href="/ohio/dayton/">Dayton hub</Link>. MoldMelt
+            connects homeowners with independent local remediation
+            partners and is not the remediation contractor; the
+            partner confirms scope and price in writing.
+          </p>
+
+          <h3 className="reveal" style={{ marginTop: 28 }}>
+            Mold Help in Covington, Ohio
+          </h3>
+          <p className="reveal">
+            Covington sits where Greenville Creek meets the Stillwater
+            River, west of Piqua in Miami County, and its housing is
+            older than Piqua&apos;s: 86.6% of homes were built before
+            1980 and the median build year is 1948. Two watercourses
+            at one village edge plus pre-war and 1950s basements make
+            moisture checks after heavy rain worthwhile. Covington
+            homeowners are matched with an independent local partner
+            through this page: call{" "}
+            <a href={siteConfig.phoneHref}>{siteConfig.phoneDisplay}</a>
+            .{" "}
+            <Link className="more" href="/ohio/dayton/basement-mold-removal/">
+              Basement mold removal in Dayton <Icon name="arrow" />
+            </Link>
+          </p>
+
+          <h3 className="reveal" style={{ marginTop: 28 }}>
+            Mold Help in Bradford, Ohio
+          </h3>
+          <p className="reveal">
+            Bradford is a Greenville Creek village split between Miami
+            County and Darke County, northwest of Piqua, with 78.7% of
+            homes built before 1980. Older village housing near the
+            creek carries the same pattern as Piqua&apos;s old center:
+            basement seepage, aging plumbing, and slow roof leaks
+            feeding growth out of sight. Bradford homeowners are
+            matched with an independent local partner through this
+            page: call{" "}
+            <a href={siteConfig.phoneHref}>{siteConfig.phoneDisplay}</a>
+            .{" "}
+            <Link className="more" href="/ohio/dayton/emergency-mold-removal/">
+              Emergency mold removal in Dayton <Icon name="arrow" />
+            </Link>
           </p>
         </div>
       </section>
 
-      {/* 8 — FAQ */}
+      {/* Checklist and tools */}
+      <section className="block" aria-labelledby="tools-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">Before You Call</span>
+          <h2 id="tools-h" className="reveal">
+            Check the House First: Checklist, Planner, Calculator
+          </h2>
+          <p className="lede reveal">
+            Start with the{" "}
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>{" "}
+            and walk the basement, attic, and bathrooms room by room.
+            For river and storm water, run the address through the{" "}
+            <Link href="/tools/flood-planner/">flood planner</Link>;
+            for budget framing, use the{" "}
+            <Link href="/tools/mold-cost-calculator/">
+              mold cost calculator
+            </Link>{" "}
+            against the market ranges above; and for where growth
+            hides in an older house, read the{" "}
+            <Link href="/guides/room-by-room/">room-by-room guide</Link>.
+          </p>
+        </div>
+      </section>
+
+      {/* 8, FAQ */}
       <section className="block" aria-labelledby="faq-h">
         <div className="wrap">
           <span className="eyebrow reveal">Piqua Questions</span>
@@ -543,8 +686,8 @@ export default function PiquaPage() {
       </section>
 
       <CtaBand
-        title="Free Mold Inspection in Piqua"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
+        title="Mold Inspection in Piqua"
+        sub="Get matched with an independent local partner who inspects, scopes the job, and confirms price in writing."
       />
     </>
   );

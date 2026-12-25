@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-// MOLD EMERGENCY TRIAGE ENGINE — pure logic, no JSX.
+// MOLD EMERGENCY TRIAGE ENGINE, pure logic, no JSX.
 // Implements ~/workspace/rank-and-rent/triage-tool-spec.md §2.
 // Deterministic rule-based verdicts; every threshold cites EPA/CDC.
 // ─────────────────────────────────────────────────────────────
@@ -160,7 +160,7 @@ export function computeVerdict(a: Answers): Verdict {
       actions: [
         "Do NOT disturb the area. Tearing into large mold spreads spores everywhere.",
         "Close off the area if you can (shut doors).",
-        "Call now. Get a free inspection and a written quote.",
+        "Call now. Book an inspection and a written quote.",
       ],
       cta: "callnow",
     };
@@ -242,13 +242,13 @@ export function computeVerdict(a: Answers): Verdict {
       "Take dated photos for the inspector.",
       a.water === "48h"
         ? "The 48-hour clock is ticking on that water event. Dry it fast."
-        : "Book the free inspection. It's the fastest way to an exact quote.",
+        : "Book the inspection. It's the fastest way to an exact quote.",
     ],
     cta: "call48",
   };
 }
 
-/** Damage-level reference cards (spec §4) — SVG/text only, no photos. */
+/** Damage-level reference cards (spec §4), SVG/text only, no photos. */
 export type DamageLevel = {
   level: number;
   name: string;

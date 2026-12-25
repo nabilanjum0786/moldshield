@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import { siteConfig } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CtaBand } from "@/components/CtaBand";
 import { PrintButton } from "@/components/PrintButton";
 
 export const metadata: Metadata = {
-  title: `10 Questions to Ask Before Hiring a Mold Remediator`,
+  title: `10 Questions to Ask a Mold Remediator`,
   description:
-    "Free printable checklist: the 10 questions that separate real mold professionals from handymen with a spray bottle: what a good answer sounds like.",
+    "Printable checklist: the 10 questions that separate real mold professionals from handymen with a spray bottle: what a good answer sounds like.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/interview-kit/` },
 };
 
@@ -66,7 +67,7 @@ const QUESTIONS: QA[] = [
   },
   {
     q: "Can you give me references from recent local jobs?",
-    why: "Local references prove they actually work in your area, not a call center routing jobs to whoever's free.",
+    why: "Local references prove they actually work in your area, not a call center routing jobs to whoever is available.",
     good: "Here are three recent customers nearby you can call today.",
     redFlag:
       "\"Our reviews speak for themselves\", but can't name a single customer or show one verifiable review.",
@@ -92,7 +93,7 @@ export default function InterviewKitPage() {
         <Breadcrumbs
           items={[
             { name: "Home", href: "/" },
-            { name: "Free Tools", href: "/tools/" },
+            { name: "Tools", href: "/tools/" },
             { name: "Pro Interview Kit" },
           ]}
         />
@@ -101,12 +102,12 @@ export default function InterviewKitPage() {
       <section className="block" aria-labelledby="kit-h">
         <div className="wrap" style={{ maxWidth: 860 }}>
           <p className="print-box" style={{ fontSize: 13, color: "#5c6f68" }}>
-            {siteConfig.brandName} · Free homeowner tool · Print this and take
+            {siteConfig.brandName} · Homeowner tool · Print this and take
             it to every estimate
           </p>
-          <p className="eyebrow">Free tool · Printable</p>
+          <p className="eyebrow">Tool · Printable</p>
           <h1 id="kit-h" style={{ marginBottom: 8 }}>
-            10 Questions to Ask Before Hiring a Mold Remediator
+            10 Questions to Ask a Mold Remediator
           </h1>
           <p className="lede">
             A true professional <strong>welcomes</strong> these questions. They prove you know what good work looks like. Print this page,
@@ -253,9 +254,10 @@ export default function InterviewKitPage() {
       </section>
 
       <div className="no-print">
-        <CtaBand
+        <FaqSection heading="Hiring a Mold Remediator: FAQ" items={[{ q: "What should I ask before hiring?", aHtml: "Ask about containment, negative air, HEPA filtration, clearance testing, written scope, warranty and who fixes the moisture source." },{ q: "Should the inspector also do the remediation?", aHtml: "Independent testing avoids a conflict of interest. At minimum, get the scope and quote in writing before work starts." },{ q: "What does the self-inspection checklist cover?", aHtml: "The checklist is a room-by-room guide you do yourself, built from EPA guidance. A professional inspection by a certified local specialist is a separate, paid service." }]} />
+      <CtaBand
           title="Already know you need a pro?"
-          sub="Skip the interviews. Get a free inspection from certified specialists with transparent pricing and photo-documented work."
+          sub="Skip the interviews. Book an inspection from certified local specialists with transparent pricing and photo-documented work."
         />
       </div>
     </>

@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * PrintButton — client-side "Download / Print" button.
+ * PrintButton, client-side "Download / Print" button.
  * window.print() + the print stylesheet in globals.css
  * (.no-print hides chrome; .print-box shows print-only headers).
  * The button itself carries .no-print so it never appears on paper.

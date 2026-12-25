@@ -5,7 +5,7 @@ const FaqAccordion = dynamic(() => import("./FaqAccordion").then((m) => m.FaqAcc
 import { JsonLd, faqJsonLd } from "@/lib/schema";
 import { homeFaqs } from "@/content/home-faqs";
 
-/** FAQ hub (§18) — end of page, before final CTA. FAQPage schema. */
+/** FAQ hub (§18), end of page, before final CTA. FAQPage schema. */
 export function HomeFaq() {
   return (
     <section className="block alt" aria-labelledby="faq-h">

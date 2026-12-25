@@ -28,7 +28,7 @@ const ROOMS = [
       "Check the bath fan: hold toilet paper to the grille while it's running. If it won't hold, the fan is undersized or vented wrong",
     ],
     action:
-      "Run the bath fan during every shower and for 30 minutes after. If mold is only on the surface of tile or grout, scrub with detergent and water and dry completely. Mold behind caulk, in drywall, or a persistent smell means a deeper problem. Get an inspection before it spreads into the wall cavity.",
+      "Run the bath fan during every shower and for 30 minutes after. If mold is only on the surface of tile or grout, scrub with detergent and water and dry completely. Mold behind caulk, in drywall, or a persistent smell means a deeper problem. Book an inspection before it spreads into the wall cavity.",
   },
   {
     id: "windows",
@@ -369,7 +369,7 @@ export default function RoomByRoomPage() {
               </li>
             </ul>
             <p>
-              A free inspection maps every suspicious spot with moisture
+              An inspection maps every suspicious spot with moisture
               meters and tells you which ones matter and which do not, with
               written findings and no obligation. That is the right next step
               for any room on this page that crossed the line above.
@@ -406,7 +406,7 @@ export default function RoomByRoomPage() {
 
       <CtaBand
         title="Found something you're unsure about?"
-        sub="A free inspection maps every suspicious spot with moisture meters, and tells you which ones matter and which don't. No obligation, written findings."
+        sub="An inspection maps every suspicious spot with moisture meters, and tells you which ones matter and which don't. No obligation, written findings."
       />
     </>
   );

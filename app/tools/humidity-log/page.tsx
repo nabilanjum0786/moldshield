@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import { siteConfig } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CtaBand } from "@/components/CtaBand";
 import { PrintButton } from "@/components/PrintButton";
 
 export const metadata: Metadata = {
-  title: `7-Day Humidity Log: Free Printable Tracker`,
+  title: `7-Day Humidity Log: Printable Tracker`,
   description:
-    "Free printable 7-day humidity log: track morning and evening readings in 3 rooms with a $10 hygrometer (EPA: below 60%, ideally 30–50%).",
+    "Printable 7-day humidity log: track morning and evening readings in 3 rooms with a $10 hygrometer (EPA: below 60%, ideally 30–50%).",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/humidity-log/` },
 };
 
@@ -21,7 +22,7 @@ const DAYS = [
   "Day 7",
 ];
 
-// Worked example row (clearly labeled EXAMPLE — realistic pattern: bathroom
+// Worked example row (clearly labeled EXAMPLE, realistic pattern: bathroom
 // and basement running above the 60% EPA threshold).
 const EXAMPLE = ["48%", "52%", "61%", "68%", "66%", "71%"];
 
@@ -49,7 +50,7 @@ export default function HumidityLogPage() {
         <Breadcrumbs
           items={[
             { name: "Home", href: "/" },
-            { name: "Free Tools", href: "/tools/" },
+            { name: "Tools", href: "/tools/" },
             { name: "7-Day Humidity Log" },
           ]}
         />
@@ -58,10 +59,10 @@ export default function HumidityLogPage() {
       <section className="block" aria-labelledby="log-h">
         <div className="wrap" style={{ maxWidth: 900 }}>
           <p className="print-box" style={{ fontSize: 13, color: "#5c6f68" }}>
-            {siteConfig.brandName} · Free homeowner tool · Print and log for 7
+            {siteConfig.brandName} · Homeowner tool · Print and log for 7
             days
           </p>
-          <p className="eyebrow">Free tool · Printable</p>
+          <p className="eyebrow">Tool · Printable</p>
           <h1 id="log-h" style={{ marginBottom: 8 }}>
             7-Day Humidity Log
           </h1>
@@ -355,9 +356,10 @@ export default function HumidityLogPage() {
       </section>
 
       <div className="no-print">
-        <CtaBand
+        <FaqSection heading="Humidity Log: FAQ" items={[{ q: "What humidity level grows mold?", aHtml: "Sustained indoor humidity above 60 percent feeds mold. EPA ideal is 30 to 50 percent." },{ q: "How often should I log humidity?", aHtml: "Daily readings in the dampest room for a week show whether the problem is weather, ventilation or a leak." },{ q: "What does the self-inspection checklist cover?", aHtml: "The checklist is a room-by-room guide you do yourself, built from EPA guidance. A professional inspection by a certified local specialist is a separate, paid service." }]} />
+      <CtaBand
           title="Numbers telling a story you don't like?"
-          sub="A free inspection maps exactly where the moisture is coming from, and what it will take to fix it for good."
+          sub="An inspection maps exactly where the moisture is coming from, and what it will take to fix it for good."
         />
       </div>
     </>

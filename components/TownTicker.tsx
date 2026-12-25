@@ -1,7 +1,7 @@
 import locations from "@/data/locations.json";
 
 /**
- * Town ticker marquee (from stitch-v2/v3) — Dayton metro towns,
+ * Town ticker marquee (from stitch-v2/v3), Dayton metro towns,
  * duplicated for a seamless infinite loop. Pauses on hover.
  */
 export function TownTicker() {
@@ -11,7 +11,7 @@ export function TownTicker() {
   ];
   const loop = [...towns, ...towns];
   return (
-    <div className="town-marquee" aria-label="Areas we serve">
+    <div className="town-marquee" aria-label="Areas covered by partner specialists">
       <div className="marquee-track" aria-hidden="true">
         {loop.map((town, i) => (
           <span key={`${town}-${i}`}>
@@ -19,7 +19,7 @@ export function TownTicker() {
           </span>
         ))}
       </div>
-      <span className="sr-only">Areas we serve: {towns.join(", ")}</span>
+      <span className="sr-only">Areas covered: {towns.join(", ")}</span>
     </div>
   );
 }

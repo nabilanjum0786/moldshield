@@ -78,7 +78,7 @@ const STEPS: {
   },
 ];
 
-/** Guided visual mold identifier — matches, never diagnoses. */
+/** Guided visual mold identifier, matches, never diagnoses. */
 export function VisualIdentifier() {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<Partial<IdAnswers>>({});
@@ -238,7 +238,7 @@ export function VisualIdentifier() {
 
           <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 18 }}>
             <Link className="more" href="/checklist/">
-              Get the free inspection checklist
+              Get the self-inspection checklist
               <Icon name="arrow" />
             </Link>
           </div>

@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Buying a Home with Mold: Disclosure Rules and Negotiation Guide`,
+  title: `Buying a Home With Mold: Disclosure Guide`,
   description:
     "How mold disclosure works when buying a home (including Ohio's disclosure form), what to do when an inspection finds mold, and how to negotiate before closing.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/buying-home/` },
@@ -74,7 +74,7 @@ export default function BuyingHomePage() {
         answer="Mold on an inspection report doesn't have to kill the deal. Undocumented mold does.. This guide covers how mold disclosure works (verified for Ohio below), what to demand when an inspection finds mold, and how to negotiate so the problem is actually solved before you close. Educational guidance, not legal advice."
       />
 
-      {/* Ohio disclosure — VERIFIED */}
+      {/* Ohio disclosure, VERIFIED */}
       <section className="block" aria-labelledby="ohio-disclosure">
         <div className="wrap">
           <span className="eyebrow reveal">Verified: Ohio</span>
@@ -548,7 +548,7 @@ export default function BuyingHomePage() {
 
       <CtaBand
         title="Buying a home with a mold flag?"
-        sub="Get a written scope and fixed quote before you negotiate, free inspection, documented findings, no obligation."
+        sub="Get a written scope and fixed quote before you negotiate, inspection, documented findings, no obligation."
       />
     </>
   );

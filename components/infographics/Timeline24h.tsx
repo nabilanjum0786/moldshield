@@ -1,4 +1,4 @@
-// Ported from the homepage template — hand-drawn SVG, real figures only.
+// Ported from the homepage template, hand-drawn SVG, real figures only.
 export function Timeline24h() {
   return (
     <svg role="img" aria-labelledby="tl-title-Timeline24h tl-desc-Timeline24h" viewBox="0 0 720 220" style={{background:"#fff",border:"1px solid var(--line)",borderRadius:"14px",marginTop:"10px",boxShadow:"var(--shadow-sm)"}}>

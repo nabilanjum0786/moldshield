@@ -1,13 +1,13 @@
 // ─────────────────────────────────────────────────────────────
-// DisclosureNotice — reusable conflict-of-interest disclosure.
+// DisclosureNotice, reusable conflict-of-interest disclosure.
 // variant="short": one-liner for tool pages.
 // variant="full":  paragraph for about/methodology pages.
 //
 // HONESTY RULE: only describe revenue streams that exist or are
 // explicitly planned in lib/site-config.ts / the project plan.
 // - Lead Smart pay-per-call: PLANNED (signup deferred; phone number
-//   is a placeholder until approved) — NOT yet active.
-// - Affiliate links (e.g. hygrometers): PLANNED — not active yet.
+//   is a placeholder until approved), NOT yet active.
+// - Affiliate links (e.g. hygrometers): PLANNED, not active yet.
 // No invented revenue streams, ever.
 // ─────────────────────────────────────────────────────────────
 import { siteConfig } from "@/lib/site-config";
@@ -28,7 +28,7 @@ export function DisclosureNotice({
           <div className="card reveal" style={{ maxWidth: 780 }}>
             <p>
               {siteConfig.brandName} is a lead-generation website: we publish
-              free mold guidance, and we earn money when visitors call the
+              mold guidance, and we earn money when visitors call the
               phone number on our pages. Our call partner pays us for
               qualifying calls (pay-per-call).
             </p>

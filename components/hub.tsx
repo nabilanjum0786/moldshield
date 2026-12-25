@@ -5,7 +5,7 @@ import { HeroCtas, TrustBadges } from "./Hero";
 import type { RiskCard } from "@/data/types";
 
 /**
- * HubHero — hero for state/city/town/service-in-city pages.
+ * HubHero, hero for state/city/town/service-in-city pages.
  * H1 + 50–70 word speakable answer + dual CTA + trust badges.
  */
 export function HubHero({
@@ -31,7 +31,7 @@ export function HubHero({
   );
 }
 
-/** Q&A callout block (speakable) — from the template's inline question bank. */
+/** Q&A callout block (speakable), from the template's inline question bank. */
 export function QaCallout({
   q,
   children,
@@ -48,7 +48,7 @@ export function QaCallout({
 }
 
 /**
- * ServicesStrip — the 5 pillar cards scoped to a place.
+ * ServicesStrip, the 5 pillar cards scoped to a place.
  * `hrefFor(serviceSlug)` decides the target: state hubs point at national
  * pillars; city/town pages point at service-in-city pages.
  */
@@ -101,11 +101,11 @@ export function ServicesStrip({
             >
               <h3 style={{ color: "#fff" }}>Not sure where to start?</h3>
               <p style={{ color: "#cfe3db" }}>
-                Book a free inspection. We&apos;ll find it.
+                Book an inspection. We&apos;ll find it.
               </p>
               <a href="#final-cta" style={{ color: "#ffd98a" }}>
                 <strong>
-                  Book free inspection <Icon name="arrow" />
+                  Book inspection <Icon name="arrow" />
                 </strong>
               </a>
             </div>

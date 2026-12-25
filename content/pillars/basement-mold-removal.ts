@@ -1,18 +1,18 @@
 import type { PillarContent } from "../blocks";
 
 /**
- * PILLAR 2/5 — Basement Mold Removal.
+ * PILLAR 2/5, Basement Mold Removal.
  * Follows the attic pillar's structure, depth, and tone.
  * 100% original content. No copied data.
  */
 export const basementMoldRemoval: PillarContent = {
   slug: "basement-mold-removal",
   name: "Basement Mold Removal",
-  metaTitle: "Basement Mold Removal | Certified Remediation & Moisture Control",
+  metaTitle: "Basement Mold Removal: Causes, Cost & Process",
   metaDescription:
-    "Professional basement mold removal: inspection, HEPA remediation, drywall removal, sump pump and drainage fixes. Transparent pricing, free inspections.",
+    "Professional basement mold removal: inspection, HEPA remediation, drywall removal, sump pump and drainage fixes. Transparent pricing, inspections.",
   heroAnswer:
-    "Basement mold removal is the professional remediation of mold growing on foundation walls, floor joists, and drywall, most often caused by foundation seepage, hydrostatic pressure, sump pump failures, or chronic high humidity. Certified technicians contain the area, remove contaminated porous materials, HEPA-treat masonry and wood, then fix the moisture source with drainage or dehumidification so the mold cannot return.",
+    "Basement mold removal is the professional remediation of mold growing on foundation walls, floor joists, and drywall, most often caused by foundation seepage, hydrostatic pressure, sump pump failures, or chronic high humidity. Certified local specialists contain the area, remove contaminated porous materials, HEPA-treat masonry and wood, then fix the moisture source with drainage or dehumidification so the mold cannot return.",
   areaServed: ["Ohio", "Dayton"],
 
   blocks: [
@@ -22,7 +22,7 @@ export const basementMoldRemoval: PillarContent = {
     },
     {
       type: "p",
-      text: "A basement is a concrete box sitting in damp soil, which makes it the most mold-prone room in most American homes. Concrete and block walls are porous, the air down there barely moves, and groundwater is constantly pressing in from outside. Mold doesn't need a flood to get started; it needs sustained dampness, and basements specialize in exactly that. These are the five moisture sources behind nearly every basement job we see:",
+      text: "A basement is a concrete box sitting in damp soil, which makes it the most mold-prone room in most American homes. Concrete and block walls are porous, the air down there barely moves, and groundwater is constantly pressing in from outside. Mold doesn't need a flood to get started; it needs sustained dampness, and basements specialize in exactly that. These are the five moisture sources behind nearly every basement job specialists see:",
     },
     {
       type: "list",
@@ -45,7 +45,7 @@ export const basementMoldRemoval: PillarContent = {
     },
     {
       type: "p",
-      text: "This distinction matters because efflorescence and mold demand completely different responses. Efflorescence is harmless mineral salt. It tells you water is moving through your foundation, which is worth addressing, but there's nothing toxic to remediate. Mold on the same wall means active growth that needs professional removal. We've been called to plenty of homes where a homeowner scrubbed 'mold' that was efflorescence for a year, and, more dangerously, ignored actual mold because they assumed the white powder was 'just minerals.' If the growth is dark, green, gray, or black and fuzzy, treat it as mold until a professional says otherwise.",
+      text: "This distinction matters because efflorescence and mold demand completely different responses. Efflorescence is harmless mineral salt. It tells you water is moving through your foundation, which is worth addressing, but there's nothing toxic to remediate. Mold on the same wall means active growth that needs professional removal. Specialists are called to plenty of homes where a homeowner scrubbed 'mold' that was efflorescence for a year, and, more dangerously, ignored actual mold because they assumed the white powder was 'just minerals.' If the growth is dark, green, gray, or black and fuzzy, treat it as mold until a professional says otherwise.",
     },
     {
       type: "p",
@@ -82,7 +82,7 @@ export const basementMoldRemoval: PillarContent = {
       type: "p",
       text: "This is also why basement mold so often shows up as a mystery: allergy symptoms that are worst in the morning, a musty note in the upstairs hallway you can't place, a child's congestion that clears up at school and returns at home. If your family feels better away from the house (on vacation, at work, at school) and worse within hours of returning, the basement is the first place a professional should look, even if nobody's been down there in months.",
     },
-    { type: "h2", text: "Our Basement Mold Removal Process" },
+    { type: "h2", text: "The Basement Mold Removal Process" },
     {
       type: "p",
       text: "Basement jobs follow a documented six-step protocol built around one reality: you can't remediate what you can't see, and in basements most of the mold is hidden. You receive photo documentation at every stage.",
@@ -120,14 +120,14 @@ export const basementMoldRemoval: PillarContent = {
     { type: "h2", text: "Basement Mold Removal Cost" },
     {
       type: "p",
-      text: "We publish real price ranges because you should be able to budget before anyone touches your basement. Your free inspection produces an exact written quote. The ranges below reflect what most homeowners actually pay, based on current national cost data:",
+      text: "MoldMelt publishes real price ranges because you should be able to budget before anyone touches your basement. Your inspection produces an exact written quote. The ranges below reflect what most homeowners actually pay, based on current national cost data:",
     },
     {
       type: "table",
       caption: "Typical basement mold remediation pricing",
       head: ["Service", "Typical Range", "Notes"],
       rows: [
-        ["Inspection & moisture mapping", "$0 (free)", "Written findings + photos; credited toward any work"],
+        ["Inspection & moisture mapping", "Fee confirmed when you book", "Written findings + photos; credited toward any work"],
         ["Small area (under 25 sq ft), unfinished", "$500 – $1,500", "Surface treatment, minimal containment"],
         ["Moderate area (25–100 sq ft)", "$1,500 – $3,500", "Most common job size"],
         ["Large area (100+ sq ft)", "$3,500 – $6,000", "Extensive containment, joist treatment"],
@@ -138,7 +138,7 @@ export const basementMoldRemoval: PillarContent = {
     },
     {
       type: "p",
-      text: "Flooding-related jobs in finished basements run higher (often $6,000 to $15,000) because floodwater is contaminated and everything porous must go. Your inspector will tell you plainly which category your job falls into during the free visit. The written quote is fixed before work starts; we never upsell mid-job.",
+      text: "Flooding-related jobs in finished basements run higher (often $6,000 to $15,000) because floodwater is contaminated and everything porous must go. Your inspector will tell you plainly which category your job falls into during the inspection visit. The written quote is fixed before work starts.",
     },
     { type: "h2", text: "Why Finished Basements Cost More to Remediate" },
     {
@@ -207,12 +207,12 @@ export const basementMoldRemoval: PillarContent = {
     },
     {
       type: "p",
-      text: "This is the conversation we have on nearly every basement job, because homeowners often call asking for one when they need both. If your basement has active seepage (water entering at the floor-wall joint after rain, a sump pit that can't keep up), remediation alone buys you months, not years. The honest sequence is: remediate the mold under containment, then install the drainage or waterproofing that keeps water out permanently. Be wary of any contractor who offers to 'seal' an actively wet basement with paint-on coatings and calls it waterproofing. Coatings manage vapor, not liquid water, and hydrostatic pressure laughs at paint. For chronic water entry, an interior French drain tied to a sump pit (typically $3,000 to $7,000) is the workhorse solution; exterior excavation and membranes ($5,000 to $15,000) are the gold standard when the budget allows.",
+      text: "This is the conversation specialists have on nearly every basement job, because homeowners often call asking for one when they need both. If your basement has active seepage (water entering at the floor-wall joint after rain, a sump pit that can't keep up), remediation alone buys you months, not years. The honest sequence is: remediate the mold under containment, then install the drainage or waterproofing that keeps water out permanently. Be wary of any contractor who offers to 'seal' an actively wet basement with paint-on coatings and calls it waterproofing. Coatings manage vapor, not liquid water, and hydrostatic pressure laughs at paint. For chronic water entry, an interior French drain tied to a sump pit (typically $3,000 to $7,000) is the workhorse solution; exterior excavation and membranes ($5,000 to $15,000) are the gold standard when the budget allows.",
     },
-    { type: "h2", text: "What Happens During Your Free Inspection" },
+    { type: "h2", text: "What Happens During Your inspection" },
     {
       type: "p",
-      text: "Knowing what to expect takes the anxiety out of the call. Here's exactly what our inspector does in your basement (usually in 45 to 60 minutes):",
+      text: "Knowing what to expect takes the anxiety out of the call. Here's exactly what the partner specialist's inspector does in your basement (usually in 45 to 60 minutes):",
     },
     {
       type: "list",
@@ -220,8 +220,8 @@ export const basementMoldRemoval: PillarContent = {
         "Walk the full perimeter with a moisture meter, checking walls, slab, and rim joists for elevated readings.",
         "Thermal imaging scan to find cold, damp areas hiding behind finished walls (no demolition needed to look).",
         "Sump pit, discharge line, and grading assessment to identify where the water is actually coming from.",
-        "Air and surface samples only if needed. Many jobs are diagnosable visually, and we won't sell you testing you don't need.",
-        "A written findings report with photos, a fixed quote, and a moisture-control plan, yours to keep whether you hire us or not.",
+        "Air and surface samples only if needed. Many jobs are diagnosable visually, and testing you don't need should not be sold to you.",
+        "A written findings report with photos, a fixed quote, and a moisture-control plan, yours to keep whether you hire the specialist or not.",
       ],
     },
     {
@@ -230,8 +230,8 @@ export const basementMoldRemoval: PillarContent = {
     },
     {
       type: "cta",
-      title: "Musty Basement? Get a Free Inspection.",
-      body: "Certified inspector, moisture mapping (including behind finished walls), written findings with photos. Free, no obligation. If your basement is clean, we'll tell you so.",
+      title: "Musty Basement? Book an inspection.",
+      body: "Certified inspector, moisture mapping (including behind finished walls), written findings with photos. Written plan included. If your basement is clean, the inspector will tell you so.",
     },
   ],
 
@@ -239,7 +239,7 @@ export const basementMoldRemoval: PillarContent = {
     {
       question: "How much does basement mold removal cost?",
       answer:
-        "Most homeowners pay $1,500 to $3,500 for a moderate basement remediation, with small unfinished-area jobs starting around $500 and large or finished-basement projects reaching $6,000 to $10,000 or more. Sump pump installation adds $1,000 to $2,500 if the moisture source needs fixing. Your free inspection produces an exact written quote.",
+        "Most homeowners pay $1,500 to $3,500 for a moderate basement remediation, with small unfinished-area jobs starting around $500 and large or finished-basement projects reaching $6,000 to $10,000 or more. Sump pump installation adds $1,000 to $2,500 if the moisture source needs fixing. Your inspection produces an exact written quote.",
     },
     {
       question: "Is the white powdery stuff on my basement walls mold?",
@@ -269,7 +269,7 @@ export const basementMoldRemoval: PillarContent = {
     {
       question: "Does homeowners insurance cover basement mold removal?",
       answer:
-        "It depends entirely on the water source. Insurance typically covers mold from a sudden, accidental event like a burst pipe, but excludes mold from seepage, groundwater, or long-term maintenance issues, and standard policies exclude flooding, which needs separate flood insurance. We document the cause thoroughly, which is exactly what your adjuster needs to evaluate the claim.",
+        "It depends entirely on the water source. Insurance typically covers mold from a sudden, accidental event like a burst pipe, but excludes mold from seepage, groundwater, or long-term maintenance issues, and standard policies exclude flooding, which needs separate flood insurance. The partner specialist documents the cause thoroughly, which is exactly what your adjuster needs to evaluate the claim.",
     },
     {
       question: "How long does basement mold remediation take?",
@@ -279,7 +279,7 @@ export const basementMoldRemoval: PillarContent = {
     {
       question: "Do you have to tear out the drywall if there's mold behind it?",
       answer:
-        "Yes. Moldy drywall can't be cleaned, only removed, because mold grows through the porous gypsum, not just on the surface. We cut out drywall well beyond the visible growth, since colonies spread inside the cavity before showing. It's the part of the job homeowners dislike hearing about, but skipping it is why cheap remediation jobs fail within a year.",
+        "Yes. Moldy drywall can't be cleaned, only removed, because mold grows through the porous gypsum, not just on the surface. Drywall is cut out well beyond the visible growth, since colonies spread inside the cavity before showing. It's the part of the job homeowners dislike hearing about, but skipping it is why cheap remediation jobs fail within a year.",
     },
     {
       question: "My sump pump failed during a storm. How worried should I be about mold?",
@@ -289,12 +289,12 @@ export const basementMoldRemoval: PillarContent = {
     {
       question: "Can we stay in the house during basement mold removal?",
       answer:
-        "Yes, in nearly all cases. The work zone is sealed under negative-air containment and basement HVAC returns are blocked off, so spores can't migrate upstairs during the work. You'll hear equipment during the day. We only recommend temporary relocation for severe whole-house contamination, which your inspector will flag honestly during the free visit if it applies.",
+        "Yes, in nearly all cases. The work zone is sealed under negative-air containment and basement HVAC returns are blocked off, so spores can't migrate upstairs during the work. You'll hear equipment during the day. Temporary relocation is only recommended for severe whole-house contamination, which your inspector will flag honestly during the inspection visit if it applies.",
     },
     {
       question: "How much does basement mold removal cost for a finished basement?",
       answer:
-        "Finished basements cost more than unfinished ones: $3,000 to $10,000 or more, versus $500 to $3,500 for a moderate unfinished-area job. The difference is the materials. Drywall, insulation, and carpet are porous, so affected sections must be cut out and replaced rather than cleaned. Flooding-related jobs in finished basements run higher still, often $6,000 to $15,000. Your free inspection produces an exact written quote with remediation and reconstruction as separate line items.",
+        "Finished basements cost more than unfinished ones: $3,000 to $10,000 or more, versus $500 to $3,500 for a moderate unfinished-area job. The difference is the materials. Drywall, insulation, and carpet are porous, so affected sections must be cut out and replaced rather than cleaned. Flooding-related jobs in finished basements run higher still, often $6,000 to $15,000. Your inspection produces an exact written quote with remediation and reconstruction as separate line items.",
     },
   ],
 

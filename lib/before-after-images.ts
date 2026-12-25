@@ -1,4 +1,4 @@
-// Before/after photos — AI-generated illustrations, honestly labeled.
+// Before/after photos, AI-generated illustrations, honestly labeled.
 // One per pillar (keyed by pillar slug). Used by the pillar template
 // (app/services/[service]/page.tsx) and the town-service template
 // (app/[state]/[city]/[page]/page.tsx), shown right after the hero.

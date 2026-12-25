@@ -24,7 +24,7 @@ function fmt(n: number) {
   return "$" + (Math.round(n / 50) * 50).toLocaleString("en-US");
 }
 
-/** Cost estimator (§5) — real 2026 HomeAdvisor ranges, client-side. */
+/** Cost estimator (§5), real 2026 HomeAdvisor ranges, client-side. */
 export function CostEstimator() {
   const [area, setArea] = useState(0);
   const [sev, setSev] = useState<(typeof SEVERITIES)[number]["value"]>("moderate");
@@ -94,19 +94,20 @@ export function CostEstimator() {
         <div className="big">{range}</div>
         <p style={{ margin: "8px 0 0", fontSize: 14.5 }}>
           {range
-            ? "Based on 2026 HomeAdvisor national ranges for your area and severity. A free inspection gives an exact written quote."
+            ? "Based on 2026 HomeAdvisor national ranges for your area and severity. An inspection gives an exact written quote."
             : ""}
         </p>
         <p style={{ margin: "10px 0 0" }}>
           <Link className="more" href="#final-cta">
-            Get an exact quote: free inspection
+            Get an exact quote: inspection
             <Icon name="arrow" />
           </Link>
         </p>
       </div>
       <p className="disclaimer">
-        Estimate only, based on published 2026 national ranges. Your free
-        inspection gives an exact, written quote.
+        Estimate only, based on published 2026 national ranges. Your inspection
+        produces the exact written quote; a professional inspection by a
+        certified local specialist is a separate, paid service.
       </p>
     </div>
   );

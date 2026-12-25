@@ -1,7 +1,7 @@
 // ─────────────────────────────────────────────────────────────
-// DATA SLOT TYPES — every {{SLOT}} from the five HTML templates,
+// DATA SLOT TYPES, every {{SLOT}} from the five HTML templates,
 // typed. The Groq pipeline fills these; routes render from them.
-// Fields that have no verified source stay `null` — never invented.
+// Fields that have no verified source stay `null`, never invented.
 // ─────────────────────────────────────────────────────────────
 
 export type FaqItem = { q: string; aHtml: string };
@@ -33,7 +33,7 @@ export type RiskCard = {
 // {{STATE_AVG_HUMIDITY}} {{STATE_HOUSING_AGE}} {{STATE_FLOOD_RISK}}
 // {{STATE_COST_NOTE}} {{STATE_MOLD_LAW_NOTE}} {{CITY_CARDS}}
 // {{CITY_CARDS_INLINE}}
-// NOTE: phone is NOT a data slot — one site-wide number lives in
+// NOTE: phone is NOT a data slot, one site-wide number lives in
 // lib/site-config.ts (phoneDisplay/phoneHref). Same for brand name.
 export type StateData = {
   slug: string;
@@ -147,7 +147,7 @@ export type PillarSlotData = {
 
 // ── STORM RESPONSE slots (Workstream F) ─────────────────────────────
 // One record per verified storm event. Every field must come from the
-// NOAA Storm Events Database record (or verified local news) — nothing
+// NOAA Storm Events Database record (or verified local news), nothing
 // here is invented. Records are created by scripts/generate-storm-page.mjs,
 // which REFUSES to run without eventType + eventDate.
 export type StormEventRecord = {
@@ -159,7 +159,7 @@ export type StormEventRecord = {
   stateAbbr: string | null;
   /** NOAA event type, e.g. "Flash Flood" */
   eventType: string;
-  /** YYYY-MM-DD — from the NOAA BEGIN_DATE_TIME */
+  /** YYYY-MM-DD, from the NOAA BEGIN_DATE_TIME */
   eventDate: string;
   eventEndDate: string | null;
   /** Human label, e.g. "6:45 PM – 7:45 PM Eastern" */

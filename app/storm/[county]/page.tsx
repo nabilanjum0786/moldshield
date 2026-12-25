@@ -18,7 +18,7 @@ import {
 /**
  * Storm Response county page (Workstream F).
  *
- * Renders ONE verified storm event from data/storm-events.json — a file
+ * Renders ONE verified storm event from data/storm-events.json, a file
  * written ONLY by scripts/generate-storm-page.mjs from real NOAA Storm
  * Events Database records (or verified local news). This template never
  * invents events, dates, or damage figures; unknown counties 404.
@@ -27,7 +27,7 @@ import {
 export const revalidate = 3600;
 
 /**
- * Only counties in data/storm-events.json get pages — anything else 404s
+ * Only counties in data/storm-events.json get pages, anything else 404s
  * cleanly instead of hitting the dynamic-render path.
  */
 export const dynamicParams = false;
@@ -48,8 +48,8 @@ export async function generateMetadata({
   if (!r) return {};
   const place = r.stateAbbr ? `${r.countyName}, ${r.stateAbbr}` : r.countyName;
   return {
-    title: `${r.eventType} in ${place}: 48-Hour Mold Action Plan`,
-    description: `A ${r.eventType.toLowerCase()} hit ${place} on ${formatDate(r.eventDate)}. What to do in the first 24–72 hours: EPA-anchored checklist and a free mold triage.`,
+    title: `${place} Flood: 48-Hour Mold Plan`,
+    description: `A ${r.eventType.toLowerCase()} hit ${place} on ${formatDate(r.eventDate)}. What to do in the first 24–72 hours: EPA-anchored checklist and a mold triage.`,
     alternates: { canonical: `${siteConfig.siteUrl}/storm/${r.countySlug}/` },
   };
 }
@@ -63,7 +63,7 @@ function formatDate(iso: string): string {
   });
 }
 
-/** EPA-anchored 24–72h checklist. Generic and honest — no invented deadlines. */
+/** EPA-anchored 24–72h checklist. Generic and honest, no invented deadlines. */
 const CHECKLIST: { name: string; text: string }[] = [
   {
     name: "Safety first: don't enter standing water",
@@ -507,7 +507,7 @@ export default async function StormCountyPage({
               <li>
                 <strong>Behind baseboards and inside wall cavities.</strong>{" "}
                 The musty smell with no visible source is the giveaway
-                , if you can smell it but can&apos;t see it, it&apos;s
+               , if you can smell it but can&apos;t see it, it&apos;s
                 behind something.
               </li>
               <li>
@@ -685,7 +685,7 @@ export default async function StormCountyPage({
       {/* ── Triage tool (embedded, not a dead link) ── */}
       <section className="block alt" aria-labelledby="triage-h">
         <div className="wrap" style={{ maxWidth: 860 }}>
-          <span className="eyebrow">Free tool</span>
+          <span className="eyebrow">Triage tool</span>
           <h2 id="triage-h">Mold Emergency Triage: is this a call-a-pro situation?</h2>
           <p style={{ color: "var(--muted)" }}>
             Answer a few questions about what you&apos;re seeing: you&apos;ll get an
@@ -734,7 +734,7 @@ export default async function StormCountyPage({
 
       <CtaBand
         title={`Water got in? Don't wait for the smell.`}
-        sub={`Free inspection in ${place}: we'll moisture-map the damage and tell you honestly whether it's a drying job or a remediation job.`}
+        sub={`Inspection in ${place}: we'll moisture-map the damage and tell you honestly whether it's a drying job or a remediation job.`}
       />
     </>
   );

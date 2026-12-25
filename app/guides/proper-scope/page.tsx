@@ -33,7 +33,7 @@ const FAQS = [
   {
     question: "How long should a mold remediation job take?",
     answer:
-      "One to three days is typical for a contained residential job; three to ten-plus days for whole-house or extensive work. The drying phase takes longer than the cleaning. A scope that promises same-day everything for a large job is a red flag.",
+      "One to three days is typical for a contained residential job; three to ten-plus days for whole-house or extensive work. The drying phase takes longer than the cleaning. A scope that promises prompt everything for a large job is a red flag.",
   },
   {
     question: "What happens if the contractor finds more mold once work starts?",
@@ -340,7 +340,7 @@ export default function ProperScopePage() {
             </p>
             <p>
               This is why the timeline in the scope matters and why it should
-              not promise same-day everything for a large job. Typical
+              not promise prompt everything for a large job. Typical
               contained jobs run 1–3 days; whole-house jobs run 3–10+ days, and the drying phase takes longer than the cleaning. A scope
               that promises a large job finished in a day is not efficient;
               it is skipping the drying. Ask the contractor how drying will
@@ -531,7 +531,7 @@ export default function ProperScopePage() {
 
       <CtaBand
         title="Get a quote that passes this checklist"
-        sub="Free inspection, written 10-item scope, fixed price, photo documentation, and independent clearance. That's the whole job. Nothing less."
+        sub="Inspection, written 10-item scope, fixed price, photo documentation, and independent clearance. That's the whole job. Nothing less."
       />
     </>
   );

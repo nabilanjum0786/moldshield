@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
 /**
- * Reveal — IntersectionObserver scroll-reveal (ported from stitch-v3).
+ * Reveal, IntersectionObserver scroll-reveal (ported from stitch-v3).
  * Adds .is-visible when the element enters the viewport (once).
  * Honors prefers-reduced-motion via CSS.
  */
@@ -46,7 +46,7 @@ export function Reveal({
 }
 
 /**
- * CountUp — animated number counter (ported from stitch-v3).
+ * CountUp, animated number counter (ported from stitch-v3).
  * Eases from 0 to `value` when scrolled into view.
  */
 export function CountUp({

@@ -1,0 +1,47 @@
+{
+  "slug": "englewood",
+  "citySlug": "dayton",
+  "stateSlug": "ohio",
+  "name": "Englewood",
+  "population": 13282,
+  "housingPre1980Pct": 64.0,
+  "moldStory": "Englewood's signature mold space is under the floor. Crawl spaces are documented as common in Englewood ranch homes, and an uncovered dirt floor releases humidity into the rooms above all summer. Homes near the river and MetroPark bottomland also dry more slowly than upland subdivisions after wet weather.",
+  "neighborhoods": [
+    "Downtown Englewood",
+    "National Road corridor",
+    "Englewood Reserve",
+    "Englewood Hills",
+    "Northmoor",
+    "Northwood"
+  ],
+  "zips": [],
+  "landmarks": [
+    "Englewood Dam",
+    "Englewood MetroPark",
+    "Centennial Park",
+    "Grossnickle Memorial Park"
+  ],
+  "intro": "Englewood was founded in 1841 as Harrisburg at the National Road and Dayton-Covington Pike crossroads, grew slowly to barely 600 people by 1940, and built most of its housing after the war: ranches, split-levels, Cape Cods, and colonial two-stories from the 1940s to the 1990s. The Englewood Dam, an earthen dry dam built 1918 to 1921 across the Stillwater River, passes normal flow through two conduits and stores floodwater in the basin upstream, where Englewood MetroPark now sits. U.S. 40 still crosses on the dam crest.",
+  "moldNote": "Englewood mold risk pairs a dry-dam river corridor with ranch crawl spaces: 64.0% pre-1980 housing, dirt-floor crawls under bedrooms, and bottomland lots near the Stillwater.",
+  "costNote": "Published market ranges: $10 to $25 per square foot; metro sources $500 to $10,000+ by job type and location. Exact quote after inspection.",
+  "problemCards": [
+    {
+      "title": "Dirt-floor crawl spaces",
+      "body": "Many Englewood ranches sit over crawl spaces. An uncovered dirt floor puts humidity into the living space above it.",
+      "serviceSlug": "crawl-space-mold-remediation"
+    },
+    {
+      "title": "River-side versus upland lots",
+      "body": "Homes near the Stillwater bottomland and MetroPark basin behave differently from upland subdivisions in spring thaw.",
+      "serviceSlug": "basement-mold-removal"
+    },
+    {
+      "title": "Cape Cod kneewalls",
+      "body": "1940s to 1970s Cape Cods and split-levels hide attic mold at kneewalls where bathroom steam and thin insulation meet.",
+      "serviceSlug": "attic-mold-removal"
+    }
+  ],
+  "heroAnswer": "Englewood is the Stillwater River town north of Dayton, where the Englewood dry dam and its 1,900-acre MetroPark basin store floodwater. About 64.0% of homes predate 1980, and ranch crawl spaces are a documented local pattern. MoldMelt connects Englewood homeowners with certified local mold specialists for inspection, transparent pricing, and photo-documented work.",
+  "metaTitle": "Mold Remediation in Englewood, OH",
+  "metaDescription": "Mold remediation in Englewood, OH by certified local specialists MoldMelt connects you with. 64.0% of homes predate 1980. Published price ranges."
+}

@@ -26,7 +26,7 @@ import { PILLAR_IMAGES } from "@/lib/before-after-images";
 export const revalidate = 3600;
 
 // ─────────────────────────────────────────────────────────────
-// Severity tiers — 1:1 with lib/triage-engine.ts verdicts.
+// Severity tiers, 1:1 with lib/triage-engine.ts verdicts.
 // RED/YELLOW/GREEN are the engine's VerdictLevel; the copy below
 // restates the engine's RED/YELLOW/GREEN trigger conditions only.
 // ─────────────────────────────────────────────────────────────
@@ -97,7 +97,7 @@ const TOOL_CARDS: Record<string, ToolCard> = {
     name: "Cost Estimator",
     href: "/#tools-h",
     blurb:
-      "A 30-second ballpark from 2026 HomeAdvisor national ranges, your free inspection gives the exact written quote.",
+      "A 30-second ballpark from 2026 HomeAdvisor national ranges, your inspection gives the exact written quote.",
   },
   "flood-planner": {
     name: "14-Day Flood Recovery Planner",
@@ -115,7 +115,7 @@ const TOOL_CARDS: Record<string, ToolCard> = {
     name: "Visual Mold Identifier",
     href: "/tools/mold-identifier/",
     blurb:
-      "Describe what you're seeing: we'll tell you what it's most consistent with, and what to do next.",
+      "Describe what you're seeing to learn what it's most consistent with, and what to do next.",
   },
   "mold-myths": {
     name: "Mold Myths, Debunked",
@@ -124,10 +124,10 @@ const TOOL_CARDS: Record<string, ToolCard> = {
       "Black mold, bleach, ozone machines: what the EPA and CDC actually say about common mold myths.",
   },
   checklist: {
-    name: "Homeowner's Mold Inspection Checklist",
+    name: "Mold Self-Inspection Checklist",
     href: "/checklist/",
     blurb:
-      "Free printable room-by-room mold inspection checklist, built from EPA guidance.",
+      "Printable room-by-room mold self-inspection checklist, built from EPA guidance.",
   },
   "humidity-log": {
     name: "7-Day Humidity Log",
@@ -236,7 +236,7 @@ export default async function ServicePillarPage({
         </div>
       </section>
 
-      {/* Before/after photo — AI illustration, honestly labeled */}
+      {/* Before/after photo, AI illustration, honestly labeled */}
       {PILLAR_IMAGES[pillar.slug] && (
         <section className="block" aria-label={`${pillar.name} before and after`}>
           <div className="wrap">
@@ -269,7 +269,7 @@ export default async function ServicePillarPage({
         </section>
       )}
 
-      {/* How urgent is your situation? — severity tiers mirror triage-engine.ts */}
+      {/* How urgent is your situation?, severity tiers mirror triage-engine.ts */}
       <section className="block" aria-labelledby="urgency-h">
         <div className="wrap">
           <span className="eyebrow reveal">Urgency Check</span>
@@ -277,7 +277,7 @@ export default async function ServicePillarPage({
             How Urgent Is Your Situation?
           </h2>
           <p className="lede reveal">
-            Mold jobs fall into three urgency tiers: the same tiers our
+            Mold jobs fall into three urgency tiers: the same tiers the
             triage tool uses to decide what you should do next.
           </p>
           <div className="grid cols-3" style={{ marginTop: 24 }}>
@@ -313,7 +313,7 @@ export default async function ServicePillarPage({
                   Maps to {sev.verdict}
                 </p>
                 <Link className="more" href="/tools/">
-                  Run the free 2-minute triage <Icon name="arrow" />
+                  Run the 2-minute triage <Icon name="arrow" />
                 </Link>
               </div>
             ))}
@@ -331,12 +331,12 @@ export default async function ServicePillarPage({
       {/* Tools for this job */}
       <section className="block alt" aria-labelledby="job-tools-h">
         <div className="wrap">
-          <span className="eyebrow reveal">Free Tools</span>
+          <span className="eyebrow reveal">Tools</span>
           <h2 id="job-tools-h" className="reveal">
             Tools for This Job
           </h2>
           <p className="lede reveal">
-            Free, no-signup tools that go with {pillar.name.toLowerCase()},
+            No-signup tools that go with {pillar.name.toLowerCase()},
             built from EPA guidance.
           </p>
           <div className="grid cols-2" style={{ marginTop: 24 }}>
@@ -357,12 +357,12 @@ export default async function ServicePillarPage({
         </div>
       </section>
 
-      {/* Related services — the internal-linking engine */}
+      {/* Related services, the internal-linking engine */}
       <section className="block alt" aria-labelledby="related-h">
         <div className="wrap">
           <span className="eyebrow reveal">Keep Exploring</span>
           <h2 id="related-h" className="reveal">
-            Our Mold Remediation Services
+            Mold Remediation Services
           </h2>
           <div className="grid cols-2" style={{ marginTop: 24 }}>
             {related.map((s, i) => (
@@ -387,19 +387,19 @@ export default async function ServicePillarPage({
         <div className="wrap">
           <span className="eyebrow reveal">Coverage</span>
           <h2 id="areas-h" className="reveal">
-            Areas We Serve
+            Areas Covered by Partner Specialists
           </h2>
           <p className="lede reveal">
-            Proudly serving homeowners across{" "}
+            Partner specialists cover homeowners across{" "}
             {states.map((st, i) => (
               <span key={st.slug}>
                 {i > 0 && ", "}
                 <Link href={`/${st.slug}/`}>{st.name}</Link>
               </span>
             ))}
-            , including{" "}
+           , including{" "}
             <Link href="/ohio/dayton/">Dayton</Link> and surrounding
-            communities. More service areas opening soon.
+            communities.
           </p>
         </div>
       </section>
@@ -409,10 +409,10 @@ export default async function ServicePillarPage({
       {pillar.slug === "mold-inspection-testing" && <ChecklistCta />}
 
       <CtaBand
-        title={`Get Your Free ${pillar.name} Inspection`}
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
+        title={`Book Your ${pillar.name} Inspection`}
+        sub="A certified local specialist finds the mold, scopes the job, and gives you a written quote."
       />
-      {/* Disclosure — end of page, above the footer (trust first, disclosure last) */}
+      {/* Disclosure, end of page, above the footer (trust first, disclosure last) */}
       <div className="wrap" style={{ marginTop: 24, marginBottom: 24 }}>
         <DisclosureNotice variant="short" />
       </div>

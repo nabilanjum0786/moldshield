@@ -1,0 +1,48 @@
+{
+  "slug": "clayton",
+  "citySlug": "dayton",
+  "stateSlug": "ohio",
+  "name": "Clayton",
+  "population": 13296,
+  "housingPre1980Pct": 70.8,
+  "moldStory": "Clayton is not a river town, and that is its mold story. Water arrives through Wolf Creek tributaries, springs along creek bluffs, and farm-era drainage on large lots, while ranch homes and 1800s farmhouses each hide moisture differently. Sharing Northmont schools with Englewood does not make the two towns' water problems the same.",
+  "neighborhoods": [
+    "Old Salem village core",
+    "Village of North Clayton",
+    "Northmont school corridor",
+    "Meadowbrook at Clayton",
+    "Westbrook Park area"
+  ],
+  "zips": [
+    "45315"
+  ],
+  "landmarks": [
+    "Northmont High School",
+    "Kleptz YMCA",
+    "Meadowbrook at Clayton",
+    "Westbrook Park"
+  ],
+  "intro": "Clayton began as Salem, platted in 1816 on the Dayton-Covington Turnpike, and stayed rural after the railroad and National Road bypassed it. The modern city covers about 18.5 square miles at roughly 719 residents per square mile, formed in the late 1990s by merging the Village of Clayton with Randolph Township. Housing runs from 1800s farmsteads and large-acreage properties to ranch subdivisions and the newer Village of North Clayton planned development on U.S. 40, drained by Wolf Creek tributaries such as Baker's Creek and Little Wolf Creek rather than a riverfront.",
+  "moldNote": "Clayton mold risk is rural drainage and older stock: 70.8% pre-1980 homes, spring-fed creek bluffs, ranch crawl spaces, and farm-era grading on acreage lots.",
+  "costNote": "Published market ranges: $10 to $25 per square foot; metro sources $500 to $10,000+ by job type and location. Exact quote after inspection.",
+  "problemCards": [
+    {
+      "title": "Acreage and farmhouse checks",
+      "body": "1800s farmsteads and rural lots can have stone foundations, cellars, and drainage laid out for farming, not for a finished basement.",
+      "serviceSlug": "basement-mold-removal"
+    },
+    {
+      "title": "Ranch crawl spaces",
+      "body": "Ranch-heavy subdivisions make damp crawl spaces a Clayton check, especially where grading sends water under the house.",
+      "serviceSlug": "crawl-space-mold-remediation"
+    },
+    {
+      "title": "Creek bluffs and springs",
+      "body": "Springs dot the bluffs of Baker's Creek and Little Wolf Creek. A lot above a spring-fed bluff deserves a basement moisture reading.",
+      "serviceSlug": "mold-inspection-testing"
+    }
+  ],
+  "heroAnswer": "Clayton is a large, low-density city northwest of Dayton, formed by merging a village with Randolph Township, where farmsteads and acreage sit beside subdivisions. About 70.8% of homes predate 1980. MoldMelt connects Clayton homeowners with certified local mold specialists for inspection, transparent pricing, and photo-documented work.",
+  "metaTitle": "Mold Remediation in Clayton, OH",
+  "metaDescription": "Mold remediation in Clayton, OH by certified local specialists MoldMelt connects you with. 70.8% of homes predate 1980. Published price ranges."
+}

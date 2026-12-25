@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Selling a Home With Mold (Ohio): Disclosure, Inspection Strategy, Negotiation`,
+  title: `Selling a Home With Mold in Ohio`,
   description:
     "Ohio's mold disclosure rule, pre-listing inspection strategy, why deals die at inspection, and whether to remediate before listing or credit the buyer.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/selling-home/` },
@@ -69,7 +69,7 @@ export default function SellingHomePage() {
         answer="Mold doesn't have to cost you the sale, but undocumented mold almost always costs you something at the negotiating table. This guide covers Ohio's disclosure rule (verified below), why deals die at inspection, and the remediate-vs-credit decision. Educational guidance, not legal advice."
       />
 
-      {/* Ohio disclosure — VERIFIED (same claim as buying-home guide) */}
+      {/* Ohio disclosure, VERIFIED (same claim as buying-home guide) */}
       <section className="block" aria-labelledby="ohio-disclosure">
         <div className="wrap">
           <span className="eyebrow reveal">Verified: Ohio</span>
@@ -502,7 +502,7 @@ export default function SellingHomePage() {
               jobs 3–10+ days, but the drying phase takes longer than the
               cleaning, and clearance testing happens only after the work is
               done and the materials are verified dry. A scope that promises
-              same-day everything for a large job is a red flag, not a
+              prompt everything for a large job is a red flag, not a
               bargain.
             </p>
             <p>
@@ -523,7 +523,7 @@ export default function SellingHomePage() {
 
       <CtaBand
         title="Selling a home with a mold flag?"
-        sub="Get a written scope and fixed quote before you list, free inspection, documented findings, clearance testing available."
+        sub="Get a written scope and fixed quote before you list, inspection, documented findings, clearance testing available."
       />
     </>
   );

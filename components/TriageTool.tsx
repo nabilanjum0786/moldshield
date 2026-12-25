@@ -40,7 +40,7 @@ function SeverityBars({ level }: { level: number }) {
   );
 }
 
-/** Mold Emergency Triage Tool — 8 questions, honest rule-based verdict. */
+/** Mold Emergency Triage Tool, 8 questions, honest rule-based verdict. */
 export function TriageTool() {
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Partial<Answers>>({});
@@ -301,8 +301,8 @@ export function TriageTool() {
             )}
             <Link className="more" href="#final-cta">
               {verdict.cta === "diy"
-                ? "Still unsure? Book a free inspection"
-                : "Or book a free inspection online"}
+                ? "Still unsure? Book an inspection"
+                : "Or book an inspection online"}
               <Icon name="arrow" />
             </Link>
             {verdict.cta === "diy" && (
@@ -311,7 +311,7 @@ export function TriageTool() {
                 href="/checklist/"
                 style={{ color: "var(--accent, #F59E0B)" }}
               >
-                Want the full room-by-room version? Get the free checklist
+                Want the full room-by-room version? Get the Mold Self-Inspection Checklist
                 <Icon name="arrow" />
               </Link>
             )}

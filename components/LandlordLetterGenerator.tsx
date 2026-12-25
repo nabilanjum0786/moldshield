@@ -40,7 +40,7 @@ function Field({
   );
 }
 
-/** Landlord complaint letter generator — formal Ohio demand letter. */
+/** Landlord complaint letter generator, formal Ohio demand letter. */
 export function LandlordLetterGenerator() {
   const [form, setForm] = useState<LetterForm>(EMPTY_LETTER_FORM);
   const [generated, setGenerated] = useState(false);

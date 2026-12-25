@@ -1,4 +1,4 @@
-// Ported from the homepage template — hand-drawn SVG, real figures only.
+// Ported from the homepage template, hand-drawn SVG, real figures only.
 export function MoldIdCards() {
   return (
     <svg role="img" aria-labelledby="idc-title-MoldIdCards idc-desc-MoldIdCards" viewBox="0 0 720 300" style={{background:"#fff",border:"1px solid var(--line)",borderRadius:"14px"}}>

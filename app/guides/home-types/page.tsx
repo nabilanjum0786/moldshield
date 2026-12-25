@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold Risk by Home Type: Slab Ranches, Brick Homes, Manufactured Homes`,
+  title: `Mold Risk by Home Type`,
   description:
     "Why 1960s slab ranches, 1920s brick homes, and manufactured homes each grow mold differently: what to check in each home type, in plain terms.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/home-types/` },
@@ -545,7 +545,7 @@ export default function HomeTypesPage() {
 
       <CtaBand
         title="Know your home type, not sure about the moisture?"
-        sub="Free inspection. We'll map the moisture, identify your home's weak points, and leave you a written plan. No obligation."
+        sub="Inspection. We'll map the moisture, identify your home's weak points, and leave you a written plan. No obligation."
       />
     </>
   );

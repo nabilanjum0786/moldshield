@@ -3,7 +3,7 @@ import { siteConfig } from "@/lib/site-config";
 import { Icon } from "./icons";
 
 /**
- * Homepage hero — v3 "Clear air" structure.
+ * Homepage hero, v3 "Clear air" structure.
  * Abstract airflow visual (pure CSS/SVG, no photos), floating honesty
  * cards, staggered load-in. Copy: v3's finalized calm tone.
  */
@@ -32,8 +32,8 @@ export function Hero() {
               <Icon name="phone" />
               Call {siteConfig.phoneDisplay}
             </a>
-            <a className="btn btn-ghost" href="#tools">
-              Get a free estimate
+            <a className="btn btn-ghost" href="/tools/mold-cost-calculator/">
+              Get an estimate
               <Icon name="arrow" />
             </a>
           </div>
@@ -48,7 +48,7 @@ export function Hero() {
             </span>
             <span>
               <Icon name="check" />
-              Free inspections
+              Inspections
             </span>
           </div>
         </div>
@@ -91,7 +91,7 @@ export function Hero() {
   );
 }
 
-/** Shared trust-badge row for hub-page heroes (no emoji — icons only). */
+/** Shared trust-badge row for hub-page heroes (no emoji, icons only). */
 export function TrustBadges() {
   return (
     <div className="hero-badges" aria-label="Our approach">
@@ -105,21 +105,21 @@ export function TrustBadges() {
       </span>
       <span>
         <Icon name="check" />
-        Free inspections
+        Inspections
       </span>
     </div>
   );
 }
 
 /** Shared hero CTA row (phone + estimate). */
-export function HeroCtas({ bookLabel = "Get a free estimate" }: { bookLabel?: string }) {
+export function HeroCtas({ bookLabel = "Get an estimate" }: { bookLabel?: string }) {
   return (
     <div className="cta-row">
       <a className="btn btn-primary" href={siteConfig.phoneHref}>
         <Icon name="phone" />
         Call {siteConfig.phoneDisplay}
       </a>
-      <Link className="btn btn-ghost" href="#tools">
+      <Link className="btn btn-ghost" href="/tools/mold-cost-calculator/">
         {bookLabel}
         <Icon name="arrow" />
       </Link>

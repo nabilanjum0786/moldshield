@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-// 14-day flood/water-event action plan — pure logic, no JSX.
+// 14-day flood/water-event action plan, pure logic, no JSX.
 // Anchored on the EPA 24–48h rule (mold can begin growing within
 // 24–48 hours of water exposure) and the ~10 sq ft DIY threshold.
 // Dates are computed from the user-picked event date.
@@ -85,7 +85,7 @@ const PLAN: { title: string; actions: string[] }[] = [
     title: "One-week review",
     actions: [
       "Still damp anywhere? Extend drying: closing up wet walls guarantees a mold problem.",
-      "Any growth or persistent musty smell? Take the mold triage quiz or book a free inspection.",
+      "Any growth or persistent musty smell? Take the mold triage quiz or book an inspection.",
       "Log humidity readings morning and evening if you have a meter.",
     ],
   },

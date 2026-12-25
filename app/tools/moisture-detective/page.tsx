@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import { siteConfig } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CtaBand } from "@/components/CtaBand";
 import { MoistureDetective } from "@/components/MoistureDetective";
 
 export const metadata: Metadata = {
-  title: `Moisture Detective: Find Where the Water Is Coming From (Free)`,
+  title: `Moisture Detective: Find the Water Source`,
   description:
-    "Free interactive tool: tap the problem room, answer a few questions, and get the likely moisture sources to investigate: in the order worth checking.",
+    "Interactive tool: tap the problem room, answer a few questions, and get the likely moisture sources to investigate: in the order worth checking.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/moisture-detective/` },
 };
 
@@ -17,13 +18,13 @@ export default function MoistureDetectivePage() {
       <Breadcrumbs
         items={[
           { name: "Home", href: "/" },
-          { name: "Free Tools", href: "/tools/" },
+          { name: "Tools", href: "/tools/" },
           { name: "Moisture Detective" },
         ]}
       />
       <section className="block" aria-labelledby="md-h">
         <div className="wrap" style={{ maxWidth: 860 }}>
-          <p className="eyebrow">Free tool · Find the source</p>
+          <p className="eyebrow">Tool · Find the source</p>
           <h1 id="md-h" style={{ marginBottom: 8 }}>
             Moisture Detective
           </h1>
@@ -118,9 +119,10 @@ export default function MoistureDetectivePage() {
         </div>
       </section>
 
+      <FaqSection heading="Moisture Detective: FAQ" items={[{ q: "Why find the water source first?", aHtml: "Mold follows water. Killing growth without fixing the moisture source means it returns." },{ q: "What are common hidden sources?", aHtml: "Slow plumbing drips, bath fans venting into attics, foundation seepage and condensation on cold pipes." },{ q: "What does the self-inspection checklist cover?", aHtml: "The checklist is a room-by-room guide you do yourself, built from EPA guidance. A professional inspection by a certified local specialist is a separate, paid service." }]} />
       <CtaBand
         title="Found dampness but can't pin the source?"
-        sub="A free inspection with moisture mapping finds what guesswork misses, and tells you exactly what it costs to fix."
+        sub="An inspection with moisture mapping finds what guesswork misses, and tells you exactly what it costs to fix."
       />
     </>
   );

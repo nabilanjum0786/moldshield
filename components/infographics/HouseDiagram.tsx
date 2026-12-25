@@ -1,5 +1,5 @@
 import Link from "next/link";
-// Ported from the homepage template — hand-drawn SVG, real figures only.
+// Ported from the homepage template, hand-drawn SVG, real figures only.
 export function HouseDiagram() {
   return (
     <svg role="img" aria-labelledby="house-title-HouseDiagram house-desc-HouseDiagram" viewBox="0 0 720 460" style={{background:"#fff",border:"1px solid var(--line)",borderRadius:"14px",marginTop:"14px",boxShadow:"var(--shadow-sm)"}}>

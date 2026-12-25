@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold Playbook for Property Managers: Intake, Documentation, Vendors`,
+  title: `Mold Guide for Property Managers`,
   description:
     "A property manager's mold playbook: tenant complaint intake, documentation standards, moisture patterns, vendor vetting, and Ohio landlord obligations.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/property-managers/` },
@@ -102,7 +102,7 @@ export default function PropertyManagersPage() {
                 <div>
                   <strong>Point the tenant at formal written notice.</strong>
                   <p style={{ margin: "4px 0 0" }}>
-                    Our free{" "}
+                    The{" "}
                     <Link href="/tools/landlord-letter/">
                       landlord letter generator
                     </Link>{" "}
@@ -178,7 +178,7 @@ export default function PropertyManagersPage() {
         </div>
       </section>
 
-      {/* Multi-unit moisture patterns — general building science */}
+      {/* Multi-unit moisture patterns, general building science */}
       <section className="block" aria-labelledby="multi-unit">
         <div className="wrap">
           <span className="eyebrow reveal">
@@ -268,7 +268,7 @@ export default function PropertyManagersPage() {
         </div>
       </section>
 
-      {/* Ohio obligations — VERIFIED (reuse verified claim from letter generator) */}
+      {/* Ohio obligations, VERIFIED (reuse verified claim from letter generator) */}
       <section className="block" aria-labelledby="ohio-obligations">
         <div className="wrap">
           <span className="eyebrow reveal">Verified: Ohio law</span>
@@ -556,7 +556,7 @@ export default function PropertyManagersPage() {
 
       <CtaBand
         title="Managing mold across multiple units?"
-        sub="Free inspections with written scopes and fixed pricing, the documentation your owners and your files need."
+        sub="Inspections with written scopes and fixed pricing, the documentation your owners and your files need."
       />
     </>
   );

@@ -6,11 +6,12 @@ import { AlertSignup } from "@/components/AlertSignup";
 import { CtaBand } from "@/components/CtaBand";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { Icon } from "@/components/icons";
+import { JsonLd, faqJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Free Mold Weather Alerts`,
+  title: `Mold Weather Alerts`,
   description:
-    "Free email alerts when mold risk spikes near your ZIP: high-risk humid windows, post-flood 48-hour checklists, and seasonal prep reminders. No spam.",
+    "Email alerts when mold risk spikes near your ZIP: high-risk humid windows, post-flood 48-hour checklists, and seasonal prep reminders. No spam.",
   alternates: { canonical: `${siteConfig.siteUrl}/alerts/` },
 };
 
@@ -67,9 +68,9 @@ export default function AlertsPage() {
 
       <section className="block" aria-labelledby="alerts-h">
         <div className="wrap" style={{ maxWidth: 860 }}>
-          <p className="eyebrow">Free email alerts</p>
+          <p className="eyebrow">Email alerts</p>
           <h1 id="alerts-h" style={{ marginBottom: 10 }}>
-            Free Mold Weather Alerts
+            Mold Weather Alerts
           </h1>
           <p style={{ maxWidth: 640, color: "var(--muted)", fontSize: 17 }}>
             Mold doesn&apos;t appear out of nowhere. It follows weather. Give
@@ -124,7 +125,7 @@ export default function AlertsPage() {
       <section className="block" aria-labelledby="signup-h">
         <div className="wrap" style={{ maxWidth: 640 }}>
           <h2 id="signup-h" style={{ fontSize: 24, marginBottom: 6 }}>
-            Sign up: free, takes 20 seconds
+            Sign up in 20 seconds
           </h2>
           <p style={{ color: "var(--muted)", marginTop: 0 }}>
             One email, one ZIP, and pick which alerts you want. That&apos;s it.
@@ -143,13 +144,14 @@ export default function AlertsPage() {
           <h2 id="alerts-faq-h" style={{ fontSize: 24 }}>
             Alert questions, answered straight
           </h2>
+          <JsonLd data={faqJsonLd(FAQS)} />
           <FaqAccordion items={FAQS} />
         </div>
       </section>
 
       <CtaBand
         title="Mold risk doesn't wait. Neither should you."
-        sub="Sign up for free weather alerts, or get a professional inspection today."
+        sub="Sign up for weather alerts, or book a professional inspection."
       />
     </>
   );

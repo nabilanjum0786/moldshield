@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -8,7 +9,7 @@ import { Icon } from "@/components/icons";
 import { JsonLd, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold Guides: Myths, Home Types, Licensing, and More`,
+  title: `Mold Guides`,
   description:
     "Sourced, no-nonsense guides: mold myths debunked, mold risk by home type, room-by-room inspection, buying a home with mold, and state licensing.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/` },
@@ -56,6 +57,24 @@ const GUIDES = [
     name: "Tenant Rights and Mold",
     blurb:
       "Can you break a lease because of mold? Can you withhold rent? Written notice first, the warranty of habitability, and the painted-over mold cover-up.",
+  },
+  {
+    slug: "mold-health",
+    name: "Mold and Your Health",
+    blurb:
+      "What the science actually says about mold exposure, symptoms and who is most at risk, with sources.",
+  },
+  {
+    slug: "selling-home",
+    name: "Selling a Home With Mold",
+    blurb:
+      "Ohio disclosure, inspection strategy and negotiation when mold shows up before or during a sale.",
+  },
+  {
+    slug: "property-managers",
+    name: "Mold Guide for Property Managers",
+    blurb:
+      "Intake, documentation and vendor management for rental portfolios dealing with mold complaints.",
   },
   {
     slug: "mold-removal-companies-compared",
@@ -130,7 +149,7 @@ export default function GuidesIndexPage() {
       </section>
 
       {/* FIX 3 angle wiring: quote fairness + renter tools, Dayton stories.
-          Story pages are built by FIX 2 (app/stories/…) — paths must match. */}
+          Story pages are built by FIX 2 (app/stories/…), paths must match. */}
       <section className="block alt" aria-labelledby="tools-stories-h">
         <div className="wrap">
           <span className="eyebrow reveal">Dayton, Start Here</span>
@@ -153,7 +172,7 @@ export default function GuidesIndexPage() {
               <h3>Ohio Renter? Make Your Landlord Fix the Mold</h3>
               <p>
                 Generate a formal mold complaint letter citing Ohio Revised
-                Code §5321.04. Free, printable, ready in 2 minutes.
+                Code §5321.04. Printable, ready in 2 minutes.
               </p>
               <Link className="more" href="/tools/landlord-letter/">
                 Generate the letter <Icon name="arrow" />
@@ -190,9 +209,10 @@ export default function GuidesIndexPage() {
         </div>
       </section>
 
+      <FaqSection heading="Mold Guides: FAQ" items={[{ q: "Are these guides medical advice?", aHtml: "No. Guides are educational and cite sources such as the EPA and CDC. For health questions, talk to a qualified medical professional." },{ q: "Where should I start if I just found mold?", aHtml: "Start with the Mold Self-Inspection Checklist to map what you can see, then read the room-by-room guide. Growth over about 10 square feet is a job for a professional." },{ q: "What does the Mold Self-Inspection Checklist cover?", aHtml: "It is a room-by-room guide you work through yourself to map visible growth and moisture signs before deciding on next steps. A professional inspection by a certified local specialist is a separate, paid service." }]} />
       <CtaBand
         title="Reading is good. Inspecting is better."
-        sub="Free inspection, written scope, fixed price. We'll find the moisture and show you exactly what's happening."
+        sub="Inspection, written scope, fixed price. We'll find the moisture and show you exactly what's happening."
       />
     </>
   );

@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-// Insurance coverage decision tree — pure logic, no JSX.
+// Insurance coverage decision tree, pure logic, no JSX.
 // General guidance only: never promises coverage. Flood exclusion and
 // gradual-damage exclusion reflect standard HO-3 homeowners policy terms
 // (widely documented by III/NAIC); the verdict always defers to the

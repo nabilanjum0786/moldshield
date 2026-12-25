@@ -1,7 +1,7 @@
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { Icon } from "./icons";
-// Heavy interactives load lazily — keeps initial JS small for fast first paint.
+// Heavy interactives load lazily, keeps initial JS small for fast first paint.
 const CostEstimator = dynamic(() => import("./CostEstimator").then((m) => m.CostEstimator), {
   loading: () => <div className="tool-card" aria-busy="true"><p>Loading estimator…</p></div>,
 });
@@ -11,7 +11,7 @@ const MoldQuiz = dynamic(() => import("./MoldQuiz").then((m) => m.MoldQuiz), {
 import { CostBarChart } from "./infographics/CostBarChart";
 import { HumidityGauge } from "./infographics/HumidityGauge";
 
-/** Interactive tools section (§5) — estimator + quiz + cost/humidity visuals.
+/** Interactive tools section (§5), estimator + quiz + cost/humidity visuals.
  *  Wrapped in the v3 "Before you panic, get oriented" editorial frame. */
 export function ToolsSection() {
   return (

@@ -10,7 +10,7 @@ const SEV: Record<string, { bg: string; fg: string; ring: string }> = {
   green: { bg: "#0B3D2E", fg: "#7CF5C8", ring: "rgba(124,245,200,.35)" },
 };
 
-/** Remediation Quote Checker — paste quote line items, get structural flags. */
+/** Remediation Quote Checker, paste quote line items, get structural flags. */
 export function QuoteChecker() {
   const [text, setText] = useState("");
   const [analysis, setAnalysis] = useState<QuoteAnalysis | null>(null);
@@ -93,7 +93,7 @@ export function QuoteChecker() {
 
       {analysis && banner && (
         <div className="result show" role="status" style={{ marginTop: 18 }}>
-          {/* Verdict banner — counts only, never a fake "score" */}
+          {/* Verdict banner, counts only, never a fake "score" */}
           <div
             style={{
               background: SEV[banner].bg,

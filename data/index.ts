@@ -17,6 +17,19 @@ import sidneySeed from "./seed/towns/sidney.json";
 import springboroSeed from "./seed/towns/springboro.json";
 import troySeed from "./seed/towns/troy.json";
 import xeniaSeed from "./seed/towns/xenia.json";
+import bellbrookSeed from "./seed/towns/bellbrook.json";
+import claytonSeed from "./seed/towns/clayton.json";
+import englewoodSeed from "./seed/towns/englewood.json";
+import franklinSeed from "./seed/towns/franklin.json";
+import lebanonSeed from "./seed/towns/lebanon.json";
+import miamisburgSeed from "./seed/towns/miamisburg.json";
+import oakwoodSeed from "./seed/towns/oakwood.json";
+import riversideSeed from "./seed/towns/riverside.json";
+import springfieldSeed from "./seed/towns/springfield.json";
+import tippCitySeed from "./seed/towns/tipp-city.json";
+import trotwoodSeed from "./seed/towns/trotwood.json";
+import vandaliaSeed from "./seed/towns/vandalia.json";
+import westCarrolltonSeed from "./seed/towns/west-carrollton.json";
 
 const STATES: Record<string, StateData> = {
   ohio: ohioSeed as StateData,
@@ -41,6 +54,19 @@ const TOWNS: Record<string, Record<string, Record<string, TownData>>> = {
       springboro: springboroSeed as TownData,
       troy: troySeed as TownData,
       xenia: xeniaSeed as TownData,
+      bellbrook: bellbrookSeed as TownData,
+      clayton: claytonSeed as TownData,
+      englewood: englewoodSeed as TownData,
+      franklin: franklinSeed as TownData,
+      lebanon: lebanonSeed as TownData,
+      miamisburg: miamisburgSeed as TownData,
+      oakwood: oakwoodSeed as TownData,
+      riverside: riversideSeed as TownData,
+      springfield: springfieldSeed as TownData,
+      "tipp-city": tippCitySeed as TownData,
+      trotwood: trotwoodSeed as TownData,
+      vandalia: vandaliaSeed as TownData,
+      "west-carrollton": westCarrolltonSeed as TownData,
     },
   },
 };
@@ -97,7 +123,7 @@ export function listPilotParams(): {
 
 /** Format population for stat strips: 136346 -> "136k". Null-safe. */
 export function formatPopulation(pop: number | null): string {
-  if (pop == null) return "—";
+  if (pop == null) return ", ";
   if (pop >= 1000) return `${Math.round(pop / 1000)}k`;
   return String(pop);
 }

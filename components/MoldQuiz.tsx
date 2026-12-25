@@ -14,7 +14,7 @@ const QUESTIONS = [
   "Peeling paint, warped flooring, or water stains anywhere?",
 ];
 
-/** "Do I have mold?" risk quiz (§5) — 7 questions, honest verdict. */
+/** "Do I have mold?" risk quiz (§5), 7 questions, honest verdict. */
 export function MoldQuiz() {
   const [idx, setIdx] = useState(0);
   const [score, setScore] = useState(0);
@@ -39,13 +39,13 @@ export function MoldQuiz() {
     score <= 2
       ? "Low risk. Stay vigilant."
       : score <= 4
-        ? "Moderate risk. Get a free inspection."
-        : "High risk. Book a free inspection now.";
+        ? "Moderate risk. Book an inspection."
+        : "High risk. Book an inspection now.";
   const note =
     score <= 2
       ? `You answered yes ${score} of 7 times. Keep humidity under 60% and fix leaks within 48 hours.`
       : score <= 4
-        ? `You answered yes ${score} of 7 times. That's enough signal for a professional look. It's free.`
+        ? `You answered yes ${score} of 7 times. That's enough signal for a professional look by a certified local specialist.`
         : `You answered yes ${score} of 7 times. Multiple warning signs together strongly suggest active or hidden mold.`;
 
   return (
@@ -87,7 +87,7 @@ export function MoldQuiz() {
         <p style={{ margin: "8px 0 0", fontSize: 14.5 }}>{done ? note : ""}</p>
         <p style={{ margin: "10px 0 0" }}>
           <Link className="more" href="#final-cta">
-            Book your free inspection
+            Book your inspection
             <Icon name="arrow" />
           </Link>
         </p>

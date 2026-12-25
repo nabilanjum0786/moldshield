@@ -1,9 +1,9 @@
 // ─────────────────────────────────────────────────────────────
-// ALERT TEMPLATES — pure functions that build plain-text alert emails.
+// ALERT TEMPLATES, pure functions that build plain-text alert emails.
 //
 // Usage (sending job, not yet built): pick a template, call renderZip()
 // to substitute [ZIP], then send { subject, body } via the email provider.
-// Keep bodies short, actionable, and honest — never claim predictive
+// Keep bodies short, actionable, and honest, never claim predictive
 // certainty. All mold facts below come from EPA guidance:
 //   • EPA 24–48h rule: clean and dry wet building materials and
 //     furnishings within 24–48 hours to prevent mold growth.
@@ -85,7 +85,7 @@ export function postFloodChecklist(): AlertTemplate {
 }
 
 // ── 3. SEASONAL REMINDERS ──────────────────────────────────────
-// General building guidance only — no invented local statistics.
+// General building guidance only, no invented local statistics.
 // Subscribers get the one matching their climate type.
 
 export function seasonalFallAtticPrep(): AlertTemplate {

@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-// Landlord complaint letter builder — pure logic, no JSX.
+// Landlord complaint letter builder, pure logic, no JSX.
 // Ohio Rev. Code §5321.04(A)(1)–(2), verified 2026-10-06 via
 // https://codes.ohio.gov/ohio-revised-code/section-5321.04
 // (A)(1): landlord must comply with applicable building, housing,

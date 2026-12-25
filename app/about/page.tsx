@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import { siteConfig } from "@/lib/site-config";
 import { CtaCard } from "@/components/content";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -9,18 +10,18 @@ import { JsonLd, speakableSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: `About Us`,
   description:
-    "Who we are: certified mold remediation specialists who publish real prices, fix moisture causes, and document every job with photos.",
+    "Who we are: we connect Dayton-area homeowners with certified local mold specialists, publish real price ranges, and insist on fixing the moisture cause.",
   alternates: { canonical: `${siteConfig.siteUrl}/about/` },
 };
 
 const PRINCIPLES: [string, string][] = [
   [
-    "Certified technicians, documented protocol",
+    "Certified local specialists, documented protocol",
     "Every job follows EPA and IICRC S520 remediation guidelines: containment under negative air, HEPA filtration, and post-remediation verification. No shortcuts, no bleach-and-paint cover-ups.",
   ],
   [
     "Real prices, published upfront",
-    "Every service page carries genuine price ranges so you can budget before anyone visits. Your free inspection ends with a fixed written quote, the number doesn't move once work starts.",
+    "Every service page carries genuine price ranges so you can budget before anyone visits. Your inspection visit ends with a written quote, the number doesn't move once work starts.",
   ],
   [
     "We fix the cause, not just the colony",
@@ -45,7 +46,7 @@ export default function AboutPage() {
 
       <HubHero
         h1={`About ${siteConfig.brandName}`}
-        answer={`${siteConfig.brandName} is a mold inspection and remediation company built on a simple frustration: homeowners facing mold get vague quotes, scare tactics, and jobs that treat the symptom while the moisture source keeps feeding the problem. We do the opposite: published price ranges, photo-documented work, and every remediation paired with a fix for the cause.`}
+        answer={`${siteConfig.brandName} connects homeowners in the Dayton, Ohio area with certified local mold specialists. It was built on a simple frustration: homeowners facing mold get vague quotes, scare tactics, and jobs that treat the symptom while the moisture source keeps feeding the problem. Our partner specialists work to a documented protocol: published price ranges, photo-documented work, and every remediation paired with a fix for the cause.`}
       />
 
       {/* Before/after image: AI illustration, honestly labeled */}
@@ -108,7 +109,7 @@ export default function AboutPage() {
           <p className="lede reveal">
             We won&apos;t invent health claims to scare you into a bigger job. We cite what the EPA and CDC actually say. We won&apos;t recommend
             remediation when cleaning or a simple repair will do. And if your
-            free inspection finds a clean home, we&apos;ll tell you so and
+            inspection finds a clean home, we&apos;ll tell you so and
             leave. That honesty is the whole business model: most of our work
             comes from people who trust us because we once told them they
             didn&apos;t need us.
@@ -116,12 +117,13 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <FaqSection heading="About MoldMelt: FAQ" items={[{ q: "Who actually does the remediation work?", aHtml: "Certified local mold specialists in the Dayton, Ohio area. MoldMelt connects homeowners with those specialists and publishes price ranges and guidance so you can judge quotes with open eyes." },{ q: "Do you publish real prices?", aHtml: "Yes. Service and cost pages carry published 2026 national ranges with sources. Your exact price comes from a written quote after an inspection visit." },{ q: "What does the Mold Self-Inspection Checklist cover?", aHtml: "It is a room-by-room guide you work through yourself to map visible growth and moisture signs before deciding on next steps. A professional inspection by a certified local specialist is a separate, paid service." }]} />
       <DisclosureNotice variant="full" />
 
       <div style={{ marginTop: 8 }}>
         <CtaCard
-          title="Meet Us the Easy Way: Free Inspection"
-          body="A certified inspector, moisture mapping, written findings with photos. Free, no obligation, and we'll tell you honestly if your home is clean."
+          title="Meet Us the Easy Way: Book an Inspection"
+          body="A certified inspector, moisture mapping, written findings with photos. We'll tell you honestly if your home is clean."
         />
       </div>
     </>

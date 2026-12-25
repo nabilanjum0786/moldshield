@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `The 2019 Tornadoes Are Still Growing Mold in Dayton Attics`,
+  title: `2019 Tornadoes and Mold in Dayton Attics`,
   description:
     "Months after the 2019 Memorial Day tornadoes, Dayton homeowners discovered mold in their attics, and insurance disputes kept repairs waiting.",
   alternates: { canonical: `${siteConfig.siteUrl}/stories/tornado-mold-dayton/` },
@@ -38,7 +38,7 @@ const FAQS = [
   {
     question: "My roof was repaired, should I still check the attic?",
     answer:
-      "Yes. The repair stops new water; it does not undo the months of slow moisture that came in before the repair, or the growth already in the sheathing and insulation. An attic check traces the path from roof to growth: dark staining on sheathing, musty smells, damp insulation. Our attic inspection is free, if the attic is clean, we say so.",
+      "Yes. The repair stops new water; it does not undo the months of slow moisture that came in before the repair, or the growth already in the sheathing and insulation. An attic check traces the path from roof to growth: dark staining on sheathing, musty smells, damp insulation. If the attic is clean, the specialist will say so.",
   },
   {
     question: "What did the state do about the tornado insurance complaints?",
@@ -65,11 +65,11 @@ export default function TornadoMoldDaytonPage() {
         ]}
       />
       <HubHero
-        h1="The 2019 Tornadoes Are Still Growing Mold in Dayton Attics"
+        h1="2019 Tornadoes and Mold in Dayton Attics"
         answer="This is a Dayton story. After the Memorial Day 2019 tornadoes ripped through the Miami Valley, homeowners discovered mold growing in their attics months later, as insurance fights dragged on and damaged roofs kept letting rain in. Reported facts below, sourced to local journalism; brief excerpts quoted for research purposes."
       />
 
-      {/* The discovery — sourced */}
+      {/* The discovery, sourced */}
       <section className="block" aria-labelledby="the-discovery">
         <div className="wrap">
           <span className="eyebrow reveal">Dayton-specific · sourced</span>
@@ -113,7 +113,7 @@ export default function TornadoMoldDaytonPage() {
         </div>
       </section>
 
-      {/* Insurance delay — sourced */}
+      {/* Insurance delay, sourced */}
       <section className="block alt" aria-labelledby="insurance-delay">
         <div className="wrap">
           <span className="eyebrow reveal">Dayton-specific · sourced</span>
@@ -154,7 +154,7 @@ export default function TornadoMoldDaytonPage() {
         </div>
       </section>
 
-      {/* Why months later — general building science */}
+      {/* Why months later, general building science */}
       <section className="block" aria-labelledby="why-months-later">
         <div className="wrap">
           <span className="eyebrow reveal">General building science</span>
@@ -210,7 +210,7 @@ export default function TornadoMoldDaytonPage() {
         </div>
       </section>
 
-      {/* The night — sourced */}
+      {/* The night, sourced */}
       <section className="block alt" aria-labelledby="the-night">
         <div className="wrap">
           <span className="eyebrow reveal">Memorial Day 2019 · sourced</span>
@@ -253,7 +253,7 @@ export default function TornadoMoldDaytonPage() {
         </div>
       </section>
 
-      {/* Two suburbs, one night — sourced */}
+      {/* Two suburbs, one night, sourced */}
       <section className="block" aria-labelledby="two-suburbs">
         <div className="wrap">
           <span className="eyebrow reveal">Two suburbs, one night · sourced</span>
@@ -287,7 +287,7 @@ export default function TornadoMoldDaytonPage() {
         </div>
       </section>
 
-      {/* Zombie properties — sourced */}
+      {/* Zombie properties, sourced */}
       <section className="block alt" aria-labelledby="zombie-properties">
         <div className="wrap">
           <span className="eyebrow reveal">The aftermath · sourced</span>
@@ -328,7 +328,7 @@ export default function TornadoMoldDaytonPage() {
         </div>
       </section>
 
-      {/* The insurance fight, in numbers — sourced */}
+      {/* The insurance fight, in numbers, sourced */}
       <section className="block" aria-labelledby="insurance-numbers">
         <div className="wrap">
           <span className="eyebrow reveal">The delay · sourced</span>
@@ -362,7 +362,7 @@ export default function TornadoMoldDaytonPage() {
         </div>
       </section>
 
-      {/* Dayton's other tornado history — sourced */}
+      {/* Dayton's other tornado history, sourced */}
       <section className="block alt" aria-labelledby="other-history">
         <div className="wrap">
           <span className="eyebrow reveal">It happened before · sourced</span>
@@ -409,7 +409,7 @@ export default function TornadoMoldDaytonPage() {
         </div>
       </section>
 
-      {/* What to check now — general building science */}
+      {/* What to check now, general building science */}
       <section className="block" aria-labelledby="check-now">
         <div className="wrap">
           <span className="eyebrow reveal">The checklist</span>
@@ -444,7 +444,7 @@ export default function TornadoMoldDaytonPage() {
             </ul>
             <p>
               The first sign is usually a musty smell, a ceiling stain
-              , or a neighbor&apos;s contractor finding it during
+             , or a neighbor&apos;s contractor finding it during
               unrelated roof work. Nobody inspects their attic after a
               storm, which is exactly why the discovery comes months
               later. Check before the next humid season: June–August
@@ -456,7 +456,7 @@ export default function TornadoMoldDaytonPage() {
         </div>
       </section>
 
-      {/* Why summer restarts the clock — general building science */}
+      {/* Why summer restarts the clock, general building science */}
       <section className="block alt" aria-labelledby="summer-clock">
         <div className="wrap">
           <span className="eyebrow reveal">The seasons</span>
@@ -473,7 +473,7 @@ export default function TornadoMoldDaytonPage() {
             <p>
               The metro averages about 70% relative humidity, and
               summer humidity routinely pushes indoor levels above 60%
-              , past the EPA&apos;s 30–50% ideal. Every month averages
+             , past the EPA&apos;s 30–50% ideal. Every month averages
               2–4 inches of precipitation, with no true dry season.
               The attic never gets a dry month to recover in.
             </p>
@@ -488,7 +488,7 @@ export default function TornadoMoldDaytonPage() {
         </div>
       </section>
 
-      {/* The fix, in order — general guidance */}
+      {/* The fix, in order, general guidance */}
       <section className="block" aria-labelledby="fix-order">
         <div className="wrap">
           <span className="eyebrow reveal">What to do</span>
@@ -523,7 +523,7 @@ export default function TornadoMoldDaytonPage() {
         </div>
       </section>
 
-      {/* Renters and the paper trail — general guidance */}
+      {/* Renters and the paper trail, general guidance */}
       <section className="block alt" aria-labelledby="renter-trail">
         <div className="wrap">
           <span className="eyebrow reveal">For renters</span>
@@ -571,7 +571,7 @@ export default function TornadoMoldDaytonPage() {
               housing stock. The quotes are brief excerpts from Dayton Daily
               News reporting, attributed and linked, quoted here for research
               purposes. If you're in Dayton and your roof was touched by the
-              2019 storms (or by any storm since) run the free{" "}
+              2019 storms (or by any storm since) run the{" "}
               <Link href="/risk-score/">mold risk check</Link> and consider an
               attic inspection before the next humid season.
             </p>
@@ -583,7 +583,7 @@ export default function TornadoMoldDaytonPage() {
 
       <CtaBand
         title="Dayton attic hasn't been checked since 2019?"
-        sub="Free attic inspection: we'll find the moisture source and tell you exactly what's growing up there. No obligation."
+        sub="Attic inspection: we'll find the moisture source and tell you exactly what's growing up there. No obligation."
       />
     </>
   );

@@ -17,11 +17,27 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
-    default: `${siteConfig.brandName} | Mold Remediation Across America`,
+    default: `Mold Remediation in Dayton, OH | ${siteConfig.brandName}`,
     template: `%s | ${siteConfig.brandName}`,
   },
   description:
-    "Honest mold remediation guidance for American homeowners. Attic, crawl space, basement and black mold removal with transparent pricing and free inspections.",
+    "Mold remediation in Dayton, OH by certified local specialists: attic, crawl space, basement and black mold removal with published price ranges.",
+  openGraph: {
+    type: "website",
+    siteName: siteConfig.brandName,
+    title: `Mold Remediation in Dayton, OH | ${siteConfig.brandName}`,
+    description:
+      "Attic, crawl space, basement and black mold remediation in the Dayton, Ohio area by certified local specialists, with published price ranges.",
+    url: siteConfig.siteUrl,
+    images: [{ url: "/logo-512.png", width: 512, height: 512, alt: siteConfig.brandName }],
+  },
+  twitter: {
+    card: "summary",
+    title: `Mold Remediation in Dayton, OH | ${siteConfig.brandName}`,
+    description:
+      "Attic, crawl space, basement and black mold remediation in the Dayton, Ohio area by certified local specialists.",
+    images: ["/logo-512.png"],
+  },
   // Preview deployments stay noindexed until the purchased domain is attached.
   ...(siteConfig.noindexPreview ? { robots: { index: false, follow: false } } : {}),
 };

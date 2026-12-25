@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold Myths, Debunked: Black Mold, Bleach, Ozone Machines`,
+  title: `Mold Myths Debunked`,
   description:
     "Black mold, bleach, ozone machines, mold-resistant paint: what the EPA and CDC actually say about common mold myths, and what to do instead.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/mold-myths/` },
@@ -79,7 +79,7 @@ export default function MoldMythsPage() {
         answer="The internet is full of confident, wrong mold advice. Every myth below is answered with what the EPA and CDC actually say (with sources) so you can tell the difference between a real fix and a half-fix that wastes your money."
       />
 
-      {/* Myth 1 — black mold */}
+      {/* Myth 1, black mold */}
       <section className="block" aria-labelledby="myth1">
         <div className="wrap">
           <span className="eyebrow reveal">Myth #1</span>
@@ -117,7 +117,7 @@ export default function MoldMythsPage() {
         </div>
       </section>
 
-      {/* Myth 2 — bleach */}
+      {/* Myth 2, bleach */}
       <section className="block alt" aria-labelledby="myth2">
         <div className="wrap">
           <span className="eyebrow reveal">Myth #2</span>
@@ -158,7 +158,7 @@ export default function MoldMythsPage() {
         </div>
       </section>
 
-      {/* Myth 3 — ozone */}
+      {/* Myth 3, ozone */}
       <section className="block" aria-labelledby="myth3">
         <div className="wrap">
           <span className="eyebrow reveal">Myth #3</span>
@@ -196,7 +196,7 @@ export default function MoldMythsPage() {
         </div>
       </section>
 
-      {/* Myth 4 — paint */}
+      {/* Myth 4, paint */}
       <section className="block alt" aria-labelledby="myth4">
         <div className="wrap">
           <span className="eyebrow reveal">Myth #4</span>
@@ -232,7 +232,7 @@ export default function MoldMythsPage() {
         </div>
       </section>
 
-      {/* Myth 5 — testing tells you if it's dangerous */}
+      {/* Myth 5, testing tells you if it's dangerous */}
       <section className="block" aria-labelledby="myth5">
         <div className="wrap">
           <span className="eyebrow reveal">Myth #5</span>
@@ -267,7 +267,7 @@ export default function MoldMythsPage() {
         </div>
       </section>
 
-      {/* Myth 6 — fogging */}
+      {/* Myth 6, fogging */}
       <section className="block alt" aria-labelledby="myth6">
         <div className="wrap">
           <span className="eyebrow reveal">Myth #6</span>
@@ -305,7 +305,7 @@ export default function MoldMythsPage() {
         </div>
       </section>
 
-      {/* Myth 7 — dirty homes */}
+      {/* Myth 7, dirty homes */}
       <section className="block" aria-labelledby="myth7">
         <div className="wrap">
           <span className="eyebrow reveal">Myth #7</span>
@@ -336,7 +336,7 @@ export default function MoldMythsPage() {
         </div>
       </section>
 
-      {/* Myth 8 — can't see it */}
+      {/* Myth 8, can't see it */}
       <section className="block alt" aria-labelledby="myth8">
         <div className="wrap">
           <span className="eyebrow reveal">Myth #8</span>
@@ -369,7 +369,7 @@ export default function MoldMythsPage() {
         </div>
       </section>
 
-      {/* Myth 9 — dehumidifier */}
+      {/* Myth 9, dehumidifier */}
       <section className="block" aria-labelledby="myth9">
         <div className="wrap">
           <span className="eyebrow reveal">Myth #9</span>
@@ -461,7 +461,7 @@ export default function MoldMythsPage() {
               <Link href="/guides/proper-scope/">
                 proper scope-of-work guide
               </Link>
-              , a moisture source that gets fixed or referred out, and
+             , a moisture source that gets fixed or referred out, and
               independent clearance testing afterward. That process has no
               miracle in it, which is exactly why it works.
             </p>
@@ -473,7 +473,7 @@ export default function MoldMythsPage() {
 
       <CtaBand
         title="Tried a half-fix that didn't work?"
-        sub="Bleach, paint, fogging: if the spot keeps coming back, there's a moisture source hiding somewhere. We'll find it, scope it, and give you a written plan. Free inspection."
+        sub="Bleach, paint, fogging: if the spot keeps coming back, there's a moisture source hiding somewhere. We'll find it, scope it, and give you a written plan. Inspection."
       />
     </>
   );

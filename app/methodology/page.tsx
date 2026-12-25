@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -233,9 +234,9 @@ export default function MethodologyPage() {
           <Link href="/services/mold-inspection-testing/" style={{ color: TEAL, fontWeight: 600 }}>
             professional mold inspection
           </Link>{" "}
-          , or, for urgent situations, our{" "}
+         , or, for urgent situations, the{" "}
           <Link href="/tools/" style={{ color: TEAL, fontWeight: 600 }}>
-            free triage tool
+            mold triage tool
           </Link>{" "}
           can help you judge how quickly to act.
         </p>
@@ -247,10 +248,11 @@ export default function MethodologyPage() {
         </ul>
       </Section>
 
+      <FaqSection heading="Risk Score Methodology: FAQ" items={[{ q: "What does the mold risk score measure?", aHtml: "It combines local weather and housing signals into a simple starting-point score. It is not a diagnosis of your home." },{ q: "Can the score replace an inspection?", aHtml: "No. Only a professional inspection with moisture readings can confirm what is growing and where the water is coming from." },{ q: "What does the self-inspection checklist cover?", aHtml: "The checklist is a room-by-room guide you do yourself, built from EPA guidance. A professional inspection by a certified local specialist is a separate, paid service." }]} />
       <div style={{ marginTop: 24 }}>
         <CtaBand
           title="The score is a starting point. An inspection is the answer."
-          sub="Free inspection, transparent pricing, photo-documented work, when you're ready for the human part."
+          sub="Inspection, transparent pricing, photo-documented work, when you're ready for the human part."
         />
       </div>
     </div>

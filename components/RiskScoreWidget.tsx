@@ -106,7 +106,7 @@ function Gauge({ score, band }: { score: number; band: string }) {
 }
 
 type Props = {
-  /** Result from computeRiskScore() — the widget never fetches. */
+  /** Result from computeRiskScore(), the widget never fetches. */
   result: RiskScoreResult;
   /** Display name, e.g. "Dayton, OH" */
   locationName: string;
@@ -306,7 +306,7 @@ export function RiskScoreWidget({
   );
 }
 
-/** Attribution line for embeds — the backlink mechanism. */
+/** Attribution line for embeds, the backlink mechanism. */
 export function RiskScoreAttribution() {
   return (
     <div

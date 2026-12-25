@@ -137,7 +137,7 @@ export function ProcessTeaser() {
       <span className="eyebrow reveal">Our Process</span>
       <h2 id="process-h" className="reveal">From First Call to Verified Clean in 6 Steps</h2>
       <div className="grid cols-3" style={{marginTop:"28px"}}>
-        <div className="card reveal"><h3><span className="step-num">1</span>Free Inspection</h3><p>We find every growth site (including the hidden ones) and document everything with photos.</p></div>
+        <div className="card reveal"><h3><span className="step-num">1</span>inspection</h3><p>We find every growth site (including the hidden ones) and document everything with photos.</p></div>
         <div className="card reveal" data-delay="1"><h3><span className="step-num">2</span>Testing &amp; Scope</h3><p>Air and surface testing with lab analysis, then a written scope and fixed quote. No surprises.</p></div>
         <div className="card reveal" data-delay="2"><h3><span className="step-num">3</span>Containment</h3><p>Sealed barriers and negative air pressure keep spores from spreading through your home during work.</p></div>
         <div className="card reveal"><h3><span className="step-num">4</span>Removal &amp; Treatment</h3><p>Contaminated materials removed, HEPA vacuuming, antimicrobial treatment of affected surfaces.</p></div>

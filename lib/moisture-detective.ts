@@ -1,9 +1,9 @@
 // ─────────────────────────────────────────────────────────────
-// MOISTURE DETECTIVE ENGINE — pure logic, no JSX.
+// MOISTURE DETECTIVE ENGINE, pure logic, no JSX.
 // Rule-based ranking of likely moisture causes, in order worth checking.
 // Honesty rules: no probabilities, no percentages, no invented stats.
 // Every cause is established building science; outputs are labeled
-// "likely causes to investigate, in order worth checking" — never a diagnosis.
+// "likely causes to investigate, in order worth checking", never a diagnosis.
 // ─────────────────────────────────────────────────────────────
 
 export type Room =
@@ -483,12 +483,12 @@ type Signal = {
   boost: number;
 };
 
-/** Answer → cause relevance boosts. No probabilities — just ranking weight. */
+/** Answer → cause relevance boosts. No probabilities, just ranking weight. */
 const SIGNALS: Signal[] = [
   // Bathroom
   { room: "bathroom", cause: "missing-exhaust-fan", key: "fan", values: ["no-fan"], boost: 4 },
   { room: "bathroom", cause: "missing-exhaust-fan", key: "fan", values: ["weak"], boost: 3 },
-  // A fan confirmed working rules this cause down (negative weight is fine —
+  // A fan confirmed working rules this cause down (negative weight is fine, 
   // it's ranking evidence, not a probability).
   { room: "bathroom", cause: "missing-exhaust-fan", key: "fan", values: ["yes-working"], boost: -12 },
   { room: "bathroom", cause: "window-condensation", key: "condensation", values: ["yes"], boost: 5 },
@@ -551,7 +551,7 @@ export const NOT_A_DIAGNOSIS =
 /**
  * Rank the likely moisture causes for a room given the user's answers.
  * Deterministic: base check-order per room, plus relevance boosts from
- * matching answers. Never asserts a single cause — returns 3–5 ranked
+ * matching answers. Never asserts a single cause, returns 3–5 ranked
  * candidates, most relevant first.
  */
 export function diagnose(room: Room, answers: Answers): Diagnosis {

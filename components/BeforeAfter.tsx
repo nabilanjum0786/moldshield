@@ -1,10 +1,10 @@
 import { Carousel } from "./Carousel";
 
 /**
- * Before/after gallery (§18b) — AI-GENERATED illustrations, honestly labeled.
+ * Before/after gallery (§18b), AI-GENERATED illustrations, honestly labeled.
  * These are NOT photos of real jobs and are NEVER presented as our work.
  * Mandatory caption template:
- * "Example of professional mold remediation — illustrative image, not our work."
+ * "Example of professional mold remediation, illustrative image, not our work."
  * Source note names them as AI-generated illustrations.
  * If licensed/CC real photos are ever placed instead, restore the
  * "Drop licensed/CC before/after pair here" wording and attribution.

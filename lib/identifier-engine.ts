@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-// Guided visual mold identifier — pure logic, no JSX.
+// Guided visual mold identifier, pure logic, no JSX.
 // Rule-based scoring over five candidates. The result is ALWAYS framed
 // as "most consistent with", never a diagnosis: only lab testing
 // confirms mold type. Health framing follows CDC 2006 (effects depend

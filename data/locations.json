@@ -1,7 +1,7 @@
 {
   "city": {
     "housingPre1980Pct": null,
-    "moldStory": "Dayton combines one of the oldest housing stocks in the Miami Valley — roughly three-quarters of homes predate 1980, with many downtown and inner neighborhoods built before 1950 — with freeze-thaw winters that drive ice dams and attic moisture, and humid summers that feed basement and crawl-space mold. The Great Miami River floodplain adds periodic water-intrusion events, and the city's aging brick duplexes and rental stock often hide long-term moisture problems behind walls.",
+    "moldStory": "Dayton combines one of the oldest housing stocks in the Miami Valley, roughly three-quarters of homes predate 1980, with many downtown and inner neighborhoods built before 1950, with freeze-thaw winters that drive ice dams and attic moisture, and humid summers that feed basement and crawl-space mold. The Great Miami River floodplain adds periodic water-intrusion events, and the city's aging brick duplexes and rental stock often hide long-term moisture problems behind walls.",
     "name": "Dayton",
     "neighborhoods": [
       "Downtown Dayton",
@@ -24,8 +24,8 @@
     "moldSeasonNote": "Peak mold pressure May through September (humidity + thunderstorms); spring flooding along the Great Miami River watershed; winter brings ice-dam attic mold and pipe-burst water damage. Effectively a year-round market."
   },
   "state": {
-    "licensingNote": "Ohio has no statewide mold assessor or remediator licensing requirement (unlike Florida, Texas, and New York, which do license mold professionals; no Ohio-specific mold license found in current state code — Ohio licenses lead abatement, not mold). Contractors should follow EPA and IICRC S520 remediation guidelines; homeowners should verify any contractor's general credentials and insurance.",
-    "moldStory": "Ohio's humid continental climate — roughly 40 inches of annual rainfall, muggy summers, and freeze-thaw winters — makes mold a statewide, year-round issue. The Miami Valley's older housing stock (much of it pre-1980) plus Great Miami River floodplain moisture create persistent moisture-intrusion risk, from ice-dam attic mold in winter to basement and crawl-space mold in the humid summer months.",
+    "licensingNote": "Ohio has no statewide mold assessor or remediator licensing requirement (unlike Florida, Texas, and New York, which do license mold professionals; no Ohio-specific mold license found in current state code, Ohio licenses lead abatement, not mold). Contractors should follow EPA and IICRC S520 remediation guidelines; homeowners should verify any contractor's general credentials and insurance.",
+    "moldStory": "Ohio's humid continental climate, roughly 40 inches of annual rainfall, muggy summers, and freeze-thaw winters, makes mold a statewide, year-round issue. The Miami Valley's older housing stock (much of it pre-1980) plus Great Miami River floodplain moisture create persistent moisture-intrusion risk, from ice-dam attic mold in winter to basement and crawl-space mold in the humid summer months.",
     "name": "Ohio",
     "slug": "ohio"
   },
@@ -150,7 +150,7 @@
         "Historic community square",
         "Springboro High School"
       ],
-      "moldStory": "Springboro is the metro's newest suburb (population up ~53% since 2000), so mold risk here is less about age and more about construction — rapid-build subdivisions with grading and drainage issues, plus humid summers stressing crawl spaces in newer homes.",
+      "moldStory": "Springboro is the metro's newest suburb (population up ~53% since 2000), so mold risk here is less about age and more about construction, rapid-build subdivisions with grading and drainage issues, plus humid summers stressing crawl spaces in newer homes.",
       "name": "Springboro",
       "neighborhoods": [
         "Historic downtown Springboro"
@@ -170,7 +170,7 @@
         "Great Miami River",
         "Strawberry Festival"
       ],
-      "moldStory": "Troy's 19th-century downtown and early-1900s neighborhoods along the Great Miami River combine old plaster-and-lath homes with periodic river flooding — a classic recipe for hidden wall-cavity mold.",
+      "moldStory": "Troy's 19th-century downtown and early-1900s neighborhoods along the Great Miami River combine old plaster-and-lath homes with periodic river flooding, a classic recipe for hidden wall-cavity mold.",
       "name": "Troy",
       "neighborhoods": [
         "Downtown Troy",
@@ -192,7 +192,7 @@
         "Great Miami River Trail",
         "Echo Hills"
       ],
-      "moldStory": "Piqua's industrial-era housing stock (founded 1807, much of it pre-1970) and low-lying areas near the Great Miami River and its canal-era infrastructure mean chronic basement moisture — the city's most common mold driver.",
+      "moldStory": "Piqua's industrial-era housing stock (founded 1807, much of it pre-1970) and low-lying areas near the Great Miami River and its canal-era infrastructure mean chronic basement moisture, the city's most common mold driver.",
       "name": "Piqua",
       "neighborhoods": [
         "Downtown Piqua",
@@ -213,7 +213,7 @@
         "Little Miami River",
         "Central State and Wilberforce Universities (nearby)"
       ],
-      "moldStory": "Much of Xenia was rebuilt after the devastating 1974 tornado destroyed nearly half the city, creating a patchwork of 1970s rebuilds now hitting 50 years old — aging roofs and siding at exactly the age when moisture intrusion, and mold, accelerates.",
+      "moldStory": "Much of Xenia was rebuilt after the devastating 1974 tornado destroyed nearly half the city, creating a patchwork of 1970s rebuilds now hitting 50 years old, aging roofs and siding at exactly the age when moisture intrusion, and mold, accelerates.",
       "name": "Xenia",
       "neighborhoods": [
         "Downtown Xenia",
@@ -234,7 +234,7 @@
         "Monumental Building",
         "Big Four Bridge"
       ],
-      "moldStory": "Sidney's 19th-century downtown core and early-1900s worker housing near the Great Miami River sit in one of the metro's older housing stocks, with stone foundations and aging roofs that trap moisture — compounded by its position ~36 miles north of Dayton in the river valley.",
+      "moldStory": "Sidney's 19th-century downtown core and early-1900s worker housing near the Great Miami River sit in one of the metro's older housing stocks, with stone foundations and aging roofs that trap moisture, compounded by its position ~36 miles north of Dayton in the river valley.",
       "name": "Sidney",
       "neighborhoods": [
         "Downtown Sidney"

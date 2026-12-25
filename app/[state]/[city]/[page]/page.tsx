@@ -19,7 +19,6 @@ import {
 } from "@/lib/schema";
 import { pillars } from "@/content/pillars";
 import { PILLAR_IMAGES } from "@/lib/before-after-images";
-import { RenderBlocks } from "@/content/blocks";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import {
   HubHero,
@@ -35,7 +34,7 @@ import { townFaqs } from "@/content/hub-faqs";
 export const revalidate = 3600;
 
 /**
- * DISAMBIGUATION ROUTE — /{state}/{city}/{page}
+ * DISAMBIGUATION ROUTE, /{state}/{city}/{page}
  * - `page` matches a service slug → Service-in-City page
  *   (keyword: "{service} in {city}", pillar modules + city data).
  * - `page` matches a town slug → Town page.
@@ -71,7 +70,7 @@ export async function generateMetadata({
     const pillar = pillars[pSlug];
     return {
       title: `${pillar.name} in ${city.name}, ${state.name}`,
-      description: `${pillar.name} in ${city.name}, ${state.name}: certified specialists, free inspections, transparent 2026 pricing.`,
+      description: `${pillar.name} in ${city.name}, ${state.name}: certified local specialists, inspections, transparent 2026 pricing.`,
       alternates: { canonical: base },
     };
   }
@@ -123,6 +122,27 @@ function ServiceInCity({
   const pillar = pillars[serviceSlug];
   const url = `${siteConfig.siteUrl}/${state.slug}/${city.slug}/${serviceSlug}/`;
   const siblings = services.filter((s) => s.slug !== serviceSlug);
+  // Local-intent FAQs (audit 2026-12-25): the national pillar page carries
+  // the full guide; this page answers Dayton booking/coverage questions so
+  // the two pages do not cannibalise each other with duplicate text.
+  const localFaqs = [
+    {
+      q: `Do you offer ${pillar.name.toLowerCase()} in ${city.name}, ${state.name}?`,
+      aHtml: `Yes. ${siteConfig.brandName} connects ${city.name} homeowners with certified local mold specialists serving ${city.name} and the surrounding Miami Valley communities, including ${city.neighborhoods.slice(0, 3).join(", ")}. Call ${siteConfig.phoneDisplay} to book an inspection.`,
+    },
+    {
+      q: `Why is ${pillar.name.toLowerCase()} common in ${city.name} homes?`,
+      aHtml: `${city.moldStory}`,
+    },
+    {
+      q: `How much does ${pillar.name.toLowerCase()} cost in ${city.name}?`,
+      aHtml: `Cost depends on the size of the affected area and severity. Published 2026 ranges are on our <a href="/services/mold-removal-cost/">mold removal cost guide</a>; your exact price comes from a written quote after an inspection visit, agreed before work begins.`,
+    },
+    {
+      q: `What happens during a ${pillar.name.toLowerCase()} job in ${city.name}?`,
+      aHtml: `The partner specialist follows a documented protocol: ${pillar.processSteps.map((st) => st.name.toLowerCase()).join(", ")}. The moisture source is fixed as part of the job so the mold does not return.`,
+    },
+  ];
 
   return (
     <>
@@ -134,7 +154,7 @@ function ServiceInCity({
             url,
             areaServed: [city.name, state.name],
           }),
-          faqJsonLd(pillar.faqs.map((f) => ({ q: f.question, aHtml: f.answer }))),
+          faqJsonLd(localFaqs),
           howToSchema({
             name: `${pillar.name} in ${city.name}: Our Process`,
             steps: pillar.processSteps,
@@ -154,10 +174,10 @@ function ServiceInCity({
 
       <HubHero
         h1={`${pillar.name} in ${city.name}, ${state.name}`}
-        answer={`${pillar.heroAnswer} In ${city.name}, ${city.moldStory.split(".")[0].toLowerCase()}.`}
+        answer={`${pillar.name} in ${city.name}, ${state.name} by certified local specialists. ${city.heroAnswer}`}
       />
 
-      {/* Before/after photo — AI illustration, honestly labeled */}
+      {/* Before/after photo, AI illustration, honestly labeled */}
       {PILLAR_IMAGES[pillar.slug] && (
         <section className="block" aria-label={`${pillar.name} before and after`}>
           <div className="wrap">
@@ -201,27 +221,51 @@ function ServiceInCity({
           </h2>
           <p className="lede reveal">{city.moldStory}</p>
           <QaCallout q={`Do you offer ${pillar.name.toLowerCase()} in ${city.name}?`}>
-            Yes, every {city.name} job follows the same certified protocol:
-            containment, removal, treatment, moisture fix, verification. Free
-            inspection, written quote, photo-documented work.{" "}
-            <span className="heo">
-              Mold follows water. Find the water, and you&apos;ve found the
-              mold&apos;s address.
-            </span>
-            <br />
-            <Link href="#final-cta">
-              <strong>
-                Book your free {city.name} inspection →
+            Yes. We connect you with a certified local specialist serving {city.name}. Every job follows a documented protocol: containment, removal, treatment, moisture fix, verification, with a written quote agreed before work begins.{" "}<span className="heo">Mold follows water. Find the water, and you&apos;ve found the mold&apos;s address.</span><br /><Link href="#final-cta"><strong>Book your {city.name} inspection →
               </strong>
             </Link>
           </QaCallout>
         </div>
       </section>
 
-      {/* Pillar modules (national content, city-scoped page) */}
-      <section className="block alt" aria-label={`${pillar.name} guide`}>
+      {/* Local intent section (audit 2026-12-25): national pillar carries
+          the full guide; this page carries Dayton facts, coverage and
+          booking so the pair does not duplicate. */}
+      <section className="block alt" aria-label={`${pillar.name} in ${city.name} details`}>
         <div className="wrap">
-          <RenderBlocks blocks={pillar.blocks} />
+          <span className="eyebrow reveal">Local Coverage</span>
+          <h2 className="reveal">
+            {pillar.name} Across {city.name} and the Miami Valley
+          </h2>
+          {city.climateNote && <p className="lede reveal">{city.climateNote}</p>}
+          {city.housingNote && <p className="reveal">{city.housingNote}</p>}
+          <div className="grid cols-2" style={{ marginTop: 24 }}>
+            {city.riskCards.map((r) => (
+              <div key={r.title} className="card reveal">
+                <h3>{r.title}</h3>
+                <p>{r.body}</p>
+              </div>
+            ))}
+          </div>
+          <h2 className="reveal" style={{ marginTop: 36 }}>
+            How a {city.name} Job Runs
+          </h2>
+          <ol className="reveal" style={{ maxWidth: 860, lineHeight: 1.7 }}>
+            {pillar.processSteps.map((st) => (
+              <li key={st.name}>
+                <strong>{st.name}:</strong> {st.text}
+              </li>
+            ))}
+          </ol>
+          <p className="reveal" style={{ marginTop: 18 }}>
+            Serving {city.name} neighborhoods including{" "}
+            {city.neighborhoods.join(", ")} and nearby Miami Valley towns.
+            For causes, signs and national cost ranges, read the full{" "}
+            <Link className="more" href={`/services/${pillar.slug}/`}>
+              {pillar.name.toLowerCase()} guide <Icon name="arrow" />
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
@@ -265,7 +309,7 @@ function ServiceInCity({
           </h2>
           <div className="reveal" style={{ marginTop: 24, maxWidth: 860 }}>
             <FaqAccordion
-              items={pillar.faqs.map((f) => ({ q: f.question, aHtml: f.answer }))}
+              items={localFaqs}
             />
           </div>
           <p className="reveal" style={{ marginTop: 18 }}>
@@ -293,8 +337,8 @@ function ServiceInCity({
       </section>
 
       <CtaBand
-        title={`Free ${pillar.name} Inspection in ${city.name}`}
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
+        title={`${pillar.name} Inspection in ${city.name}`}
+        sub="We'll help you find the mold, scope the job, and give you a written quote."
       />
     </>
   );
@@ -394,7 +438,7 @@ function TownPage({
         </div>
       </section>
 
-      {/* Full service menu — links to service-in-city pages */}
+      {/* Full service menu, links to service-in-city pages */}
       <section className="block" aria-labelledby="services-h">
         <div className="wrap">
           <span className="eyebrow reveal">Full Service Menu</span>
@@ -469,8 +513,8 @@ function TownPage({
       </section>
 
       <CtaBand
-        title={`Free Mold Inspection in ${town.name}`}
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
+        title={`Mold Inspection in ${town.name}`}
+        sub="We'll help you find the mold, scope the job, and give you a written quote."
       />
     </>
   );

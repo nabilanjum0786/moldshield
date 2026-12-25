@@ -26,7 +26,7 @@ const RISK_COPY: Record<string, string> = {
 
 type Unit = "F" | "C";
 
-/** Dew-Point Interpreter — enter a hygrometer reading, get a dew-point readout and condensation verdict. */
+/** Dew-Point Interpreter, enter a hygrometer reading, get a dew-point readout and condensation verdict. */
 export function DewPointInterpreter() {
   const [unit, setUnit] = useState<Unit>("F");
   const [temp, setTemp] = useState(72);

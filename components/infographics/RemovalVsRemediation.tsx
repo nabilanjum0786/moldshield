@@ -1,4 +1,4 @@
-// Ported from the homepage template — hand-drawn SVG, real figures only.
+// Ported from the homepage template, hand-drawn SVG, real figures only.
 export function RemovalVsRemediation() {
   return (
     <svg role="img" aria-labelledby="rvr-title-RemovalVsRemediation rvr-desc-RemovalVsRemediation" viewBox="0 0 340 300" style={{background:"#fff",border:"1px solid var(--line)",borderRadius:"14px",boxShadow:"var(--shadow-sm)"}}>

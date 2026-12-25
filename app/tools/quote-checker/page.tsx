@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -7,13 +8,13 @@ import { QuoteChecker } from "@/components/QuoteChecker";
 import { Icon } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: `Free Remediation Quote Checker: Spot Red Flags`,
+  title: `Remediation Quote Checker: Spot Red Flags`,
   description:
     "Paste a mold remediation quote and check it for red flags: missing containment, no moisture-source fix, no clearance testing, flat pricing, pressure tactics.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/quote-checker/` },
 };
 
-// "What a proper quote includes" — informed by EPA remediation guidance and
+// "What a proper quote includes", informed by EPA remediation guidance and
 // the general concepts of the IICRC S520 standard. Paraphrased in plain
 // language; nothing here is quoted verbatim from either standard.
 const GUIDE: { title: string; why: string }[] = [
@@ -57,13 +58,13 @@ export default function QuoteCheckerPage() {
       <Breadcrumbs
         items={[
           { name: "Home", href: "/" },
-          { name: "Free Tools", href: "/tools/" },
+          { name: "Tools", href: "/tools/" },
           { name: "Quote Checker" },
         ]}
       />
       <section className="block" aria-labelledby="qc-h">
         <div className="wrap" style={{ maxWidth: 860 }}>
-          <p className="eyebrow">Free tool · Hiring help</p>
+          <p className="eyebrow">Tool · Hiring help</p>
           <h1 id="qc-h" style={{ marginBottom: 8 }}>
             Remediation Quote Checker
           </h1>
@@ -203,16 +204,17 @@ export default function QuoteCheckerPage() {
                 }}
               >
                 <Icon name="phone" />
-                Call {siteConfig.phoneDisplay} for a free second quote
+                Call {siteConfig.phoneDisplay} for a second quote
               </Link>
             </div>
           </div>
         </div>
       </section>
 
+      <FaqSection heading="Quote Checker: FAQ" items={[{ q: "What should a mold quote include?", aHtml: "Containment, negative air or HEPA filtration, moisture-source repair, clearance testing, itemized scope, timeline and warranty." },{ q: "What is a red flag in a quote?", aHtml: "Bleach-only treatment, no containment, no moisture fix, or a price with no written scope." },{ q: "What does the self-inspection checklist cover?", aHtml: "The checklist is a room-by-room guide you do yourself, built from EPA guidance. A professional inspection by a certified local specialist is a separate, paid service." }]} />
       <CtaBand
         title="Two quotes are better than one."
-        sub="Free inspection, itemized written quote, third-party clearance available. Compare us against anyone."
+        sub="Inspection, itemized written quote, third-party clearance available. Compare it against any other quote."
       />
     </>
   );

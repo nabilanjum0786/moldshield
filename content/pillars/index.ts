@@ -7,7 +7,7 @@ import { basementMoldRemoval } from "./basement-mold-removal";
 import { emergencyMoldRemoval } from "./emergency-mold-removal";
 import { moldRemovalCost } from "./mold-removal-cost";
 
-/** Registry of finished pillars. Add new pillars here as they're written —
+/** Registry of finished pillars. Add new pillars here as they're written, 
  *  generateStaticParams only builds routes for registered content. */
 export const pillars: Record<string, PillarContent> = {
   "attic-mold-removal": atticMoldRemoval,

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site-config";
 import { listStates, listCities, listTowns } from "@/data";
@@ -8,14 +9,14 @@ import { Icon } from "@/components/icons";
 import { JsonLd, speakableSchema } from "@/lib/schema";
 
 /**
- * All Locations — the SEO safety-net page: every live state, city, and
+ * All Locations, the SEO safety-net page: every live state, city, and
  * town as plain text links (no JS needed). Grows automatically as the
  * data layer grows.
  */
 export const metadata: Metadata = {
   title: `All Service Locations`,
   description:
-    "Everywhere we remediate mold: browse all states, cities, and towns we serve, each with local mold-risk detail and free inspections.",
+    "MoldMelt connects homeowners with certified local mold specialists across the Dayton, Ohio area. Browse every town, with local mold-risk detail.",
   alternates: { canonical: `${siteConfig.siteUrl}/locations/` },
 };
 
@@ -30,7 +31,7 @@ export default function LocationsPage() {
       />
       <HubHero
         h1="All Service Locations"
-        answer="Every state, city, and town we serve: each location page carries local mold-risk detail, real pricing ranges, and the same certified process: free inspection, transparent pricing, photo-documented work."
+        answer="MoldMelt connects homeowners with certified local mold specialists in every town listed here. Each location page carries local mold-risk detail, published pricing ranges, and the same documented process: inspection, transparent pricing, photo-documented work."
       />
 
       {/* Before/after image: AI illustration, honestly labeled */}
@@ -67,7 +68,7 @@ export default function LocationsPage() {
         <div className="wrap">
           <span className="eyebrow reveal">Coverage Map</span>
           <h2 id="loc-h" className="reveal">
-            Where We Remediate Mold
+            Where Partner Specialists Serve
           </h2>
           {states.map((st) => (
             <div key={st.slug} style={{ marginTop: 28 }}>
@@ -101,6 +102,7 @@ export default function LocationsPage() {
           ))}
         </div>
       </section>
+      <FaqSection heading="Service Locations: FAQ" items={[{ q: "What is the Mold Self-Inspection Checklist?", aHtml: "The Mold Self-Inspection Checklist is a guide you work through yourself to map what you can see. A professional inspection by a certified local specialist is a separate, paid service." },{ q: "Which areas do you serve?", aHtml: "MoldMelt connects homeowners with certified local mold specialists serving Dayton, Ohio and surrounding Miami Valley communities, including Springfield, Kettering, Beavercreek, Huber Heights, Fairborn, Troy, Xenia, Riverside, Trotwood, Centerville, Lebanon, Sidney, Piqua, Miamisburg, Springboro, Vandalia, Clayton, Englewood, West Carrollton, Franklin, Tipp City, Oakwood and Bellbrook." },{ q: "How do I book a professional inspection?", aHtml: "Call the number on this page. A certified local specialist confirms the inspection fee and scope before the visit, then gives you written findings and a quote." }]} />
     </>
   );
 }

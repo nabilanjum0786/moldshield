@@ -1,5 +1,5 @@
 /**
- * GROQ CONTENT PIPELINE — STUB (not executed in build)
+ * GROQ CONTENT PIPELINE, STUB (not executed in build)
  * =====================================================
  * Fills the {{SLOT}} data layer (data/seed/*.json) with unique,
  * honest, locally-grounded copy at 100k-page scale.
@@ -10,7 +10,7 @@
  * KEYS: set GROQ_API_KEYS as a comma-separated list. nabil holds 25 keys.
  *       The runner rotates keys round-robin; if a key hits a rate limit
  *       (429) it is parked for 60s and the next key is used. Never commit
- *       keys — they live in the environment only.
+ *       keys, they live in the environment only.
  *
  * This file type-checks (tsc) but performs NO network calls unless main()
  * is invoked explicitly. `next build` never imports it.
@@ -25,7 +25,7 @@ import { join } from "node:path";
 export type PageType = "state" | "city" | "town" | "service-in-city";
 
 export type SlotSpec = {
-  /** e.g. "TOWN_INTRO" — the {{SLOT}} name from the HTML templates */
+  /** e.g. "TOWN_INTRO", the {{SLOT}} name from the HTML templates */
   slot: string;
   pageType: PageType;
   /** System prompt for this slot. {place} tokens are filled per record. */
@@ -42,13 +42,13 @@ export type SlotSpec = {
   uniquenessCheck: boolean;
 };
 
-/** Real, sourceable facts are injected as {facts} — never invented. */
+/** Real, sourceable facts are injected as {facts}, never invented. */
 const HONESTY_PREAMBLE = `You write for a mold remediation company. RULES:
 - Use ONLY the facts provided. Never invent statistics, dates, prices, or reviews.
 - Never claim work as "ours". Never write fake reviews or testimonials.
 - Never present a single figure as fact unless its source is given in the facts.
 - Health claims: only "reactions vary by person" (CDC 2006) and EPA/CDC guidance already quoted in the facts.
-- Write 100% original copy — do not repeat phrasing used on other town/city pages.`;
+- Write 100% original copy, do not repeat phrasing used on other town/city pages.`;
 
 export const SLOT_CONTRACT: SlotSpec[] = [
   {
@@ -67,7 +67,7 @@ export const SLOT_CONTRACT: SlotSpec[] = [
     pageType: "town",
     systemPrompt: HONESTY_PREAMBLE,
     promptTemplate:
-      "Write 2-4 short paragraphs (the town's mold story) for {name}, {state}, for a mold-removal page. Facts: {facts}. Qualitative only — no invented numbers. Must read as town-unique.",
+      "Write 2-4 short paragraphs (the town's mold story) for {name}, {state}, for a mold-removal page. Facts: {facts}. Qualitative only, no invented numbers. Must read as town-unique.",
     minLength: 400,
     maxLength: 1400,
     required: true,
@@ -138,7 +138,7 @@ const BANNED_PATTERNS: { pattern: RegExp; reason: string }[] = [
   { pattern: /testimonial|review(s)? (from|by) (our )?customer/i, reason: "fake-review risk" },
   { pattern: /toxic mold.*50%|50%.*toxic mold/i, reason: "misrepresents the 47-50% dampness figure" },
   { pattern: /\$19\s?B.*mold/i, reason: "$19B covers ALL fungal infections, not mold (CDC)" },
-  { pattern: /LocalBusiness/i, reason: "no per-town LocalBusiness schema — Service + areaServed only" },
+  { pattern: /LocalBusiness/i, reason: "no per-town LocalBusiness schema, Service + areaServed only" },
   { pattern: /lorem ipsum/i, reason: "placeholder text" },
   { pattern: /\{\{[A-Z_]+\}\}/, reason: "unfilled template slot" },
 ];
@@ -157,7 +157,7 @@ export function validateLength(value: string, spec: SlotSpec): string[] {
 export function validateBanned(value: string, spec: SlotSpec): string[] {
   const failures: string[] = [];
   for (const b of BANNED_PATTERNS) {
-    if (b.pattern.test(value)) failures.push(`${spec.slot}: banned — ${b.reason}`);
+    if (b.pattern.test(value)) failures.push(`${spec.slot}: banned, ${b.reason}`);
   }
   return failures;
 }
@@ -237,7 +237,7 @@ export class KeyRing {
   /** Next usable key (round-robin, skipping parked keys). */
   next(): string {
     if (this.keys.length === 0)
-      throw new Error("GROQ_API_KEYS is empty — set it before running.");
+      throw new Error("GROQ_API_KEYS is empty, set it before running.");
     for (let i = 0; i < this.keys.length; i++) {
       const k = this.keys[this.cursor % this.keys.length];
       this.cursor++;

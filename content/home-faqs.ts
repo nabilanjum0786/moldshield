@@ -1,4 +1,4 @@
-// Homepage FAQ hub (§18) — 8 questions, real researched answers.
+// Homepage FAQ hub (§18), 8 questions, real researched answers.
 // aHtml is PLAIN HTML (rendered via dangerouslySetInnerHTML).
 export const homeFaqs: { q: string; aHtml: string }[] = [
   {

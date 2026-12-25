@@ -1,0 +1,51 @@
+{
+  "slug": "springfield",
+  "citySlug": "dayton",
+  "stateSlug": "ohio",
+  "name": "Springfield",
+  "population": 58138,
+  "housingPre1980Pct": 83.8,
+  "moldStory": "Springfield pairs some of the oldest housing in the Dayton area with a creek-and-river flood record. East High Street and South Fountain Avenue homes face ice-dam and attic leaks in freeze-thaw winters, Buck Creek worker housing sits near the water that built the city, and subdivided historic homes can hide long-term leaks behind added walls.",
+  "neighborhoods": [
+    "East High Street",
+    "South Fountain Avenue",
+    "East Springfield",
+    "Lagonda Heights",
+    "Beechwood Hills",
+    "Cheviot Hills",
+    "Country Club Addition",
+    "Alexander Park",
+    "Fallen Timbers",
+    "Glenco Estates"
+  ],
+  "zips": [],
+  "landmarks": [
+    "Westcott House",
+    "Wittenberg University",
+    "Clark State Community College",
+    "Buck Creek Scenic Trail"
+  ],
+  "intro": "Springfield was founded in 1801 and grew along Buck Creek, where factories drew working-class housing in the second half of the 1800s while grand houses rose on East High Street and South Fountain Avenue. Buck Creek drove about 300 families from their homes in March 1913, and the Mad River reached a record crest of 16.90 feet that year. With 83.8% of homes built before 1980 and a median build year of 1953, older roofs, basements, and converted houses are where mold checks start.",
+  "moldNote": "Springfield mold risk follows age and water: 83.8% pre-1980 housing, Buck Creek and Mad River flood history, and historic homes where leaks can hide behind plaster and added walls.",
+  "costNote": "Published market ranges: $10 to $25 per square foot; metro sources $500 to $10,000+ by job type and location. Exact quote after inspection.",
+  "problemCards": [
+    {
+      "title": "Buck Creek and Mad River history",
+      "body": "Buck Creek drove about 300 families out in March 1913 and the Mad River crested at a record 16.90 feet. Older homes near the creek deserve a basement moisture check.",
+      "serviceSlug": "basement-mold-removal"
+    },
+    {
+      "title": "Ice dams on historic roofs",
+      "body": "Steep East High Street and South Fountain Avenue roofs with thin insulation can leak at the eaves in freeze-thaw winters, wetting attic sheathing and ceilings.",
+      "serviceSlug": "attic-mold-removal"
+    },
+    {
+      "title": "Converted historic homes",
+      "body": "Houses split into apartments decades ago can hide leaks behind added walls. An inspection maps moisture before walls are opened.",
+      "serviceSlug": "mold-inspection-testing"
+    }
+  ],
+  "heroAnswer": "Springfield is the Clark County seat between Dayton and Columbus, and 83.8% of its homes were built before 1980, with a median build year of 1953. Grand East High Street houses, Buck Creek worker housing, and post-1950 suburbs each carry a different mold pattern. MoldMelt connects Springfield homeowners with certified local mold specialists for inspection, transparent pricing, and photo-documented work.",
+  "metaTitle": "Mold Remediation in Springfield, OH",
+  "metaDescription": "Mold remediation in Springfield, OH by certified local specialists MoldMelt connects you with. 83.8% of homes predate 1980. Published price ranges."
+}

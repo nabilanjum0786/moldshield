@@ -1,1 +1,63 @@
-{"citySlug":"dayton","costNote":"Market ranges: $10–$25 per square foot, average job around $2,254–$2,368. Exact quote at free inspection.","heroAnswer":"Kettering's post-war housing stock is aging all at once: 85.5% of homes predate 1980, the median home dates to 1961, and the city itself documents creek flooding into basements. We serve Kettering with free inspections, transparent market pricing, and photo-documented work.","housingPre1980Pct":85.5,"intro":"Kettering is the Dayton metro's most populous suburb, and its homes are aging all at once: 85.5% of homes were built before 1980 and the median home dates to 1961. The city itself documents creek water flooding into basements along Little Beaver Creek and Little Sugar Creek, with home flood damage recorded in 1959 and 1973. Its defense-housing layers — Greenmont Village (1941–42) and the Van Buren Apartments (1951–53) — add some of the metro's oldest fast-build stock, and its 1950s–60s ranches carry the finished-basement retrofit trap: living space added decades after the build, over silted drain tile and lidless sump pits.","landmarks":["Fraze Pavilion","Polen Farm","Town & Country Shopping Center","Lincoln Park Civic Commons","Delco Park","Indian Riffle Park","Hills and Dales MetroPark"],"metaDescription":"Mold removal company in Kettering, OH: 85.5% of Kettering homes predate 1980, and the city itself documents creek flooding into basements. Attic, basement, crawl space and black mold remediation with free inspections and transparent market pricing.","metaTitle":"Mold Removal Company in Kettering, OH | Kettering Mold Remediation — Costs & Booking","moldNote":"Kettering's mold risk is driven by the age of its housing stock: 85.5% pre-1980 homes, city-documented creek flooding into basements, and finished basements added long after the build over aging drainage.","moldStory":"Kettering's housing stock is among the oldest in the metro: 85.5% of homes predate 1980 and the median home dates to 1961, with 56% built in 1950–1969 alone. The city itself documents creek flooding into basements along Little Beaver Creek and Little Sugar Creek, and its 1950s–60s ranches carry the finished-basement retrofit trap — living space added decades after the build, over aging drain tile and sump systems.","name":"Kettering","neighborhoods":["Greenmont Village","Marinole Park","Oak Creek","Fairmont Acres","Wilmington Hills","Miriam Acres","Winding Ridge","Berkeley Heights","Glengarry"],"population":57862,"problemCards":[{"body":"The city documents Little Beaver Creek and Little Sugar Creek overflowing into basements, with home flood damage in 1959 and 1973. Creekside streets are Kettering's mold map.","serviceSlug":"basement-mold-removal","title":"Creek flooding into basements"},{"body":"Drywall and flooring added decades after the build hide mold over silted drain tile and lidless sump pits — the most expensive room in the wettest space.","serviceSlug":"basement-mold-removal","title":"Finished-basement retrofit trap"},{"body":"Winter freeze-thaw on 1950s–60s roof decks drives ice-dam and condensation leaks into attics that may not be opened again until spring.","serviceSlug":"attic-mold-removal","title":"Aging-roof attic mold"}],"slug":"kettering","stateSlug":"ohio","zips":["45409","45419","45420","45429","45430","45432","45439","45440","45459"]}
+{
+  "citySlug": "dayton",
+  "costNote": "Market ranges: $10–$25 per square foot, average job around $2,254–$2,368. Exact quote at inspection.",
+  "heroAnswer": "Kettering's post-war housing stock is aging all at once: 85.5% of homes predate 1980, the median home dates to 1961, and the city itself documents creek flooding into basements. We serve Kettering with inspections, transparent market pricing, and photo-documented work.",
+  "housingPre1980Pct": 85.5,
+  "intro": "Kettering is the Dayton metro's most populous suburb, and its homes are aging all at once: 85.5% of homes were built before 1980 and the median home dates to 1961. The city itself documents creek water flooding into basements along Little Beaver Creek and Little Sugar Creek, with home flood damage recorded in 1959 and 1973. Its defense-housing layers, Greenmont Village (1941–42) and the Van Buren Apartments (1951–53), add some of the metro's oldest fast-build stock, and its 1950s–60s ranches carry the finished-basement retrofit trap: living space added decades after the build, over silted drain tile and lidless sump pits.",
+  "landmarks": [
+    "Fraze Pavilion",
+    "Polen Farm",
+    "Town & Country Shopping Center",
+    "Lincoln Park Civic Commons",
+    "Delco Park",
+    "Indian Riffle Park",
+    "Hills and Dales MetroPark"
+  ],
+  "metaDescription": "Mold remediation in Kettering, OH by certified local specialists MoldMelt connects you with. 85.5% of homes predate 1980. Published price ranges.",
+  "metaTitle": "Mold Remediation in Kettering, OH",
+  "moldNote": "Kettering's mold risk is driven by the age of its housing stock: 85.5% pre-1980 homes, city-documented creek flooding into basements, and finished basements added long after the build over aging drainage.",
+  "moldStory": "Kettering's housing stock is among the oldest in the metro: 85.5% of homes predate 1980 and the median home dates to 1961, with 56% built in 1950–1969 alone. The city itself documents creek flooding into basements along Little Beaver Creek and Little Sugar Creek, and its 1950s–60s ranches carry the finished-basement retrofit trap, living space added decades after the build, over aging drain tile and sump systems.",
+  "name": "Kettering",
+  "neighborhoods": [
+    "Greenmont Village",
+    "Marinole Park",
+    "Oak Creek",
+    "Fairmont Acres",
+    "Wilmington Hills",
+    "Miriam Acres",
+    "Winding Ridge",
+    "Berkeley Heights",
+    "Glengarry"
+  ],
+  "population": 57862,
+  "problemCards": [
+    {
+      "body": "The city documents Little Beaver Creek and Little Sugar Creek overflowing into basements, with home flood damage in 1959 and 1973. Creekside streets are Kettering's mold map.",
+      "serviceSlug": "basement-mold-removal",
+      "title": "Creek flooding into basements"
+    },
+    {
+      "body": "Drywall and flooring added decades after the build hide mold over silted drain tile and lidless sump pits, the most expensive room in the wettest space.",
+      "serviceSlug": "basement-mold-removal",
+      "title": "Finished-basement retrofit trap"
+    },
+    {
+      "body": "Winter freeze-thaw on 1950s–60s roof decks drives ice-dam and condensation leaks into attics that may not be opened again until spring.",
+      "serviceSlug": "attic-mold-removal",
+      "title": "Aging-roof attic mold"
+    }
+  ],
+  "slug": "kettering",
+  "stateSlug": "ohio",
+  "zips": [
+    "45409",
+    "45419",
+    "45420",
+    "45429",
+    "45430",
+    "45432",
+    "45439",
+    "45440",
+    "45459"
+  ]
+}

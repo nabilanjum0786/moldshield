@@ -16,7 +16,7 @@ const inputStyle: React.CSSProperties = {
   fontFamily: "var(--font)",
 };
 
-/** 14-day flood recovery planner — day-by-day actions from the event date. */
+/** 14-day flood recovery planner, day-by-day actions from the event date. */
 export function FloodPlanner() {
   const todayIso = new Date().toISOString().slice(0, 10);
   const [eventDate, setEventDate] = useState(todayIso);
@@ -170,7 +170,7 @@ export function FloodPlanner() {
           </ol>
           <div className="no-print" style={{ marginTop: 18 }}>
             <Link className="more" href="/checklist/">
-              Pair this with the free mold inspection checklist
+              Pair this with the Mold Self-Inspection Checklist
               <Icon name="arrow" />
             </Link>
           </div>

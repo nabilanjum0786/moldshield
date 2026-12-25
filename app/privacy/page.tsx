@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
   title: `Privacy Policy`,
-  description: `Privacy policy for ${siteConfig.brandName}.`,
+  description: `How ${siteConfig.brandName} collects, uses and shares your information when you call or request a mold inspection in the Dayton, Ohio area.`,
   alternates: { canonical: `${siteConfig.siteUrl}/privacy/` },
 };
 
@@ -17,7 +17,7 @@ export default function PrivacyPage() {
       <section className="block" aria-labelledby="pp-h">
         <div className="wrap">
           <div className="richtext" style={{ maxWidth: 780 }}>
-            <h2 id="pp-h">Privacy Policy</h2>
+            <h1 id="pp-h">Privacy Policy</h1>
             <p>
               {siteConfig.brandName} respects your privacy. This policy
               explains what information we collect when you use this site and
@@ -25,7 +25,7 @@ export default function PrivacyPage() {
             </p>
             <h3>Information we collect</h3>
             <p>
-              When you call us or request a free inspection, we collect the
+              When you call us or request an inspection, we collect the
               contact details you provide (name, phone number, address, and
               details about the mold issue). Our interactive tools (cost
               estimator, risk quiz) run entirely in your browser. Your
@@ -33,12 +33,16 @@ export default function PrivacyPage() {
             </p>
             <h3>How we use it</h3>
             <p>
-              We use your information to schedule inspections, provide quotes,
-              and perform remediation work. We do not sell your personal
-              information to third parties.
+              We use your information to schedule inspections and provide
+              quotes. {siteConfig.brandName} connects homeowners with
+              certified local mold specialists: when you call or submit a
+              request, the contact details and job information you provide
+              are shared with a partner contractor serving your area so they
+              can respond to your request. We do not sell your personal
+              information for marketing unrelated to your request.
             </p>
             <p>
-              If you download our free checklist, we collect your name and
+              If you download the Mold Self-Inspection Checklist, we collect your name and
               email address to send it to you. We&apos;ll never spam you, and
               you can unsubscribe anytime via the link in any email.
             </p>

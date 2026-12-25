@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 
 /**
- * POST /api/alerts — signup for Mold Weather Alerts (email only).
+ * POST /api/alerts, signup for Mold Weather Alerts (email only).
  *
  * Body: { email, zip, preferences: { highRisk, postFlood, seasonal } }
  *
@@ -9,12 +9,12 @@ import { NextResponse } from "next/server";
  * signup, returns success. No email is actually sent or stored anywhere yet.
  * See TODOs below for the wiring steps.
  *
- * NOTE: NO SMS. There is no SMS provider anywhere in this project — alerts
+ * NOTE: NO SMS. There is no SMS provider anywhere in this project, alerts
  * are email only, and nothing here should ever be described as SMS-capable.
  *
  * ── WHAT'S STUBBED (must be built to go live) ──────────────────
  * 1. STORAGE: signups are only console.logged. A real list needs either the
- *    email provider's audience/list (Mailchimp/ConvertKit — same env pattern
+ *    email provider's audience/list (Mailchimp/ConvertKit, same env pattern
  *    as app/api/subscribe/route.ts) or a small database (e.g. Vercel KV /
  *    Postgres) holding email + zip + preferences.
  * 2. SENDING JOB: nothing watches the weather. To go live you need a

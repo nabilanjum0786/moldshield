@@ -158,10 +158,10 @@ export default async function StateHubPage({
         <div className="wrap">
           <span className="eyebrow reveal">Coverage</span>
           <h2 id="cities-h" className="reveal">
-            Cities We Serve in {state.name}
+            Cities Covered in {state.name}
           </h2>
           <p className="lede reveal">
-            Every city page carries the same certified process: free
+            Every city page carries the same certified process:
             inspection, transparent pricing, photo-documented work.
           </p>
           <div className="grid cols-3" style={{ marginTop: 26 }}>
@@ -187,7 +187,7 @@ export default async function StateHubPage({
 
       {/* Services strip */}
       <ServicesStrip
-        eyebrow="Our Services"
+        eyebrow="Services"
         title={`Five Specialties, Available Across ${state.name}`}
         lede="Every job follows the same protocol: containment, removal, treatment, moisture fix, verification."
         hrefFor={(serviceSlug) => `/services/${serviceSlug}/`}
@@ -212,8 +212,8 @@ export default async function StateHubPage({
       </section>
 
       <CtaBand
-        title={`Free Mold Inspection in ${state.name}`}
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
+        title={`Mold Inspection in ${state.name}`}
+        sub="We'll help you find the mold, scope the job, and give you a written quote."
       />
     </>
   );

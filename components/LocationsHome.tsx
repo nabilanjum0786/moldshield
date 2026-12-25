@@ -8,9 +8,9 @@ import { listStates, listCities, listTowns } from "@/data";
 import { services } from "@/lib/site-config";
 
 /**
- * Homepage location sections (§12–14) — fully data-driven from the
+ * Homepage location sections (§12–14), fully data-driven from the
  * data layer. States and cities render as carousels (all slides in
- * the DOM — SEO guard); towns render as pills.
+ * the DOM, SEO guard); towns render as pills.
  */
 export function StatesCarousel() {
   const states = listStates();

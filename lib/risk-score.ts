@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-// MOLD RISK SCORE — pure scoring engine (no fetch, no DOM).
+// MOLD RISK SCORE, pure scoring engine (no fetch, no DOM).
 //
 // RULE #0 (nabil, 2026-10-06): never invent. Every driver traces to a
 // real dataset, verified before use. Drivers without a working data
@@ -11,10 +11,10 @@
 //   Open-Meteo forecast ......... VERIFIED (HTTP 200, live curl)
 //   NOAA Access Data Service .... VERIFIED (HTTP 200, live curl)
 //   FEMA National Risk Index ..... UNREACHABLE (host returned empty
-//                                 reply from our environment — flood
+//                                 reply from our environment, flood
 //                                 driver stays "pending" until a real
 //                                 value is integrated)
-//   Census API .................. GATED (key required; we have none —
+//   Census API .................. GATED (key required; we have none, 
 //                                 housing-age driver stays "pending"
 //                                 until CENSUS_API_KEY exists)
 // ─────────────────────────────────────────────────────────────
@@ -32,7 +32,7 @@ export type RiskDriver = {
   key: DriverKey;
   /** Display name, e.g. "Current humidity" */
   name: string;
-  /** Human-readable value, e.g. "26% RH" — "Not yet available" when pending */
+  /** Human-readable value, e.g. "26% RH", "Not yet available" when pending */
   value: string;
   /** Nominal weight (renormalized across live drivers when any are pending) */
   weight: number;
@@ -47,7 +47,7 @@ export type RiskDriver = {
   note?: string;
 };
 
-/** Qualitative bands. EDITORIAL — chosen for readability, NOT scientific
+/** Qualitative bands. EDITORIAL, chosen for readability, NOT scientific
  *  thresholds. The methodology page says this in plain language. */
 export type RiskBand = "Low" | "Moderate" | "High" | "Very High";
 
@@ -61,15 +61,15 @@ export function bandForScore(score: number): RiskBand {
 export type RiskInputs = {
   /** Current outdoor relative humidity %, 0–100 (Open-Meteo hourly) */
   currentHumidityPct: number | null;
-  /** Optional current dew point °F — small upward nudge when very humid-feeling */
+  /** Optional current dew point °F, small upward nudge when very humid-feeling */
   dewPointF?: number | null;
   /** Days in the 7-day outlook with daily max RH > 60 (Open-Meteo daily) */
   daysAbove60: number | null;
   /** Annual rainfall in inches (NOAA climate normals / observed) */
   annualRainfallIn: number | null;
-  /** FEMA NRI flood-risk percentile 0–100 — null until a value is integrated */
+  /** FEMA NRI flood-risk percentile 0–100, null until a value is integrated */
   floodRiskPercentile: number | null;
-  /** % of housing units built before 1980 (Census ACS) — null without a key */
+  /** % of housing units built before 1980 (Census ACS), null without a key */
   pctHomesPre1980: number | null;
   /** ISO date the live inputs were fetched, e.g. "2026-10-06" */
   dataAsOf?: string;
@@ -88,15 +88,15 @@ export type RiskScoreResult = {
 };
 
 // ── Nominal weights (sum to 1). Documented rationale: ──────────
-// humidity 0.35 — current moisture is the most direct, most actionable
+// humidity 0.35, current moisture is the most direct, most actionable
 //   signal; it is also the freshest (monthly refresh).
-// outlook  0.20 — sustained dampness over the coming week is when mold
+// outlook  0.20, sustained dampness over the coming week is when mold
 //   gets its foothold (EPA: sustained RH above 60% is the risk line).
-// rainfall 0.20 — long-term moisture load for the area (NOAA normals).
-// flood    0.15 — flood exposure raises risk, but it is a conditional
+// rainfall 0.20, long-term moisture load for the area (NOAA normals).
+// flood    0.15, flood exposure raises risk, but it is a conditional
 //   driver (only matters when flooding actually happens), so it weighs
 //   less than the ever-present humidity drivers.
-// housingAge 0.10 — older envelopes leak more, but it is the weakest and
+// housingAge 0.10, older envelopes leak more, but it is the weakest and
 //   least direct signal, so it gets the smallest weight.
 const NOMINAL_WEIGHTS: Record<DriverKey, number> = {
   humidity: 0.35,
@@ -106,7 +106,7 @@ const NOMINAL_WEIGHTS: Record<DriverKey, number> = {
   housingAge: 0.1,
 };
 
-// ── Subscore mappings (0–100). Piecewise and deliberately coarse — ──
+// ── Subscore mappings (0–100). Piecewise and deliberately coarse, ──
 // whole bands, not fake precision. Each reflects the same EPA-anchored
 // intuition used by the weather panel: below ~50% RH is comfortable,
 // 50–60% is watchful, above 60% is the mold-risk zone.
@@ -246,7 +246,7 @@ export function computeRiskScore(inputs: RiskInputs): RiskScoreResult {
 
   // Renormalize: pending drivers contribute nothing; live drivers absorb
   // their nominal weight proportionally. If NOTHING is live, every weight
-  // is 0 and the score is 0 — an all-pending score carries no information.
+  // is 0 and the score is 0, an all-pending score carries no information.
   const liveWeightTotal = specs.reduce(
     (sum, s) => sum + (s.subscore == null ? 0 : NOMINAL_WEIGHTS[s.key]),
     0,

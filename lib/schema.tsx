@@ -20,9 +20,8 @@ export function organizationSchema() {
     name: siteConfig.brandName,
     url: siteConfig.siteUrl,
     slogan: siteConfig.tagline,
-    email: siteConfig.email,
+    // Email omitted until a real inbox exists (placeholder was hello@example.com).
     telephone: siteConfig.phoneDisplay,
-    openingHours: "Mo-Su 00:00-23:59",
   };
 }
 
@@ -30,8 +29,8 @@ export function organizationSchema() {
  * LocalBusiness schema WITHOUT a fake address, ratings, or reviews.
  * The site publishes no street address, so the address field is omitted
  * entirely. areaServed is the whole United States, matching the site's own
- * tagline ("America's Mold Remediation Specialists") and the layout title
- * ("Mold Remediation Across America"). Phone is the placeholder from
+ * tagline ("Mold Remediation in Dayton, Ohio") and the layout title
+ * ("Mold Remediation in Dayton, OH"). Phone is the placeholder from
  * site-config until the Lead Smart number is assigned.
  */
 export function localBusinessSchema() {
@@ -42,23 +41,16 @@ export function localBusinessSchema() {
     url: siteConfig.siteUrl,
     slogan: siteConfig.tagline,
     description:
-      "Honest mold remediation guidance for American homeowners. Attic, crawl space, basement and black mold removal with transparent pricing and free inspections.",
-    email: siteConfig.email,
+      "Mold remediation in the Dayton, Ohio area by certified local specialists: attic, crawl space, basement and black mold removal with published price ranges.",
     telephone: siteConfig.phoneDisplay,
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      opens: "00:00",
-      closes: "23:59",
-    },
-    areaServed: {
-      "@type": "Country",
-      name: "United States",
-    },
+    areaServed: [
+      { "@type": "City", name: "Dayton" },
+      { "@type": "State", name: "Ohio" },
+    ],
   };
 }
 
-/** Service schema WITHOUT a fake address — areaServed carries the geography. */
+/** Service schema WITHOUT a fake address, areaServed carries the geography. */
 export function serviceSchema(opts: {
   serviceName: string;
   description: string;
@@ -77,7 +69,10 @@ export function serviceSchema(opts: {
       url: siteConfig.siteUrl,
       telephone: siteConfig.phoneDisplay,
     },
-    areaServed: opts.areaServed.map((a) => ({ "@type": "City", name: a })),
+    areaServed: opts.areaServed.map((a) => ({
+      "@type": a === "Ohio" ? "State" : a === "United States" ? "Country" : "City",
+      name: a,
+    })),
   };
 }
 
@@ -107,7 +102,7 @@ export function howToSchema(opts: { name: string; steps: { name: string; text: s
   };
 }
 
-/** SpeakableSpecification — flags answer paragraphs for voice assistants. */
+/** SpeakableSpecification, flags answer paragraphs for voice assistants. */
 export function speakableSchema(opts: { url: string; cssSelectors: string[] }) {
   return {
     "@context": "https://schema.org",
@@ -127,7 +122,7 @@ export type FaqJsonLdItem = {
 };
 
 /**
- * faqJsonLd() — builds the FAQPage payload from FAQ items. Accepts either
+ * faqJsonLd(), builds the FAQPage payload from FAQ items. Accepts either
  * pre-cleaned { question, answerText } items or the FaqItem shape used by
  * the accordion ({ q, aHtml }); HTML is stripped to plain text so the
  * structured data never ships markup.
@@ -170,7 +165,7 @@ export function breadcrumbSchema(items: { name: string; url: string }[]) {
       "@type": "ListItem",
       position: i + 1,
       name: item.name,
-      item: item.url,
+      item: item.url.startsWith("http") ? item.url : `${siteConfig.siteUrl}${item.url}`,
     })),
   };
 }

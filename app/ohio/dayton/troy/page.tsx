@@ -15,7 +15,7 @@ import { TownImageStrip } from "@/components/TownImageStrip";
 import { Icon } from "@/components/icons";
 
 /**
- * TROY TOWN PAGE — /ohio/dayton/troy/
+ * TROY TOWN PAGE, /ohio/dayton/troy/
  * Seventh bespoke town page of the Dayton pilot (2026-10-28). A static route
  * here takes precedence over the generic app/[state]/[city]/[page] town
  * template, because this page carries Troy-only research, the locked
@@ -31,7 +31,7 @@ import { Icon } from "@/components/icons";
  * Levee R1 protects 3,512 properties" line is a First Street database
  * listing, cited only as such); no single merged median-age,
  * median-build, owner-share, income, or home-value figure (sources
- * differ by vintage/cut — one labeled source per claim; headline
+ * differ by vintage/cut, one labeled source per claim; headline
  * median build 1972 from point2homes, headline owner share 65.5% from
  * Census QuickFacts); no Troy mold rate, radon level, groundwater
  * measurement, or "most common" problem claim; no invented review,
@@ -51,10 +51,10 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Troy, OH | Troy Mold Remediation: Costs & Booking",
+      "Mold Remediation in Troy, OH | MoldMelt",
   },
   description:
-    "Mold removal company in Troy, OH: the Miami County seat, built on the Great Miami River in 1807. Attic, basement, crawl space & black mold removal.",
+    "MoldMelt connects Troy, OH homeowners with certified local specialists for attic, basement, crawl space, black mold and inspection help.",
   alternates: { canonical: URL },
 };
 
@@ -82,7 +82,7 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "How much does mold removal cost in Troy?",
     aHtml:
-      "The published market framing is $10–$25 per square foot for professional remediation, with metro sources also quoting $500 to $10,000+ by job type and location. Those are market ranges, not a quote for your home. Your free inspection produces the exact written price for your house, once the affected area, the location, and the moisture source are known.",
+      "The published market framing is $10–$25 per square foot for professional remediation, with metro sources also quoting $500 to $10,000+ by job type and location. Those are market ranges, not a quote for your home. Your inspection produces the exact written price for your house, once the affected area, the location, and the moisture source are known.",
   },
   {
     q: "Do I need mold testing before removal?",
@@ -92,7 +92,7 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "I rent: the leak is the landlord's, but the mold is in my home. What do I do?",
     aHtml:
-      "Document the leak and the growth, tell the landlord in writing, and get an inspection scope you can hand over. Troy's renter share is about 3 in 10 homes (among the highest in our service area) so this is a real Troy question, not a footnote. We give no legal advice; the inspection gives you a written, professional scope to put in front of the landlord.",
+      "Document the leak and the growth, tell the landlord in writing, and get an inspection scope you can hand over. Troy's renter share is about 3 in 10 homes (among the highest of the Dayton-area towns covered here), so this is a real Troy question, not a footnote. This page gives no legal advice; the inspection gives you a written, professional scope to put in front of the landlord.",
   },
 ];
 
@@ -104,7 +104,7 @@ export default function TroyPage() {
           serviceSchema({
             serviceName: "Mold Removal in Troy, OH",
             description:
-              "Mold remediation in Troy, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "Mold remediation in Troy, Ohio: attic, basement, crawl space and black mold, with inspections and transparent market pricing.",
             url: URL,
             areaServed: ["Troy", "Dayton", "Ohio"],
           }),
@@ -122,8 +122,8 @@ export default function TroyPage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Troy, OH: Local Crew, Up-Front Prices"
-        answer="Troy was built on the river. The river built the town, flooded the town, and now the town is built against it. Platted in 1807 to be the seat of Miami County, drowned in the Great Flood of 1913, rebuilt behind 3.5 miles of levee, Troy is the Miami County seat, and the only town in our service area with a river-and-levee story. We remediate attic, basement, crawl space, and black mold across Troy with free inspections, transparent market pricing, and photo-documented work."
+        h1="Mold Remediation in Troy, OH"
+        answer="Troy was built on the river. The river built the town, flooded the town, and now the town is built against it. Platted in 1807 to be the seat of Miami County, drowned in the Great Flood of 1913, rebuilt behind 3.5 miles of levee, Troy is the Miami County seat, and the only town covered here with a river-and-levee story. MoldMelt connects Troy homeowners with certified local specialists for attic, basement, crawl space and black mold work, with inspections, transparent market pricing, and photo-documented jobs."
       />
 
       {/* Troy by the numbers */}
@@ -162,7 +162,7 @@ export default function TroyPage() {
 
       <TownImageStrip />
 
-      {/* 1 — The county seat the river built */}
+      {/* 1, The county seat the river built */}
       <section className="block" aria-labelledby="seat-h">
         <div className="wrap">
           <span className="eyebrow reveal">Troy, Ohio</span>
@@ -193,7 +193,7 @@ export default function TroyPage() {
             and its houses were built to be lived in for decades, which
             is exactly why their age matters for mold.
           </p>
-          <QaCallout q="Why does a county seat's history matter for mold?">
+          <QaCallout q="Why the county seat&apos;s history matters for mold">
             Because the town&apos;s age is written into its houses. A
             seat platted in 1807 has a pre-war core (15.7% of homes
             built in 1939 or earlier), a 1960s bulge, and a river at
@@ -212,7 +212,7 @@ export default function TroyPage() {
         </div>
       </section>
 
-      {/* 2 — Old houses, honest water */}
+      {/* 2, Old houses, honest water */}
       <section className="block alt" aria-labelledby="stock-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Housing Stock</span>
@@ -236,13 +236,13 @@ export default function TroyPage() {
             discovery moment here is not a subdivision&apos;s first
             leak: it is a 1960s ranch whose original plumbing finally
             lets go, or a pre-war basement that has been damp for
-            decades. That mechanism is labeled as mechanism, not a
-            measured rate: no Troy mold rate was verified.
+            decades. No Troy mold rate has been measured; age points to
+            where to look first.
           </p>
         </div>
       </section>
 
-      {/* 3 — The 1913 flood and the levee sequel */}
+      {/* 3, The 1913 flood and the levee sequel */}
       <section className="block" aria-labelledby="flood-h">
         <div className="wrap">
           <span className="eyebrow reveal">The River Story</span>
@@ -272,8 +272,7 @@ export default function TroyPage() {
             claim. Basement water in Troy today is the ordinary kind:
             grading, sump, plumbing, and the river&apos;s high water
             table near Morgan Ditch, which enters the Great Miami at
-            the north end of the city, stated as mechanism, not a
-            measured rate. First Street&apos;s adaptation database
+            the north end of the city. First Street&apos;s adaptation database
             lists &ldquo;Troy Levee R1&rdquo; as protecting 3,512
             properties; that is a database listing, never a Troy city
             figure, and it is cited only as such.
@@ -281,7 +280,7 @@ export default function TroyPage() {
         </div>
       </section>
 
-      {/* 4 — Two city tornadoes, told straight */}
+      {/* 4, Two city tornadoes, told straight */}
       <section className="block alt" aria-labelledby="storm-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Storm Story</span>
@@ -289,8 +288,8 @@ export default function TroyPage() {
             Two City Tornadoes, and Two Near-Misses, Labeled as Such
           </h2>
           <p className="lede reveal">
-            Troy has more in-city tornadoes than any other town in our service area
-           : two, in three years. On January 11, 2020, an EF0 touched
+            Troy has more in-city tornadoes than any other Dayton-area
+            town covered here: two, in three years. On January 11, 2020, an EF0 touched
             down in southwest Troy at 10:11 PM, moved northeast through
             the center of the city, crossed the Great Miami River, and
             lifted in far northeast Troy: 80 mph winds, a 3.2-mile
@@ -306,7 +305,7 @@ export default function TroyPage() {
           </p>
           <p className="reveal">
             Two more events are metro context, not Troy touchdowns,
-            and we do not borrow them: the May 30, 2018 EF0
+            and they are not borrowed here: the May 30, 2018 EF0
             was 5 miles west of Troy, and the May 27, 2019 EF0 was
             south of Troy, in subdivisions south of Swailes Rd.
             Other Troy damage on July 23, 2022 (Stanfield Rd, W Ross
@@ -316,12 +315,14 @@ export default function TroyPage() {
             story&rdquo; still opens valleys and lets water in for
             seasons before anyone sees mold in the attic, and
             Beavercreek&apos;s single 2019 EF3 was far stronger, but it
-            was one. Troy&apos;s count is two.
+            was one. Troy&apos;s count is two. The wider record is in{" "}
+            <Link href="/stories/tornado-mold-dayton/">Dayton tornado and mold history</Link>{" "}
+            and <Link href="/stories/dayton-flood-history/">Dayton flood history</Link>.
           </p>
         </div>
       </section>
 
-      {/* 5 — Service sections, localized */}
+      {/* 5, Service sections, localized */}
       <section className="block alt" aria-labelledby="services-h">
         <div className="wrap">
           <span className="eyebrow reveal">Services in Troy</span>
@@ -329,48 +330,56 @@ export default function TroyPage() {
             Every Mold Service, Localized to Troy
           </h2>
           <p className="lede reveal">
-            Same certified protocol on every job: containment, removal,
-            treatment, moisture fix, verification. Each service below is
-            shaped by what Troy homes actually present.
+            Partner specialists follow the same sequence on every job:
+            containment, removal, treatment, moisture fix, verification.
+            Each service below is shaped by what Troy homes actually
+            present. Disclosure: MoldMelt connects homeowners with certified local specialists serving the Dayton, Ohio area. The partner specialist inspects, quotes in writing, and carries out the work.
           </p>
 
           <h3 className="reveal" style={{ marginTop: 32 }}>
-            Attic Mold Remediation in Troy
+            Attic Mold After Troy&apos;s 2020 and 2022 Tornadoes
           </h3>
           <p className="reveal">
             Troy attics carry the tornado story: the 2020 EF0&apos;s
             North Market Street roof damage and the 2022 EF1&apos;s
             west-to-southeast path both lifted shingles and opened
-            roof valleys that can leak slowly for seasons. We remove
-            the growth with HEPA-filtered equipment, treat the
-            surface, and fix the cause (roof-leak repair, ventilation,
-            and air sealing), so it does not return with the next
-            storm.{" "}
+            roof valleys that can leak slowly for seasons. The partner
+            specialist removes the growth with HEPA-filtered equipment,
+            treats the surface, and addresses the cause (roof-leak
+            repair, ventilation, and air sealing), so it does not return
+            with the next storm.{" "}
             <Link className="more" href="/ohio/dayton/attic-mold-removal/">
               Attic mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/attic-mold-removal/">
+              Attic mold removal guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Crawl Space Mold Remediation in Troy
+            Crawl Spaces Near the Great Miami and Morgan Ditch
           </h3>
           <p className="reveal">
             River-adjacent crawl spaces near the Great Miami and
             Morgan Ditch live with a high water table, and humid
-            summers keep them damp for months. We remediate the mold,
-            then address the moisture with encapsulation, drainage
+            summers keep them damp for months. The partner specialist
+            remediates the mold, then addresses the moisture with
+            encapsulation, drainage
             correction, and dehumidification, because a crawl space
             that stays damp will simply regrow what was removed.{" "}
             <Link
               className="more"
-              href="/ohio/dayton/crawl-space-mold-removal/"
+              href="/ohio/dayton/crawl-space-mold-remediation/"
             >
               Crawl space mold remediation in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/crawl-space-mold-remediation/">
+              Crawl space mold guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Basement Mold Remediation in Troy
+            Pre-War and 1960s Basements in Central Troy
           </h3>
           <p className="reveal">
             This is Troy&apos;s signature job: pre-war and 1960s
@@ -383,48 +392,80 @@ export default function TroyPage() {
             moisture fix that matches the source.{" "}
             <Link className="more" href="/ohio/dayton/basement-mold-removal/">
               Basement mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/basement-mold-removal/">
+              Basement mold removal guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Black Mold Remediation in Troy
+            Black Growth in Troy&apos;s Old Basements
           </h3>
           <p className="reveal">
             Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
-            materials that Troy&apos;s old basements provide. We work
-            under certified containment with negative-air pressure,
-            remove the affected material, and verify clearance before
+            materials that Troy&apos;s old basements provide. The
+            partner specialist works under containment with
+            negative-air pressure, removes the affected material, and
+            verifies clearance before
             the space goes back into use. If a Troy home has visible
             black growth, keep children and anyone with breathing
             trouble out of the room until it is assessed.{" "}
             <Link className="more" href="/ohio/dayton/black-mold-removal/">
               Black mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/black-mold-removal/">
+              Black mold removal guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Mold Inspection &amp; Testing in Troy
+            Inspection When the Source Is Hidden
           </h3>
           <p className="reveal">
             Not sure it is mold? In a town where growth sits in old
             basements, behind walls, or in an attic fed by a slow roof
             leak from a storm years ago, uncertainty is the normal
-            starting point. A certified inspection maps moisture,
-            samples air and surfaces where warranted, and ends with a
-            written remediation protocol and an exact quote. If there
-            is no mold, we say so.{" "}
+            starting point. An inspection by a certified local
+            specialist maps moisture, samples air and surfaces where
+            warranted, and ends with a written remediation protocol and
+            an exact quote. If there is no mold, the specialist says
+            so.{" "}
             <Link
               className="more"
               href="/ohio/dayton/mold-inspection-testing/"
             >
               Mold inspection &amp; testing in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/mold-inspection-testing/">
+              Mold inspection guide <Icon name="arrow" />
+            </Link>
+          </p>
+
+          <h3 className="reveal" style={{ marginTop: 28 }}>
+            Tornado and Water Entry in Troy
+          </h3>
+          <p className="reveal">
+            When a Troy storm lifts shingles, opens a roof valley, or
+            pushes water into a basement, the clock matters: under EPA
+            guidance, mold can start growing on wet materials within
+            24–48 hours. Photograph the damage, stop further water
+            entry if it is safe to do so, and call{" "}
+            <a href={siteConfig.phoneHref}>{siteConfig.phoneDisplay}</a>{" "}
+            to be connected with a certified local specialist for
+            emergency assessment, containment, and removal of wet,
+            affected material before growth spreads behind walls.{" "}
+            <Link className="more" href="/ohio/dayton/emergency-mold-removal/">
+              Emergency mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/emergency-mold-removal/">
+              Emergency mold removal guide <Icon name="arrow" />
             </Link>
           </p>
         </div>
       </section>
 
-      {/* 6 — Cost, as market ranges */}
+      {/* 6, Cost, as market ranges */}
       <section className="block" aria-labelledby="cost-h">
         <div className="wrap">
           <span className="eyebrow reveal">Transparent Pricing</span>
@@ -432,8 +473,8 @@ export default function TroyPage() {
             What Mold Remediation Costs in Troy
           </h2>
           <p className="lede reveal">
-            These are published market ranges, not our prices. Your
-            free inspection produces the exact written quote for your
+            These are published market ranges, not MoldMelt prices. Your
+            inspection produces the exact written quote for your
             home. The market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation, with
             metro sources also quoting $500 to $10,000+ by job type and
@@ -459,6 +500,26 @@ export default function TroyPage() {
                   <td>$500–$10,000+</td>
                   <td>Metro-source range by type and location; small jobs at the low end, large old-basement jobs at the high end</td>
                 </tr>
+                <tr>
+                  <td>Basement</td>
+                  <td>$500–$3,000</td>
+                  <td>National market range; finished vs unfinished, sump and drainage work</td>
+                </tr>
+                <tr>
+                  <td>Finished basement</td>
+                  <td>$3,000–$10,000+</td>
+                  <td>National market range where drywall or flooring removal is needed</td>
+                </tr>
+                <tr>
+                  <td>Black mold remediation</td>
+                  <td>$1,500–$3,500 typical</td>
+                  <td>National market range; small contained jobs $500–$1,500, large multi-room jobs $3,500–$8,000+</td>
+                </tr>
+                <tr>
+                  <td>Inspection with sampling</td>
+                  <td>$300–$800</td>
+                  <td>National market range for inspection with air or surface sampling</td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -476,32 +537,109 @@ export default function TroyPage() {
           </p>
           <p className="disclaimer reveal">
             Ranges: published national market data plus metro-source
-            ranges. Troy pricing is confirmed at your free
-            inspection, no obligation, written quote.
+            ranges, labeled as market ranges, not quotes. Troy pricing
+            is confirmed at your inspection, with a written quote and
+            no obligation. A professional inspection by a certified
+            local specialist is a separate, paid service; confirm the
+            fee when you book.
+          </p>
+          <p className="reveal" style={{ marginTop: 18 }}>
+            Compare the full breakdown in the 
+            <Link href="/services/mold-removal-cost/">mold removal cost guide</Link> 
+            and the 
+            <Link href="/ohio/dayton/mold-removal-cost/">Dayton mold removal cost page</Link>,
+            or run your own numbers in the 
+            <Link href="/tools/mold-cost-calculator/">mold cost calculator</Link> 
+            before you book a Troy inspection.
+          </p>
+
+        </div>
+      </section>
+
+      {/* Tools, checklist, stories */}
+      <section className="block" aria-labelledby="tools-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">Before You Book</span>
+          <h2 id="tools-h" className="reveal">
+            Check It Yourself First: Troy Tools and Guides
+          </h2>
+          <p className="lede reveal">
+            Start with the{" "}
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>{" "}
+            and walk the basement, attic hatch, and bathrooms room by
+            room. River-side homes can plan ahead with the{" "}
+            <Link href="/tools/flood-planner/">flood planner</Link>, and
+            anyone budgeting a job can run the{" "}
+            <Link href="/tools/mold-cost-calculator/">mold cost calculator</Link>{" "}
+            before booking. The long version of Troy&apos;s river story
+            is in <Link href="/stories/dayton-flood-history/">Dayton flood history</Link>.
           </p>
         </div>
       </section>
 
-      {/* 7 — Where we work in Troy */}
+      {/* 7, Troy areas covered */}
       <section className="block alt" aria-labelledby="areas-h">
         <div className="wrap">
           <span className="eyebrow reveal">Troy Neighborhoods</span>
           <h2 id="areas-h" className="reveal">
-            Areas We Serve in Troy
+            Troy Areas Covered
           </h2>
           <p className="lede reveal">
-            We serve homes across Troy: Downtown Troy and the
-            downtown square, North Market Street and the Troy High
-            School area, Cheshire Rd / Dorset Rd, Armand Dr / McKaig
-            Ave, Red Cedar Dr, Drury Ln / Ridge Ave, the Morgan Ditch
-            north end, and Staunton, along the I-75 corridor alike.
-            Serving the wider Dayton area from our{" "}
-            <Link href="/ohio/dayton/">Dayton hub →</Link>
+            Partner specialists serve homes across Troy: Downtown Troy
+            and the downtown square, North Market Street and the Troy
+            High School area, Cheshire Rd / Dorset Rd, Armand Dr /
+            McKaig Ave, Red Cedar Dr, Drury Ln / Ridge Ave, the Morgan
+            Ditch north end, and Staunton, along the I-75 corridor
+            alike. Nearby pages cover{" "}
+            <Link href="/ohio/dayton/piqua/">Piqua</Link>,{" "}
+            <Link href="/ohio/dayton/tipp-city/">Tipp City</Link>, and
+            the wider metro from the{" "}
+            <Link href="/ohio/dayton/">Dayton hub</Link>. Disclosure: MoldMelt connects homeowners with certified local specialists serving the Dayton, Ohio area. The partner specialist inspects, quotes in writing, and carries out the work.
           </p>
         </div>
       </section>
 
-      {/* 8 — FAQ */}
+      {/* Nearby communities */}
+      <section className="block alt" aria-labelledby="nearby-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">Nearby Communities</span>
+          <h2 id="nearby-h" className="reveal">
+            West Milton and Pleasant Hill
+          </h2>
+          <p className="lede reveal">
+            Two smaller Miami County villages on the Stillwater River
+            are covered here rather than on pages of their own.
+          </p>
+
+          <h3 className="reveal" style={{ marginTop: 32 }}>Mold Help in West Milton</h3>
+          <p className="reveal">
+            West Milton is a village of about 4,855 people on the
+            Stillwater River, which runs through the village. About
+            64.6% of its homes were built before 1980 (ACS 2020–2024
+            estimate, median build 1973), so river-valley damp,
+            basement seepage, and aging plumbing are the first water
+            sources to check. Start with a{" "}
+            <Link href="/ohio/dayton/basement-mold-removal/">Dayton-area basement mold assessment</Link>{" "}
+            or call <a href={siteConfig.phoneHref}>{siteConfig.phoneDisplay}</a>{" "}
+            to be connected with a certified local specialist.
+          </p>
+
+          <h3 className="reveal" style={{ marginTop: 28 }}>Mold Help in Pleasant Hill</h3>
+          <p className="reveal">
+            Pleasant Hill is a small Stillwater River village of about
+            1,266 people in Miami County. No reliable housing-vintage
+            figure is published here for the village, so none is
+            claimed; the practical checks are the river-village
+            standards: basement damp, roof leaks, and plumbing age.
+            Walk the house with the{" "}
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>,
+            then call <a href={siteConfig.phoneHref}>{siteConfig.phoneDisplay}</a>{" "}
+            if growth or a musty smell shows up.
+          </p>
+        </div>
+      </section>
+
+      {/* 8, FAQ */}
       <section className="block" aria-labelledby="faq-h">
         <div className="wrap">
           <span className="eyebrow reveal">Troy Questions</span>
@@ -520,8 +658,8 @@ export default function TroyPage() {
       </section>
 
       <CtaBand
-        title="Free Mold Inspection in Troy"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
+        title="Mold Inspection in Troy"
+        sub="MoldMelt connects you with a certified local specialist who scopes the job and gives you a written quote."
       />
     </>
   );

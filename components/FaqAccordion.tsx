@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 /**
- * FaqAccordion — single-open accordion, smooth grid-rows animation
+ * FaqAccordion, single-open accordion, smooth grid-rows animation
  * (ported from the template). Answers render as HTML strings produced
  * by the content pipeline (internal links + formatting allowed).
  */

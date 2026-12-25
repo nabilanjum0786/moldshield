@@ -1,15 +1,15 @@
 // ─────────────────────────────────────────────────────────────
-// LAYOUT RULES ENGINE — pure logic, no JSX.
+// LAYOUT RULES ENGINE, pure logic, no JSX.
 // Decides which content themes lead a town page based on REAL
 // climate/housing data signals. RULE #0: never invent a town
-// classification — every branch traces to a measured input, and
+// classification, every branch traces to a measured input, and
 // missing data always falls back to the balanced 'mixed' archetype.
 //
 // Data provenance (see ~/workspace/rank-and-rent/api-data-spec.md):
 //   avgHumidity        ← Open-Meteo (current + 7-day max-RH series)
 //   annualRainfallIn   ← NOAA Access Data Service (1991–2020 normals)
 //   floodRisk          ← data pipeline (FEMA flood history, recent storm
-//                        events). NOTE: the pipeline — not this module —
+//                        events). NOTE: the pipeline, not this module, 
 //                        must fold recent major storm damage (e.g. roof
 //                        destruction) into floodRisk, per docs.
 //   heatingDegreeDays  ← NOAA climate normals (base-65°F annual HDD)
@@ -43,7 +43,7 @@ export type ContentSectionKey =
   | "faq"; // question bank / PAA content
 
 /** Real data signals feeding resolveLayout. Any field may be null when
- *  the pipeline hasn't fetched it yet — nulls never default to a guess. */
+ *  the pipeline hasn't fetched it yet, nulls never default to a guess. */
 export type TownLayoutSignals = {
   /** Average daily relative humidity %, whole percent. Null = unknown. */
   avgHumidity: number | null;
@@ -52,7 +52,7 @@ export type TownLayoutSignals = {
   /**
    * Pipeline-computed flood-risk class. 'unknown' = not yet computed.
    * The pipeline derives this from FEMA flood history, SFHA exposure,
-   * AND recent major storm events (tornado/hurricane roof damage) —
+   * AND recent major storm events (tornado/hurricane roof damage), 
    * not from this module.
    */
   floodRisk: "high" | "moderate" | "low" | "unknown";
@@ -64,21 +64,21 @@ export type TownLayoutSignals = {
 
 export type LayoutResolution = {
   archetype: LayoutArchetype;
-  /** Ordered section keys — first item leads the page. */
+  /** Ordered section keys, first item leads the page. */
   contentPriority: ContentSectionKey[];
   /** Human-readable reason citing the actual numbers that triggered it. */
   notes: string;
 };
 
 /**
- * EPA-DERIVED — the EPA's published mold guidance ("keep indoor relative
+ * EPA-DERIVED, the EPA's published mold guidance ("keep indoor relative
  * humidity below 60% to inhibit mold growth"; see api-data-spec.md §3).
  * This line doubles as our humid-signal threshold.
  */
 const HUMIDITY_LINE = 60;
 
 /**
- * EDITORIAL — no EPA line exists for "wet" annual rainfall. Set at 40 in/yr:
+ * EDITORIAL, no EPA line exists for "wet" annual rainfall. Set at 40 in/yr:
  * above the US long-run average (~38 in/yr; Ohio statewide 38.3 [NATLAS]),
  * and met by Dayton's ~42 in/yr [NWS]. Labeled editorial; revisit if the
  * pipeline ever ships a climate-anchored value.
@@ -86,21 +86,21 @@ const HUMIDITY_LINE = 60;
 const RAIN_WET_IN = 40;
 
 /**
- * EDITORIAL — "dry" annual rainfall at 25 in/yr. Below this, outdoor
+ * EDITORIAL, "dry" annual rainfall at 25 in/yr. Below this, outdoor
  * humidity and storm intrusion are minor drivers; plumbing leaks dominate
  * residential water claims. Labeled editorial.
  */
 const RAIN_DRY_IN = 25;
 
 /**
- * EDITORIAL — cold-climate threshold at 5,000 base-65°F HDD/yr. Northern-tier
+ * EDITORIAL, cold-climate threshold at 5,000 base-65°F HDD/yr. Northern-tier
  * US states run ~5,000–9,000+; the US residential average is ~4,000.
- * (Dayton metro ≈5,200 — pipeline verifies from NOAA normals at build.)
+ * (Dayton metro ≈5,200, pipeline verifies from NOAA normals at build.)
  */
 const HDD_COLD = 5000;
 
 /**
- * EDITORIAL — HDD floor (4,000) at which old housing still qualifies as
+ * EDITORIAL, HDD floor (4,000) at which old housing still qualifies as
  * cold-climate risk: pre-1960 envelopes + real winters = attic condensation
  * and ice-dam cycles. Ohio's median year built is 1965 [TOPHAP], so
  * pre-1960 housing is 65+ years old.
@@ -127,7 +127,7 @@ export const ARCHETYPE_DESCRIPTIONS: Record<LayoutArchetype, string> = {
     "driver dominates, so all major mold sources share the page.",
 };
 
-/** Flag checks — small and explicit so each rule reads as data, not magic. */
+/** Flag checks, small and explicit so each rule reads as data, not magic. */
 function isHumid(s: TownLayoutSignals): boolean {
   return (
     s.avgHumidity !== null &&
@@ -164,7 +164,7 @@ function allUnknown(s: TownLayoutSignals): boolean {
 }
 
 /**
- * Priority lists — ordered section keys per archetype. The first key is the
+ * Priority lists, ordered section keys per archetype. The first key is the
  * section that renders directly after the local-picture block in the town
  * template. 'faq' always trails (it closes every page).
  */
@@ -196,20 +196,20 @@ const PRIORITY: Record<LayoutArchetype, ContentSectionKey[]> = {
   dry: ["plumbing", "roof", "hvac-condensate", "humidity-control", "faq"],
   // Balanced order drawn from EPA's residential mold guidance: the most
   // common indoor mold locations (basements, plumbing, attics, roofs)
-  // share the page when no single driver dominates — or when data is
+  // share the page when no single driver dominates, or when data is
   // missing and we refuse to guess.
   mixed: ["basement", "plumbing", "attic", "roof", "storm-flood", "faq"],
 };
 
 /**
- * resolveLayout — pure function. Precedence order reflects mold-driver
+ * resolveLayout, pure function. Precedence order reflects mold-driver
  * severity, not aesthetics:
- *   1. flood-prone — acute water intrusion (floods, storm damage) overwhelms
+ *   1. flood-prone, acute water intrusion (floods, storm damage) overwhelms
  *      chronic drivers; remediation demand is event-driven.
- *   2. humid-subtropical — chronic damp air is the everyday driver.
- *   3. cold-climate — winter moisture cycles dominate older housing stock.
- *   4. dry — low ambient moisture; plumbing leaks lead.
- *   5. mixed — unknown data OR no rule matched; never invent a classification.
+ *   2. humid-subtropical, chronic damp air is the everyday driver.
+ *   3. cold-climate, winter moisture cycles dominate older housing stock.
+ *   4. dry, low ambient moisture; plumbing leaks lead.
+ *   5. mixed, unknown data OR no rule matched; never invent a classification.
  */
 export function resolveLayout(s: TownLayoutSignals): LayoutResolution {
   const facts: string[] = [];

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 // ─────────────────────────────────────────────────────────────
-// CORRECTIONS — append-only. Each entry records a real accuracy
+// CORRECTIONS, append-only. Each entry records a real accuracy
 // change reviewed by a human editor. Do NOT invent entries.
 // New corrections: document in docs/correction-process.md, then
 // add an entry to this array.

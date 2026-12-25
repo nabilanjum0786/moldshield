@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -6,9 +7,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { Icon, type IconName } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: `Free Mold Tools`,
+  title: `Mold Tools`,
   description:
-    "Free interactive mold tools: moisture detective, quote checker, landlord letter generator, insurance checker, mold identifier, and flood recovery planner.",
+    "Interactive mold tools: moisture detective, quote checker, landlord letter generator, insurance checker, mold identifier, and flood recovery planner.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/` },
 };
 
@@ -107,19 +108,19 @@ export default function ToolsHubPage() {
   return (
     <>
       <Breadcrumbs
-        items={[{ name: "Home", href: "/" }, { name: "Free Tools" }]}
+        items={[{ name: "Home", href: "/" }, { name: "Tools" }]}
       />
       <section className="block" aria-labelledby="tools-h">
         <div className="wrap" style={{ maxWidth: 980 }}>
-          <p className="eyebrow">Free tools</p>
+          <p className="eyebrow">Tools</p>
           <h1 id="tools-h" style={{ marginBottom: 8 }}>
-            Free Mold Tools
+            Mold Tools
           </h1>
           <p
             className="speakable"
             style={{ maxWidth: 660, color: "var(--muted)", fontSize: 17 }}
           >
-            Ten free tools built from EPA guidance and real Ohio law. No signup, no catch. Use them, share them, print them.
+            Ten tools built from EPA guidance and real Ohio law. No signup required. Use them, share them, print them.
           </p>
 
           {/* Before/after image: AI illustration, honestly labeled */}
@@ -205,7 +206,7 @@ export default function ToolsHubPage() {
                   className="more"
                   style={{ marginTop: "auto", paddingTop: 8 }}
                 >
-                  Use it free
+                  Use this tool
                   <Icon name="arrow" />
                 </span>
               </Link>
@@ -213,9 +214,10 @@ export default function ToolsHubPage() {
           </div>
         </div>
       </section>
+      <FaqSection heading="Mold Tools: FAQ" items={[{ q: "Do the tools need a signup?", aHtml: "No. The calculators, checklist and guides on this site run without an account. A professional inspection and remediation work are paid services." },{ q: "Do the tools store my answers?", aHtml: "The interactive tools run in your browser. Your answers never leave your device unless you choose to share them." },{ q: "How do I book a professional inspection?", aHtml: "Call the number on this page. A certified local specialist confirms the inspection fee and scope before the visit, then gives you written findings and a quote." }]} />
       <CtaBand
-        title="Tools tell you what's wrong. We fix it."
-        sub="Free inspection, transparent pricing, photo-documented work, when you're ready for the human part."
+        title="Tools tell you what's wrong. A local specialist fixes it."
+        sub="Inspection, transparent pricing, photo-documented work, when you're ready for the human part."
       />
     </>
   );

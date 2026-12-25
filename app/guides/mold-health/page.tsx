@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd, faqPageSchema, speakableSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `Mold and Your Health: What the Science Actually Says`,
+  title: `Mold and Your Health`,
   description:
     "What health agencies actually say about mold exposure: the CDC's key honesty line, the EPA's dampness and asthma research, and safe-handling basics.",
   alternates: { canonical: `${siteConfig.siteUrl}/guides/mold-health/` },
@@ -75,11 +75,11 @@ export default function MoldHealthPage() {
         ]}
       />
       <HubHero
-        h1="Mold and Your Health: What the Science Actually Says"
+        h1="Mold and Your Health"
         answer="Most mold-health writing online is either scare tactics or dismissal. The science is calmer than both: mold exposure affects susceptible people, the reaction depends on the person, and the fix is the same either way: remove the mold and fix the moisture feeding it. This page is educational, not medical advice."
       />
 
-      {/* The honesty line — SOURCED */}
+      {/* The honesty line, SOURCED */}
       <section className="block" aria-labelledby="cdc-line">
         <div className="wrap">
           <span className="eyebrow reveal">Sourced: CDC, 2006</span>
@@ -110,7 +110,7 @@ export default function MoldHealthPage() {
         </div>
       </section>
 
-      {/* EPA evidence — SOURCED */}
+      {/* EPA evidence, SOURCED */}
       <section className="block alt" aria-labelledby="epa-evidence">
         <div className="wrap">
           <span className="eyebrow reveal">Sourced: EPA</span>
@@ -149,7 +149,7 @@ export default function MoldHealthPage() {
         </div>
       </section>
 
-      {/* Who is more sensitive — general, CDC-based */}
+      {/* Who is more sensitive, general, CDC-based */}
       <section className="block" aria-labelledby="sensitive-groups">
         <div className="wrap">
           <span className="eyebrow reveal">General guidance</span>
@@ -176,7 +176,7 @@ export default function MoldHealthPage() {
         </div>
       </section>
 
-      {/* Small cleanup basics — general guidance */}
+      {/* Small cleanup basics, general guidance */}
       <section className="block alt" aria-labelledby="small-cleanup">
         <div className="wrap">
           <span className="eyebrow reveal">General guidance</span>
@@ -405,7 +405,7 @@ export default function MoldHealthPage() {
           </h2>
           <div className="richtext">
             <p>
-              Remediation is rarely same-day. Between the inspection and the
+              Remediation is rarely prompt. Between the inspection and the
               job, there are sensible ways to lower exposure without making the problem worse, and a few things to avoid.
             </p>
             <h3>What helps</h3>
@@ -517,7 +517,7 @@ export default function MoldHealthPage() {
 
       <CtaBand
         title="Concerned about mold in your home?"
-        sub="Free inspection with documented findings, we'll tell you exactly what's there and what it takes to fix it. No scare tactics, no obligation."
+        sub="Inspection with documented findings, we'll tell you exactly what's there and what it takes to fix it. No scare tactics, no obligation."
       />
     </>
   );

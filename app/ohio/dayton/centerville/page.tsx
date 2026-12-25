@@ -15,7 +15,7 @@ import { TownImageStrip } from "@/components/TownImageStrip";
 import { Icon } from "@/components/icons";
 
 /**
- * CENTERVILLE TOWN PAGE — /ohio/dayton/centerville/
+ * CENTERVILLE TOWN PAGE, /ohio/dayton/centerville/
  * Fourth bespoke town page of the Dayton pilot (2026-10-26). A static route
  * here takes precedence over the generic app/[state]/[city]/[page] town
  * template, because this page carries Centerville-only research, the locked
@@ -42,10 +42,10 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Centerville, OH | Centerville Mold Remediation: Costs & Booking",
+      "Mold Remediation in Centerville, OH | MoldMelt",
   },
   description:
-    "Mold removal company in Centerville, OH: almost half the city was built in 1960–1979. Attic, basement, crawl space & black mold removal. Free inspections.",
+    "MoldMelt connects Centerville, OH homeowners with certified local specialists. Almost half the city was built in 1960–1979. Basements, attics, inspections.",
   alternates: { canonical: URL },
 };
 
@@ -53,7 +53,7 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "We found mold during the home inspection. Can the sale still close?",
     aHtml:
-      "Yes, with a documented remediation scope and clearance. This is Centerville's most likely conversion moment: with 85.3% of residents in the same house a year earlier and nearly a third of residents aged 65 and over, mold here is often found at a pre-sale inspection, a downsizing move, or when adult children clear a parent's house. Get the scope in writing, fix the moisture source first, and keep documentation the buyer's lender and inspector can read.",
+      "Yes, with a documented remediation scope and clearance. With 85.3% of residents in the same house a year earlier and nearly a third of residents aged 65 and over, mold here is often found at a pre-sale inspection, a downsizing move, or when adult children clear a parent's house. Get the scope in writing, fix the moisture source first, and keep documentation the buyer's lender and inspector can read.",
   },
   {
     q: "My basement smells musty but I can't see mold. Is it behind the drywall?",
@@ -63,7 +63,7 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "How much does mold removal cost in Centerville?",
     aHtml:
-      "The published market framing is $10–$25 per square foot for professional remediation, with metro sources also quoting $500 to $10,000+ by job type and location. Those are market ranges, not a quote for your home. Your free inspection produces the exact written price for your house, once the affected area, the location, and the moisture source are known.",
+      "The published market framing is $10–$25 per square foot for professional remediation, with metro sources also quoting $500 to $10,000+ by job type and location. Those are market ranges, not a quote for your home. Your inspection produces the exact written price for your house, once the affected area, the location, and the moisture source are known.",
   },
   {
     q: "Does Centerville flood?",
@@ -73,7 +73,7 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "Who maintains the ditch or culvert by my driveway?",
     aHtml:
-      "You do, per the city of Centerville's own stormwater page: property owners keep open ditches mowed and driveway culverts clear, and roof and foundation drains into the sanitary sewer are prohibited. The city maintains the public storm sewer. A clogged private culvert is a free fix that can prevent a wet basement. Check it before the next big rain.",
+      "You do, per the city of Centerville's own stormwater page: property owners keep open ditches mowed and driveway culverts clear, and roof and foundation drains into the sanitary sewer are prohibited. The city maintains the public storm sewer. Clearing a clogged private culvert yourself can help prevent a wet basement. Check it before the next big rain.",
   },
   {
     q: "Do I need mold testing before removal?",
@@ -83,12 +83,17 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "Do you serve Washington Township addresses too?",
     aHtml:
-      "Yes, city and township addresses alike. Centerville the city and Washington Township overlap heavily, and a postal 'Centerville, OH' address does not settle which government, tax, or service area a parcel sits in. We serve both, and we never claim a Centerville city service (a permit, for example) for a township address without checking first.",
+      "Yes, city and township addresses alike. Centerville the city and Washington Township overlap heavily, and a postal 'Centerville, OH' address does not settle which government, tax, or service area a parcel sits in. Partner specialists serve both. MoldMelt does not claim a Centerville city service (a permit, for example) for a township address without checking first.",
   },
   {
-    q: "What does the free inspection include in Centerville?",
+    q: "What does the inspection include in Centerville?",
     aHtml:
-      "A certified inspection maps moisture, samples air and surfaces where warranted, and ends with a written remediation protocol and an exact quote, no obligation. In Centerville that usually means the finished basement first: moisture readings behind drywall, sump and culvert condition, and the entry points the water used. If there is no mold, we say so.",
+      "A partner specialist's inspection maps moisture, samples air and surfaces where warranted, and ends with a written remediation protocol and an exact quote, no obligation. A professional inspection is a separate paid service, with the fee confirmed when you book. In Centerville that usually means the finished basement first: moisture readings behind drywall, sump and culvert condition, and the entry points the water used. If there is no mold, the specialist says so.",
+  },
+  {
+    q: "Is mold common in Centerville basements?",
+    aHtml:
+      "The conditions are widespread: nearly half the city shares one 45-to-65-year-old basement generation, and those basements were finished into rooms. Musty odors that survive cleaning, spots on ceilings or walls, or allergy symptoms that ease when you leave the house are reasons to arrange an inspection. Your inspection produces the exact written quote; a professional inspection is a separate paid service.",
   },
 ];
 
@@ -100,7 +105,7 @@ export default function CentervillePage() {
           serviceSchema({
             serviceName: "Mold Removal in Centerville, OH",
             description:
-              "Mold remediation in Centerville, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "Mold remediation in Centerville, Ohio: attic, basement, crawl space and black mold, with inspections and transparent market pricing.",
             url: URL,
             areaServed: ["Centerville", "Dayton", "Ohio"],
           }),
@@ -118,8 +123,8 @@ export default function CentervillePage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Centerville, OH: Local Crew, Up-Front Prices"
-        answer="Centerville doesn't flood like a river town. It seeps like a 1970s suburb. Almost half the city was built in 1960–1979, those basements got finished into family rooms, and the mold behind the drywall is usually found at an inspection, not by the owner. We remediate attic, basement, crawl space, and black mold across Centerville with free inspections, transparent market pricing, and photo-documented work."
+        h1="Mold Remediation in Centerville, OH"
+        answer="Centerville doesn't flood like a river town. It seeps like a 1970s suburb. Almost half the city was built in 1960–1979, those basements got finished into family rooms, and the mold behind the drywall is usually found at an inspection, not by the owner. MoldMelt connects Centerville homeowners with certified local specialists for attic, basement, crawl space, and black mold work, with inspections, transparent market pricing, and photo-documented work by the specialist."
       />
 
       {/* Centerville by the numbers */}
@@ -156,9 +161,18 @@ export default function CentervillePage() {
         </div>
       </section>
 
+      <div className="wrap">
+        <p className="reveal" style={{ fontSize: 14, color: "var(--muted)" }}>
+          Disclosure: MoldMelt connects homeowners with certified local
+          specialists serving the Dayton, Ohio area. The partner specialist
+          who visits provides the inspection, the written quote, and any
+          remediation.
+        </p>
+      </div>
+
       <TownImageStrip />
 
-      {/* 1 — The 1970s boom, finished */}
+      {/* 1, The 1970s boom, finished */}
       <section className="block" aria-labelledby="boom-h">
         <div className="wrap">
           <span className="eyebrow reveal">Centerville, Ohio</span>
@@ -185,13 +199,15 @@ export default function CentervillePage() {
             behind paneling and into block walls, and the owner may
             never see it until someone else opens the wall.
           </p>
-          <QaCallout q="Is mold common in Centerville basements?">
+          <QaCallout q="Mold in Centerville basements">
             The conditions are widespread: nearly half the city shares
             one 45-to-65-year-old basement generation, and those
             basements were finished into rooms. Musty odors that
             survive cleaning, spots on ceilings or walls, or allergy
-            symptoms that ease when you leave the house all earn a free
-            inspection.{" "}
+            symptoms that ease when you leave the house are reasons to
+            arrange an inspection. Your inspection produces the exact
+            written quote; a professional inspection is a separate paid
+            service.{" "}
             <span className="heo">
               Mold follows water: find the water, and you&apos;ve found
               the mold&apos;s address.
@@ -206,7 +222,7 @@ export default function CentervillePage() {
         </div>
       </section>
 
-      {/* 2 — Not a flood town */}
+      {/* 2, Not a flood town */}
       <section className="block alt" aria-labelledby="flood-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Water Story</span>
@@ -214,8 +230,7 @@ export default function CentervillePage() {
             Not a Flood Town: a Seeping Suburb
           </h2>
           <p className="lede reveal">
-            Say it plainly, because it builds trust: Centerville
-            doesn&apos;t flood like a river town. First Street rates its
+            Centerville doesn&apos;t flood like a river town. First Street rates its
             flood risk minor, with only 182 properties (1.7%), at risk
             over the next 30 years. Do not buy a river-flooding story
             for this town. The real water story is urban runoff and
@@ -230,24 +245,19 @@ export default function CentervillePage() {
             driveway culverts clear, and roof and foundation drains into
             the sanitary sewer are prohibited. Groundwater, failed sump
             systems, clogged culverts, and aging plumbing are the
-            mechanisms here, not creek overflow. A clogged private
-            culvert is a free fix that prevents a wet basement, and it
-            is the kind of useful fact no metro service list will give
-            you.
+            mechanisms here, not creek overflow. Clearing a clogged private culvert yourself can help prevent a wet basement.
           </p>
           <p className="reveal">
-            That is also why we carry no borrowed storm story.
-            No Centerville-specific tornado was confirmed in this
-            research pass: the May 27, 2019 EF3 ran from Riverside to
-            Xenia Township, and it is metro context for the night Dayton
-            was hit, not a Centerville event. Centerville&apos;s storm
-            story is the ordinary one: heavy-rain intrusion into aging
-            basements, and sewer backups after heavy rainfall.
+            The May 27, 2019 EF3 ran from Riverside to Xenia Township;
+            it is metro context for the night Dayton was hit, not a
+            Centerville event. Centerville&apos;s storm story is the
+            ordinary one: heavy-rain intrusion into aging basements,
+            and sewer backups after heavy rainfall.
           </p>
         </div>
       </section>
 
-      {/* 3 — Found at the inspection */}
+      {/* 3, Found at the inspection */}
       <section className="block" aria-labelledby="inspection-h">
         <div className="wrap">
           <span className="eyebrow reveal">When It Happens</span>
@@ -255,7 +265,7 @@ export default function CentervillePage() {
             Found at the Inspection, Not by the Owner
           </h2>
           <p className="lede reveal">
-            Centerville is the oldest population in our service area (median
+            Centerville has an older population (median
             age 48.8 years, 29.5% aged 65 and over, 35.0% of households
             single-person), and its most stay-put market: 85.3% of
             residents lived in the same house one year earlier, with a
@@ -265,8 +275,8 @@ export default function CentervillePage() {
             parent&apos;s house.
           </p>
           <p className="reveal">
-            That makes the conversion moment different here. This page
-            speaks to sellers, buyers, and families, not just the
+            Sellers, buyers, and families clearing a house are often
+            the people who meet this problem first, not just the
             homeowner with a wet floor today. The answer for an
             inspection find is the same as for any other find: scope in
             writing, moisture source fixed first, and documentation the
@@ -279,12 +289,16 @@ export default function CentervillePage() {
             and the inspection mentions mold, do not let the word alone
             decide the deal. Get the moisture mapped, the scope written,
             and the source fixed, then the clearance letter does the
-            talking.
+            talking. See the guides on{" "}
+            <Link href="/guides/selling-home/">selling a home with mold</Link>{" "}
+            and{" "}
+            <Link href="/guides/buying-home/">buying a home with mold</Link>{" "}
+            for the transaction side.
           </p>
         </div>
       </section>
 
-      {/* 4 — The limestone town, sparingly */}
+      {/* 4, The limestone town, sparingly */}
       <section className="block alt" aria-labelledby="limestone-h">
         <div className="wrap">
           <span className="eyebrow reveal">Why Centerville Looks This Way</span>
@@ -304,54 +318,60 @@ export default function CentervillePage() {
             Stability.&rdquo;
           </p>
           <p className="reveal">
-            Use that flavor sparingly, and never backwards: the limestone
-            houses are the minority here (only 2.8% of homes predate
-            1940), so they are not the mold risk. The risk is the 1970s
-            suburb around them. And keep the dates straight, because
-            Centerville&apos;s history has two of them: recognized by
-            the state in 1803 and platted in 1805, incorporated as a town
-            in 1830, with present city incorporation given as 1968.
-            Different statuses, not one bare &ldquo;founded&rdquo; year.
+            The limestone houses are the minority here (only 2.8% of
+            homes predate 1940), so they are not the main mold risk.
+            The risk is the 1970s suburb around them. The dates also
+            carry different statuses: recognized by the state in 1803
+            and platted in 1805, incorporated as a town in 1830, with
+            present city incorporation given as 1968.
           </p>
         </div>
       </section>
 
-      {/* 5 — Service sections, localized */}
+      {/* 5, Service sections, localized */}
       <section className="block alt" aria-labelledby="services-h">
         <div className="wrap">
           <span className="eyebrow reveal">Services in Centerville</span>
           <h2 id="services-h" className="reveal">
-            Every Mold Service, Localized to Centerville
+            Mold Services for Centerville Homes
           </h2>
           <p className="lede reveal">
-            Same certified protocol on every job: containment, removal,
-            treatment, moisture fix, verification. Each service below is
-            shaped by what Centerville homes actually present.
+            Partner specialists follow the same sequence on every job:
+            containment, removal, treatment, moisture fix, verification.
+            Each service below is shaped by what Centerville homes
+            actually present.
           </p>
 
           <h3 className="reveal" style={{ marginTop: 32 }}>
-            Attic Mold Remediation in Centerville
+            1970s Roofs and Attic Growth
           </h3>
           <p className="reveal">
-            Centerville attics carry the ordinary storm story: heavy-rain
-            intrusion through aging roofs, growing unseen in sheathing
-            and insulation for months. We remove the growth with
-            HEPA-filtered equipment, treat the surface, and fix the cause
-            (roof-leak repair, ventilation, and air sealing), so it
-            does not return with the next storm.{" "}
+            Almost half of Centerville was built in 1960–1979, with a
+            median construction year of 1977, so many roofs over those
+            homes have aged through repeated heavy-rain seasons.
+            Intrusion through an aging roof can grow unseen in
+            sheathing and insulation for months, and moist air rising
+            from a finished lower level adds to what the attic must
+            vent. The partner specialist removes the growth with
+            HEPA-filtered equipment, treats the surface, and addresses
+            the cause (roof-leak repair, ventilation, and air sealing),
+            so it does not return with the next storm.{" "}
             <Link className="more" href="/ohio/dayton/attic-mold-removal/">
               Attic mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/attic-mold-removal/">
+              Attic mold removal guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Crawl Space Mold Remediation in Centerville
+            Damp Ground Under Centerville Homes
           </h3>
           <p className="reveal">
             Where Centerville homes have crawl spaces, summer humidity
             and damp soil keep them wet for months, and the same aging
             drainage that troubles basements troubles the ground below
-            the house. We remediate the mold, then address the moisture
+            the house. The partner specialist remediates the mold, then addresses the moisture
             with encapsulation, drainage correction, and dehumidification,
             because a crawl space that stays damp will simply regrow
             what was removed.{" "}
@@ -360,11 +380,14 @@ export default function CentervillePage() {
               href="/ohio/dayton/crawl-space-mold-remediation/"
             >
               Crawl space mold remediation in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/crawl-space-mold-remediation/">
+              Crawl space mold guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Basement Mold Remediation in Centerville
+            Finished Family Rooms, Hidden Growth
           </h3>
           <p className="reveal">
             This is Centerville&apos;s signature job: 1970s basements
@@ -376,47 +399,90 @@ export default function CentervillePage() {
             a moisture fix that matches the source.{" "}
             <Link className="more" href="/ohio/dayton/basement-mold-removal/">
               Basement mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/basement-mold-removal/">
+              Basement mold removal guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Black Mold Remediation in Centerville
+            Black Growth Behind Finished Drywall
           </h3>
           <p className="reveal">
             Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
             materials that Centerville&apos;s finished basements provide.
-            We work under certified containment with negative-air
+            The partner specialist works under containment with negative-air
             pressure, remove the affected material, and verify clearance
             before the space goes back into use. If a Centerville home
             has visible black growth, keep children and anyone with
             breathing trouble out of the room until it is assessed.{" "}
             <Link className="more" href="/ohio/dayton/black-mold-removal/">
               Black mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/black-mold-removal/">
+              Black mold removal guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Mold Inspection &amp; Testing in Centerville
+            When the Smell Has No Visible Source
           </h3>
           <p className="reveal">
             Not sure it is mold? In a town where so much growth sits
             behind finished drywall and is found at an inspection, not
             by the owner, uncertainty is the normal starting point. A
-            certified inspection maps moisture, samples air and surfaces
-            where warranted, and ends with a written remediation protocol
-            and an exact quote. If there is no mold, we say so.{" "}
+            partner specialist&apos;s inspection maps moisture, samples
+            air and surfaces where warranted, and ends with a written
+            remediation protocol and an exact quote. If there is no
+            mold, the specialist says so.{" "}
             <Link
               className="more"
               href="/ohio/dayton/mold-inspection-testing/"
             >
               Mold inspection &amp; testing in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/mold-inspection-testing/">
+              Mold inspection and testing guide <Icon name="arrow" />
             </Link>
           </p>
         </div>
       </section>
 
-      {/* 6 — Cost, as market ranges */}
+      {/* Emergency: sewer backup after heavy rain */}
+      <section className="block" aria-labelledby="emergency-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">After Heavy Rain</span>
+          <h2 id="emergency-h" className="reveal">
+            Sewer Backup and Basement Water in Centerville
+          </h2>
+          <p className="lede reveal">
+            Centerville&apos;s urgent water problem is usually a sewer
+            backup after heavy rainfall, a failed sump, or runoff that
+            finds a finished basement, not a river flood. Sewage and
+            standing water need attention because mold can begin
+            growing within 24–48 hours of water exposure (EPA).
+          </p>
+          <p className="reveal">
+            Keep people and pets out of sewage-contaminated water, stop
+            adding water to the system where you safely can, and note
+            when the water entered and what it touched for your records.
+            MoldMelt connects you with a certified local specialist who
+            can assess the affected materials, contain the area, and put
+            the scope and price in writing. Start with{" "}
+            <Link href="/ohio/dayton/emergency-mold-removal/">
+              emergency mold removal in Dayton
+            </Link>{" "}
+            or read the{" "}
+            <Link href="/services/emergency-mold-removal/">
+              emergency mold removal guide
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
+      {/* 6, Cost, as market ranges */}
       <section className="block" aria-labelledby="cost-h">
         <div className="wrap">
           <span className="eyebrow reveal">Transparent Pricing</span>
@@ -424,8 +490,8 @@ export default function CentervillePage() {
             What Mold Remediation Costs in Centerville
           </h2>
           <p className="lede reveal">
-            These are published market ranges, not our prices. Your
-            free inspection produces the exact written quote for your
+            These are published market ranges, not MoldMelt prices. Your
+            inspection produces the exact written quote for your
             home. The market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation, with
             metro sources also quoting $500 to $10,000+ by job type and
@@ -447,6 +513,26 @@ export default function CentervillePage() {
                   <td>Market consensus range; the unit most quotes are built on</td>
                 </tr>
                 <tr>
+                  <td>Basement (market range)</td>
+                  <td>$500–$3,000</td>
+                  <td>Published national range; finished versus unfinished, sump and drainage work</td>
+                </tr>
+                <tr>
+                  <td>Finished basement</td>
+                  <td>$3,000–$10,000+</td>
+                  <td>Drywall and flooring removal, disposal, and material replacement</td>
+                </tr>
+                <tr>
+                  <td>Black mold remediation (typical job)</td>
+                  <td>$1,500–$3,500</td>
+                  <td>Typical published range; containment and clearance push toward the upper half</td>
+                </tr>
+                <tr>
+                  <td>Inspection with air/surface sampling</td>
+                  <td>$300–$800</td>
+                  <td>Published range for a standard home; a professional inspection is a separate paid service</td>
+                </tr>
+                <tr>
                   <td>Metro range by job type</td>
                   <td>$500–$10,000+</td>
                   <td>Metro-source range by type and location; small jobs at the low end, large finished-basement jobs at the high end</td>
@@ -465,23 +551,34 @@ export default function CentervillePage() {
             different jobs with different prices, and any quote that
             ignores the water source should be treated with suspicion.
           </p>
+          <p className="reveal" style={{ marginTop: 18 }}>
+            Compare the{" "}
+            <Link href="/services/mold-removal-cost/">mold removal cost guide</Link>
+            , the{" "}
+            <Link href="/ohio/dayton/mold-removal-cost/">Dayton mold removal cost page</Link>
+            , and the{" "}
+            <Link href="/tools/mold-cost-calculator/">mold cost calculator</Link>{" "}
+            before you book. Your inspection produces the exact written
+            quote; a professional inspection is a separate paid service,
+            with the fee confirmed when you book.
+          </p>
           <p className="disclaimer reveal">
             Ranges: published national market data plus metro-source
-            ranges. Centerville pricing is confirmed at your free
-            inspection, no obligation, written quote.
+            ranges, labeled as market ranges. They are not a quote for
+            your home.
           </p>
         </div>
       </section>
 
-      {/* 7 — Where we work in Centerville */}
+      {/* 7, Where we work in Centerville */}
       <section className="block alt" aria-labelledby="areas-h">
         <div className="wrap">
           <span className="eyebrow reveal">Centerville Neighborhoods</span>
           <h2 id="areas-h" className="reveal">
-            Areas We Serve in Centerville
+            Centerville Neighborhoods and Nearby Towns
           </h2>
           <p className="lede reveal">
-            We serve homes across Centerville: Yankee Trace, Rose
+            Partner specialists serve homes across Centerville: Yankee Trace, Rose
             Estates, Sweeney Place, and the central established
             neighborhoods, from South Centerville toward Springboro to
             East Centerville toward I-675 and West Centerville near
@@ -495,14 +592,20 @@ export default function CentervillePage() {
             Schools the school-driven demand driver in every buyer guide.
           </p>
           <p className="reveal" style={{ fontSize: 15, color: "var(--muted)" }}>
-            <strong>ZIP codes served:</strong> 45440, 45458–45459 are
-            Centerville&apos;s ZIPs. Serving the wider Dayton area from our{" "}
+            <strong>ZIP codes:</strong> 45440, 45458–45459 are
+            Centerville&apos;s ZIPs. Nearby towns include{" "}
+            <Link href="/ohio/dayton/kettering/">Kettering</Link>, across
+            the Holes Creek watershed,{" "}
+            <Link href="/ohio/dayton/springboro/">Springboro</Link> to the
+            south, and{" "}
+            <Link href="/ohio/dayton/bellbrook/">Bellbrook</Link> to the
+            east. See the wider Dayton area from the{" "}
             <Link href="/ohio/dayton/">Dayton hub →</Link>
           </p>
         </div>
       </section>
 
-      {/* 8 — The city–township line */}
+      {/* 8, The city–township line */}
       <section className="block" aria-labelledby="boundary-h">
         <div className="wrap">
           <span className="eyebrow reveal">A Local Complication</span>
@@ -518,11 +621,11 @@ export default function CentervillePage() {
             which one you are in.
           </p>
           <p className="reveal">
-            We serve Centerville and Washington Township, city and
-            township addresses alike, and we never claim a Centerville
-            city service, a permit for example, for a township address
-            without checking first. That is a trust line, not a sales
-            line: the inspection, the scope, and the moisture fix are
+            Partner specialists serve Centerville and Washington
+            Township, city and township addresses alike. MoldMelt does
+            not claim a Centerville city service, a permit for example,
+            for a township address without checking first. The
+            inspection, the scope, and the moisture fix are
             the same either way, because what changes across the line
             is paperwork, not water.
           </p>
@@ -536,7 +639,7 @@ export default function CentervillePage() {
         </div>
       </section>
 
-      {/* 9 — Holes Creek */}
+      {/* 9, Holes Creek */}
       <section className="block alt" aria-labelledby="holes-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Watershed</span>
@@ -546,7 +649,9 @@ export default function CentervillePage() {
           <p className="lede reveal">
             Centerville&apos;s water story has a name and a map: the
             Holes Creek watershed, 27.13 square miles between
-            Centerville and Kettering, with headwaters reaching into
+            Centerville and{" "}
+            <Link href="/ohio/dayton/kettering/">Kettering</Link>, with
+            headwaters reaching into
             Clearcreek Township in Warren County, and Holes Creek
             itself feeding the Great Miami River.
           </p>
@@ -570,10 +675,10 @@ export default function CentervillePage() {
         </div>
       </section>
 
-      {/* 10 — Who owns the ditch */}
+      {/* 10, Who owns the ditch */}
       <section className="block" aria-labelledby="ditch-h">
         <div className="wrap">
-          <span className="eyebrow reveal">The Free Fix</span>
+          <span className="eyebrow reveal">The Culvert Check</span>
           <h2 id="ditch-h" className="reveal">
             Who Owns the Ditch, the Culvert, and the Drain
           </h2>
@@ -587,8 +692,9 @@ export default function CentervillePage() {
             driveway is yours.
           </p>
           <p className="reveal">
-            A clogged private culvert is a free fix that can prevent a
-            wet basement, and it is worth checking before the next big
+            Clearing a clogged private culvert yourself can help
+            prevent a wet basement, and it is worth checking before the
+            next big
             rain: walk the ditch, clear the culvert, and look at where
             the downspouts discharge and whether the grade slopes
             toward the foundation or away from it. None of that needs
@@ -600,12 +706,16 @@ export default function CentervillePage() {
             so often a drainage failure outside, not a plumbing failure
             inside. Water that cannot leave the ditch finds the
             basement, and the basement that reads as a family room
-            hides it until the inspection opens the wall.
+            hides it until the inspection opens the wall. Pair the
+            culvert walk with the{" "}
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>{" "}
+            room by room, so the outside drainage check and the inside
+            moisture check happen on the same day.
           </p>
         </div>
       </section>
 
-      {/* 11 — The rest of the decade table */}
+      {/* 11, The rest of the decade table */}
       <section className="block alt" aria-labelledby="decades-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Full Housing Picture</span>
@@ -650,18 +760,19 @@ export default function CentervillePage() {
         </div>
       </section>
 
-      {/* 12 — What the inspection covers */}
+      {/* 12, What the inspection covers */}
       <section className="block" aria-labelledby="inspection-cover-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Visit</span>
           <h2 id="inspection-cover-h" className="reveal">
-            What a Free Inspection Covers in Centerville
+            What an Inspection Covers in Centerville
           </h2>
           <p className="lede reveal">
-            A certified inspection maps moisture, samples air and
-            surfaces where warranted, and ends with a written
-            remediation protocol and an exact quote, no obligation.
-            If there is no mold, we say so.
+            A partner specialist&apos;s inspection maps moisture,
+            samples air and surfaces where warranted, and ends with a
+            written remediation protocol and an exact quote, no
+            obligation. A professional inspection is a separate paid
+            service. If there is no mold, the specialist says so.
           </p>
           <p className="reveal">
             In Centerville the inspection usually starts in the
@@ -674,16 +785,22 @@ export default function CentervillePage() {
             ground below the house wet.
           </p>
           <p className="reveal">
-            After the inspection, the job follows the same certified
-            protocol on every house: containment, removal, treatment,
-            moisture fix, verification, photo-documented at every
-            step, so you see exactly what was found and what was
+            After the inspection, the partner specialist follows the
+            same sequence on every house: containment, removal,
+            treatment, moisture fix, verification, photo-documented at
+            every step, so you see exactly what was found and what was
             fixed, even if you never enter the work zone yourself.
+            Before booking, the{" "}
+            <Link href="/tools/moisture-detective/">Moisture Detective tool</Link>{" "}
+            and the{" "}
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>{" "}
+            help you record where the smell, staining, and water entry
+            line up.
           </p>
         </div>
       </section>
 
-      {/* 13 — FAQ */}
+      {/* 13, FAQ */}
       <section className="block" aria-labelledby="faq-h">
         <div className="wrap">
           <span className="eyebrow reveal">Centerville Questions</span>
@@ -702,8 +819,8 @@ export default function CentervillePage() {
       </section>
 
       <CtaBand
-        title="Free Mold Inspection in Centerville"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
+        title="Mold Inspection in Centerville"
+        sub="MoldMelt connects you with a certified local specialist for the inspection, scope, and written quote."
       />
     </>
   );

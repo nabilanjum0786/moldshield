@@ -12,10 +12,11 @@ import { HubHero, QaCallout } from "@/components/hub";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { CtaBand } from "@/components/CtaBand";
 import { TownImageStrip } from "@/components/TownImageStrip";
+import { ChecklistCta } from "@/components/ChecklistCta";
 import { Icon } from "@/components/icons";
 
 /**
- * KETTERING TOWN PAGE — /ohio/dayton/kettering/
+ * KETTERING TOWN PAGE, /ohio/dayton/kettering/
  * First bespoke town page of the Dayton pilot (2026-10-25). A static route
  * here takes precedence over the generic app/[state]/[city]/[page] town
  * template, because this page carries ~2,800 words of Kettering-only
@@ -39,10 +40,10 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Kettering, OH | Kettering Mold Remediation: Costs & Booking",
+      "Mold Remediation in Kettering, OH | MoldMelt",
   },
   description:
-    "Mold removal company in Kettering, OH: 85.5% of homes predate 1980. Attic, basement, crawl space & black mold removal. Free inspections.",
+    "Mold remediation in Kettering, OH, where 85.5% of homes predate 1980. MoldMelt connects you with certified local specialists for attic and basement mold.",
   alternates: { canonical: URL },
 };
 
@@ -75,7 +76,7 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "How fast does mold grow after a basement takes water?",
     aHtml:
-      "Mold can begin growing within 24–48 hours of water exposure (EPA guidance), which is why the first day matters more than the first week. Kettering's creek-overflow pattern makes that window tight: city records show floodwater spreading across yards and into basements quickly during storms. If your basement took water, call within 24 hours: drying and inspection on day one is what keeps a wet basement from becoming a mold job.",
+      "Mold can begin growing within 24–48 hours of water exposure (EPA guidance), which is why the first day matters more than the first week. Kettering's creek-overflow pattern makes that window tight: city records show floodwater spreading across yards and into basements quickly during storms. If your basement took water, call within 24 hours: drying and inspection on day one is what keeps a wet basement from becoming a mold job. See <a href=\"/ohio/dayton/emergency-mold-removal/\">emergency mold removal in Dayton</a> for what to do first.",
   },
 ];
 
@@ -87,7 +88,7 @@ export default function KetteringPage() {
           serviceSchema({
             serviceName: "Mold Removal in Kettering, OH",
             description:
-              "Mold remediation in Kettering, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "Mold remediation in Kettering, Ohio: attic, basement, crawl space and black mold, with inspections and transparent market pricing.",
             url: URL,
             areaServed: ["Kettering", "Dayton", "Ohio"],
           }),
@@ -105,8 +106,8 @@ export default function KetteringPage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Kettering, OH: Local Crew, Up-Front Prices"
-        answer="Kettering is the Dayton metro's most populous suburb, and its homes are aging all at once: 85.5% were built before 1980, the median home dates to 1961, and the city itself documents creek water flooding into basements. We remediate attic, basement, crawl space, and black mold across Kettering with free inspections, transparent market pricing, and photo-documented work."
+        h1="Mold Remediation in Kettering, OH: Certified Local Specialists"
+        answer="Kettering is the Dayton metro's most populous suburb, and its homes are aging all at once: 85.5% were built before 1980, the median home dates to 1961, and the city itself documents creek water flooding into basements. MoldMelt connects Kettering homeowners with certified local mold specialists for attic, basement, crawl space, and black mold work, with inspections and transparent market pricing."
       />
 
       {/* Kettering by the numbers */}
@@ -147,7 +148,7 @@ export default function KetteringPage() {
 
       <TownImageStrip />
 
-      {/* 1 — One-boom city */}
+      {/* 1, One-boom city */}
       <section className="block" aria-labelledby="boom-h">
         <div className="wrap">
           <span className="eyebrow reveal">Kettering, Ohio</span>
@@ -186,13 +187,18 @@ export default function KetteringPage() {
             drainage systems are often overwhelmed by heavy rains, leading
             to basement leaks that worsen over time.
           </p>
-          <QaCallout q="Is mold common in Kettering homes?">
+          <QaCallout q="Mold conditions are unusually widespread in Kettering homes">
             The conditions are unusually widespread here: most homes predate
             modern waterproofing, and the city&apos;s own flood records show
             water reaching basements along its creeks. Musty odors that
             survive cleaning, spots on ceilings or walls, or allergy
-            symptoms that ease when you leave the house all earn a free
-            inspection.{" "}
+            symptoms that ease when you leave the house all earn a
+            professional inspection, which is a separate, paid service
+            by a certified local specialist. Start with the{" "}
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>{" "}
+            or trace the moisture source with the{" "}
+            <Link href="/tools/moisture-detective/">Moisture Detective</Link>
+            .{" "}
             <span className="heo">
               Mold follows water: find the water, and you&apos;ve found
               the mold&apos;s address.
@@ -207,7 +213,7 @@ export default function KetteringPage() {
         </div>
       </section>
 
-      {/* 2 — Creek flooding */}
+      {/* 2, Creek flooding */}
       <section className="block alt" aria-labelledby="creeks-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Water Story</span>
@@ -244,14 +250,14 @@ export default function KetteringPage() {
             it is in the water&apos;s documented path. Creekside homes need
             working sump discharge, sealed entry points, and an inspection
             after every major storm, because mold follows the water within
-            a day or two. That is why our Kettering inspections always
-            start with the water: where it comes in, where it sits, and
+            a day or two. That is why a partner inspection in Kettering always
+            starts with the water: where it comes in, where it sits, and
             what it has already fed.
           </p>
         </div>
       </section>
 
-      {/* 3 — Defense housing */}
+      {/* 3, Defense housing */}
       <section className="block" aria-labelledby="defense-h">
         <div className="wrap">
           <span className="eyebrow reveal">Why Kettering Looks This Way</span>
@@ -275,14 +281,15 @@ export default function KetteringPage() {
             War apartments are a distinct, datable mold-risk layer: fast
             construction, modest materials, and seven to eight decades of
             Ohio weather since. No generic suburb page can claim this
-            history, and no Kettering inspection should ignore it: when we
-            open a wall in Greenmont Village or a Van Buren-era fourplex,
-            we expect to find what that era left behind.
+            history, and no Kettering inspection should ignore it: when a
+            partner specialist opens a wall in Greenmont Village or a
+            Van Buren-era fourplex, the expectation is to find what that
+            era left behind.
           </p>
         </div>
       </section>
 
-      {/* 4 — Finished-basement trap */}
+      {/* 4, Finished-basement trap */}
       <section className="block alt" aria-labelledby="retrofit-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Hidden Risk</span>
@@ -292,7 +299,7 @@ export default function KetteringPage() {
           <p className="lede reveal">
             Kettering&apos;s 1950s–60s ranches and split-levels were built
             with unfinished utility basements. The living space came later
-           , and that gap is where mold hides. A Kettering-focused local
+          , and that gap is where mold hides. A Kettering-focused local
             contractor documents the recurring pattern: finished basements
             added long after the build, so the drywall, flooring, and
             furnace sit in a space the original setup was never designed
@@ -315,7 +322,7 @@ export default function KetteringPage() {
           </p>
           <p className="reveal">
             If your Kettering basement was finished years after the house
-            went up, the walls deserve suspicion, not trust. Our inspection
+            went up, the walls deserve suspicion, not trust. A partner inspection
             checks what the finish covers: moisture readings behind
             drywall, sump pit condition, discharge routing, and drain tile
             function, before a musty smell becomes a remediation job.
@@ -323,7 +330,7 @@ export default function KetteringPage() {
         </div>
       </section>
 
-      {/* 5 — Two-season calendar */}
+      {/* 5, Two-season calendar */}
       <section className="block" aria-labelledby="seasons-h">
         <div className="wrap">
           <span className="eyebrow reveal">When It Happens</span>
@@ -359,7 +366,7 @@ export default function KetteringPage() {
         </div>
       </section>
 
-      {/* 6 — Service sections, localized */}
+      {/* 6, Service sections, localized */}
       <section className="block alt" aria-labelledby="services-h">
         <div className="wrap">
           <span className="eyebrow reveal">Services in Kettering</span>
@@ -367,20 +374,24 @@ export default function KetteringPage() {
             Every Mold Service, Localized to Kettering
           </h2>
           <p className="lede reveal">
-            Same certified protocol on every job: containment, removal,
-            treatment, moisture fix, verification. Each service below is
-            shaped by what Kettering homes actually present.
+            MoldMelt connects Kettering homeowners with certified local
+            mold specialists, and the partner specialist follows the same
+            protocol on every job: containment, removal, treatment,
+            moisture fix, verification. Each service below is shaped by
+            what Kettering homes actually present. Disclosure: MoldMelt
+            is a referral service; inspection and remediation work is
+            carried out by independent certified local specialists.
           </p>
 
           <h3 className="reveal" style={{ marginTop: 32 }}>
-            Attic Mold Remediation in Kettering
+            Attic Mold in Kettering&apos;s 1950s–60s Roofs
           </h3>
           <p className="reveal">
             Kettering attics carry the winter half of the mold calendar.
             Ice-dam leakage and condensation on 1950s–60s roof decks feed
             growth on sheathing and insulation that can sit unseen between
             inspections, and bathroom fans vented into attics add warm,
-            moist air all winter. We remove the growth with HEPA-filtered
+            moist air all winter. The partner specialist removes the growth with HEPA-filtered
             equipment, treat the surface, and fix the cause (ventilation,
             air sealing, and roof-leak repair), so it does not return with
             the next freeze-thaw cycle.{" "}
@@ -390,13 +401,13 @@ export default function KetteringPage() {
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Crawl Space Mold Remediation in Kettering
+            Crawl Spaces Under Kettering Homes
           </h3>
           <p className="reveal">
             Where Kettering homes have crawl spaces, summer humidity and
             damp soil keep them wet for months, and the same aging drainage
             that troubles basements troubles the ground below the house.
-            We remediate the mold, then address the moisture with
+            The partner specialist remediates the mold, then addresses the moisture with
             encapsulation, drainage correction, and dehumidification,
             because a crawl space that stays damp will simply regrow what
             was removed.{" "}
@@ -409,7 +420,7 @@ export default function KetteringPage() {
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Basement Mold Remediation in Kettering
+            Basements Along Kettering&apos;s Creeks
           </h3>
           <p className="reveal">
             This is Kettering&apos;s signature job: creek overflow,
@@ -427,15 +438,16 @@ export default function KetteringPage() {
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Black Mold Remediation in Kettering
+            Black Mold in Finished Kettering Basements
           </h3>
           <p className="reveal">
             Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
             materials that Kettering&apos;s finished basements and
-            long-undetected roof leaks provide. We work under certified
-            containment with negative-air pressure, remove the affected
-            material, and verify clearance before the space goes back into
+            long-undetected roof leaks provide. The partner specialist
+            works under certified containment with negative-air pressure,
+            removes the affected material, and verifies clearance before
+            the space goes back into
             use. If a Kettering home has visible black growth, keep
             children and anyone with breathing trouble out of the room
             until it is assessed.{" "}
@@ -445,7 +457,7 @@ export default function KetteringPage() {
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Mold Inspection &amp; Testing in Kettering
+            Inspection and Testing for a 1961-Era Kettering Home
           </h3>
           <p className="reveal">
             Not sure it is mold? In a city where 85.5% of homes predate
@@ -453,18 +465,50 @@ export default function KetteringPage() {
             basement or a 1961-era attic can hide growth for months. A
             certified inspection maps moisture, samples air and surfaces
             where warranted, and ends with a written remediation protocol
-            and an exact quote. If there is no mold, we say so.{" "}
+            and an exact quote. If there is no mold, the specialist says
+            so. A professional inspection is a separate, paid service;
+            the{" "}
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>{" "}
+            and the{" "}
+            <Link href="/tools/moisture-detective/">Moisture Detective</Link>{" "}
+            help you decide whether to book one, and the{" "}
+            <Link href="/guides/room-by-room/">room-by-room mold guide</Link>{" "}
+            shows where growth hides in each room.{" "}
             <Link
               className="more"
               href="/ohio/dayton/mold-inspection-testing/"
             >
               Mold inspection &amp; testing in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/mold-inspection-testing/">
+              Mold inspection and testing guide <Icon name="arrow" />
+            </Link>
+          </p>
+
+          <h3 className="reveal" style={{ marginTop: 28 }}>
+            When Creek Water Gets Into a Kettering Basement
+          </h3>
+          <p className="reveal">
+            Creek overflow is Kettering&apos;s emergency pattern: the city
+            records floodwater spreading across yards and into basements
+            quickly during storms along Little Beaver Creek, Little Sugar
+            Creek, and the other named waterways. Mold can begin growing
+            within 24–48 hours of water exposure (EPA guidance), so the
+            first day matters more than the first week. Stop the water,
+            start drying, and get the basement assessed before the clock
+            runs out; the partner specialist scopes what drying and
+            remediation the space actually needs.{" "}
+            <Link className="more" href="/ohio/dayton/emergency-mold-removal/">
+              Emergency mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/emergency-mold-removal/">
+              Emergency mold removal guide <Icon name="arrow" />
             </Link>
           </p>
         </div>
       </section>
 
-      {/* 7 — Cost, as market ranges */}
+      {/* 7, Cost, as market ranges */}
       <section className="block" aria-labelledby="cost-h">
         <div className="wrap">
           <span className="eyebrow reveal">Transparent Pricing</span>
@@ -472,8 +516,10 @@ export default function KetteringPage() {
             What Mold Remediation Costs in Kettering
           </h2>
           <p className="lede reveal">
-            These are published market ranges, not our prices, your free
-            inspection produces the exact written quote for your home.
+            These are published market ranges, not MoldMelt prices. Your
+            inspection produces the exact written quote for your home,
+            and a professional inspection by a certified local specialist
+            is a separate, paid service.
             The market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation, with the
             average job landing around $2,254–$2,368.
@@ -508,6 +554,21 @@ export default function KetteringPage() {
                   <td>$1,500–$4,000</td>
                   <td>Remediation plus encapsulation and moisture control</td>
                 </tr>
+                <tr>
+                  <td>Basement jobs</td>
+                  <td>$500–$6,000 unfinished; $3,000–$10,000+ finished</td>
+                  <td>Market ranges by size and finish; flooding-related finished basements often run $6,000–$15,000</td>
+                </tr>
+                <tr>
+                  <td>Black mold jobs</td>
+                  <td>$500–$8,000+</td>
+                  <td>Market ranges by area, from small contained growth to large or multi-room remediation</td>
+                </tr>
+                <tr>
+                  <td>Professional inspection</td>
+                  <td>$303–$1,075</td>
+                  <td>Market range (Angi, 2026); a separate, paid service by a certified local specialist</td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -522,23 +583,42 @@ export default function KetteringPage() {
             with different prices, and any quote that ignores the water
             source should be treated with suspicion.
           </p>
+          <p className="reveal" style={{ marginTop: 18 }}>
+            For the full published ranges, see the 
+            <Link href="/services/mold-removal-cost/">
+              mold removal cost guide
+            </Link> 
+            and 
+            <Link href="/ohio/dayton/mold-removal-cost/">
+              mold removal cost in Dayton
+            </Link>
+            , or estimate your own job size with the 
+            <Link href="/tools/mold-cost-calculator/">
+              mold cost calculator
+            </Link>
+            . Before booking anything, you can also walk the house
+            yourself with the 
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>.
+          </p>
           <p className="disclaimer reveal">
             Ranges: published national market data. Kettering pricing is
-            confirmed at your free inspection, no obligation, written
+            confirmed at your inspection, no obligation, written
             quote.
           </p>
         </div>
       </section>
 
-      {/* 8 — Where we work in Kettering */}
+      <ChecklistCta />
+
+      {/* 8, Neighborhoods covered in Kettering */}
       <section className="block alt" aria-labelledby="areas-h">
         <div className="wrap">
           <span className="eyebrow reveal">Kettering Neighborhoods</span>
           <h2 id="areas-h" className="reveal">
-            Areas We Serve in Kettering
+            Neighborhoods Covered in Kettering
           </h2>
           <p className="lede reveal">
-            We serve homes across Kettering: Greenmont Village, Marinole
+            Partner specialists cover homes across Kettering: Greenmont Village, Marinole
             Park, Oak Creek, Fairmont Acres, Wilmington Hills, Miriam
             Acres, Winding Ridge, Berkeley Heights, and Glengarry, in
             North, West, East, and South Kettering alike. Local landmarks
@@ -550,16 +630,25 @@ export default function KetteringPage() {
             Reynolds and Reynolds.
           </p>
           <p className="reveal" style={{ fontSize: 15, color: "var(--muted)" }}>
-            <strong>ZIP codes served:</strong> 45409, 45419, 45420, 45429,
+            <strong>ZIP codes covered:</strong> 45409, 45419, 45420, 45429,
             45430, 45432, 45439, 45440, 45459. Several of these are shared
             with Dayton mailing addresses; 45429 is the core Kettering ZIP.
-            Serving the wider Dayton area from our{" "}
-            <Link href="/ohio/dayton/">Dayton hub →</Link>
+            See the wider area on the{" "}
+            <Link href="/ohio/dayton/">Dayton hub</Link>.
+          </p>
+          <p className="reveal">
+            Nearby towns are covered the same way:{" "}
+            <Link href="/ohio/dayton/centerville/">Centerville</Link>,{" "}
+            <Link href="/ohio/dayton/beavercreek/">Beavercreek</Link>,{" "}
+            <Link href="/ohio/dayton/oakwood/">Oakwood</Link>, and{" "}
+            <Link href="/ohio/dayton/">Dayton</Link> itself. For health
+            questions, start with the{" "}
+            <Link href="/guides/mold-health/">mold and health guide</Link>.
           </p>
         </div>
       </section>
 
-      {/* 9 — FAQ */}
+      {/* 9, FAQ */}
       <section className="block" aria-labelledby="faq-h">
         <div className="wrap">
           <span className="eyebrow reveal">Kettering Questions</span>
@@ -578,8 +667,8 @@ export default function KetteringPage() {
       </section>
 
       <CtaBand
-        title="Free Mold Inspection in Kettering"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
+        title="Mold Inspection in Kettering"
+        sub="MoldMelt connects you with a certified local specialist who finds the mold, scopes the job, and gives you a written quote."
       />
     </>
   );

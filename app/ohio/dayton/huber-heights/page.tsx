@@ -15,7 +15,7 @@ import { TownImageStrip } from "@/components/TownImageStrip";
 import { Icon } from "@/components/icons";
 
 /**
- * HUBER HEIGHTS TOWN PAGE — /ohio/dayton/huber-heights/
+ * HUBER HEIGHTS TOWN PAGE, /ohio/dayton/huber-heights/
  * Third bespoke town page of the Dayton pilot (2026-10-26). A static route
  * here takes precedence over the generic app/[state]/[city]/[page] town
  * template, because this page carries ~2,800 words of Huber Heights-only
@@ -41,10 +41,10 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Huber Heights, OH | Huber Heights Mold Remediation: Costs & Booking",
+      "Mold Remediation in Huber Heights, OH | MoldMelt",
   },
   description:
-    "Mold removal company in Huber Heights, OH: half the city was built in 1960–1979 by one developer. Attic, basement, crawl space & black mold removal.",
+    "Mold remediation in Huber Heights, OH via certified local specialists: half the city built in 1960–1979, sewer-backup basements, attic and black mold.",
   alternates: { canonical: URL },
 };
 
@@ -89,7 +89,7 @@ export default function HuberHeightsPage() {
           serviceSchema({
             serviceName: "Mold Removal in Huber Heights, OH",
             description:
-              "Mold remediation in Huber Heights, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "Mold remediation in Huber Heights, Ohio: attic, basement, crawl space and black mold, with inspections and transparent market pricing.",
             url: URL,
             areaServed: ["Huber Heights", "Dayton", "Ohio"],
           }),
@@ -107,8 +107,8 @@ export default function HuberHeightsPage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Huber Heights, OH: Local Crew, Up-Front Prices"
-        answer="Huber Heights is America's largest community of brick homes, and the basements behind the brick are 50 years old. Half the city was built in 1960–1979 by a single developer, the city council record documents sewer backups and drainage fights, and a 2019 tornado left roof breaches still feeding attic mold today. We remediate attic, basement, crawl space, and black mold across Huber Heights with free inspections, transparent market pricing, and photo-documented work."
+        h1="Mold Remediation in Huber Heights, OH: Certified Local Specialists"
+        answer="Huber Heights calls itself, in its city motto, America's largest community of brick homes, and the basements behind the brick are 50 years old. Half the city was built in 1960–1979 by a single developer, the city council record documents sewer backups and drainage fights, and a 2019 tornado left roof breaches still feeding attic mold today. MoldMelt connects Huber Heights homeowners with certified local specialists serving the Dayton, Ohio area for attic, basement, crawl space, and black mold work, with inspections and transparent market pricing."
       />
 
       {/* Huber Heights by the numbers */}
@@ -149,7 +149,7 @@ export default function HuberHeightsPage() {
 
       <TownImageStrip />
 
-      {/* 1 — One-developer city */}
+      {/* 1, One-developer city */}
       <section className="block" aria-labelledby="brick-h">
         <div className="wrap">
           <span className="eyebrow reveal">Huber Heights, Ohio</span>
@@ -174,8 +174,10 @@ export default function HuberHeightsPage() {
             dates to 1976. That generation is now about 50 years old:
             original foundations, aging basement waterproofing, old
             clay-tile drainage, and first-generation sump pits, all
-            sitting on roughly 40 inches of Dayton-metro rain a year and
-            silty clay soil.
+            aging together under Dayton-metro rainfall. No Huber
+            Heights rainfall or soil figure is claimed here; the
+            documented record is the drainage and sewer-backup
+            history below.
           </p>
           <p className="reveal">
             That concentration is what makes Huber Heights different from
@@ -187,13 +189,13 @@ export default function HuberHeightsPage() {
             together, its mold calls arrive together too. Brick veneer
             does not rot. The foundation behind it does.
           </p>
-          <QaCallout q="Is mold common in Huber Heights homes?">
+          <QaCallout q="Why mold conditions are widespread in Huber Heights homes">
             The conditions are unusually widespread here: half the city
             shares the same 50-year-old below-grade generation, and the
             city&apos;s own meeting minutes document water reaching homes.
             Musty odors that survive cleaning, spots on ceilings or walls,
             or allergy symptoms that ease when you leave the house all
-            earn a free inspection.{" "}
+            earn an inspection.{" "}
             <span className="heo">
               Mold follows water: find the water, and you&apos;ve found
               the mold&apos;s address.
@@ -208,7 +210,7 @@ export default function HuberHeightsPage() {
         </div>
       </section>
 
-      {/* 2 — Sewer backup on the public record */}
+      {/* 2, Sewer backup on the public record */}
       <section className="block alt" aria-labelledby="sewer-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Water Story</span>
@@ -246,12 +248,15 @@ export default function HuberHeightsPage() {
             everything on day one (photos, a written timeline, every
             receipt) and use a remediator who documents for adjusters,
             because the insurance fight after a backup is routine, and
-            good documentation is what wins it.
+            good documentation is what wins it. The{" "}
+            <Link href="/tools/insurance-checker/">insurance checker</Link>{" "}
+            helps you sort what documentation to gather before you
+            file.
           </p>
         </div>
       </section>
 
-      {/* 3 — The town's own tornado */}
+      {/* 3, The town's own tornado */}
       <section className="block" aria-labelledby="tornado-h">
         <div className="wrap">
           <span className="eyebrow reveal">Why Huber Heights Looks This Way</span>
@@ -288,7 +293,7 @@ export default function HuberHeightsPage() {
         </div>
       </section>
 
-      {/* 4 — Drainage fights + new homes */}
+      {/* 4, Drainage fights + new homes */}
       <section className="block alt" aria-labelledby="drainage-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Hidden Risk</span>
@@ -302,7 +307,7 @@ export default function HuberHeightsPage() {
             zoning-appeals transcript records a resident describing a
             creek through his backyard that flooded for the first time in
             20 years, with water coming within about 30 feet of his home
-           , and city engineers and the mayor visiting in person. A 2022
+          , and city engineers and the mayor visiting in person. A 2022
             planning-commission transcript shows residents on new
             development edges describing field-to-backyard runoff,
             drainage easements, and retention-pond routing.
@@ -327,7 +332,7 @@ export default function HuberHeightsPage() {
         </div>
       </section>
 
-      {/* 5 — Renters and military families */}
+      {/* 5, Renters and military families */}
       <section className="block" aria-labelledby="renters-h">
         <div className="wrap">
           <span className="eyebrow reveal">When It Happens</span>
@@ -350,9 +355,9 @@ export default function HuberHeightsPage() {
             basement wrong on day one, and has no history for the house
             at all. And a finished basement that looked normal at the
             walkthrough can hide extensive mold behind wall paneling and
-            into block walls, a trade case study of exactly that pattern
-            is the reason our inspections open walls and check block,
-            rather than trusting the finish.
+            into block walls. A trade case study of exactly that
+            pattern is the reason a specialist inspection opens walls
+            and checks block, rather than trusting the finish.
           </p>
           <p className="reveal">
             If you just moved into a Huber Heights home and the basement
@@ -361,12 +366,17 @@ export default function HuberHeightsPage() {
             manager in writing, and get an inspection before the smell
             becomes your problem alone. A written day-one record is the
             difference between a landlord&apos;s repair and a tenant&apos;s
-            bill.
+            bill. The <Link href="/tools/landlord-letter/">landlord letter tool</Link>{" "}
+            drafts that notice, the{" "}
+            <Link href="/guides/tenant-rights-mold/">tenant rights and mold guide</Link>{" "}
+            explains the paper trail, and the{" "}
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>{" "}
+            walks the unit room by room.
           </p>
         </div>
       </section>
 
-      {/* 6 — Service sections, localized */}
+      {/* 6, Service sections, localized */}
       <section className="block alt" aria-labelledby="services-h">
         <div className="wrap">
           <span className="eyebrow reveal">Services in Huber Heights</span>
@@ -374,35 +384,44 @@ export default function HuberHeightsPage() {
             Every Mold Service, Localized to Huber Heights
           </h2>
           <p className="lede reveal">
-            Same certified protocol on every job: containment, removal,
-            treatment, moisture fix, verification. Each service below is
-            shaped by what Huber Heights homes actually present.
+            Disclosure: MoldMelt is a referral service, not the
+            remediation contractor. MoldMelt connects you with a
+            certified local specialist serving the Dayton area, and
+            that specialist inspects, scopes, and quotes the job:
+            containment, removal, treatment, moisture fix, and
+            verification. Each service below is shaped by what Huber
+            Heights homes actually present.
           </p>
 
           <h3 className="reveal" style={{ marginTop: 32 }}>
-            Attic Mold Remediation in Huber Heights
+            Attics After the May 19, 2019 Tornado
           </h3>
           <p className="reveal">
             Huber Heights attics carry the May 19, 2019 tornado&apos;s
             second bill: roof breaches that let water into sheathing and
-            insulation, growing unseen for months or years. We remove the
-            growth with HEPA-filtered equipment, treat the surface, and
-            fix the cause (roof-leak repair, ventilation, and air sealing
+            insulation, growing unseen for months or years. The
+            specialist removes the growth with HEPA-filtered
+            equipment, treats the surface, and fixes the cause
+            (roof-leak repair, ventilation, and air sealing
            ), so it does not return with the next storm.{" "}
             <Link className="more" href="/ohio/dayton/attic-mold-removal/">
               Attic mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/attic-mold-removal/">
+              Attic mold removal guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Crawl Space Mold Remediation in Huber Heights
+            Crawl Spaces on Damp Ground
           </h3>
           <p className="reveal">
-            Where Huber Heights homes have crawl spaces, summer humidity
-            and damp silty clay soil keep them wet for months, and the
+            Where Huber Heights homes have crawl spaces, summer
+            humidity and damp ground keep them wet for months, and the
             same aging drainage that troubles basements troubles the
-            ground below the house. We remediate the mold, then address
-            the moisture with encapsulation, drainage correction, and
+            ground below the house. The specialist remediates the
+            mold, then addresses the moisture with encapsulation,
+            drainage correction, and
             dehumidification, because a crawl space that stays damp
             will simply regrow what was removed.{" "}
             <Link
@@ -410,11 +429,17 @@ export default function HuberHeightsPage() {
               href="/ohio/dayton/crawl-space-mold-remediation/"
             >
               Crawl space mold remediation in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link
+              className="more"
+              href="/services/crawl-space-mold-remediation/"
+            >
+              Crawl space mold guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Basement Mold Remediation in Huber Heights
+            Brick-Ranch Basements and Sewer-Backup Streets
           </h3>
           <p className="reveal">
             This is Huber Heights&apos; signature job: 1970s brick-ranch
@@ -426,49 +451,97 @@ export default function HuberHeightsPage() {
             treatment, and a moisture fix that matches the source.{" "}
             <Link className="more" href="/ohio/dayton/basement-mold-removal/">
               Basement mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/basement-mold-removal/">
+              Basement mold removal guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Black Mold Remediation in Huber Heights
+            Black Growth in Finished Basements and Roof Leaks
           </h3>
           <p className="reveal">
             Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
             materials that Huber Heights&apos; finished basements and
-            long-undetected roof leaks provide. We work under certified
-            containment with negative-air pressure, remove the affected
-            material, and verify clearance before the space goes back
+            long-undetected roof leaks provide. The specialist works
+            under containment with negative-air pressure, removes the
+            affected material, and verifies clearance before the space
+            goes back
             into use. If a Huber Heights home has visible black growth,
             keep children and anyone with breathing trouble out of the
             room until it is assessed.{" "}
             <Link className="more" href="/ohio/dayton/black-mold-removal/">
               Black mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/black-mold-removal/">
+              Black mold removal guide <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Mold Inspection &amp; Testing in Huber Heights
+            Move-In Smells: Inspection and Testing
           </h3>
           <p className="reveal">
             Not sure it is mold? In a city where half the homes share one
             50-year-old below-grade generation, uncertainty is the normal
             starting point, and a finished basement or a 2019-era attic
-            can hide growth for months. A certified inspection maps
-            moisture, samples air and surfaces where warranted, and ends
-            with a written remediation protocol and an exact quote. If
-            there is no mold, we say so.{" "}
+            can hide growth for months. An inspection by a certified
+            local specialist maps moisture, samples air and surfaces
+            where warranted, and ends with a written remediation
+            protocol and an exact quote. If there is no mold, the
+            specialist says so.{" "}
             <Link
               className="more"
               href="/ohio/dayton/mold-inspection-testing/"
             >
               Mold inspection &amp; testing in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/mold-inspection-testing/">
+              Mold inspection guide <Icon name="arrow" />
             </Link>
           </p>
         </div>
       </section>
 
-      {/* 7 — Cost, as market ranges + public-record anchors */}
+      {/* Emergency: sewer backup */}
+      <section className="block" aria-labelledby="emergency-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">Emergency</span>
+          <h2 id="emergency-h" className="reveal">
+            Sewer Backup in Huber Heights: Treat It as an Emergency
+          </h2>
+          <p className="lede reveal">
+            A sewer backup is the emergency job this city knows by
+            name. Wastewater in a lower level is Category-3 (black)
+            water: keep people and pets out of it, do not run fans
+            across contaminated flooring, photograph everything, and
+            keep every receipt from day one. The Hemingway Road case
+            in the council record shows how fast the bills and the
+            paperwork pile up.
+          </p>
+          <p className="reveal">
+            Contaminated finishes usually come out under containment,
+            and EPA guidance puts the start of mold growth at 24 to
+            48 hours after water damage, so drying and removal
+            decisions belong at the start, not after the insurance
+            argument settles. MoldMelt can connect you with a
+            certified local specialist for emergency work in Huber
+            Heights: call{" "}
+            <a href={siteConfig.phoneHref}>{siteConfig.phoneDisplay}</a>.
+          </p>
+          <p className="reveal">
+            <Link className="more" href="/ohio/dayton/emergency-mold-removal/">
+              Emergency mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/emergency-mold-removal/">
+              Emergency mold removal guide <Icon name="arrow" />
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      {/* 7, Cost, as market ranges + public-record anchors */}
       <section className="block" aria-labelledby="cost-h">
         <div className="wrap">
           <span className="eyebrow reveal">Transparent Pricing</span>
@@ -477,8 +550,8 @@ export default function HuberHeightsPage() {
           </h2>
           <p className="lede reveal">
             These are published market ranges plus dollar amounts from
-            Huber Heights&apos; own public record, not our prices. Your
-            free inspection produces the exact written quote for your
+            Huber Heights&apos; own public record, not MoldMelt prices. Your
+            inspection produces the exact written quote for your
             home. The market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation.
           </p>
@@ -527,42 +600,104 @@ export default function HuberHeightsPage() {
             quote that ignores the water source should be treated with
             suspicion.
           </p>
+          <p className="reveal" style={{ marginTop: 18 }}>
+            Plan the budget before you call:{" "}
+            <Link href="/services/mold-removal-cost/">mold removal cost guide</Link>,{" "}
+            <Link href="/ohio/dayton/mold-removal-cost/">Dayton mold removal cost</Link>, and the{" "}
+            <Link href="/tools/mold-cost-calculator/">mold cost calculator</Link>{" "}
+            for a ballpark from published market ranges.
+          </p>
           <p className="disclaimer reveal">
             Ranges: published national market data plus Huber Heights
-            public-record figures. Huber Heights pricing is confirmed at
-            your free inspection, no obligation, written quote.
+            public-record figures, labeled as market ranges, not
+            MoldMelt prices. Huber Heights pricing is confirmed at
+            your inspection, no obligation, written quote.
           </p>
         </div>
       </section>
 
-      {/* 8 — Where we work in Huber Heights */}
+      {/* 8, Huber Heights areas */}
       <section className="block alt" aria-labelledby="areas-h">
         <div className="wrap">
           <span className="eyebrow reveal">Huber Heights Neighborhoods</span>
           <h2 id="areas-h" className="reveal">
-            Areas We Serve in Huber Heights
+            Huber Heights Neighborhoods and Nearby Towns
           </h2>
           <p className="lede reveal">
-            We serve homes across Huber Heights: Carriage Trails, Wayne
-            Meadows, Huber Ridge, and Miami Villa Plat, along Brandt Pike
-            (SR 201), Executive Boulevard, Chambersburg Road, Old Troy
-            Pike, Taylorsville Road, and Fishburg Road, and the I-70
-            corridor alike. Local landmarks include the Music Center at
-            The Heights, The Dome, Thomas Cloud Park, Hensley Park, and
-            Heatherwoode Golf Club, with the National Museum of the U.S.
-            Air Force a short drive away in Dayton. The town&apos;s
-            economic anchor is Wright-Patterson Air Force Base, right
-            next door.
+            Certified local specialists connected through MoldMelt
+            serve homes across Huber Heights: Carriage Trails, Wayne
+            Meadows, Huber Ridge and the original Huber Ridge plats,
+            and Miami Villa Plat, along Brandt Pike (SR 201),
+            Executive Boulevard, Chambersburg Road, Old Troy Pike,
+            Taylorsville Road, Fishburg Road, and Hemingway Road, and
+            the I-70 corridor alike. The city grew out of Wayne
+            Township, incorporated in 1981. Local landmarks include
+            the Music Center at The Heights, The Dome, Thomas Cloud
+            Park, Hensley Park, and Heatherwoode Golf Club, with the
+            National Museum of the U.S. Air Force a short drive away
+            in Dayton. The economic anchor is Wright-Patterson Air
+            Force Base, right next door. Nearby town pages:{" "}
+            <Link href="/ohio/dayton/">Dayton</Link>,{" "}
+            <Link href="/ohio/dayton/riverside/">Riverside</Link>, and{" "}
+            <Link href="/ohio/dayton/fairborn/">Fairborn</Link>.
           </p>
           <p className="reveal" style={{ fontSize: 15, color: "var(--muted)" }}>
-            <strong>ZIP code served:</strong> 45424 is the core Huber
-            Heights ZIP. Serving the wider Dayton area from our{" "}
-            <Link href="/ohio/dayton/">Dayton hub →</Link>
+            <strong>ZIP code:</strong> 45424 is the core Huber Heights
+            ZIP. The wider Dayton area is covered from the{" "}
+            <Link href="/ohio/dayton/">Dayton hub</Link>.
           </p>
         </div>
       </section>
 
-      {/* 9 — FAQ */}
+      {/* Fold-in communities */}
+      <section className="block alt" aria-labelledby="nearby-h">
+        <div className="wrap">
+          <span className="eyebrow reveal">Nearby Communities</span>
+          <h2 id="nearby-h" className="reveal">
+            Union and New Carlisle
+          </h2>
+          <p className="lede reveal">
+            Two smaller communities near Huber Heights have their own
+            water and housing stories. Certified local specialists
+            connected through MoldMelt serve both areas.
+          </p>
+
+          <h3 className="reveal" style={{ marginTop: 32 }}>
+            Mold Help in Union
+          </h3>
+          <p className="reveal">
+            Union (7,076 residents) sits on the Stillwater River,
+            which cuts through the centre of the community, with
+            seasonal road flooding noted and homes protected by
+            conservancy setbacks. About 52.3% of its homes were built
+            before 1980 (ACS 2020–2024 housing-age data), so aging
+            basements near a river corridor are the first check after
+            high water. See also the{" "}
+            <Link href="/ohio/dayton/vandalia/">Vandalia town page</Link>{" "}
+            and{" "}
+            <Link href="/ohio/dayton/basement-mold-removal/">basement mold removal in Dayton</Link>,
+            or call <a href={siteConfig.phoneHref}>{siteConfig.phoneDisplay}</a>.
+          </p>
+
+          <h3 className="reveal" style={{ marginTop: 28 }}>
+            Mold Help in New Carlisle
+          </h3>
+          <p className="reveal">
+            New Carlisle (5,511 residents, Clark County) is old-stock
+            housing: 88.9% of homes were built before 1980 (ACS
+            2020–2024 housing-age data), the opposite end of the scale
+            from Huber Heights brick ranches. Older basements,
+            original drainage, and long-undetected leaks are the
+            pattern to check first. See also the{" "}
+            <Link href="/ohio/dayton/springfield/">Springfield town page</Link>{" "}
+            and{" "}
+            <Link href="/ohio/dayton/mold-inspection-testing/">mold inspection in Dayton</Link>,
+            or call <a href={siteConfig.phoneHref}>{siteConfig.phoneDisplay}</a>.
+          </p>
+        </div>
+      </section>
+
+      {/* 9, FAQ */}
       <section className="block" aria-labelledby="faq-h">
         <div className="wrap">
           <span className="eyebrow reveal">Huber Heights Questions</span>
@@ -581,8 +716,8 @@ export default function HuberHeightsPage() {
       </section>
 
       <CtaBand
-        title="Free Mold Inspection in Huber Heights"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
+        title="Mold Inspection in Huber Heights"
+        sub="MoldMelt connects you with a certified local specialist who scopes the job and gives a written quote."
       />
     </>
   );

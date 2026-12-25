@@ -41,7 +41,7 @@ const LEVEL_STYLE: Record<CoverageLevel, { bg: string; fg: string }> = {
   review: { bg: "#4A2E00", fg: "#F5B301" },
 };
 
-/** Insurance coverage checker — honest decision tree, never promises coverage. */
+/** Insurance coverage checker, honest decision tree, never promises coverage. */
 export function InsuranceChecker() {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<Partial<CoverageAnswers>>({});
@@ -235,7 +235,7 @@ export function InsuranceChecker() {
               Get a documented inspection: {siteConfig.phoneDisplay}
             </a>
             <Link className="more" href="/checklist/">
-              Free mold inspection checklist
+              Mold Self-Inspection Checklist
               <Icon name="arrow" />
             </Link>
           </div>

@@ -1,13 +1,13 @@
 import { NextResponse } from "next/server";
 
 /**
- * POST /api/subscribe — email capture stub for the lead magnet.
+ * POST /api/subscribe, email capture stub for the lead magnet.
  *
  * Current behavior: validates, logs, returns success. The checklist page
- * unlocks on success — no email actually leaves the server yet.
+ * unlocks on success, no email actually leaves the server yet.
  *
  * ── TO CONNECT A REAL PROVIDER (5-minute job) ──────────────────
- * Option A — Mailchimp (free tier: 500 contacts):
+ * Option A, Mailchimp (free tier: 500 contacts):
  *   1. Create a free Mailchimp account → Audience → Signup forms → get
  *      your List ID (Audience ID) and generate an API key (Account → Extras
  *      → API keys). Server prefix is the part after "-" in the key (e.g. us21).
@@ -16,7 +16,7 @@ import { NextResponse } from "next/server";
  *        MAILCHIMP_LIST_ID=xxxxxxxxxx
  *   3. Uncomment the Mailchimp block below.
  *
- * Option B — ConvertKit (free tier: 1,000 subscribers):
+ * Option B, ConvertKit (free tier: 1,000 subscribers):
  *   1. Create a free ConvertKit account → Settings → Advanced → copy
  *      your API key; create a Form → copy its Form ID.
  *   2. Set env vars:
@@ -24,7 +24,7 @@ import { NextResponse } from "next/server";
  *        CONVERTKIT_FORM_ID=xxxxxxx
  *   3. Uncomment the ConvertKit block below.
  *
- * Never commit keys — env only.
+ * Never commit keys, env only.
  */
 
 type Body = { name?: string; email?: string; source?: string };

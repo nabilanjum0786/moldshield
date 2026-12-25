@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FaqSection } from "@/components/FaqSection";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -7,7 +8,7 @@ import { Icon } from "@/components/icons";
 import { DewPointInterpreter } from "@/components/DewPointInterpreter";
 
 export const metadata: Metadata = {
-  title: `Dew-Point Interpreter: When Will Condensation Start?`,
+  title: `Dew-Point Interpreter: Condensation Risk`,
   description:
     "Enter a temperature and humidity reading and see the dew point instantly: which surfaces will sweat, your EPA humidity band, and what to do about it.",
   alternates: { canonical: `${siteConfig.siteUrl}/tools/dew-point/` },
@@ -19,14 +20,14 @@ export default function DewPointPage() {
       <Breadcrumbs
         items={[
           { name: "Home", href: "/" },
-          { name: "Free Tools", href: "/tools/" },
+          { name: "Tools", href: "/tools/" },
           { name: "Dew-Point Interpreter" },
         ]}
       />
 
       <section className="block" aria-labelledby="dp-h">
         <div className="wrap" style={{ maxWidth: 900 }}>
-          <p className="eyebrow">Free tool</p>
+          <p className="eyebrow">Tool · Condensation</p>
           <h1 id="dp-h" style={{ marginBottom: 8 }}>
             Dew-Point Interpreter
           </h1>
@@ -91,9 +92,10 @@ export default function DewPointPage() {
         </div>
       </section>
 
+      <FaqSection heading="Dew-Point Interpreter: FAQ" items={[{ q: "What is dew point?", aHtml: "The temperature at which air becomes saturated and condensation forms. When a surface is colder than the dew point, water collects on it and mold can follow." },{ q: "What indoor humidity should I aim for?", aHtml: "EPA guidance is 30 to 50 percent indoors, and always under 60 percent to discourage mold growth." },{ q: "What does the self-inspection checklist cover?", aHtml: "The checklist is a room-by-room guide you do yourself, built from EPA guidance. A professional inspection by a certified local specialist is a separate, paid service." }]} />
       <CtaBand
         title="Condensation you can see is condensation you can fix"
-        sub="A free inspection maps exactly where the moisture is coming from, and what it will take to fix it for good."
+        sub="An inspection maps exactly where the moisture is coming from, and what it will take to fix it for good."
       />
     </>
   );

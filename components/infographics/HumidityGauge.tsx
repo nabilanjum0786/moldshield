@@ -1,4 +1,4 @@
-// Ported from the homepage template — hand-drawn SVG, real figures only.
+// Ported from the homepage template, hand-drawn SVG, real figures only.
 export function HumidityGauge() {
   return (
     <svg role="img" aria-labelledby="hum-title-HumidityGauge hum-desc-HumidityGauge" viewBox="0 0 360 245" style={{background:"#fff",border:"1px solid var(--line)",borderRadius:"14px",boxShadow:"var(--shadow-sm)"}}>

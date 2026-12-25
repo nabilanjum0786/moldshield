@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-// Checklist data — mirrors ~/workspace/rank-and-rent/mold-inspection-checklist.md
+// Checklist data, mirrors ~/workspace/rank-and-rent/mold-inspection-checklist.md
 // Every fact sourced from the research pack (EPA 24–48h, <60% RH,
 // ~10 sq ft homeowner guidance, CDC 2006). No invented claims.
 // ─────────────────────────────────────────────────────────────

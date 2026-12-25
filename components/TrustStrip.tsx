@@ -1,7 +1,7 @@
 
 export type Stat = { value: string; label: string; source: string };
 
-/** Homepage trust/stats strip (§3) — animated counters via ScrollEffects. */
+/** Homepage trust/stats strip (§3), animated counters via ScrollEffects. */
 export function TrustStrip() {
   const stats: Stat[] = [
     {
@@ -75,7 +75,7 @@ export function DataStatStrip({
   );
 }
 
-/** Impact stat cards (§9) — sourced national figures, no animation needed. */
+/** Impact stat cards (§9), sourced national figures, no animation needed. */
 export function StatCards() {
   const cards = [
     {

@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-// QUOTE CHECKER ENGINE — pure logic, no JSX.
+// QUOTE CHECKER ENGINE, pure logic, no JSX.
 // Keyword/phrase-based structural check of a mold remediation quote.
 //
 // HONESTY NOTES ON MATCHING LIMITS (read before extending this file):
@@ -34,7 +34,7 @@ export type QuoteAnalysis = {
   summary: string;
 };
 
-/** HomeAdvisor 2026 national range, from the research pack — context only. */
+/** HomeAdvisor 2026 national range, from the research pack, context only. */
 export const SOURCED_COST_RANGE = "$1,223–$3,757 (HomeAdvisor 2026)";
 
 function hasAny(lower: string, needles: string[]): boolean {
@@ -42,7 +42,7 @@ function hasAny(lower: string, needles: string[]): boolean {
 }
 
 function countPrices(lower: string): number {
-  // Matches $1,200, $1,200.00, $ 850 — naive, per the honesty notes.
+  // Matches $1,200, $1,200.00, $ 850, naive, per the honesty notes.
   const m = lower.match(/\$\s?[\d,]+(?:\.\d{2})?/g);
   return m ? m.length : 0;
 }
@@ -66,7 +66,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
   const flags: QuoteFlag[] = [];
   const passed: string[] = [];
 
-  // ── RED (a) — no containment mentioned ──
+  // ── RED (a), no containment mentioned ──
   const containmentWords = [
     "containment",
     "contain the",
@@ -92,7 +92,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     });
   }
 
-  // ── RED (b) — no moisture-source fix mentioned ──
+  // ── RED (b), no moisture-source fix mentioned ──
   const sourceWords = [
     "moisture source",
     "water source",
@@ -117,7 +117,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     });
   }
 
-  // ── RED (c) — no post-remediation verification / clearance testing ──
+  // ── RED (c), no post-remediation verification / clearance testing ──
   const verifyWords = [
     "clearance",
     "verification",
@@ -140,7 +140,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     });
   }
 
-  // ── RED (d) — flat lump-sum price with no itemized scope ──
+  // ── RED (d), flat lump-sum price with no itemized scope ──
   // Structural check only: we never judge the price itself.
   const priceCount = countPrices(lower);
   const itemizedWords = [
@@ -155,7 +155,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     "materials:",
   ];
   if (priceCount === 0) {
-    // No prices in the pasted text — nothing to judge; stay silent.
+    // No prices in the pasted text, nothing to judge; stay silent.
   } else if (priceCount === 1 && !hasAny(lower, itemizedWords)) {
     flags.push({
       id: "flat-lump-sum",
@@ -168,7 +168,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     passed.push("Itemized pricing: scope broken into line items.");
   }
 
-  // ── RED (e) — pressure tactics (fires on PRESENCE, not absence) ──
+  // ── RED (e), pressure tactics (fires on PRESENCE, not absence) ──
   const pressurePhrases = [
     "today only",
     "sign now",
@@ -194,7 +194,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     passed.push("No high-pressure language spotted.");
   }
 
-  // ── RED (f) — no license/insurance mention ──
+  // ── RED (f), no license/insurance mention ──
   const licenseWords = [
     "license",
     "licensed",
@@ -217,7 +217,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     });
   }
 
-  // ── YELLOW — vague "treat/spray/fog" without removal steps ──
+  // ── YELLOW, vague "treat/spray/fog" without removal steps ──
   const vagueWords = ["treat", "treatment", "spray", "fog", "fogging"];
   const removalWords = [
     "remove",
@@ -241,7 +241,7 @@ export function analyzeQuote(rawText: string): QuoteAnalysis {
     passed.push("Removal steps described, not just spraying/fogging.");
   }
 
-  // ── YELLOW — no timeline ──
+  // ── YELLOW, no timeline ──
   const timelineWords = [
     "day",
     "days",

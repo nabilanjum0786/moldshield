@@ -1,18 +1,18 @@
 import type { PillarContent } from "../blocks";
 
 /**
- * PILLAR 1/5 — Attic Mold Removal.
+ * PILLAR 1/5, Attic Mold Removal.
  * The quality bar: every other pillar follows this structure and depth.
  * 100% original content. No copied data.
  */
 export const atticMoldRemoval: PillarContent = {
   slug: "attic-mold-removal",
   name: "Attic Mold Removal",
-  metaTitle: "Attic Mold Removal | Certified Specialists, Transparent Pricing",
+  metaTitle: "Attic Mold Removal: Causes, Cost & Process",
   metaDescription:
-    "Professional attic mold removal near you: inspection, HEPA remediation, insulation replacement and moisture fixes. Transparent pricing, free inspections.",
+    "Professional attic mold removal near you: inspection, HEPA remediation, insulation replacement and moisture fixes. Transparent pricing, inspections.",
   heroAnswer:
-    "Attic mold removal is the professional remediation of mold colonies growing on roof sheathing, rafters, and insulation, most often caused by roof leaks, ice dams, bathroom vents exhausting into the attic, or poor ventilation. Certified technicians contain the area, remove contaminated insulation, HEPA-vacuum and treat every surface, then fix the moisture source so the mold cannot return.",
+    "Attic mold removal is the professional remediation of mold colonies growing on roof sheathing, rafters, and insulation, most often caused by roof leaks, ice dams, bathroom vents exhausting into the attic, or poor ventilation. Certified local specialists contain the area, remove contaminated insulation, HEPA-vacuum and treat every surface, then fix the moisture source so the mold cannot return.",
   areaServed: ["Ohio", "Dayton"],
 
   blocks: [
@@ -22,7 +22,7 @@ export const atticMoldRemoval: PillarContent = {
     },
     {
       type: "p",
-      text: "Your attic is the most common place for hidden mold in an American home, and most homeowners have no idea it's there. Attics sit at the intersection of everything mold needs: organic food (wood sheathing and paper-faced insulation), oxygen, and the one ingredient that turns a clean attic into a colony: moisture. Here are the five causes we find on nearly every job:",
+      text: "Your attic is the most common place for hidden mold in an American home, and most homeowners have no idea it's there. Attics sit at the intersection of everything mold needs: organic food (wood sheathing and paper-faced insulation), oxygen, and the one ingredient that turns a clean attic into a colony: moisture. Here are the five causes specialists find on nearly every job:",
     },
     {
       type: "list",
@@ -55,7 +55,7 @@ export const atticMoldRemoval: PillarContent = {
         "Insulation that looks compressed, discolored, or matted down",
       ],
     },
-    { type: "h2", text: "Our Attic Mold Removal Process" },
+    { type: "h2", text: "The Attic Mold Removal Process" },
     {
       type: "p",
       text: "Every attic job follows the same documented six-step protocol. You receive photo documentation at each stage, so you see exactly what was found and what was fixed, even if you never climb the ladder yourself.",
@@ -82,7 +82,7 @@ export const atticMoldRemoval: PillarContent = {
         },
         {
           name: "Moisture-source repair",
-          text: "We fix what caused it: rerouting bath vents through the roof, restoring soffit-to-ridge airflow, sealing attic bypasses. Remediation without repair is just a pause button.",
+          text: "The moisture cause is fixed as part of the job: rerouting bath vents through the roof, restoring soffit-to-ridge airflow, sealing attic bypasses. Remediation without repair is just a pause button.",
         },
         {
           name: "Verification and documentation",
@@ -93,14 +93,14 @@ export const atticMoldRemoval: PillarContent = {
     { type: "h2", text: "Attic Mold Removal Cost" },
     {
       type: "p",
-      text: "We publish real price ranges because you deserve to budget before anyone climbs into your attic. Your free inspection produces an exact written quote. The ranges below are what most homeowners actually pay:",
+      text: "MoldMelt publishes real price ranges because you deserve to budget before anyone climbs into your attic. Your inspection produces an exact written quote. The ranges below are what most homeowners actually pay:",
     },
     {
       type: "table",
       caption: "Typical attic mold remediation pricing",
       head: ["Service", "Typical Range", "Notes"],
       rows: [
-        ["Inspection & moisture mapping", "$0 (free)", "Written findings + photos; credited toward any work"],
+        ["Inspection & moisture mapping", "Fee confirmed when you book", "Written findings + photos; credited toward any work"],
         ["Small area (under 100 sq ft)", "$800 – $1,500", "Localized sheathing treatment"],
         ["Moderate attic (100–500 sq ft)", "$1,500 – $3,500", "Most common job size"],
         ["Whole-attic remediation", "$3,500 – $7,000+", "Full insulation removal + treatment"],
@@ -110,7 +110,7 @@ export const atticMoldRemoval: PillarContent = {
     },
     {
       type: "p",
-      text: "Severe cases involving structural sheathing replacement run higher, and your inspector will say so plainly during the free visit. We never upsell. The written quote is fixed before work starts.",
+      text: "Severe cases involving structural sheathing replacement run higher, and your inspector will say so plainly during the inspection visit. The written quote is fixed before work starts.",
     },
     { type: "h2", text: "Black Mold in the Attic: What You Should Know" },
     {
@@ -159,22 +159,22 @@ export const atticMoldRemoval: PillarContent = {
     },
     {
       type: "p",
-      text: "This is step five of our protocol for a reason: remediation without repair is just a pause button. Jobs that return are almost always jobs where someone treated the mold but left the misrouted bath vent, the blocked soffits, or the unsealed hatch in place.",
+      text: "This is step five of the protocol for a reason: remediation without repair is just a pause button. Jobs that return are almost always jobs where someone treated the mold but left the misrouted bath vent, the blocked soffits, or the unsealed hatch in place.",
     },
-    { type: "h2", text: "What Happens During Your Free Attic Inspection" },
+    { type: "h2", text: "What Happens During Your Attic Inspection" },
     {
       type: "p",
-      text: "A certified inspector examines the full attic with moisture meters and thermal imaging, maps every affected area, and identifies the moisture source (the roof leak, the misrouted vent, the blocked soffits), so the quote fixes the cause, not just the symptom. You get a written findings report with photos before any work begins, and the inspection costs you nothing: no trip charge, no obligation. If your attic is clean, we will tell you so plainly, in writing. A clean result is genuinely good news, not a failed sales call. You will still leave with your moisture readings, a humidity assessment, and specific prevention advice for your home. Inspections are typically scheduled within 24 to 48 hours, and emergency situations (an active roof leak with visible growth, or a real-estate deadline) get same-day priority.",
+      text: "A certified inspector examines the full attic with moisture meters and thermal imaging, maps every affected area, and identifies the moisture source (the roof leak, the misrouted vent, the blocked soffits), so the quote fixes the cause, not just the symptom. You get a written findings report with photos before any work begins, A professional inspection is a separate paid service, and its fee is confirmed at booking. If your attic is clean, the inspector will tell you so plainly, in writing. A clean result is genuinely good news, not a failed sales call. You will still leave with your moisture readings, a humidity assessment, and specific prevention advice for your home. Inspection timing is confirmed by the partner specialist at booking.",
     },
     { type: "h2", text: "Attic Mold When Buying or Selling a Home" },
     {
       type: "p",
-      text: "Attic mold shows up in home sales more often than almost any other mold problem, because it is hidden: a buyer’s inspector finds staining on the sheathing, and suddenly the sale is on hold. This is one of the situations where testing earns its keep: when you need documented proof for a real-estate transaction. Our inspection documents the cause thoroughly, which is exactly what buyers, sellers, and their agents need to see: what grew, why it grew, and what was fixed. For sellers, a documented remediation with post-remediation verification and a written warranty turns a deal-breaker into a closed file. For buyers, the same paperwork is the difference between inheriting someone else’s moisture problem and buying a home whose attic was actually fixed. Either way, the rule is the same as for any attic job: remove the mold, fix the moisture source, and keep the paper trail.",
+      text: "Attic mold shows up in home sales more often than almost any other mold problem, because it is hidden: a buyer’s inspector finds staining on the sheathing, and suddenly the sale is on hold. This is one of the situations where testing earns its keep: when you need documented proof for a real-estate transaction. The partner specialist's inspection documents the cause thoroughly, which is exactly what buyers, sellers, and their agents need to see: what grew, why it grew, and what was fixed. For sellers, a documented remediation with post-remediation verification and a written warranty turns a deal-breaker into a closed file. For buyers, the same paperwork is the difference between inheriting someone else’s moisture problem and buying a home whose attic was actually fixed. Either way, the rule is the same as for any attic job: remove the mold, fix the moisture source, and keep the paper trail.",
     },
     {
       type: "cta",
-      title: "Suspect Attic Mold? Get a Free Inspection.",
-      body: "Certified inspector, moisture mapping, written findings with photos, free, no obligation. If your attic is clean, we'll tell you so.",
+      title: "Suspect Attic Mold? Book an inspection.",
+      body: "Certified inspector, moisture mapping, written findings with photos. If your attic is clean, the inspector will tell you so.",
     },
   ],
 
@@ -182,7 +182,7 @@ export const atticMoldRemoval: PillarContent = {
     {
       question: "How much does attic mold removal cost?",
       answer:
-        "Most homeowners pay $1,500 to $3,500 for a moderate attic remediation, with small localized jobs from $800 and whole-attic projects reaching $7,000 or more. Insulation replacement adds $1.50 to $3.50 per square foot. Your free inspection produces an exact written quote: the ranges above reflect what most of our customers actually pay.",
+        "Most homeowners pay $1,500 to $3,500 for a moderate attic remediation, with small localized jobs from $800 and whole-attic projects reaching $7,000 or more. Insulation replacement adds $1.50 to $3.50 per square foot. Your inspection produces an exact written quote: the ranges above reflect what most homeowners actually pay.",
     },
     {
       question: "How long does attic mold remediation take?",
@@ -192,22 +192,22 @@ export const atticMoldRemoval: PillarContent = {
     {
       question: "Can we stay in the house during attic mold removal?",
       answer:
-        "Yes, in nearly all cases. The attic is sealed under negative-air containment, so spores cannot enter your living space during the work. You may hear equipment during the day. We only recommend temporary relocation for severe whole-house contamination, which your inspector will flag honestly if it applies.",
+        "Yes, in nearly all cases. The attic is sealed under negative-air containment, so spores cannot enter your living space during the work. You may hear equipment during the day. Temporary relocation is only recommended for severe whole-house contamination, which your inspector will flag honestly if it applies.",
     },
     {
       question: "Will the mold come back after remediation?",
       answer:
-        "Not if the moisture source is fixed, which is why source repair is step five of our protocol, not an optional add-on. Mold is a moisture problem wearing a mold costume. Jobs that return are almost always jobs where someone treated the mold but left the roof leak, the misrouted bath vent, or the blocked soffits in place.",
+        "Not if the moisture source is fixed, which is why source repair is step five of the protocol, not an optional add-on. Mold is a moisture problem wearing a mold costume. Jobs that return are almost always jobs where someone treated the mold but left the roof leak, the misrouted bath vent, or the blocked soffits in place.",
     },
     {
       question: "My bathroom fan vents into the attic. Is that why I have mold?",
       answer:
-        "Very possibly. Every hot shower pumps warm, wet air straight onto cold roof decking when the fan exhausts into the attic instead of outside, and that is one of the most common causes of attic mold we find. It is also a code violation in most jurisdictions. The fix is to reroute the vent through the roof or a gable wall so moist air leaves the house entirely (typically $300 to $600 per vent). Remediation without rerouting the vent is a pause button: the mold will return with the next steamy shower. If you can hear your bathroom fan running but cannot see a vent cap on the roof or siding, that is a strong sign the fan is dumping into the attic.",
+        "Very possibly. Every hot shower pumps warm, wet air straight onto cold roof decking when the fan exhausts into the attic instead of outside, and that is one of the most common causes of attic mold specialists find. It is also a code violation in most jurisdictions. The fix is to reroute the vent through the roof or a gable wall so moist air leaves the house entirely (typically $300 to $600 per vent). Remediation without rerouting the vent is a pause button: the mold will return with the next steamy shower. If you can hear your bathroom fan running but cannot see a vent cap on the roof or siding, that is a strong sign the fan is dumping into the attic.",
     },
     {
       question: "Does homeowners insurance cover attic mold removal?",
       answer:
-        "Sometimes. It depends on the cause. Insurance typically covers mold resulting from a sudden, covered peril (like storm damage to the roof), but excludes mold from long-term neglect or maintenance issues (like a bath vent that was never routed outside). We document the cause thoroughly, which is exactly what adjusters need to see.",
+        "Sometimes. It depends on the cause. Insurance typically covers mold resulting from a sudden, covered peril (like storm damage to the roof), but excludes mold from long-term neglect or maintenance issues (like a bath vent that was never routed outside). The partner specialist documents the cause thoroughly, which is exactly what adjusters need to see.",
     },
     {
       question: "How do I know it's mold and not just dirt on the sheathing?",
@@ -220,9 +220,9 @@ export const atticMoldRemoval: PillarContent = {
         "All molds can affect sensitive individuals: the CDC lists sneezing, skin irritation, and red eyes, and notes people with asthma or mold allergy face higher risk. 'Black mold' (Stachybotrys) gets the headlines, but remediation practice doesn't change by species: contained professional removal. Don't disturb large patches yourself; call for an inspection.",
     },
     {
-      question: "Do you replace the insulation after removing moldy insulation?",
+      question: "Is insulation replaced after moldy insulation is removed?",
       answer:
-        "Yes, contaminated insulation can't be cleaned, only removed, and we install fresh blown-in insulation after remediation is verified. Many customers upgrade to a higher R-value at this stage since the attic is already empty, which is the cheapest time you'll ever add insulation. It's quoted as a separate line item.",
+        "Yes, contaminated insulation can't be cleaned, only removed, and fresh blown-in insulation is installed after remediation is verified. Many homeowners upgrade to a higher R-value at this stage since the attic is already empty, which is the cheapest time you'll ever add insulation. It's quoted as a separate line item.",
     },
     {
       question: "Is winter a bad time for attic mold remediation?",
@@ -230,24 +230,24 @@ export const atticMoldRemoval: PillarContent = {
         "Winter is actually an ideal time. Crews aren't booked out like spring, and finding the moisture source is easier: ice dams and condensation patterns are visible. Containment and negative-air systems work identically year-round. If anything, waiting until spring lets the colony grow for months.",
     },
     {
-      question: "How fast can you get someone to my house?",
+      question: "How fast can a specialist get to my house?",
       answer:
-        "Inspections are typically scheduled within 24 to 48 hours, and emergency situations (active roof leak with visible growth, real-estate deadline) get same-day priority. Call before noon and we can usually have an inspector to you the next morning.",
+        "MoldMelt connects you with a certified local specialist, and inspection timing is confirmed by that specialist at booking. No response-time promise is made.",
     },
     {
-      question: "Do you offer attic mold removal near me?",
+      question: "Is attic mold removal near me available?",
       answer:
-        "Yes, we serve Dayton and surrounding communities in Ohio. Every attic job starts with a free inspection: a certified inspector examines the full attic with moisture meters and thermal imaging, maps every affected area, and gives you a written findings report with photos before any work begins. Inspections are typically scheduled within 24 to 48 hours, and emergency situations get same-day priority.",
+        "Yes. Partner specialists cover Dayton and surrounding communities in Ohio. Every attic job starts with an inspection: a certified inspector examines the full attic with moisture meters and thermal imaging, maps every affected area, and gives you a written findings report with photos before any work begins. Inspection timing is confirmed by the partner specialist at booking, and a professional inspection is a separate paid service with its fee confirmed at booking.",
     },
     {
       question: "Can attic mold spread to the rest of the house?",
       answer:
-        "It can: spores move through gaps around plumbing, ductwork, and the attic hatch, and allergy symptoms that ease when you leave the house are a classic sign that spores are reaching your living space. That is why containment is step two of our protocol, before any removal begins: the attic access is sealed with polyethylene barriers and placed under negative air pressure, so spores cannot migrate into your living space during the work. Once the mold is removed and the moisture source is fixed, there is nothing left to spread.",
+        "It can: spores move through gaps around plumbing, ductwork, and the attic hatch, and allergy symptoms that ease when you leave the house are a classic sign that spores are reaching your living space. That is why containment is step two of the protocol, before any removal begins: the attic access is sealed with polyethylene barriers and placed under negative air pressure, so spores cannot migrate into your living space during the work. Once the mold is removed and the moisture source is fixed, there is nothing left to spread.",
     },
     {
       question: "Should I fix the roof leak before attic mold remediation?",
       answer:
-        "The leak and the mold are fixed as one job, in the right order: stop the water, then remediate. Remediation without repair is just a pause button: if the roof still leaks, the sheathing gets wet again and the colony returns. Our protocol puts moisture-source repair at step five, after containment, removal, and treatment, and your written quote lists it as its own line item so you can see exactly what it costs. If the roof itself needs a roofer rather than a remediation crew, your inspector will say so plainly during the free visit.",
+        "The leak and the mold are fixed as one job, in the right order: stop the water, then remediate. Remediation without repair is just a pause button: if the roof still leaks, the sheathing gets wet again and the colony returns. The documented protocol puts moisture-source repair at step five, after containment, removal, and treatment, and your written quote lists it as its own line item so you can see exactly what it costs. If the roof itself needs a roofer rather than a remediation crew, your inspector will say so plainly during the inspection visit.",
     },
   ],
 

@@ -1,0 +1,51 @@
+{
+  "slug": "miamisburg",
+  "citySlug": "dayton",
+  "stateSlug": "ohio",
+  "name": "Miamisburg",
+  "population": 20253,
+  "housingPre1980Pct": 55.5,
+  "moldStory": "Miamisburg actually drowned in 1913, and that history still shapes its basements. Downtown homes sit behind the levee near a high water table, creek-side homes watch Bear Creek and Sycamore Creek after heavy rain, and newer homes near Austin Landing face the different problem of finished-basement humidity.",
+  "neighborhoods": [
+    "Historic Downtown",
+    "Riverfront",
+    "Mound Hill",
+    "South Main Street",
+    "South First Street",
+    "Austin Landing",
+    "Coleman Plat"
+  ],
+  "zips": [
+    "45342"
+  ],
+  "landmarks": [
+    "Miamisburg Mound",
+    "Baum Opera House",
+    "Riverfront Park",
+    "Great Miami River Trail",
+    "Austin Landing"
+  ],
+  "intro": "Miamisburg grew with the Miami and Erie Canal, which reached town in 1827, and its historic downtown holds late-1800s and early-1900s Foursquares, bungalows, Queen Anne houses, and duplexes. On March 25, 1913, the Great Miami River burst its banks and put up to 11 feet of water on Main and First Streets; plaques downtown still mark the level, and the Miami Conservancy District levee built in the 1920s now carries the river trail a few blocks from Main Street. Away from downtown, 1970s and 1980s neighborhoods and the Austin Landing growth area give the city a second, newer housing era.",
+  "moldNote": "Miamisburg mold risk starts downtown: a 1913-inundated core behind the levee, Bear Creek and Sycamore Creek corridors, and a 15.3% pre-1940 housing core beside newer eastern subdivisions.",
+  "costNote": "Published market ranges: $10 to $25 per square foot; metro sources $500 to $10,000+ by job type and location. Exact quote after inspection.",
+  "problemCards": [
+    {
+      "title": "1913 flood-plaque streets",
+      "body": "Downtown plaques mark water up to 11 feet deep in 1913. Basements behind the levee can still take groundwater when the river runs high.",
+      "serviceSlug": "basement-mold-removal"
+    },
+    {
+      "title": "Pre-1940 downtown roofs",
+      "body": "Foursquare and Queen Anne roofs downtown, with old decks and ice dams, are the attic check in the historic core.",
+      "serviceSlug": "attic-mold-removal"
+    },
+    {
+      "title": "Creek-side homes",
+      "body": "Bear Creek and Sycamore Creek fed the 1913 flood locally. Homes along those corridors deserve a moisture check after heavy rain.",
+      "serviceSlug": "mold-inspection-testing"
+    }
+  ],
+  "heroAnswer": "Miamisburg is a Great Miami River levee town south of Dayton where floodwater stood up to 11 feet on Main Street in 1913. About 55.5% of homes predate 1980, with a pre-1940 downtown core and newer subdivisions to the east. MoldMelt connects Miamisburg homeowners with certified local mold specialists for inspection, transparent pricing, and photo-documented work.",
+  "metaTitle": "Mold Remediation in Miamisburg, OH",
+  "metaDescription": "Mold remediation in Miamisburg, OH by certified local specialists MoldMelt connects you with. 55.5% of homes predate 1980. Published price ranges."
+}

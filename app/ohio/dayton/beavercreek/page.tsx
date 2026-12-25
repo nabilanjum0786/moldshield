@@ -12,10 +12,11 @@ import { HubHero, QaCallout } from "@/components/hub";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { CtaBand } from "@/components/CtaBand";
 import { TownImageStrip } from "@/components/TownImageStrip";
+import { ChecklistCta } from "@/components/ChecklistCta";
 import { Icon } from "@/components/icons";
 
 /**
- * BEAVERCREEK TOWN PAGE — /ohio/dayton/beavercreek/
+ * BEAVERCREEK TOWN PAGE, /ohio/dayton/beavercreek/
  * Second bespoke town page of the Dayton pilot (2026-10-25), following the
  * Kettering page's locked title/H1 formula and component pattern. A static
  * route here takes precedence over the generic app/[state]/[city]/[page]
@@ -26,7 +27,7 @@ import { Icon } from "@/components/icons";
  * (researched 2026-10-24). Anything that pack flagged UNVERIFIED is
  * deliberately absent: no Knollwood neighborhood claim, no Beaver Creek
  * USGS gage claim, and no Beavercreek attribution for the Bellbrook
- * "mold in our attic" survivor quote — that quote is labeled as a
+ * "mold in our attic" survivor quote, that quote is labeled as a
  * Dayton-metro voice wherever it appears. No invented reviews, ratings,
  * addresses, or prices: cost figures are published market ranges,
  * labeled as such.
@@ -41,10 +42,10 @@ export const metadata: Metadata = {
   // rendered title matches the locked formula exactly.
   title: {
     absolute:
-      "Mold Removal Company in Beavercreek, OH | Beavercreek Mold Remediation: Costs & Booking",
+      "Mold Remediation in Beavercreek, OH | MoldMelt",
   },
   description:
-    "Mold removal company in Beavercreek, OH: the 2019 EF3 tornado tore roofs off hundreds of homes. Attic, basement, crawl space & black mold removal.",
+    "Mold remediation in Beavercreek, OH: 2019 EF3 roof damage and failing drainage. MoldMelt connects you with certified local mold specialists.",
   alternates: { canonical: URL },
 };
 
@@ -52,7 +53,7 @@ const FAQS: { q: string; aHtml: string }[] = [
   {
     q: "Why is Beavercreek's mold story different from Kettering's?",
     aHtml:
-      "Because Beavercreek's houses are much younger: only 51.1% of its 20,352 homes were built before 1980, against Kettering's 85.5%, and the median Beavercreek home dates to 1979 (American Community Survey 2024, via Census Reporter). The mold story here is not ancient housing. It is storm damage (the May 27, 2019 EF3 tornado) plus public drainage the city itself now says is failing, hitting a 1970s-and-2000s suburban stock.",
+      "Because Beavercreek's houses are much younger: only 51.1% of its 20,352 homes were built before 1980, against <a href=\"/ohio/dayton/kettering/\">Kettering</a>'s 85.5%, and the median Beavercreek home dates to 1979 (American Community Survey 2024, via Census Reporter). The mold story here is not ancient housing. It is storm damage (the May 27, 2019 EF3 tornado) plus public drainage the city itself now says is failing, hitting a 1970s-and-2000s suburban stock.",
   },
   {
     q: "Which Beavercreek streets did the 2019 tornado hit hardest?",
@@ -89,7 +90,7 @@ export default function BeavercreekPage() {
           serviceSchema({
             serviceName: "Mold Removal in Beavercreek, OH",
             description:
-              "Mold remediation in Beavercreek, Ohio: attic, basement, crawl space and black mold, with free inspections and transparent market pricing.",
+              "Mold remediation in Beavercreek, Ohio: attic, basement, crawl space and black mold, with inspections and transparent market pricing.",
             url: URL,
             areaServed: ["Beavercreek", "Dayton", "Ohio"],
           }),
@@ -107,8 +108,8 @@ export default function BeavercreekPage() {
       />
 
       <HubHero
-        h1="Mold Remediation in Beavercreek, OH: Local Crew, Up-Front Prices"
-        answer="Beavercreek is Greene County's largest city and Dayton's second-largest suburb, and its mold story is not old houses: it is one violent night and one failing drainage system. The May 27, 2019 EF3 tornado tore roofs off hundreds of Beavercreek homes, and the city's first stormwater study in 40 years found $15+ million in failing culverts and streams with no dedicated money to fix them. We remediate attic, basement, crawl space, and black mold across Beavercreek with free inspections, transparent market pricing, and photo-documented work."
+        h1="Mold Remediation in Beavercreek, OH: Certified Local Specialists"
+        answer="Beavercreek is Greene County's largest city and Dayton's second-largest suburb, and its mold story is not old houses: it is one violent night and one failing drainage system. The May 27, 2019 EF3 tornado tore roofs off hundreds of Beavercreek homes, and the city's first stormwater study in 40 years found $15+ million in failing culverts and streams with no dedicated money to fix them. MoldMelt connects Beavercreek homeowners with certified local mold specialists for attic, basement, crawl space, and black mold work, with inspections and transparent market pricing."
       />
 
       {/* Beavercreek by the numbers */}
@@ -154,7 +155,7 @@ export default function BeavercreekPage() {
 
       <TownImageStrip />
 
-      {/* 1 — Two waves, not one boom */}
+      {/* 1, Two waves, not one boom */}
       <section className="block" aria-labelledby="waves-h">
         <div className="wrap">
           <span className="eyebrow reveal">Beavercreek, Ohio</span>
@@ -189,13 +190,30 @@ export default function BeavercreekPage() {
             is this house,&quot; but &quot;was this roof breached in 2019,
             and does this street&apos;s drainage still work?&quot;
           </p>
-          <QaCallout q="Is mold common in newer Beavercreek homes?">
+          <p className="reveal">
+            The two waves also fail in different seasons. In the 1970s
+            subdivisions, heavy rain is basement season: aging sump and
+            drainage systems meet public culverts the city now rates
+            deficient. Humid summers are crawl space season, when damp
+            soil and a high water table keep the ground under the house
+            wet for months. And in homes of either era, storm season is
+            attic season, because a breached roof lets water into
+            sheathing and insulation that may not be opened again for
+            years. Which season finds your house depends on which wave
+            built it.
+          </p>
+          <QaCallout q="Newer Beavercreek homes still get mold">
             Newer does not mean dry. The 2019 tornado breached roofs across
             subdivisions of every age, and the city&apos;s own 2025 study
             says the public drainage serving older streets is failing.
             Musty odors that survive cleaning, spots on ceilings or walls,
             or allergy symptoms that ease when you leave the house all
-            earn a free inspection.{" "}
+            earn a professional inspection, which is a separate, paid
+            service by a certified local specialist. Start with the{" "}
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>{" "}
+            or trace the moisture source with the{" "}
+            <Link href="/tools/moisture-detective/">Moisture Detective</Link>
+            .{" "}
             <span className="heo">
               Mold follows water: find the water, and you&apos;ve found
               the mold&apos;s address.
@@ -210,7 +228,7 @@ export default function BeavercreekPage() {
         </div>
       </section>
 
-      {/* 2 — The tornado town */}
+      {/* 2, The tornado town */}
       <section className="block alt" aria-labelledby="tornado-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Storm Story</span>
@@ -249,6 +267,12 @@ export default function BeavercreekPage() {
             in a town that remembers the exact night it happened.
           </p>
           <p className="reveal">
+            The full regional record is in{" "}
+            <Link href="/stories/tornado-mold-dayton/">
+              the Dayton tornado mold story
+            </Link>
+            , and the 2019 path ended east of U.S. 68 in{" "}
+            <Link href="/ohio/dayton/xenia/">Xenia</Link> Township.
             Beavercreek had a tornado before, too (an EF1 confirmed on
             May 26, 2015), and its city-owned golf club flooded twice in
             2014, with 350 gallons of water extracted from the clubhouse
@@ -262,7 +286,7 @@ export default function BeavercreekPage() {
         </div>
       </section>
 
-      {/* 3 — Failing drainage */}
+      {/* 3, Failing drainage */}
       <section className="block" aria-labelledby="drainage-h">
         <div className="wrap">
           <span className="eyebrow reveal">The Civic Fact</span>
@@ -304,7 +328,7 @@ export default function BeavercreekPage() {
         </div>
       </section>
 
-      {/* 4 — Services, localized */}
+      {/* 4, Services, localized */}
       <section className="block alt" aria-labelledby="services-h">
         <div className="wrap">
           <span className="eyebrow reveal">Services in Beavercreek</span>
@@ -312,20 +336,25 @@ export default function BeavercreekPage() {
             Every Mold Service, Localized to Beavercreek
           </h2>
           <p className="lede reveal">
-            Same certified protocol on every job: containment, removal,
+            MoldMelt connects Beavercreek homeowners with certified
+            local mold specialists, and the partner specialist follows
+            the same protocol on every job: containment, removal,
             treatment, moisture fix, verification. Each service below is
             shaped by what Beavercreek homes actually present.
+            Disclosure: MoldMelt is a referral service; inspection and
+            remediation work is carried out by independent certified
+            local specialists.
           </p>
 
           <h3 className="reveal" style={{ marginTop: 32 }}>
-            Attic Mold Remediation in Beavercreek
+            Attic Mold After Beavercreek&apos;s 2019 Roof Breaches
           </h3>
           <p className="reveal">
             This is Beavercreek&apos;s signature job. Tornado-breached
             roofs, delayed repairs, and months under tarps fed growth on
             sheathing and insulation that can sit unseen for years, the
             exact delayed-mold pattern the town&apos;s own tornado
-            reporting documents. We remove the growth with HEPA-filtered
+            reporting documents. The partner specialist removes the growth with HEPA-filtered
             equipment, treat the surface, and fix the cause (roof repair,
             ventilation, and air sealing), so the next storm does not
             reopen the same wound.{" "}
@@ -335,26 +364,26 @@ export default function BeavercreekPage() {
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Crawl Space Mold Remediation in Beavercreek
+            Crawl Spaces and Beavercreek&apos;s Water Table
           </h3>
           <p className="reveal">
             Where Beavercreek homes have crawl spaces, humid summers and
             damp soil keep them wet for months, and failing public
-            drainage raises the water table the crawl space sits in. We
-            remediate the mold, then address the moisture with
+            drainage raises the water table the crawl space sits in. The
+            partner specialist remediates the mold, then addresses the moisture with
             encapsulation, drainage correction, and dehumidification,
             because a crawl space that stays damp will simply regrow what
             was removed.{" "}
             <Link
               className="more"
-              href="/ohio/dayton/crawl-space-mold-removal/"
+              href="/ohio/dayton/crawl-space-mold-remediation/"
             >
               Crawl space mold remediation in Dayton <Icon name="arrow" />
             </Link>
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Basement Mold Remediation in Beavercreek
+            Basements on Failing-Drainage Streets
           </h3>
           <p className="reveal">
             Beavercreek basements take water two ways: storm runoff the
@@ -372,15 +401,16 @@ export default function BeavercreekPage() {
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Black Mold Remediation in Beavercreek
+            Black Mold After Delayed Storm Repairs
           </h3>
           <p className="reveal">
             Stachybotrys chartarum (the mold behind the health scares)
             thrives on the same chronically wet drywall and cellulose
             materials that tornado-delayed repairs and long-undetected
-            leaks provide. We work under certified containment with
-            negative-air pressure, remove the affected material, and
-            verify clearance before the space goes back into use. If a
+            leaks provide. The partner specialist works under certified
+            containment with negative-air pressure, removes the affected
+            material, and verifies clearance before the space goes back
+            into use. If a
             Beavercreek home has visible black growth, keep children and
             anyone with breathing trouble out of the room until it is
             assessed.{" "}
@@ -390,7 +420,7 @@ export default function BeavercreekPage() {
           </p>
 
           <h3 className="reveal" style={{ marginTop: 28 }}>
-            Mold Inspection &amp; Testing in Beavercreek
+            Inspection and Testing After May 27, 2019
           </h3>
           <p className="reveal">
             Not sure it is mold? In a town where the shared water date is
@@ -399,18 +429,49 @@ export default function BeavercreekPage() {
             street, can hide growth for years. A certified inspection
             maps moisture, samples air and surfaces where warranted, and
             ends with a written remediation protocol and an exact quote.
-            If there is no mold, we say so.{" "}
+            If there is no mold, the specialist says so. A professional
+            inspection is a separate, paid service; the{" "}
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>{" "}
+            and the{" "}
+            <Link href="/tools/moisture-detective/">Moisture Detective</Link>{" "}
+            help you decide whether to book one, and the{" "}
+            <Link href="/guides/mold-myths/">mold myths guide</Link>{" "}
+            separates storm-mold fact from folklore.{" "}
             <Link
               className="more"
               href="/ohio/dayton/mold-inspection-testing/"
             >
               Mold inspection &amp; testing in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/mold-inspection-testing/">
+              Mold inspection and testing guide <Icon name="arrow" />
+            </Link>
+          </p>
+
+          <h3 className="reveal" style={{ marginTop: 28 }}>
+            When a Storm Breaches a Beavercreek Roof
+          </h3>
+          <p className="reveal">
+            Beavercreek&apos;s emergency pattern is storm water entry: a
+            roof or wall breached by wind, then rain reaching attics and
+            wall cavities that nobody opens again. The 2019 record shows
+            what delay does, with homes under tarps for months while
+            insurance fights ran. Mold can begin growing within 24–48
+            hours of water exposure (EPA guidance), so cover the breach,
+            start drying, and get the space assessed before the clock
+            runs out; the partner specialist scopes what drying and
+            remediation the home actually needs.{" "}
+            <Link className="more" href="/ohio/dayton/emergency-mold-removal/">
+              Emergency mold removal in Dayton <Icon name="arrow" />
+            </Link>{" "}
+            <Link className="more" href="/services/emergency-mold-removal/">
+              Emergency mold removal guide <Icon name="arrow" />
             </Link>
           </p>
         </div>
       </section>
 
-      {/* 5 — Cost, as market ranges */}
+      {/* 5, Cost, as market ranges */}
       <section className="block" aria-labelledby="cost-h">
         <div className="wrap">
           <span className="eyebrow reveal">Transparent Pricing</span>
@@ -418,8 +479,10 @@ export default function BeavercreekPage() {
             What Mold Remediation Costs in Beavercreek
           </h2>
           <p className="lede reveal">
-            These are published market ranges, not our prices, your free
-            inspection produces the exact written quote for your home.
+            These are published market ranges, not MoldMelt prices. Your
+            inspection produces the exact written quote for your home,
+            and a professional inspection by a certified local specialist
+            is a separate, paid service.
             The market consensus across national pricing sources is
             $10–$25 per square foot for professional remediation, with the
             average job landing around $2,254–$2,368.
@@ -454,6 +517,21 @@ export default function BeavercreekPage() {
                   <td>$1,500–$4,000</td>
                   <td>Remediation plus encapsulation and moisture control</td>
                 </tr>
+                <tr>
+                  <td>Basement jobs</td>
+                  <td>$500–$6,000 unfinished; $3,000–$10,000+ finished</td>
+                  <td>Market ranges by size and finish; flooding-related finished basements often run $6,000–$15,000</td>
+                </tr>
+                <tr>
+                  <td>Black mold jobs</td>
+                  <td>$500–$8,000+</td>
+                  <td>Market ranges by area, from small contained growth to large or multi-room remediation</td>
+                </tr>
+                <tr>
+                  <td>Professional inspection</td>
+                  <td>$303–$1,075</td>
+                  <td>Market range (Angi, 2026); a separate, paid service by a certified local specialist</td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -468,23 +546,42 @@ export default function BeavercreekPage() {
             prices, and any quote that ignores the water source should be
             treated with suspicion.
           </p>
+          <p className="reveal" style={{ marginTop: 18 }}>
+            For the full published ranges, see the 
+            <Link href="/services/mold-removal-cost/">
+              mold removal cost guide
+            </Link> 
+            and 
+            <Link href="/ohio/dayton/mold-removal-cost/">
+              mold removal cost in Dayton
+            </Link>
+            , or estimate your own job size with the 
+            <Link href="/tools/mold-cost-calculator/">
+              mold cost calculator
+            </Link>
+            . Before booking anything, you can also walk the house
+            yourself with the 
+            <Link href="/checklist/">Mold Self-Inspection Checklist</Link>.
+          </p>
           <p className="disclaimer reveal">
             Ranges: published national market data. Beavercreek pricing is
-            confirmed at your free inspection, no obligation, written
+            confirmed at your inspection, no obligation, written
             quote.
           </p>
         </div>
       </section>
 
-      {/* 6 — Where we work in Beavercreek */}
+      <ChecklistCta />
+
+      {/* 6, Neighborhoods covered in Beavercreek */}
       <section className="block alt" aria-labelledby="areas-h">
         <div className="wrap">
           <span className="eyebrow reveal">Beavercreek Neighborhoods</span>
           <h2 id="areas-h" className="reveal">
-            Areas We Serve in Beavercreek
+            Neighborhoods Covered in Beavercreek
           </h2>
           <p className="lede reveal">
-            We serve homes across Beavercreek: Hunter&apos;s Ridge,
+            Partner specialists cover homes across Beavercreek: Hunter&apos;s Ridge,
             Stone Hill Village, Stone Ridge, Windemere, Country Club of
             the North, Hickory Ridge, Nathanial&apos;s Grove, Stone Falls,
             Gardenview, Wendover, Rushton Drive, and Fairfield Lakes, in
@@ -496,16 +593,24 @@ export default function BeavercreekPage() {
             Base and Wright State University sit just next door.
           </p>
           <p className="reveal" style={{ fontSize: 15, color: "var(--muted)" }}>
-            <strong>ZIP codes served:</strong> 45305, 45324, 45430, 45431,
+            <strong>ZIP codes covered:</strong> 45305, 45324, 45430, 45431,
             45432, 45433, 45434, 45440. Several of these are shared with
             Dayton and Kettering mailing addresses; 45434 is the core
-            Beavercreek ZIP. Serving the wider Dayton area from our{" "}
-            <Link href="/ohio/dayton/">Dayton hub →</Link>
+            Beavercreek ZIP. See the wider area on the{" "}
+            <Link href="/ohio/dayton/">Dayton hub</Link>.
+          </p>
+          <p className="reveal">
+            Nearby towns are covered the same way:{" "}
+            <Link href="/ohio/dayton/fairborn/">Fairborn</Link>,{" "}
+            <Link href="/ohio/dayton/xenia/">Xenia</Link>, and{" "}
+            <Link href="/ohio/dayton/kettering/">Kettering</Link>, whose
+            older housing stock makes the contrast with Beavercreek
+            clear.
           </p>
         </div>
       </section>
 
-      {/* 7 — FAQ */}
+      {/* 7, FAQ */}
       <section className="block" aria-labelledby="faq-h">
         <div className="wrap">
           <span className="eyebrow reveal">Beavercreek Questions</span>
@@ -524,8 +629,8 @@ export default function BeavercreekPage() {
       </section>
 
       <CtaBand
-        title="Free Mold Inspection in Beavercreek"
-        sub="No obligation. We'll find the mold, scope the job, and give you a written quote, free."
+        title="Mold Inspection in Beavercreek"
+        sub="MoldMelt connects you with a certified local specialist who finds the mold, scopes the job, and gives you a written quote."
       />
     </>
   );

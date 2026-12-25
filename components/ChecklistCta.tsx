@@ -3,7 +3,7 @@ import { Icon } from "./icons";
 import { CHECKLIST_ITEM_COUNT } from "./checklist-data";
 
 /**
- * ChecklistCta — compact lead-magnet band. Tasteful, not pushy:
+ * ChecklistCta, compact lead-magnet band. Tasteful, not pushy:
  * one line of value, one button to the gated /checklist page.
  */
 export function ChecklistCta() {
@@ -45,11 +45,11 @@ export function ChecklistCta() {
               id="checklist-cta-h"
               style={{ margin: "0 0 6px", fontSize: 22 }}
             >
-              Free: The Homeowner&apos;s Mold Inspection Checklist
+              Mold Self-Inspection Checklist
             </h2>
             <p style={{ margin: 0, color: "var(--muted)", fontSize: 15 }}>
               {CHECKLIST_ITEM_COUNT} checks, 8 rooms, built from EPA guidance.
-              Walk your home like a pro. Free download with your email.
+              Walk your home like a pro. Download the printable checklist.
             </p>
           </div>
         </div>
@@ -64,7 +64,7 @@ export function ChecklistCta() {
             whiteSpace: "nowrap",
           }}
         >
-          Get the free checklist
+          Get the checklist
           <Icon name="arrow" />
         </Link>
       </div>
